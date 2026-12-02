@@ -1,0 +1,567 @@
+{
+  "page_id": "PAGE_109",
+  "page_number": 109,
+  "printed_page": "107",
+  "unit_id": "UNIT_005",
+  "big_idea_number": 5,
+  "week_number": 3,
+  "day_number": 1,
+  "section_id": "SEC_BI5_W3_D1",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 5 Week 3 Day 1 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_109.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.149
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "WeekIy Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 39.61,
+        "y": 34.87,
+        "width": 37.75,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "BiS",
+      "normalized_text": "BiS",
+      "position": {
+        "x": 170.97,
+        "y": 33.0,
+        "width": 21.16,
+        "height": 11.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day Does 50殳nd travel",
+      "normalized_text": "Day Does 50殳nd travel",
+      "position": {
+        "x": 18.11,
+        "y": 40.79,
+        "width": 90.73,
+        "height": 7.11,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 5",
+      "normalized_text": "Idea 5",
+      "position": {
+        "x": 171.98,
+        "y": 44.51,
+        "width": 19.47,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "underwater?",
+      "normalized_text": "underwater?",
+      "position": {
+        "x": 39.27,
+        "y": 50.1,
+        "width": 50.11,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "For a long time, scientists thought that there was not",
+      "normalized_text": "For a long time, scientists thought that there was not",
+      "position": {
+        "x": 22.51,
+        "y": 68.21,
+        "width": 126.96,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK",
+      "normalized_text": "WEEK",
+      "position": {
+        "x": 172.49,
+        "y": 72.1,
+        "width": 15.57,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "much sound in the ocean. That's because people can't",
+      "normalized_text": "much sound in the ocean. That's because people can't",
+      "position": {
+        "x": 13.71,
+        "y": 75.15,
+        "width": 134.91,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "hear sound very well underwater. Our ears are made",
+      "normalized_text": "hear sound very well underwater. Our ears are made",
+      "position": {
+        "x": 13.71,
+        "y": 82.26,
+        "width": 129.16,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "tO hear sounds in the air. Also, sounds made above",
+      "normalized_text": "to hear sounds in the air. Also, sounds made above",
+      "position": {
+        "x": 13.2,
+        "y": 89.37,
+        "width": 126.45,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "VocabuIa『y",
+      "normalized_text": "VocabuIa『y",
+      "position": {
+        "x": 163.69,
+        "y": 92.58,
+        "width": 26.07,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "water don't travel through the water. They reflect off",
+      "normalized_text": "water don't travel through the water. They reflect off",
+      "position": {
+        "x": 13.37,
+        "y": 96.47,
+        "width": 129.66,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "the water's surface. SO scientists didn't hear much",
+      "normalized_text": "the water's surface. SO scientists didn't hear much",
+      "position": {
+        "x": 13.2,
+        "y": 103.58,
+        "width": 124.25,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "surface",
+      "normalized_text": "surface",
+      "position": {
+        "x": 163.86,
+        "y": 100.71,
+        "width": 14.22,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "when they were actually in the ocean!",
+      "normalized_text": "when they were actually in the ocean!",
+      "position": {
+        "x": 13.37,
+        "y": 110.52,
+        "width": 92.76,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "the top or outside",
+      "normalized_text": "the top or outside",
+      "position": {
+        "x": 163.86,
+        "y": 106.46,
+        "width": 31.15,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "0f something",
+      "normalized_text": "of something",
+      "position": {
+        "x": 164.03,
+        "y": 112.05,
+        "width": 22.51,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Read each sentence. Write true or false.",
+      "normalized_text": "Read each sentence. Write true or false.",
+      "position": {
+        "x": 19.97,
+        "y": 210.55,
+        "width": 89.72,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. You can hear a sound in a swimming POOI",
+      "normalized_text": "1. You can hear a sound in a swimming POOI",
+      "position": {
+        "x": 26.24,
+        "y": 222.74,
+        "width": 110.03,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "better than in a kitchen.",
+      "normalized_text": "better than in a kitchen.",
+      "position": {
+        "x": 32.5,
+        "y": 229.85,
+        "width": 59.25,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Sound waves from the water reflect off the",
+      "normalized_text": "2. Sound waves from the water reflect off the",
+      "position": {
+        "x": 26.07,
+        "y": 240.51,
+        "width": 112.91,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "air'S surface.",
+      "normalized_text": "air'S surface.",
+      "position": {
+        "x": 32.33,
+        "y": 247.45,
+        "width": 30.47,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. Our ears are made tO hear sounds in the air.",
+      "normalized_text": "3. Our ears are made to hear sounds in the air.",
+      "position": {
+        "x": 25.9,
+        "y": 258.28,
+        "width": 116.29,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 6872 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 6872 • Daily Science",
+      "position": {
+        "x": 13.03,
+        "y": 274.87,
+        "width": 67.37,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "107",
+      "normalized_text": "107",
+      "position": {
+        "x": 187.73,
+        "y": 274.7,
+        "width": 6.43,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_109_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 157.59,
+      "y_mm": 10.49,
+      "width_mm": 48.92,
+      "height_mm": 105.78,
+      "coverage_ratio": 0.083
+    },
+    {
+      "region_id": "IMG_109_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 13.2,
+      "y_mm": 34.7,
+      "width_mm": 107.15,
+      "height_mm": 24.54,
+      "coverage_ratio": 0.042
+    },
+    {
+      "region_id": "IMG_109_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 13.2,
+      "y_mm": 68.21,
+      "width_mm": 136.27,
+      "height_mm": 48.24,
+      "coverage_ratio": 0.105
+    },
+    {
+      "region_id": "IMG_109_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 20.31,
+      "y_mm": 132.19,
+      "width_mm": 135.76,
+      "height_mm": 68.55,
+      "coverage_ratio": 0.149
+    }
+  ]
+}

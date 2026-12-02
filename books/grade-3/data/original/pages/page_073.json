@@ -1,0 +1,514 @@
+{
+  "page_id": "PAGE_073",
+  "page_number": 73,
+  "printed_page": "71",
+  "unit_id": "UNIT_003",
+  "big_idea_number": 3,
+  "week_number": 5,
+  "day_number": 3,
+  "section_id": "SEC_BI3_W5_VISUAL_LITERACY",
+  "page_type": "unit_review_assessment",
+  "pedagogical_purpose": "Big Idea 3 Week 5 Unit Review — Visual Literacy",
+  "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+  "source_image": "assets/original_pages/page_073.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.117
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "9쬬LY SGieo",
+      "normalized_text": "9쬬LY SGieo",
+      "position": {
+        "x": 167.41,
+        "y": 23.19,
+        "width": 22.85,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "BiS",
+      "normalized_text": "BiS",
+      "position": {
+        "x": 168.77,
+        "y": 34.36,
+        "width": 21.16,
+        "height": 11.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Unit Visual Literacy",
+      "normalized_text": "Unit Visual Literacy",
+      "position": {
+        "x": 19.47,
+        "y": 39.1,
+        "width": 54.34,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Review Stuck in Time",
+      "normalized_text": "Review Stuck in Time",
+      "position": {
+        "x": 15.74,
+        "y": 46.21,
+        "width": 77.02,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 3",
+      "normalized_text": "Idea 3",
+      "position": {
+        "x": 169.61,
+        "y": 45.87,
+        "width": 19.47,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Scientists are digging up fossils even in the city of",
+      "normalized_text": "Scientists are digging up fossils even in the city of",
+      "position": {
+        "x": 22.68,
+        "y": 67.02,
+        "width": 115.61,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "LOS Angeles, CaIifornia! The site is called the La Brea",
+      "normalized_text": "LOS Angeles, CaIifornia! The site is called the La Brea",
+      "position": {
+        "x": 14.39,
+        "y": 73.29,
+        "width": 122.22,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 5",
+      "normalized_text": "WEEK 5",
+      "position": {
+        "x": 170.12,
+        "y": 73.46,
+        "width": 20.14,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "(lah BRAY-uh) Tar Pits. Scientists have found the bones",
+      "normalized_text": "(lah BRAY-uh) Tar Pits. Scientists have found the bones",
+      "position": {
+        "x": 14.22,
+        "y": 79.55,
+        "width": 125.26,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Of sabertooth cats and Columbian mammoths. These",
+      "normalized_text": "Of sabertooth cats and Columbian mammoths. These",
+      "position": {
+        "x": 14.05,
+        "y": 85.98,
+        "width": 123.74,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "animals were trapped in the pits 30,000 years a90.",
+      "normalized_text": "animals were trapped in the pits 30,000 years a90.",
+      "position": {
+        "x": 14.05,
+        "y": 92.24,
+        "width": 116.46,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Write the letter Of the caption that matches each picture.",
+      "normalized_text": "Write the letter Of the caption that matches each picture.",
+      "position": {
+        "x": 19.97,
+        "y": 105.28,
+        "width": 127.46,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "7,",
+      "normalized_text": "7,",
+      "position": {
+        "x": 47.23,
+        "y": 129.31,
+        "width": 2.54,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "니,",
+      "normalized_text": "니,",
+      "position": {
+        "x": 153.02,
+        "y": 194.81,
+        "width": 1.52,
+        "height": 1.52,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "-22 G •`7",
+      "normalized_text": "-22 G •`7",
+      "position": {
+        "x": 168.26,
+        "y": 192.44,
+        "width": 18.28,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "`는N는•:掌",
+      "normalized_text": "`는N는•:掌",
+      "position": {
+        "x": 30.13,
+        "y": 204.63,
+        "width": 17.94,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "a. A hungry sabertooth cat attacked the mammoth.",
+      "normalized_text": "a. A hungry sabertooth cat attacked the mammoth.",
+      "position": {
+        "x": 34.87,
+        "y": 231.54,
+        "width": 120.69,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "b. Over time, bOth animals were buried in the pit.",
+      "normalized_text": "b. Over time, bOth animals were buried in the pit.",
+      "position": {
+        "x": 34.7,
+        "y": 240.51,
+        "width": 115.45,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "c. A mammoth wandered int0 a po이 0f sticky 해 and sand.",
+      "normalized_text": "c. A mammoth wandered int0 a po이 of sticky 해 and sand.",
+      "position": {
+        "x": 35.04,
+        "y": 249.48,
+        "width": 138.47,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "d. The sabertooth cat was stuck, and died of hunger.",
+      "normalized_text": "d. The sabertooth cat was stuck, and died of hunger.",
+      "position": {
+        "x": 34.36,
+        "y": 258.11,
+        "width": 123.91,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "position": {
+        "x": 12.86,
+        "y": 275.21,
+        "width": 67.03,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_073_07",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 154.89,
+      "y_mm": 17.6,
+      "width_mm": 51.97,
+      "height_mm": 64.99,
+      "coverage_ratio": 0.054
+    },
+    {
+      "region_id": "IMG_073_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 14.05,
+      "y_mm": 35.37,
+      "width_mm": 114.6,
+      "height_mm": 25.05,
+      "coverage_ratio": 0.046
+    },
+    {
+      "region_id": "IMG_073_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 14.05,
+      "y_mm": 67.02,
+      "width_mm": 125.43,
+      "height_mm": 31.31,
+      "coverage_ratio": 0.063
+    },
+    {
+      "region_id": "IMG_073_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 28.1,
+      "y_mm": 115.26,
+      "width_mm": 73.13,
+      "height_mm": 44.01,
+      "coverage_ratio": 0.052
+    },
+    {
+      "region_id": "IMG_073_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 119.85,
+      "y_mm": 115.77,
+      "width_mm": 72.62,
+      "height_mm": 43.67,
+      "coverage_ratio": 0.051
+    },
+    {
+      "region_id": "IMG_073_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 19.47,
+      "y_mm": 173.32,
+      "width_mm": 80.74,
+      "height_mm": 43.67,
+      "coverage_ratio": 0.057
+    },
+    {
+      "region_id": "IMG_073_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 111.55,
+      "y_mm": 173.82,
+      "width_mm": 80.74,
+      "height_mm": 43.84,
+      "coverage_ratio": 0.057
+    }
+  ]
+}

@@ -1,0 +1,758 @@
+{
+  "page_id": "PAGE_129",
+  "page_number": 129,
+  "printed_page": "127",
+  "unit_id": "UNIT_006",
+  "big_idea_number": 6,
+  "week_number": 2,
+  "day_number": 2,
+  "section_id": "SEC_BI6_W2_D2",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 6 Week 2 Day 2 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_129.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.111
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "$Ci하.",
+      "normalized_text": "$Ci하.",
+      "position": {
+        "x": 177.91,
+        "y": 22.34,
+        "width": 13.03,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Weekly Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 38.09,
+        "y": 34.87,
+        "width": 37.92,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day Why do electrical cords",
+      "normalized_text": "Day Why do electrical cords",
+      "position": {
+        "x": 16.59,
+        "y": 40.28,
+        "width": 113.08,
+        "height": 8.97,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "2 have metal pⅳ95?",
+      "normalized_text": "2 have metal pⅳ95?",
+      "position": {
+        "x": 20.82,
+        "y": 47.22,
+        "width": 88.19,
+        "height": 10.49,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 6",
+      "normalized_text": "Idea 6",
+      "position": {
+        "x": 168.09,
+        "y": 45.02,
+        "width": 19.64,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Remember that electricity is the flow Of electrons.",
+      "normalized_text": "Remember that electricity is the flow Of electrons.",
+      "position": {
+        "x": 20.65,
+        "y": 65.33,
+        "width": 115.11,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Some materials allow electrons tO flow through them",
+      "normalized_text": "Some materials allow electrons to flow through them",
+      "position": {
+        "x": 11.85,
+        "y": 71.76,
+        "width": 122.55,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 2",
+      "normalized_text": "WEEK 2",
+      "position": {
+        "x": 168.6,
+        "y": 72.61,
+        "width": 20.14,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "easily. These materials are known as conductors. Metals",
+      "normalized_text": "easily. These materials are known as conductors. Metals",
+      "position": {
+        "x": 11.85,
+        "y": 78.03,
+        "width": 130.68,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "such as copper, 90년, and silver are 900d conductors.",
+      "normalized_text": "such as copper, 90년, and silver are 900d conductors.",
+      "position": {
+        "x": 11.85,
+        "y": 84.46,
+        "width": 124.76,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "They allow electrons to flow through them easily. That's",
+      "normalized_text": "They allow electrons to flow through them easily. That's",
+      "position": {
+        "x": 11.68,
+        "y": 90.72,
+        "width": 128.99,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "why electrical wires and plugs are made f℃m metal.",
+      "normalized_text": "why electrical wires and plugs are made f℃m metal.",
+      "position": {
+        "x": 11.68,
+        "y": 97.15,
+        "width": 120.69,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "VocabuIa『y",
+      "normalized_text": "VocabuIa『y",
+      "position": {
+        "x": 159.46,
+        "y": 93.09,
+        "width": 26.07,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "conductor",
+      "normalized_text": "conductor",
+      "position": {
+        "x": 159.63,
+        "y": 101.38,
+        "width": 20.14,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. Write true or false.",
+      "normalized_text": "A. Write true or false.",
+      "position": {
+        "x": 17.94,
+        "y": 110.18,
+        "width": 49.09,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "a material that",
+      "normalized_text": "a material that",
+      "position": {
+        "x": 159.79,
+        "y": 107.14,
+        "width": 24.88,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "allows electricity",
+      "normalized_text": "allows electricity",
+      "position": {
+        "x": 159.79,
+        "y": 112.72,
+        "width": 28.44,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. EIectricity flows easily through",
+      "normalized_text": "1. EIectricity flows easily through",
+      "position": {
+        "x": 24.54,
+        "y": 120.51,
+        "width": 77.02,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "to flow through it",
+      "normalized_text": "to flow through it",
+      "position": {
+        "x": 159.79,
+        "y": 118.31,
+        "width": 30.13,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "everything.",
+      "normalized_text": "everything.",
+      "position": {
+        "x": 30.81,
+        "y": 127.62,
+        "width": 26.07,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Metals are 900d conductors.",
+      "normalized_text": "2. Metals are 900d conductors.",
+      "position": {
+        "x": 24.38,
+        "y": 139.63,
+        "width": 74.14,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. Electrical wires are made from",
+      "normalized_text": "3. Electrical wires are made from",
+      "position": {
+        "x": 24.38,
+        "y": 150.97,
+        "width": 77.02,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "electrons.",
+      "normalized_text": "electrons.",
+      "position": {
+        "x": 30.64,
+        "y": 158.08,
+        "width": 22.68,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "4. Electrons pass easily through copper.",
+      "normalized_text": "4. Electrons pass easily through copper.",
+      "position": {
+        "x": 24.04,
+        "y": 170.1,
+        "width": 93.95,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "8. Use the words in the box tO complete the sentences.",
+      "normalized_text": "8. Use the words in the box to complete the sentences.",
+      "position": {
+        "x": 18.45,
+        "y": 185.33,
+        "width": 124.08,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "copper plug conducts",
+      "normalized_text": "copper plug conducts",
+      "position": {
+        "x": 45.7,
+        "y": 199.04,
+        "width": 71.26,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. The lamp had a cord with a metal",
+      "normalized_text": "1. The lamp had a cord with a metal",
+      "position": {
+        "x": 24.04,
+        "y": 217.83,
+        "width": 85.48,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "at the end.",
+      "normalized_text": "at the end.",
+      "position": {
+        "x": 30.3,
+        "y": 224.94,
+        "width": 25.39,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. James used",
+      "normalized_text": "2. James used",
+      "position": {
+        "x": 23.87,
+        "y": 237.12,
+        "width": 34.19,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Wire tO make a conductor.",
+      "normalized_text": "Wire to make a conductor.",
+      "position": {
+        "x": 114.77,
+        "y": 237.46,
+        "width": 60.43,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. A metal pole",
+      "normalized_text": "3. A metal pole",
+      "position": {
+        "x": 23.7,
+        "y": 249.14,
+        "width": 36.9,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "electricity better",
+      "normalized_text": "electricity better",
+      "position": {
+        "x": 117.48,
+        "y": 249.48,
+        "width": 38.43,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "than a wooden one.",
+      "normalized_text": "than a wooden one.",
+      "position": {
+        "x": 29.79,
+        "y": 256.25,
+        "width": 47.4,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "position": {
+        "x": 11.51,
+        "y": 274.7,
+        "width": 67.2,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "127",
+      "normalized_text": "127",
+      "position": {
+        "x": 186.2,
+        "y": 274.87,
+        "width": 6.26,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_129_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 153.19,
+      "y_mm": 11.0,
+      "width_mm": 53.15,
+      "height_mm": 110.52,
+      "coverage_ratio": 0.094
+    },
+    {
+      "region_id": "IMG_129_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 12.02,
+      "y_mm": 34.7,
+      "width_mm": 134.23,
+      "height_mm": 25.05,
+      "coverage_ratio": 0.054
+    },
+    {
+      "region_id": "IMG_129_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 11.68,
+      "y_mm": 65.33,
+      "width_mm": 131.02,
+      "height_mm": 37.57,
+      "coverage_ratio": 0.079
+    }
+  ]
+}

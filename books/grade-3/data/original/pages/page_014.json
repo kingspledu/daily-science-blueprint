@@ -1,0 +1,798 @@
+{
+  "page_id": "PAGE_014",
+  "page_number": 14,
+  "printed_page": "12",
+  "unit_id": "UNIT_001",
+  "big_idea_number": 1,
+  "week_number": 3,
+  "day_number": 2,
+  "section_id": "SEC_BI1_W3_D2",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 1 Week 3 Day 2 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_014.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.113
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCieo",
+      "normalized_text": "Science",
+      "position": {
+        "x": 176.38,
+        "y": 21.5,
+        "width": 10.83,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "BiS",
+      "normalized_text": "BiS",
+      "position": {
+        "x": 165.72,
+        "y": 32.67,
+        "width": 21.16,
+        "height": 11.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Weekly Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 36.73,
+        "y": 34.7,
+        "width": 37.75,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day | Why does a cactus",
+      "normalized_text": "Day | Why does a cactus",
+      "position": {
+        "x": 15.07,
+        "y": 40.45,
+        "width": 93.44,
+        "height": 9.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 1",
+      "normalized_text": "Idea 1",
+      "position": {
+        "x": 166.57,
+        "y": 44.18,
+        "width": 18.96,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "have needles?",
+      "normalized_text": "have needles?",
+      "position": {
+        "x": 36.56,
+        "y": 49.59,
+        "width": 54.17,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "The needles on a cactus, called spines,",
+      "normalized_text": "The needles on a cactus, called spines,",
+      "position": {
+        "x": 18.79,
+        "y": 65.33,
+        "width": 91.58,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "are actually a kind of leaf. The spine is an",
+      "normalized_text": "are actually a kind of leaf. The spine is an",
+      "position": {
+        "x": 10.66,
+        "y": 71.76,
+        "width": 94.79,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 3",
+      "normalized_text": "WEEK 3",
+      "position": {
+        "x": 167.24,
+        "y": 71.93,
+        "width": 20.14,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "adaptation 0f a regular leaf to help the",
+      "normalized_text": "adaptation of a regular leaf to help the",
+      "position": {
+        "x": 10.66,
+        "y": 78.03,
+        "width": 90.05,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "cactus survive in the desert. Just as there",
+      "normalized_text": "cactus survive in the desert. Just as there",
+      "position": {
+        "x": 10.66,
+        "y": 84.46,
+        "width": 95.81,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "are different kinds Of leaves, there are",
+      "normalized_text": "are different kinds Of leaves, there are",
+      "position": {
+        "x": 10.66,
+        "y": 90.72,
+        "width": 87.85,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "vocabulary_header",
+      "content_type": "heading",
+      "original_text": "VocabuIary",
+      "normalized_text": "Vocabulary",
+      "position": {
+        "x": 158.27,
+        "y": 92.24,
+        "width": 26.24,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_HEAD",
+      "slot_id": "slot_vocab_header",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "different kinds Of cactus spines. Some",
+      "normalized_text": "different kinds Of cactus spines. Some",
+      "position": {
+        "x": 10.66,
+        "y": 97.15,
+        "width": 88.53,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "help the cactus collect rain. These long",
+      "normalized_text": "help the cactus collect rain. These long",
+      "position": {
+        "x": 10.83,
+        "y": 103.58,
+        "width": 91.24,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "spme",
+      "normalized_text": "spme",
+      "position": {
+        "x": 158.44,
+        "y": 101.72,
+        "width": 10.33,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "spines direct water tO the cactus's roots.",
+      "normalized_text": "spines direct water to the cactus's roots.",
+      "position": {
+        "x": 10.66,
+        "y": 110.01,
+        "width": 93.44,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "a stiff, sharp",
+      "normalized_text": "a stiff, sharp",
+      "position": {
+        "x": 158.44,
+        "y": 106.29,
+        "width": 21.16,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Other kinds of spines grow thickly",
+      "normalized_text": "Other kinds of spines grow thickly",
+      "position": {
+        "x": 19.13,
+        "y": 116.28,
+        "width": 79.39,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "needle Of a cactus",
+      "normalized_text": "needle Of a cactus",
+      "position": {
+        "x": 158.61,
+        "y": 111.88,
+        "width": 31.15,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "over the cactus. They protect it from",
+      "normalized_text": "over the cactus. They protect it from",
+      "position": {
+        "x": 10.83,
+        "y": 122.71,
+        "width": 84.64,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "the sun and help keep the cactus",
+      "normalized_text": "the sun and help keep the cactus",
+      "position": {
+        "x": 10.5,
+        "y": 129.14,
+        "width": 77.7,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "from drying out. Water is less likely",
+      "normalized_text": "from drying out. Water is less likely",
+      "position": {
+        "x": 10.66,
+        "y": 135.4,
+        "width": 81.42,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "tO evaporate if the sun is not shining",
+      "normalized_text": "to evaporate if the sun is not shining",
+      "position": {
+        "x": 10.66,
+        "y": 141.83,
+        "width": 84.47,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "saguaro cactus",
+      "normalized_text": "saguaro cactus",
+      "position": {
+        "x": 112.4,
+        "y": 144.88,
+        "width": 33.01,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "directly on the cactus's skin.",
+      "normalized_text": "directly on the cactus's skin.",
+      "position": {
+        "x": 10.83,
+        "y": 148.27,
+        "width": 64.83,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. Check the box next tO the word that completes each sentence.",
+      "normalized_text": "A. Check the box next to the word that completes each sentence.",
+      "position": {
+        "x": 16.93,
+        "y": 161.3,
+        "width": 147.61,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Spines are an adaptation Of",
+      "normalized_text": "1. Spines are an adaptation Of",
+      "position": {
+        "x": 23.7,
+        "y": 172.98,
+        "width": 71.43,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "leaves 口 roots 口 flowers",
+      "normalized_text": "leaves 口 roots 口 flowers",
+      "position": {
+        "x": 38.43,
+        "y": 182.12,
+        "width": 92.76,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Some spines on a cactus help collect",
+      "normalized_text": "2. Some spines on a cactus help collect",
+      "position": {
+        "x": 23.7,
+        "y": 196.0,
+        "width": 93.27,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "sunlight 口 water sand",
+      "normalized_text": "sunlight 口 water sand",
+      "position": {
+        "x": 38.26,
+        "y": 205.3,
+        "width": 92.09,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. Some kinds Of spines protect the cactus from",
+      "normalized_text": "3. Some kinds Of spines protect the cactus from",
+      "position": {
+        "x": 23.7,
+        "y": 219.01,
+        "width": 112.23,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "rain cold 口 sunlight",
+      "normalized_text": "rain cold 口 sunlight",
+      "position": {
+        "x": 38.43,
+        "y": 228.32,
+        "width": 86.33,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "B. Predict what would probably happen t0 the leaves 0f a regular",
+      "normalized_text": "B. Predict what would probably happen t0 the leaves of a regular",
+      "position": {
+        "x": 17.94,
+        "y": 244.57,
+        "width": 145.91,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "plant in the desert.",
+      "normalized_text": "plant in the desert.",
+      "position": {
+        "x": 23.87,
+        "y": 251.0,
+        "width": 41.98,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "12",
+      "normalized_text": "12",
+      "position": {
+        "x": 11.0,
+        "y": 274.36,
+        "width": 4.23,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 6873 • @ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 6873 • @ Evan-Moor Corp.",
+      "position": {
+        "x": 125.09,
+        "y": 274.53,
+        "width": 66.86,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_014_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 151.84,
+      "y_mm": 15.57,
+      "width_mm": 55.01,
+      "height_mm": 99.86,
+      "coverage_ratio": 0.088
+    },
+    {
+      "region_id": "IMG_014_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 10.33,
+      "y_mm": 34.7,
+      "width_mm": 113.92,
+      "height_mm": 24.54,
+      "coverage_ratio": 0.045
+    },
+    {
+      "region_id": "IMG_014_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 10.5,
+      "y_mm": 62.79,
+      "width_mm": 139.65,
+      "height_mm": 90.89,
+      "coverage_ratio": 0.204
+    }
+  ]
+}

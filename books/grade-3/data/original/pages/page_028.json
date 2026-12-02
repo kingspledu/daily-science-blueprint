@@ -1,0 +1,747 @@
+{
+  "page_id": "PAGE_028",
+  "page_number": 28,
+  "printed_page": "26",
+  "unit_id": "UNIT_002",
+  "big_idea_number": 2,
+  "week_number": 1,
+  "day_number": 2,
+  "section_id": "SEC_BI2_W1_D2",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 2 Week 1 Day 2 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_028.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.109
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "$Ci하",
+      "normalized_text": "$Ci하",
+      "position": {
+        "x": 179.26,
+        "y": 23.7,
+        "width": 10.66,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Weekly Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 39.44,
+        "y": 36.73,
+        "width": 37.92,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day What's the difference between",
+      "normalized_text": "Day What's the difference between",
+      "position": {
+        "x": 17.77,
+        "y": 42.48,
+        "width": 129.83,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "2",
+      "normalized_text": "2",
+      "position": {
+        "x": 22.34,
+        "y": 49.42,
+        "width": 4.06,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 2",
+      "normalized_text": "Idea 2",
+      "position": {
+        "x": 169.27,
+        "y": 46.38,
+        "width": 19.64,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "a fruit and a vegetable?",
+      "normalized_text": "a fruit and a vegetable?",
+      "position": {
+        "x": 39.1,
+        "y": 52.13,
+        "width": 83.96,
+        "height": 7.11,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A fruit comes f℃m the flowers 0f a plant. Fruit grows",
+      "normalized_text": "A fruit comes f℃m the flowers of a plant. Fruit grows",
+      "position": {
+        "x": 21.84,
+        "y": 67.36,
+        "width": 122.39,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "after a flower is pollinated and forms seeds. The fruit",
+      "normalized_text": "after a flower is pollinated and forms seeds. The fruit",
+      "position": {
+        "x": 13.37,
+        "y": 73.79,
+        "width": 124.76,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 1",
+      "normalized_text": "WEEK 1",
+      "position": {
+        "x": 169.95,
+        "y": 73.96,
+        "width": 19.64,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "grows around the seeds and continues tO grow even after",
+      "normalized_text": "grows around the seeds and continues to grow even after",
+      "position": {
+        "x": 13.37,
+        "y": 80.06,
+        "width": 134.57,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "the flower dies. Fruit tastes 900d, so birds and other",
+      "normalized_text": "the flower dies. Fruit tastes 900d, so birds and other",
+      "position": {
+        "x": 13.03,
+        "y": 86.49,
+        "width": 122.72,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "animals carry fruit away tO eat. This helps seeds move tO",
+      "normalized_text": "animals carry fruit away to eat. This helps seeds move to",
+      "position": {
+        "x": 13.37,
+        "y": 92.75,
+        "width": 130.68,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "VocabuIa『y",
+      "normalized_text": "VocabuIa『y",
+      "position": {
+        "x": 160.98,
+        "y": 94.44,
+        "width": 26.07,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "new places where they can become new plants.",
+      "normalized_text": "new places where they can become new plants.",
+      "position": {
+        "x": 13.37,
+        "y": 99.18,
+        "width": 110.71,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "pollinate",
+      "normalized_text": "pollinate",
+      "position": {
+        "x": 161.15,
+        "y": 102.74,
+        "width": 17.27,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "to bring pollen",
+      "normalized_text": "to bring pollen",
+      "position": {
+        "x": 161.15,
+        "y": 108.49,
+        "width": 25.39,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "from one flower",
+      "normalized_text": "from one flower",
+      "position": {
+        "x": 161.15,
+        "y": 114.08,
+        "width": 27.76,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "tO another",
+      "normalized_text": "to another",
+      "position": {
+        "x": 161.15,
+        "y": 119.83,
+        "width": 18.28,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "7",
+      "normalized_text": "7",
+      "position": {
+        "x": 63.82,
+        "y": 126.09,
+        "width": 2.03,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "009 0009",
+      "normalized_text": "009 0009",
+      "position": {
+        "x": 51.29,
+        "y": 130.16,
+        "width": 10.83,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "q연읽",
+      "normalized_text": "q연읽",
+      "position": {
+        "x": 116.12,
+        "y": 133.54,
+        "width": 10.33,
+        "height": 7.28,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "the parts of a plant",
+      "normalized_text": "the parts of a plant",
+      "position": {
+        "x": 161.32,
+        "y": 136.25,
+        "width": 32.84,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "that can grow intO",
+      "normalized_text": "that can grow into",
+      "position": {
+        "x": 161.32,
+        "y": 141.83,
+        "width": 31.48,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "a new plant",
+      "normalized_text": "a new plant",
+      "position": {
+        "x": 161.32,
+        "y": 147.59,
+        "width": 19.97,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "0000",
+      "normalized_text": "0000",
+      "position": {
+        "x": 116.46,
+        "y": 153.51,
+        "width": 13.03,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. Complete the sentences. Use words from the paragraph above.",
+      "normalized_text": "A. Complete the sentences. Use words from the paragraph above.",
+      "position": {
+        "x": 19.81,
+        "y": 186.18,
+        "width": 148.62,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Flowers make seeds after they are",
+      "normalized_text": "1. Flowers make seeds after they are",
+      "position": {
+        "x": 26.24,
+        "y": 197.35,
+        "width": 84.81,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. You will find",
+      "normalized_text": "2. You will find",
+      "position": {
+        "x": 26.24,
+        "y": 208.69,
+        "width": 34.19,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "inside fruit.",
+      "normalized_text": "inside fruit.",
+      "position": {
+        "x": 117.48,
+        "y": 208.69,
+        "width": 25.56,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. After a flower dies, the",
+      "normalized_text": "3. After a flower dies, the",
+      "position": {
+        "x": 26.24,
+        "y": 220.71,
+        "width": 59.92,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "continues growing.",
+      "normalized_text": "continues growing.",
+      "position": {
+        "x": 142.87,
+        "y": 221.05,
+        "width": 44.35,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "8. Explain how animals and plants that make fruit help each other.",
+      "normalized_text": "8. Explain how animals and plants that make fruit help each other.",
+      "position": {
+        "x": 20.65,
+        "y": 235.77,
+        "width": 147.1,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "26",
+      "normalized_text": "26",
+      "position": {
+        "x": 13.54,
+        "y": 276.22,
+        "width": 4.4,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 6873 • ㉢ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 6873 • ㉢ Evan-Moor Corp.",
+      "position": {
+        "x": 127.8,
+        "y": 276.39,
+        "width": 66.69,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_028_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 13.03,
+      "y_mm": 19.29,
+      "width_mm": 193.48,
+      "height_mm": 132.86,
+      "coverage_ratio": 0.412
+    },
+    {
+      "region_id": "IMG_028_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 13.03,
+      "y_mm": 67.36,
+      "width_mm": 134.91,
+      "height_mm": 37.41,
+      "coverage_ratio": 0.081
+    },
+    {
+      "region_id": "IMG_028_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 89.88,
+      "y_mm": 111.54,
+      "width_mm": 58.06,
+      "height_mm": 61.27,
+      "coverage_ratio": 0.057
+    },
+    {
+      "region_id": "IMG_028_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 19.97,
+      "y_mm": 111.71,
+      "width_mm": 63.65,
+      "height_mm": 61.44,
+      "coverage_ratio": 0.063
+    }
+  ]
+}

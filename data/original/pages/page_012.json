@@ -1,0 +1,445 @@
+{
+  "page_id": "PAGE_012",
+  "page_number": 12,
+  "printed_page": "10",
+  "unit_id": "UNIT_001",
+  "big_idea_number": 1,
+  "week_number": 1,
+  "day_number": 2,
+  "section_id": "SEC_BI1_W1_D2",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 1 Week 1 Day 2 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_012.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.074
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCieo",
+      "normalized_text": "Science",
+      "position": {
+        "x": 178.98,
+        "y": 11.18,
+        "width": 10.67,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "student_name_line",
+      "content_type": "form_label",
+      "original_text": "Name",
+      "normalized_text": "Name",
+      "position": {
+        "x": 13.04,
+        "y": 17.44,
+        "width": 9.31,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_name_line",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Day Weekly Question",
+      "normalized_text": "Day Weekly Question",
+      "position": {
+        "x": 17.61,
+        "y": 29.12,
+        "width": 59.27,
+        "height": 7.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "2 Can a 『0(k grow?",
+      "normalized_text": "2 Can a 『0(k grow?",
+      "position": {
+        "x": 21.84,
+        "y": 36.74,
+        "width": 85.34,
+        "height": 7.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 1",
+      "normalized_text": "Idea 1",
+      "position": {
+        "x": 169.33,
+        "y": 33.86,
+        "width": 18.63,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 1",
+      "normalized_text": "WEEK 1",
+      "position": {
+        "x": 169.67,
+        "y": 61.46,
+        "width": 19.47,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "9℃w",
+      "normalized_text": "grow",
+      "position": {
+        "x": 50.29,
+        "y": 83.65,
+        "width": 13.72,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "vocabulary_header",
+      "content_type": "heading",
+      "original_text": "Vocabulary",
+      "normalized_text": "Vocabulary",
+      "position": {
+        "x": 159.85,
+        "y": 82.29,
+        "width": 25.91,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_HEAD",
+      "slot_id": "slot_vocab_header",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "living",
+      "normalized_text": "living",
+      "position": {
+        "x": 160.02,
+        "y": 90.59,
+        "width": 10.33,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "having life",
+      "normalized_text": "having life",
+      "position": {
+        "x": 160.02,
+        "y": 96.18,
+        "width": 17.44,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. What does each living thing 9℃w intO?",
+      "normalized_text": "1. What does each living thing grow into?",
+      "position": {
+        "x": 22.01,
+        "y": 99.05,
+        "width": 105.49,
+        "height": 5.76,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Draw lines to match.",
+      "normalized_text": "Draw lines to match.",
+      "position": {
+        "x": 27.94,
+        "y": 106.0,
+        "width": 51.98,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "0",
+      "normalized_text": "0",
+      "position": {
+        "x": 56.39,
+        "y": 189.47,
+        "width": 1.69,
+        "height": 1.69,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Complete the sentence. Write the word.",
+      "normalized_text": "2. Complete the sentence. Write the word.",
+      "position": {
+        "x": 22.01,
+        "y": 213.52,
+        "width": 108.54,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "thing changes",
+      "normalized_text": "thing changes",
+      "position": {
+        "x": 90.93,
+        "y": 234.68,
+        "width": 39.79,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "as it grows.",
+      "normalized_text": "as it grows.",
+      "position": {
+        "x": 32.17,
+        "y": 245.69,
+        "width": 31.33,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "10 Big ldea 7 • Week 1",
+      "normalized_text": "10 Big Idea 7 • Week 1",
+      "position": {
+        "x": 12.87,
+        "y": 263.47,
+        "width": 39.28,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 5011 • @ Evan-Moor Corp",
+      "normalized_text": "Daily Science • EMC 5011 • @ Evan-Moor Corp",
+      "position": {
+        "x": 126.66,
+        "y": 263.98,
+        "width": 66.21,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_012_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 154.6,
+      "y_mm": 8.47,
+      "width_mm": 42.5,
+      "height_mm": 59.43,
+      "coverage_ratio": 0.044
+    },
+    {
+      "region_id": "IMG_012_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 12.7,
+      "y_mm": 24.38,
+      "width_mm": 113.62,
+      "height_mm": 24.38,
+      "coverage_ratio": 0.048
+    },
+    {
+      "region_id": "IMG_012_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 106.17,
+      "y_mm": 55.2,
+      "width_mm": 40.13,
+      "height_mm": 35.22,
+      "coverage_ratio": 0.024
+    },
+    {
+      "region_id": "IMG_012_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 12.87,
+      "y_mm": 58.59,
+      "width_mm": 86.7,
+      "height_mm": 29.8,
+      "coverage_ratio": 0.045
+    },
+    {
+      "region_id": "IMG_012_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 101.6,
+      "y_mm": 146.47,
+      "width_mm": 33.02,
+      "height_mm": 26.25,
+      "coverage_ratio": 0.015
+    },
+    {
+      "region_id": "IMG_012_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 31.83,
+      "y_mm": 224.69,
+      "width_mm": 98.89,
+      "height_mm": 21.33,
+      "coverage_ratio": 0.036
+    }
+  ]
+}

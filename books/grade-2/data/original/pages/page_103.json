@@ -1,0 +1,458 @@
+{
+  "page_id": "PAGE_103",
+  "page_number": 103,
+  "printed_page": "101",
+  "unit_id": "UNIT_005",
+  "big_idea_number": 5,
+  "week_number": 1,
+  "day_number": 5,
+  "section_id": "SEC_BI5_W1_D5",
+  "page_type": "student_weekly_review",
+  "pedagogical_purpose": "Big Idea 5 Week 1 Day 5 cumulative weekly review and word-bank cloze",
+  "layout_id": "TPL_STUDENT_DAY_5",
+  "source_image": "assets/original_pages/page_103.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.101
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Day weekly Q””tio”",
+      "normalized_text": "Day weekly Q””tio”",
+      "position": {
+        "x": 18.45,
+        "y": 40.62,
+        "width": 59.58,
+        "height": 7.95,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "5 How dO crickets chirp?",
+      "normalized_text": "5 How do crickets chirp?",
+      "position": {
+        "x": 22.85,
+        "y": 48.75,
+        "width": 106.47,
+        "height": 8.29,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. Circle the word that completes the sentence.",
+      "normalized_text": "A. Circle the word that completes the sentence.",
+      "position": {
+        "x": 19.64,
+        "y": 69.06,
+        "width": 106.81,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 1",
+      "normalized_text": "WEEK 1",
+      "position": {
+        "x": 172.83,
+        "y": 73.79,
+        "width": 19.64,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A cricket USeS its",
+      "normalized_text": "A cricket USeS its",
+      "position": {
+        "x": 26.58,
+        "y": 81.92,
+        "width": 41.64,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "to chirp.",
+      "normalized_text": "to chirp.",
+      "position": {
+        "x": 86.67,
+        "y": 82.43,
+        "width": 20.14,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "legs",
+      "normalized_text": "legs",
+      "position": {
+        "x": 36.39,
+        "y": 93.26,
+        "width": 9.82,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "mouth",
+      "normalized_text": "mouth",
+      "position": {
+        "x": 63.65,
+        "y": 93.6,
+        "width": 15.74,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "WIngs",
+      "normalized_text": "WIngs",
+      "position": {
+        "x": 96.66,
+        "y": 95.29,
+        "width": 14.56,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "8. LabeI the file and scraper on the picture below.",
+      "normalized_text": "8. LabeI the file and scraper on the picture below.",
+      "position": {
+        "x": 20.14,
+        "y": 111.88,
+        "width": 112.57,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "C. Complete the paragraph. Use the words in the box.",
+      "normalized_text": "C. Complete the paragraph. Use the words in the box.",
+      "position": {
+        "x": 19.13,
+        "y": 191.26,
+        "width": 121.71,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "pitch sound vibrations volume",
+      "normalized_text": "pitch sound vibrations volume",
+      "position": {
+        "x": 49.26,
+        "y": 205.3,
+        "width": 99.36,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Quick movements back and forth are called",
+      "normalized_text": "Quick movements back and forth are called",
+      "position": {
+        "x": 33.85,
+        "y": 222.57,
+        "width": 109.18,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "They make",
+      "normalized_text": "They make",
+      "position": {
+        "x": 79.56,
+        "y": 235.6,
+        "width": 27.08,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A cricket's chirp has a loud",
+      "normalized_text": "A cricket's chirp has a loud",
+      "position": {
+        "x": 24.71,
+        "y": 248.13,
+        "width": 67.2,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": ". A cricket's",
+      "normalized_text": ". A cricket's",
+      "position": {
+        "x": 146.25,
+        "y": 248.8,
+        "width": 27.76,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "chirp has a higher",
+      "normalized_text": "chirp has a higher",
+      "position": {
+        "x": 24.88,
+        "y": 260.82,
+        "width": 44.69,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "than a #09's croak.",
+      "normalized_text": "than a #09's croak.",
+      "position": {
+        "x": 126.28,
+        "y": 261.33,
+        "width": 47.23,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 6872 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 6872 • Daily Science",
+      "position": {
+        "x": 12.02,
+        "y": 275.71,
+        "width": 67.37,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "101",
+      "normalized_text": "101",
+      "position": {
+        "x": 186.88,
+        "y": 276.39,
+        "width": 5.92,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_103_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 158.27,
+      "y_mm": 11.51,
+      "width_mm": 48.41,
+      "height_mm": 71.59,
+      "coverage_ratio": 0.056
+    },
+    {
+      "region_id": "IMG_103_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 13.54,
+      "y_mm": 35.54,
+      "width_mm": 124.25,
+      "height_mm": 25.22,
+      "coverage_ratio": 0.05
+    },
+    {
+      "region_id": "IMG_103_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 25.73,
+      "y_mm": 126.26,
+      "width_mm": 168.09,
+      "height_mm": 53.99,
+      "coverage_ratio": 0.146
+    }
+  ]
+}

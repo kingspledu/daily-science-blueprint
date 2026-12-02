@@ -1,0 +1,669 @@
+{
+  "page_id": "PAGE_023",
+  "page_number": 23,
+  "printed_page": "21",
+  "unit_id": "UNIT_001",
+  "big_idea_number": 1,
+  "week_number": 5,
+  "day_number": 1,
+  "section_id": "SEC_BI1_W5_COMPREHENSION",
+  "page_type": "unit_review_assessment",
+  "pedagogical_purpose": "Big Idea 1 Week 5 Unit Review — Comprehension",
+  "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+  "source_image": "assets/original_pages/page_023.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.088
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "9쬬`Y SCieo",
+      "normalized_text": "9쬬`Y Science",
+      "position": {
+        "x": 168.26,
+        "y": 23.7,
+        "width": 23.02,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "BiS",
+      "normalized_text": "BiS",
+      "position": {
+        "x": 169.61,
+        "y": 34.87,
+        "width": 21.16,
+        "height": 11.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "nit Comprehension",
+      "normalized_text": "nit Comprehension",
+      "position": {
+        "x": 24.54,
+        "y": 39.94,
+        "width": 51.29,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "eview Life CycIes",
+      "normalized_text": "eview Life CycIes",
+      "position": {
+        "x": 19.97,
+        "y": 47.05,
+        "width": 60.94,
+        "height": 8.63,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 1",
+      "normalized_text": "Idea 1",
+      "position": {
+        "x": 170.46,
+        "y": 46.38,
+        "width": 18.96,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Read each question. FiII in the bubble next to the",
+      "normalized_text": "Read each question. Fill in the bubble next to the",
+      "position": {
+        "x": 15.07,
+        "y": 70.24,
+        "width": 109.69,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 5",
+      "normalized_text": "WEEK 5",
+      "position": {
+        "x": 170.97,
+        "y": 73.96,
+        "width": 20.14,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "ansvver.",
+      "normalized_text": "ansvver.",
+      "position": {
+        "x": 32.33,
+        "y": 78.03,
+        "width": 16.76,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Which of these does NOT have a life cycle?",
+      "normalized_text": "1. Which of these does NOT have a life cycle?",
+      "position": {
+        "x": 24.21,
+        "y": 90.72,
+        "width": 113.08,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉦ butterfly",
+      "normalized_text": "㉦ butterfly",
+      "position": {
+        "x": 29.79,
+        "y": 98.84,
+        "width": 29.62,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉭ pine tree",
+      "normalized_text": "㉭ pine tree",
+      "position": {
+        "x": 29.62,
+        "y": 106.97,
+        "width": 30.64,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉢ mountain",
+      "normalized_text": "㉢ mountain",
+      "position": {
+        "x": 29.62,
+        "y": 115.09,
+        "width": 31.48,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. The first stage of the life cycle of a butterfly is",
+      "normalized_text": "2. The first stage of the life cycle of a butterfly is",
+      "position": {
+        "x": 23.36,
+        "y": 128.46,
+        "width": 120.02,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉦ an egg",
+      "normalized_text": "㉦ an egg",
+      "position": {
+        "x": 29.28,
+        "y": 136.76,
+        "width": 25.73,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉭ a chrysalis",
+      "normalized_text": "㉭ a chrysalis",
+      "position": {
+        "x": 29.28,
+        "y": 144.88,
+        "width": 33.69,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉢ a caterpillar",
+      "normalized_text": "㉢ a caterpillar",
+      "position": {
+        "x": 29.12,
+        "y": 153.01,
+        "width": 37.58,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. PIants have flowers SO they can make",
+      "normalized_text": "3. PIants have flowers SO they can make",
+      "position": {
+        "x": 23.02,
+        "y": 166.38,
+        "width": 98.18,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉦ seeds",
+      "normalized_text": "㉦ seeds",
+      "position": {
+        "x": 28.95,
+        "y": 174.67,
+        "width": 22.85,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉭ stems",
+      "normalized_text": "㉭ stems",
+      "position": {
+        "x": 28.78,
+        "y": 182.79,
+        "width": 23.02,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉢ leaves",
+      "normalized_text": "㉢ leaves",
+      "position": {
+        "x": 28.78,
+        "y": 190.92,
+        "width": 23.7,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Read each sentence. Circle true or false.",
+      "normalized_text": "Read each sentence. Circle true or false.",
+      "position": {
+        "x": 13.88,
+        "y": 207.34,
+        "width": 90.56,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "4. A big tree always grows from a big seed.",
+      "normalized_text": "4. A big tree always grows from a big seed.",
+      "position": {
+        "x": 22.34,
+        "y": 220.37,
+        "width": 108.0,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "true",
+      "normalized_text": "true",
+      "position": {
+        "x": 153.53,
+        "y": 222.06,
+        "width": 10.33,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "false",
+      "normalized_text": "false",
+      "position": {
+        "x": 172.49,
+        "y": 221.38,
+        "width": 11.51,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "5. Pollen helps plants make flowers.",
+      "normalized_text": "5. Pollen helps plants make flowers.",
+      "position": {
+        "x": 22.34,
+        "y": 233.74,
+        "width": 88.53,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "true",
+      "normalized_text": "true",
+      "position": {
+        "x": 153.53,
+        "y": 235.6,
+        "width": 10.33,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "false",
+      "normalized_text": "false",
+      "position": {
+        "x": 172.32,
+        "y": 234.75,
+        "width": 11.68,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "6. Mammals have hair and feed their babies milk.",
+      "normalized_text": "6. Mammals have hair and feed their babies milk.",
+      "position": {
+        "x": 22.17,
+        "y": 247.45,
+        "width": 122.05,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "true",
+      "normalized_text": "true",
+      "position": {
+        "x": 153.36,
+        "y": 248.97,
+        "width": 10.5,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "false",
+      "normalized_text": "false",
+      "position": {
+        "x": 172.32,
+        "y": 248.29,
+        "width": 11.51,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 6872 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 6872 • Daily Science",
+      "position": {
+        "x": 12.86,
+        "y": 275.88,
+        "width": 67.54,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_023_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 155.73,
+      "y_mm": 12.02,
+      "width_mm": 51.97,
+      "height_mm": 71.43,
+      "coverage_ratio": 0.06
+    },
+    {
+      "region_id": "IMG_023_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 14.9,
+      "y_mm": 35.71,
+      "width_mm": 100.72,
+      "height_mm": 25.05,
+      "coverage_ratio": 0.04
+    }
+  ]
+}

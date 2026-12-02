@@ -1,0 +1,801 @@
+{
+  "page_id": "PAGE_040",
+  "page_number": 40,
+  "printed_page": "38",
+  "unit_id": "UNIT_002",
+  "big_idea_number": 2,
+  "week_number": 3,
+  "day_number": 4,
+  "section_id": "SEC_BI2_W3_D4",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 2 Week 3 Day 4 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_040.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.125
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "鬱,i`월 SCieo",
+      "normalized_text": "鬱,i`월 Science",
+      "position": {
+        "x": 166.06,
+        "y": 23.19,
+        "width": 23.02,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "WeekIy Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 38.59,
+        "y": 36.39,
+        "width": 37.75,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "BiS",
+      "normalized_text": "BiS",
+      "position": {
+        "x": 167.41,
+        "y": 34.36,
+        "width": 21.33,
+        "height": 11.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day Why do dandelions turn",
+      "normalized_text": "Day Why do dandelions turn",
+      "position": {
+        "x": 16.93,
+        "y": 42.14,
+        "width": 116.29,
+        "height": 8.8,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 2",
+      "normalized_text": "Idea 2",
+      "position": {
+        "x": 168.43,
+        "y": 45.87,
+        "width": 19.64,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "white and fluffy?",
+      "normalized_text": "white and fluffy?",
+      "position": {
+        "x": 38.09,
+        "y": 51.28,
+        "width": 67.88,
+        "height": 7.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Dandelion seeds have special parts that allow them",
+      "normalized_text": "Dandelion seeds have special parts that allow them",
+      "position": {
+        "x": 21.33,
+        "y": 66.86,
+        "width": 119.17,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "to be distributed by the wind. Because most seeds float,",
+      "normalized_text": "to be distributed by the wind. Because most seeds float,",
+      "position": {
+        "x": 12.36,
+        "y": 73.29,
+        "width": 131.53,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 3",
+      "normalized_text": "WEEK 3",
+      "position": {
+        "x": 169.1,
+        "y": 73.46,
+        "width": 20.31,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "seeds can alSO be distributed by water. Rivers, streams,",
+      "normalized_text": "seeds can alSO be distributed by water. Rivers, streams,",
+      "position": {
+        "x": 12.53,
+        "y": 79.72,
+        "width": 127.97,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "and ocean waves carry some seeds great distances.",
+      "normalized_text": "and ocean waves carry some seeds great distances.",
+      "position": {
+        "x": 12.7,
+        "y": 85.98,
+        "width": 120.18,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Animals also help distribute seeds by eating them.",
+      "normalized_text": "Animals also help distribute seeds by eating them.",
+      "position": {
+        "x": 20.99,
+        "y": 92.41,
+        "width": 117.48,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "The seed coats keep the seeds from being digested,",
+      "normalized_text": "The seed coats keep the seeds from being digested,",
+      "position": {
+        "x": 12.36,
+        "y": 98.67,
+        "width": 123.23,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "so they pass through the animal.",
+      "normalized_text": "so they pass through the animal.",
+      "position": {
+        "x": 12.53,
+        "y": 105.11,
+        "width": 75.5,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Read about each kind of seed. Then write whether you think",
+      "normalized_text": "Read about each kind of seed. Then write whether you think",
+      "position": {
+        "x": 19.13,
+        "y": 117.97,
+        "width": 134.74,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "it is distributed by wind, water, or animals.",
+      "normalized_text": "it is distributed by wind, water, or animals.",
+      "position": {
+        "x": 18.96,
+        "y": 124.4,
+        "width": 96.49,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. A coconut is the giant seed Of",
+      "normalized_text": "1. A coconut is the giant seed Of",
+      "position": {
+        "x": 58.4,
+        "y": 134.39,
+        "width": 76.51,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "a coconut tree. Coconuts are",
+      "normalized_text": "a coconut tree. Coconuts are",
+      "position": {
+        "x": 64.15,
+        "y": 141.67,
+        "width": 67.88,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "covered by a very hard shell,",
+      "normalized_text": "covered by a very hard shell,",
+      "position": {
+        "x": 64.15,
+        "y": 148.6,
+        "width": 67.03,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "and they float.",
+      "normalized_text": "and they float.",
+      "position": {
+        "x": 64.15,
+        "y": 155.71,
+        "width": 33.52,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Barley is a plant that is similar",
+      "normalized_text": "2. Barley is a plant that is similar",
+      "position": {
+        "x": 58.4,
+        "y": 168.07,
+        "width": 75.33,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "tO wheat. lts seeds have hooks",
+      "normalized_text": "to wheat. lts seeds have hooks",
+      "position": {
+        "x": 63.99,
+        "y": 175.18,
+        "width": 72.28,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "that can cling t0 fur or clothing.",
+      "normalized_text": "that can cling t0 fur or clothing.",
+      "position": {
+        "x": 63.99,
+        "y": 182.29,
+        "width": 73.97,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. Fruit from a blackberry plant has",
+      "normalized_text": "3. Fruit from a blackberry plant has",
+      "position": {
+        "x": 57.72,
+        "y": 194.81,
+        "width": 82.61,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "many tiny, hard seeds. The fruit",
+      "normalized_text": "many tiny, hard seeds. The fruit",
+      "position": {
+        "x": 64.32,
+        "y": 201.92,
+        "width": 73.47,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "is sweet when it is ripe. The fruit",
+      "normalized_text": "is sweet when it is ripe. The fruit",
+      "position": {
+        "x": 64.32,
+        "y": 209.03,
+        "width": 75.67,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "is heavy and will not scatter in",
+      "normalized_text": "is heavy and will not scatter in",
+      "position": {
+        "x": 64.32,
+        "y": 216.14,
+        "width": 70.08,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "the wind.",
+      "normalized_text": "the wind.",
+      "position": {
+        "x": 63.99,
+        "y": 223.25,
+        "width": 21.67,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "• | 4. Milkweed seeds 9℃w in pods.",
+      "normalized_text": "• | 4. Milkweed seeds grow in pods.",
+      "position": {
+        "x": 50.27,
+        "y": 235.77,
+        "width": 85.48,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "They develop fluffy parachutes,",
+      "normalized_text": "They develop fluffy parachutes,",
+      "position": {
+        "x": 64.15,
+        "y": 242.88,
+        "width": 73.97,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "similar to dandelions. The seeds",
+      "normalized_text": "similar to dandelions. The seeds",
+      "position": {
+        "x": 64.32,
+        "y": 249.99,
+        "width": 76.0,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "are very light.",
+      "normalized_text": "are very light.",
+      "position": {
+        "x": 64.32,
+        "y": 257.1,
+        "width": 31.82,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "38",
+      "normalized_text": "38",
+      "position": {
+        "x": 13.03,
+        "y": 276.05,
+        "width": 4.23,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 6873 • ㉢ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 6873 • ㉢ Evan-Moor Corp.",
+      "position": {
+        "x": 127.29,
+        "y": 275.88,
+        "width": 66.86,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_040_10",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 153.53,
+      "y_mm": 11.17,
+      "width_mm": 53.15,
+      "height_mm": 71.59,
+      "coverage_ratio": 0.061
+    },
+    {
+      "region_id": "IMG_040_09",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 12.19,
+      "y_mm": 36.39,
+      "width_mm": 130.51,
+      "height_mm": 24.71,
+      "coverage_ratio": 0.052
+    },
+    {
+      "region_id": "IMG_040_08",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 12.36,
+      "y_mm": 66.86,
+      "width_mm": 131.53,
+      "height_mm": 44.01,
+      "coverage_ratio": 0.093
+    },
+    {
+      "region_id": "IMG_040_07",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 58.4,
+      "y_mm": 134.22,
+      "width_mm": 76.51,
+      "height_mm": 26.91,
+      "coverage_ratio": 0.033
+    },
+    {
+      "region_id": "IMG_040_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 25.22,
+      "y_mm": 165.19,
+      "width_mm": 28.78,
+      "height_mm": 26.57,
+      "coverage_ratio": 0.012
+    },
+    {
+      "region_id": "IMG_040_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 58.4,
+      "y_mm": 168.07,
+      "width_mm": 79.56,
+      "height_mm": 19.8,
+      "coverage_ratio": 0.025
+    },
+    {
+      "region_id": "IMG_040_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 63.99,
+      "y_mm": 194.81,
+      "width_mm": 76.34,
+      "height_mm": 32.84,
+      "coverage_ratio": 0.04
+    },
+    {
+      "region_id": "IMG_040_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 21.5,
+      "y_mm": 196.33,
+      "width_mm": 31.99,
+      "height_mm": 28.43,
+      "coverage_ratio": 0.015
+    },
+    {
+      "region_id": "IMG_040_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 18.96,
+      "y_mm": 231.2,
+      "width_mm": 36.73,
+      "height_mm": 34.02,
+      "coverage_ratio": 0.02
+    },
+    {
+      "region_id": "IMG_040_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 58.4,
+      "y_mm": 235.77,
+      "width_mm": 81.93,
+      "height_mm": 26.74,
+      "coverage_ratio": 0.035
+    }
+  ]
+}

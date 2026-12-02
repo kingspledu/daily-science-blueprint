@@ -1,0 +1,816 @@
+{
+  "page_id": "PAGE_085",
+  "page_number": 85,
+  "printed_page": "83",
+  "unit_id": "UNIT_004",
+  "big_idea_number": 4,
+  "week_number": 3,
+  "day_number": 1,
+  "section_id": "SEC_BI4_W3_D1",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 4 Week 3 Day 1 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_085.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.115
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Weekly Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 39.1,
+        "y": 35.37,
+        "width": 37.75,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day Where does wind",
+      "normalized_text": "Day Where does wind",
+      "position": {
+        "x": 17.44,
+        "y": 40.96,
+        "width": 89.21,
+        "height": 7.28,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "come from?",
+      "normalized_text": "come from?",
+      "position": {
+        "x": 38.76,
+        "y": 50.27,
+        "width": 46.55,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Wind is the movement Of air. Wind blows during storms",
+      "normalized_text": "Wind is the movement Of air. Wind blows during storms",
+      "position": {
+        "x": 21.33,
+        "y": 66.01,
+        "width": 128.99,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "and on clear, sunny days. lt can be hot 야 cold. lt blows at",
+      "normalized_text": "and on clear, sunny days. It can be hot 야 cold. It blows at",
+      "position": {
+        "x": 13.03,
+        "y": 72.44,
+        "width": 132.88,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 3",
+      "normalized_text": "WEEK 3",
+      "position": {
+        "x": 172.15,
+        "y": 72.78,
+        "width": 20.31,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "different speeds, t00. People wh0 study wind and weather",
+      "normalized_text": "different speeds, t00. People wh0 study wind and weather",
+      "position": {
+        "x": 13.03,
+        "y": 78.7,
+        "width": 135.76,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "are called meteorologists. They study how wind moves",
+      "normalized_text": "are called meteorologists. They study how wind moves",
+      "position": {
+        "x": 13.03,
+        "y": 85.13,
+        "width": 129.49,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "around the planet.",
+      "normalized_text": "around the planet.",
+      "position": {
+        "x": 13.03,
+        "y": 91.57,
+        "width": 42.83,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Meteorologists also study pressure systems. ln high",
+      "normalized_text": "Meteorologists also study pressure systems. ln high",
+      "position": {
+        "x": 21.67,
+        "y": 97.83,
+        "width": 118.32,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "vocabulary_header",
+      "content_type": "heading",
+      "original_text": "VocabuIary",
+      "normalized_text": "Vocabulary",
+      "position": {
+        "x": 164.03,
+        "y": 93.26,
+        "width": 26.24,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_HEAD",
+      "slot_id": "slot_vocab_header",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "pressure systems, there iS more air pressure than normal, and",
+      "normalized_text": "pressure systems, there iS more air pressure than normal, and",
+      "position": {
+        "x": 13.03,
+        "y": 104.26,
+        "width": 137.45,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "meteorologist",
+      "normalized_text": "meteorologist",
+      "position": {
+        "x": 164.2,
+        "y": 101.55,
+        "width": 28.1,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "the wind blows clockwise. High pressure systems usually have",
+      "normalized_text": "the wind blows clockwise. High pressure systems usually have",
+      "position": {
+        "x": 12.7,
+        "y": 110.52,
+        "width": 138.47,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "a person WhO",
+      "normalized_text": "a person WhO",
+      "position": {
+        "x": 164.2,
+        "y": 107.31,
+        "width": 23.36,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "good weather. ln IOW pressure systems, there is less air",
+      "normalized_text": "good weather. ln IOW pressure systems, there is less air",
+      "position": {
+        "x": 13.03,
+        "y": 116.95,
+        "width": 122.72,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "studies wind and",
+      "normalized_text": "studies wind and",
+      "position": {
+        "x": 164.2,
+        "y": 112.89,
+        "width": 29.28,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "weather",
+      "normalized_text": "weather",
+      "position": {
+        "x": 164.37,
+        "y": 118.65,
+        "width": 14.05,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "pressure than normal, and the wind blows counterclockwise.",
+      "normalized_text": "pressure than normal, and the wind blows counterclockwise.",
+      "position": {
+        "x": 13.03,
+        "y": 123.39,
+        "width": 135.08,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "LOW pressure systems usually cause storms.",
+      "normalized_text": "LOW pressure systems usually cause storms.",
+      "position": {
+        "x": 13.2,
+        "y": 129.82,
+        "width": 97.16,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "pressure system",
+      "normalized_text": "pressure system",
+      "position": {
+        "x": 164.37,
+        "y": 129.99,
+        "width": 32.16,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Draw arrows tO show the direction that the wind is blowing",
+      "normalized_text": "Draw arrows to show the direction that the wind is blowing",
+      "position": {
+        "x": 19.3,
+        "y": 140.65,
+        "width": 131.86,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "regions Of air With",
+      "normalized_text": "regions Of air With",
+      "position": {
+        "x": 164.37,
+        "y": 135.06,
+        "width": 30.98,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "more high or low",
+      "normalized_text": "more high or low",
+      "position": {
+        "x": 164.37,
+        "y": 140.65,
+        "width": 29.45,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "in each pressure system. Then answer the questions below.",
+      "normalized_text": "in each pressure system. Then answer the questions below.",
+      "position": {
+        "x": 19.3,
+        "y": 146.91,
+        "width": 131.7,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "air pressure than",
+      "normalized_text": "air pressure than",
+      "position": {
+        "x": 164.37,
+        "y": 146.4,
+        "width": 28.61,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "normal",
+      "normalized_text": "normal",
+      "position": {
+        "x": 164.53,
+        "y": 151.99,
+        "width": 11.85,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "western",
+      "normalized_text": "western",
+      "position": {
+        "x": 52.48,
+        "y": 158.93,
+        "width": 16.25,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "middle",
+      "normalized_text": "middle",
+      "position": {
+        "x": 80.57,
+        "y": 158.25,
+        "width": 14.05,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "regon",
+      "normalized_text": "regon",
+      "position": {
+        "x": 81.08,
+        "y": 164.18,
+        "width": 13.03,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "regon",
+      "normalized_text": "regon",
+      "position": {
+        "x": 107.49,
+        "y": 164.18,
+        "width": 12.86,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. HOW many pressure systems does the map show?",
+      "normalized_text": "1. HOW many pressure systems does the map show?",
+      "position": {
+        "x": 25.56,
+        "y": 231.2,
+        "width": 123.23,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Which region probably has 900d weather?",
+      "normalized_text": "2. Which region probably has 900d weather?",
+      "position": {
+        "x": 25.39,
+        "y": 243.22,
+        "width": 107.15,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. Which way d0 you think wind in a hurricane",
+      "normalized_text": "3. Which way d0 you think wind in a hurricane",
+      "position": {
+        "x": 25.22,
+        "y": 255.23,
+        "width": 109.01,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "blows, clockwise or counterclockwise?",
+      "normalized_text": "blows, clockwise or counterclockwise?",
+      "position": {
+        "x": 31.99,
+        "y": 263.02,
+        "width": 91.24,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "position": {
+        "x": 12.7,
+        "y": 275.04,
+        "width": 67.37,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "83",
+      "normalized_text": "83",
+      "position": {
+        "x": 189.59,
+        "y": 275.04,
+        "width": 4.23,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_085_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 157.59,
+      "y_mm": 13.37,
+      "width_mm": 48.58,
+      "height_mm": 144.2,
+      "coverage_ratio": 0.112
+    },
+    {
+      "region_id": "IMG_085_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 12.7,
+      "y_mm": 35.2,
+      "width_mm": 113.58,
+      "height_mm": 24.71,
+      "coverage_ratio": 0.045
+    },
+    {
+      "region_id": "IMG_085_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 12.7,
+      "y_mm": 66.01,
+      "width_mm": 138.47,
+      "height_mm": 69.22,
+      "coverage_ratio": 0.154
+    },
+    {
+      "region_id": "IMG_085_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 164.37,
+      "y_mm": 129.99,
+      "width_mm": 32.16,
+      "height_mm": 25.39,
+      "coverage_ratio": 0.013
+    },
+    {
+      "region_id": "IMG_085_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 47.4,
+      "y_mm": 158.25,
+      "width_mm": 84.47,
+      "height_mm": 66.35,
+      "coverage_ratio": 0.09
+    }
+  ]
+}

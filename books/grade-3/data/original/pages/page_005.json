@@ -1,0 +1,732 @@
+{
+  "page_id": "PAGE_005",
+  "page_number": 5,
+  "printed_page": "3",
+  "unit_id": "UNIT_001",
+  "big_idea_number": 1,
+  "week_number": 1,
+  "day_number": 3,
+  "section_id": "SEC_BI1_W1_D3",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 1 Week 1 Day 3 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_005.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.101
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCieo",
+      "normalized_text": "Science",
+      "position": {
+        "x": 183.83,
+        "y": 24.2,
+        "width": 10.83,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Weekly Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 41.3,
+        "y": 36.22,
+        "width": 37.92,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day Why do flowers have",
+      "normalized_text": "Day Why do flowers have",
+      "position": {
+        "x": 19.97,
+        "y": 41.64,
+        "width": 99.7,
+        "height": 9.14,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "『2 different colors and scents?",
+      "normalized_text": "『2 different colors and scents?",
+      "position": {
+        "x": 28.95,
+        "y": 50.78,
+        "width": 115.95,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 1",
+      "normalized_text": "Idea 1",
+      "position": {
+        "x": 174.01,
+        "y": 46.71,
+        "width": 18.79,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Because flowers need help getting pollen from one to",
+      "normalized_text": "Because flowers need help getting pollen from one to",
+      "position": {
+        "x": 24.04,
+        "y": 66.86,
+        "width": 125.43,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "another, they use color and scent tO attract animals. lnsects",
+      "normalized_text": "another, they use color and scent to attract animals. lnsects",
+      "position": {
+        "x": 15.4,
+        "y": 73.12,
+        "width": 137.28,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 1",
+      "normalized_text": "WEEK 1",
+      "position": {
+        "x": 174.35,
+        "y": 74.47,
+        "width": 19.64,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "and birds eat pollen and drink nectar (NEK-tuhr), a sweet",
+      "normalized_text": "and birds eat pollen and drink nectar (NEK-tuhr), a sweet",
+      "position": {
+        "x": 15.4,
+        "y": 79.55,
+        "width": 131.19,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "liquid that flowers make. A flower's color and scent tell",
+      "normalized_text": "liquid that flowers make. A flower's color and scent tell",
+      "position": {
+        "x": 15.4,
+        "y": 85.81,
+        "width": 125.6,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "these animals that food is available. Different colors and",
+      "normalized_text": "these animals that food is available. Different colors and",
+      "position": {
+        "x": 15.07,
+        "y": 92.24,
+        "width": 129.66,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "scents invite different animals.",
+      "normalized_text": "scents invite different animals.",
+      "position": {
+        "x": 15.07,
+        "y": 98.67,
+        "width": 69.74,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Use the clues tO decide which flower invites which animal.",
+      "normalized_text": "Use the clues to decide which flower invites which animal.",
+      "position": {
+        "x": 21.5,
+        "y": 111.71,
+        "width": 128.31,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Then draw a line tO connect them.",
+      "normalized_text": "Then draw a line to connect them.",
+      "position": {
+        "x": 21.16,
+        "y": 118.14,
+        "width": 76.0,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Violets are purple flowers",
+      "normalized_text": "Violets are purple flowers",
+      "position": {
+        "x": 20.82,
+        "y": 150.3,
+        "width": 51.63,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Moths are active at night.",
+      "normalized_text": "Moths are active at night.",
+      "position": {
+        "x": 117.48,
+        "y": 151.14,
+        "width": 50.61,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "with a sweet scent.",
+      "normalized_text": "with a sweet scent.",
+      "position": {
+        "x": 20.82,
+        "y": 155.04,
+        "width": 38.26,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "They like flowers with strong",
+      "normalized_text": "They like flowers with strong",
+      "position": {
+        "x": 117.14,
+        "y": 155.71,
+        "width": 57.05,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "scents.",
+      "normalized_text": "scents.",
+      "position": {
+        "x": 117.14,
+        "y": 160.96,
+        "width": 13.37,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "They have a very strong scent.",
+      "normalized_text": "They have a very strong scent.",
+      "position": {
+        "x": 20.65,
+        "y": 200.57,
+        "width": 60.43,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Honeysuckles open at night.",
+      "normalized_text": "Honeysuckles open at night.",
+      "position": {
+        "x": 20.82,
+        "y": 196.0,
+        "width": 56.03,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Bees like colors, but they",
+      "normalized_text": "Bees like colors, but they",
+      "position": {
+        "x": 117.31,
+        "y": 196.67,
+        "width": 49.6,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "sweet scents.",
+      "normalized_text": "sweet scents.",
+      "position": {
+        "x": 116.97,
+        "y": 206.49,
+        "width": 26.41,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "can't see red. They also like",
+      "normalized_text": "can't see red. They also like",
+      "position": {
+        "x": 117.14,
+        "y": 201.41,
+        "width": 54.51,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "The bright red hibiscus",
+      "normalized_text": "The bright red hibiscus",
+      "position": {
+        "x": 20.31,
+        "y": 244.06,
+        "width": 45.87,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "doesn't have much scent,",
+      "normalized_text": "doesn't have much scent,",
+      "position": {
+        "x": 20.48,
+        "y": 248.63,
+        "width": 50.11,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Hummingbirds like red",
+      "normalized_text": "Hummingbirds like red",
+      "position": {
+        "x": 116.97,
+        "y": 244.91,
+        "width": 45.03,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "but it has lOts Of nectar.",
+      "normalized_text": "but it has lOts Of nectar.",
+      "position": {
+        "x": 20.48,
+        "y": 253.37,
+        "width": 47.23,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "flowers with lOts Of nectar.",
+      "normalized_text": "flowers with lOts Of nectar.",
+      "position": {
+        "x": 116.8,
+        "y": 249.31,
+        "width": 52.98,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "position": {
+        "x": 13.88,
+        "y": 276.05,
+        "width": 67.2,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "3",
+      "normalized_text": "3",
+      "position": {
+        "x": 192.8,
+        "y": 276.73,
+        "width": 1.86,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_005_09",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 159.79,
+      "y_mm": 21.16,
+      "width_mm": 47.23,
+      "height_mm": 62.62,
+      "coverage_ratio": 0.047
+    },
+    {
+      "region_id": "IMG_005_08",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 15.23,
+      "y_mm": 36.05,
+      "width_mm": 133.9,
+      "height_mm": 25.22,
+      "coverage_ratio": 0.054
+    },
+    {
+      "region_id": "IMG_005_07",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 15.07,
+      "y_mm": 66.86,
+      "width_mm": 137.79,
+      "height_mm": 36.39,
+      "coverage_ratio": 0.08
+    },
+    {
+      "region_id": "IMG_005_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 117.14,
+      "y_mm": 126.94,
+      "width_mm": 57.21,
+      "height_mm": 36.73,
+      "coverage_ratio": 0.034
+    },
+    {
+      "region_id": "IMG_005_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 20.82,
+      "y_mm": 130.33,
+      "width_mm": 51.63,
+      "height_mm": 28.27,
+      "coverage_ratio": 0.023
+    },
+    {
+      "region_id": "IMG_005_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 29.12,
+      "y_mm": 170.44,
+      "width_mm": 37.41,
+      "height_mm": 22.17,
+      "coverage_ratio": 0.013
+    },
+    {
+      "region_id": "IMG_005_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 116.97,
+      "y_mm": 172.13,
+      "width_mm": 54.68,
+      "height_mm": 37.24,
+      "coverage_ratio": 0.033
+    },
+    {
+      "region_id": "IMG_005_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 116.63,
+      "y_mm": 214.11,
+      "width_mm": 55.52,
+      "height_mm": 38.93,
+      "coverage_ratio": 0.035
+    },
+    {
+      "region_id": "IMG_005_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 20.31,
+      "y_mm": 217.83,
+      "width_mm": 50.27,
+      "height_mm": 40.28,
+      "coverage_ratio": 0.032
+    }
+  ]
+}

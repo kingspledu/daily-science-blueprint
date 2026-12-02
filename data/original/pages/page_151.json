@@ -1,0 +1,478 @@
+{
+  "page_id": "PAGE_151",
+  "page_number": 151,
+  "printed_page": "149",
+  "unit_id": "UNIT_005",
+  "big_idea_number": 5,
+  "week_number": 4,
+  "day_number": 3,
+  "section_id": "SEC_BI5_W4_D3",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 5 Week 4 Day 3 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_151.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.081
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "$Ci하",
+      "normalized_text": "$Ci하",
+      "position": {
+        "x": 184.57,
+        "y": 10.16,
+        "width": 10.84,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "student_name_line",
+      "content_type": "form_label",
+      "original_text": "Name",
+      "normalized_text": "Name",
+      "position": {
+        "x": 15.75,
+        "y": 17.27,
+        "width": 9.14,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_name_line",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Day Weekly Question",
+      "normalized_text": "Day Weekly Question",
+      "position": {
+        "x": 20.15,
+        "y": 27.26,
+        "width": 59.27,
+        "height": 7.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 5",
+      "normalized_text": "Idea 5",
+      "position": {
+        "x": 174.92,
+        "y": 32.68,
+        "width": 19.3,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "3 ' Why does ice melt?",
+      "normalized_text": "3 ' Why does ice melt?",
+      "position": {
+        "x": 24.55,
+        "y": 35.39,
+        "width": 92.79,
+        "height": 7.79,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Heat makes ice melt. Heat makes some",
+      "normalized_text": "Heat makes ice melt. Heat makes some",
+      "position": {
+        "x": 15.92,
+        "y": 57.23,
+        "width": 110.06,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 4",
+      "normalized_text": "WEEK 4",
+      "position": {
+        "x": 175.43,
+        "y": 60.45,
+        "width": 20.15,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Other solids turn intO liquids, tOO.",
+      "normalized_text": "Other solids turn into liquids, tOO.",
+      "position": {
+        "x": 15.75,
+        "y": 65.02,
+        "width": 91.61,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. L00k at each object on the left. What would",
+      "normalized_text": "1. L00k at each object on the left. What would",
+      "position": {
+        "x": 24.55,
+        "y": 82.12,
+        "width": 117.85,
+        "height": 5.76,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "Vocabula『y",
+      "normalized_text": "Vocabula『y",
+      "position": {
+        "x": 165.94,
+        "y": 81.28,
+        "width": 25.91,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "it look like if it melted? Match the pictures.",
+      "normalized_text": "it look like if it melted? Match the pictures.",
+      "position": {
+        "x": 30.48,
+        "y": 89.06,
+        "width": 109.22,
+        "height": 6.27,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "heat",
+      "normalized_text": "heat",
+      "position": {
+        "x": 166.11,
+        "y": 89.57,
+        "width": 8.64,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "a form of energy",
+      "normalized_text": "a form of energy",
+      "position": {
+        "x": 166.11,
+        "y": 95.16,
+        "width": 28.62,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "we can feel",
+      "normalized_text": "we can feel",
+      "position": {
+        "x": 166.11,
+        "y": 100.75,
+        "width": 19.3,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Answer the riddle. Write the word.",
+      "normalized_text": "2. Answer the riddle. Write the word.",
+      "position": {
+        "x": 24.38,
+        "y": 183.38,
+        "width": 94.15,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "I can turn ice cream intO SOCIP.",
+      "normalized_text": "I can turn ice cream into SOCIP.",
+      "position": {
+        "x": 34.88,
+        "y": 196.92,
+        "width": 84.5,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "I can make a tall candle short.",
+      "normalized_text": "I can make a tall candle short.",
+      "position": {
+        "x": 34.88,
+        "y": 207.25,
+        "width": 82.97,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "I can turn butter intO a puddle.",
+      "normalized_text": "I can turn butter into a puddle.",
+      "position": {
+        "x": 34.88,
+        "y": 217.92,
+        "width": 86.02,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "What am l?",
+      "normalized_text": "What am l?",
+      "position": {
+        "x": 34.37,
+        "y": 228.59,
+        "width": 31.83,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 5011 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 5011 • Daily Science",
+      "position": {
+        "x": 15.41,
+        "y": 262.45,
+        "width": 67.05,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Big ldea 5 • Week 4 149",
+      "normalized_text": "Big Idea 5 • Week 4 149",
+      "position": {
+        "x": 154.6,
+        "y": 262.28,
+        "width": 41.66,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_151_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 167.81,
+      "y_mm": 8.13,
+      "width_mm": 35.39,
+      "height_mm": 60.28,
+      "coverage_ratio": 0.037
+    },
+    {
+      "region_id": "IMG_151_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 15.41,
+      "y_mm": 19.64,
+      "width_mm": 133.94,
+      "height_mm": 27.94,
+      "coverage_ratio": 0.065
+    },
+    {
+      "region_id": "IMG_151_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 15.58,
+      "y_mm": 57.23,
+      "width_mm": 110.4,
+      "height_mm": 14.22,
+      "coverage_ratio": 0.027
+    }
+  ]
+}

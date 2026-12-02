@@ -1,0 +1,365 @@
+{
+  "page_id": "PAGE_073",
+  "page_number": 73,
+  "printed_page": "71",
+  "unit_id": "UNIT_003",
+  "big_idea_number": 3,
+  "week_number": 5,
+  "day_number": 3,
+  "section_id": "SEC_BI3_W5_VISUAL_LITERACY",
+  "page_type": "unit_review_assessment",
+  "pedagogical_purpose": "Big Idea 3 Week 5 Unit Review — Visual Literacy",
+  "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+  "source_image": "assets/original_pages/page_073.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.093
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "9쬬`Y SCieo",
+      "normalized_text": "9쬬`Y Science",
+      "position": {
+        "x": 167.75,
+        "y": 23.53,
+        "width": 23.02,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Unit VisuaI Literacy",
+      "normalized_text": "Unit Visual Literacy",
+      "position": {
+        "x": 19.47,
+        "y": 40.11,
+        "width": 54.34,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Review The Water CycIe",
+      "normalized_text": "Review The Water CycIe",
+      "position": {
+        "x": 15.74,
+        "y": 47.22,
+        "width": 87.85,
+        "height": 8.63,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 3",
+      "normalized_text": "Idea 3",
+      "position": {
+        "x": 169.95,
+        "y": 46.04,
+        "width": 19.64,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "This diagram shows how the water cycle happens over",
+      "normalized_text": "This diagram shows how the water cycle happens over",
+      "position": {
+        "x": 14.22,
+        "y": 71.59,
+        "width": 121.71,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 5",
+      "normalized_text": "WEEK 5",
+      "position": {
+        "x": 170.46,
+        "y": 73.79,
+        "width": 20.31,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "and over. Label the diagram. Use the words in the box.",
+      "normalized_text": "and over. Label the diagram. Use the words in the box.",
+      "position": {
+        "x": 14.22,
+        "y": 77.86,
+        "width": 122.22,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "land",
+      "normalized_text": "land",
+      "position": {
+        "x": 69.06,
+        "y": 92.24,
+        "width": 10.66,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "clouds",
+      "normalized_text": "clouds",
+      "position": {
+        "x": 110.54,
+        "y": 92.58,
+        "width": 16.76,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "sun",
+      "normalized_text": "sun",
+      "position": {
+        "x": 92.59,
+        "y": 93.94,
+        "width": 8.63,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "evaporation",
+      "normalized_text": "evaporation",
+      "position": {
+        "x": 110.54,
+        "y": 104.94,
+        "width": 31.15,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "ocean",
+      "normalized_text": "ocean",
+      "position": {
+        "x": 68.22,
+        "y": 105.78,
+        "width": 15.23,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "raln",
+      "normalized_text": "raln",
+      "position": {
+        "x": 92.76,
+        "y": 105.95,
+        "width": 9.31,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "@ Evan-Moor Corp. • EMC 6872 • Daily Science",
+      "normalized_text": "@ Evan-Moor Corp. • EMC 6872 • Daily Science",
+      "position": {
+        "x": 13.37,
+        "y": 276.05,
+        "width": 67.2,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_073_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 155.39,
+      "y_mm": 11.51,
+      "width_mm": 51.8,
+      "height_mm": 71.59,
+      "coverage_ratio": 0.059
+    },
+    {
+      "region_id": "IMG_073_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 14.22,
+      "y_mm": 35.88,
+      "width_mm": 113.41,
+      "height_mm": 24.88,
+      "coverage_ratio": 0.045
+    },
+    {
+      "region_id": "IMG_073_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 19.97,
+      "y_mm": 129.99,
+      "width_mm": 50.95,
+      "height_mm": 24.54,
+      "coverage_ratio": 0.02
+    },
+    {
+      "region_id": "IMG_073_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 19.64,
+      "y_mm": 133.71,
+      "width_mm": 175.37,
+      "height_mm": 93.26,
+      "coverage_ratio": 0.262
+    },
+    {
+      "region_id": "IMG_073_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 51.46,
+      "y_mm": 144.54,
+      "width_mm": 61.62,
+      "height_mm": 23.53,
+      "coverage_ratio": 0.023
+    },
+    {
+      "region_id": "IMG_073_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 26.41,
+      "y_mm": 199.72,
+      "width_mm": 58.06,
+      "height_mm": 39.1,
+      "coverage_ratio": 0.036
+    }
+  ]
+}

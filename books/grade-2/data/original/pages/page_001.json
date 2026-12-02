@@ -1,0 +1,180 @@
+{
+  "page_id": "PAGE_001",
+  "page_number": 1,
+  "printed_page": "Cover",
+  "unit_id": "UNIT_000",
+  "big_idea_number": null,
+  "week_number": null,
+  "day_number": null,
+  "section_id": "SEC_COVER",
+  "page_type": "cover",
+  "pedagogical_purpose": "Series cover with EMC identifier, grade badge, and M-T-W-T-F daily cadence visual cue",
+  "layout_id": "TPL_COVER",
+  "source_image": "assets/original_pages/page_001.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": true,
+    "is_full_bleed": true,
+    "non_white_ratio": 0.679
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "DaiIy",
+      "normalized_text": "Daily",
+      "position": {
+        "x": 21.16,
+        "y": 14.22,
+        "width": 37.41,
+        "height": 16.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Scienc",
+      "normalized_text": "Science",
+      "position": {
+        "x": 21.84,
+        "y": 35.2,
+        "width": 90.22,
+        "height": 26.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Student",
+      "normalized_text": "Student",
+      "position": {
+        "x": 16.93,
+        "y": 87.84,
+        "width": 44.01,
+        "height": 11.51,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Practice",
+      "normalized_text": "Practice",
+      "position": {
+        "x": 16.93,
+        "y": 104.6,
+        "width": 47.06,
+        "height": 11.51,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "800k",
+      "normalized_text": "Book",
+      "position": {
+        "x": 17.1,
+        "y": 121.19,
+        "width": 28.1,
+        "height": 11.51,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Name",
+      "normalized_text": "Name",
+      "position": {
+        "x": 7.28,
+        "y": 242.71,
+        "width": 11.0,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "School Year",
+      "normalized_text": "School Year",
+      "position": {
+        "x": 7.28,
+        "y": 251.85,
+        "width": 22.01,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_001_01",
+      "type": "full_bleed_cover",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.9,
+      "height_mm": 297.04,
+      "coverage_ratio": 0.679
+    }
+  ]
+}

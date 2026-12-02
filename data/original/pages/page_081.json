@@ -1,0 +1,438 @@
+{
+  "page_id": "PAGE_081",
+  "page_number": 81,
+  "printed_page": "79",
+  "unit_id": "UNIT_003",
+  "big_idea_number": 3,
+  "week_number": 2,
+  "day_number": 5,
+  "section_id": "SEC_BI3_W2_D5",
+  "page_type": "student_weekly_review",
+  "pedagogical_purpose": "Big Idea 3 Week 2 Day 5 cumulative weekly review and word-bank cloze",
+  "layout_id": "TPL_STUDENT_DAY_5",
+  "source_image": "assets/original_pages/page_081.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.266
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "9•``乶 SCieo",
+      "normalized_text": "9•``乶 Science",
+      "position": {
+        "x": 175.43,
+        "y": 12.36,
+        "width": 22.69,
+        "height": 5.76,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "student_name_line",
+      "content_type": "form_label",
+      "original_text": "Name",
+      "normalized_text": "Name",
+      "position": {
+        "x": 18.46,
+        "y": 18.63,
+        "width": 9.14,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_name_line",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Weekly Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 43.86,
+        "y": 24.55,
+        "width": 37.93,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Day",
+      "normalized_text": "Day",
+      "position": {
+        "x": 22.69,
+        "y": 29.8,
+        "width": 12.87,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "What dO we see in",
+      "normalized_text": "What do we see in",
+      "position": {
+        "x": 43.18,
+        "y": 31.33,
+        "width": 72.64,
+        "height": 6.27,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "the sky at night?",
+      "normalized_text": "the sky at night?",
+      "position": {
+        "x": 43.18,
+        "y": 38.61,
+        "width": 67.05,
+        "height": 8.13,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 3",
+      "normalized_text": "Idea 3",
+      "position": {
+        "x": 177.46,
+        "y": 35.05,
+        "width": 19.3,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Answer each question. Circle yes or no.",
+      "normalized_text": "1. Answer each question. Circle yes or no.",
+      "position": {
+        "x": 26.42,
+        "y": 58.59,
+        "width": 107.19,
+        "height": 6.27,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK",
+      "normalized_text": "WEEK",
+      "position": {
+        "x": 177.8,
+        "y": 62.65,
+        "width": 15.24,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "ls Mars a planet?",
+      "normalized_text": "ls Mars a planet?",
+      "position": {
+        "x": 37.25,
+        "y": 71.96,
+        "width": 47.07,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "yes",
+      "normalized_text": "yes",
+      "position": {
+        "x": 128.18,
+        "y": 74.33,
+        "width": 9.31,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Does the moon make its",
+      "normalized_text": "Does the moon make its",
+      "position": {
+        "x": 37.08,
+        "y": 83.48,
+        "width": 68.41,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "own light?",
+      "normalized_text": "own light?",
+      "position": {
+        "x": 36.74,
+        "y": 91.94,
+        "width": 29.12,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "yes",
+      "normalized_text": "yes",
+      "position": {
+        "x": 128.01,
+        "y": 94.31,
+        "width": 9.31,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "DO we see stars at night?",
+      "normalized_text": "DO we see stars at night?",
+      "position": {
+        "x": 36.91,
+        "y": 103.8,
+        "width": 70.44,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "yes",
+      "normalized_text": "yes",
+      "position": {
+        "x": 127.84,
+        "y": 106.0,
+        "width": 9.48,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. What do we see in the night sky? Write the words.",
+      "normalized_text": "2. What do we see in the night sky? Write the words.",
+      "position": {
+        "x": 25.74,
+        "y": 124.96,
+        "width": 135.13,
+        "height": 6.27,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 5011 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 5011 • Daily Science",
+      "position": {
+        "x": 16.26,
+        "y": 263.64,
+        "width": 67.05,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Big ldea 3 • Week 2 79",
+      "normalized_text": "Big Idea 3 • Week 2 79",
+      "position": {
+        "x": 157.48,
+        "y": 264.82,
+        "width": 39.62,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_081_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 170.35,
+      "y_mm": 12.19,
+      "width_mm": 34.71,
+      "height_mm": 56.72,
+      "coverage_ratio": 0.034
+    },
+    {
+      "region_id": "IMG_081_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 18.12,
+      "y_mm": 21.0,
+      "width_mm": 113.45,
+      "height_mm": 28.45,
+      "coverage_ratio": 0.056
+    },
+    {
+      "region_id": "IMG_081_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 19.3,
+      "y_mm": 172.71,
+      "width_mm": 173.56,
+      "height_mm": 53.17,
+      "coverage_ratio": 0.16
+    }
+  ]
+}

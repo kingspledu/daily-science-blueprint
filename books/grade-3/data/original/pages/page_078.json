@@ -1,0 +1,727 @@
+{
+  "page_id": "PAGE_078",
+  "page_number": 78,
+  "printed_page": "76",
+  "unit_id": "UNIT_004",
+  "big_idea_number": 4,
+  "week_number": 1,
+  "day_number": 4,
+  "section_id": "SEC_BI4_W1_D4",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 4 Week 1 Day 4 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_078.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.115
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "WeekIy Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 37.07,
+        "y": 35.04,
+        "width": 37.92,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day Why can't you breathe",
+      "normalized_text": "Day Why can't you breathe",
+      "position": {
+        "x": 15.57,
+        "y": 40.79,
+        "width": 110.87,
+        "height": 8.8,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "in outer space?",
+      "normalized_text": "in outer space?",
+      "position": {
+        "x": 36.9,
+        "y": 49.76,
+        "width": 59.42,
+        "height": 7.95,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "At about 62 miles—or over 300,000 feet above sea",
+      "normalized_text": "At about 62 miles—or over 300,000 feet above sea",
+      "position": {
+        "x": 19.3,
+        "y": 65.67,
+        "width": 118.15,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "level—the atmosphere disappears. This is where outer",
+      "normalized_text": "level—the atmosphere disappears. This is where outer",
+      "position": {
+        "x": 11.17,
+        "y": 72.1,
+        "width": 126.79,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 1",
+      "normalized_text": "WEEK 1",
+      "position": {
+        "x": 167.58,
+        "y": 72.44,
+        "width": 19.64,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "space begins. Earth's gravity is t00 weak to pull on",
+      "normalized_text": "space begins. Earth's gravity is t00 weak to pull on",
+      "position": {
+        "x": 11.0,
+        "y": 78.36,
+        "width": 117.48,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "anything, SO all the gases, including oxygen, are gone.",
+      "normalized_text": "anything, SO all the gases, including oxygen, are gone.",
+      "position": {
+        "x": 11.17,
+        "y": 84.8,
+        "width": 125.94,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "That's why you can't breathe in outer space.",
+      "normalized_text": "That's why you can't breathe in outer space.",
+      "position": {
+        "x": 10.83,
+        "y": 91.06,
+        "width": 101.9,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Luckily, scientists have solved that problem. Astronauts",
+      "normalized_text": "Luckily, scientists have solved that problem. Astronauts",
+      "position": {
+        "x": 19.81,
+        "y": 97.49,
+        "width": 127.63,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "whO visit space have special suits. These suits have oxygen",
+      "normalized_text": "whO visit space have special suits. These suits have oxygen",
+      "position": {
+        "x": 10.83,
+        "y": 103.75,
+        "width": 136.44,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "inside Of them. Wearing one Of these suits is like being in",
+      "normalized_text": "inside Of them. Wearing one Of these suits is like being in",
+      "position": {
+        "x": 11.17,
+        "y": 110.18,
+        "width": 132.2,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "your own atmospherel.",
+      "normalized_text": "your own atmospherel.",
+      "position": {
+        "x": 10.83,
+        "y": 116.62,
+        "width": 52.31,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. The diagram below shows an astronaut's suit. Draw a line",
+      "normalized_text": "A. The diagram below shows an astronaut's suit. Draw a line",
+      "position": {
+        "x": 17.1,
+        "y": 129.65,
+        "width": 134.23,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "tO match each feature Of the spacesuit tO hOW you think",
+      "normalized_text": "to match each feature Of the spacesuit to how you think",
+      "position": {
+        "x": 23.53,
+        "y": 135.91,
+        "width": 125.09,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "it helps the astronaut.",
+      "normalized_text": "it helps the astronaut.",
+      "position": {
+        "x": 23.87,
+        "y": 142.34,
+        "width": 48.41,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "prevents the sun's rays from",
+      "normalized_text": "prevents the sun's rays from",
+      "position": {
+        "x": 119.17,
+        "y": 155.88,
+        "width": 64.49,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "helmet •",
+      "normalized_text": "helmet •",
+      "position": {
+        "x": 61.45,
+        "y": 159.61,
+        "width": 18.96,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "hurting the astronaut's eyes",
+      "normalized_text": "hurting the astronaut's eyes",
+      "position": {
+        "x": 119.17,
+        "y": 162.82,
+        "width": 64.15,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "protects the astronaut from",
+      "normalized_text": "protects the astronaut from",
+      "position": {
+        "x": 119.17,
+        "y": 175.69,
+        "width": 63.48,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "oxygen tank •",
+      "normalized_text": "oxygen tank •",
+      "position": {
+        "x": 62.12,
+        "y": 179.58,
+        "width": 31.32,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "temperature changes in space",
+      "normalized_text": "temperature changes in space",
+      "position": {
+        "x": 118.83,
+        "y": 182.79,
+        "width": 70.93,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "thick suit •",
+      "normalized_text": "thick suit •",
+      "position": {
+        "x": 52.98,
+        "y": 199.04,
+        "width": 24.04,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "allows astronauts tO move",
+      "normalized_text": "allows astronauts to move",
+      "position": {
+        "x": 119.0,
+        "y": 195.15,
+        "width": 60.94,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "and work",
+      "normalized_text": "and work",
+      "position": {
+        "x": 119.17,
+        "y": 202.26,
+        "width": 21.33,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "RNmaterial •",
+      "normalized_text": "RNmaterial •",
+      "position": {
+        "x": 46.89,
+        "y": 216.98,
+        "width": 29.96,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "bendable",
+      "normalized_text": "bendable",
+      "position": {
+        "x": 52.48,
+        "y": 213.43,
+        "width": 20.65,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "holds air that astronauts",
+      "normalized_text": "holds air that astronauts",
+      "position": {
+        "x": 119.17,
+        "y": 215.46,
+        "width": 56.03,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "at JOints",
+      "normalized_text": "at JOints",
+      "position": {
+        "x": 55.52,
+        "y": 224.94,
+        "width": 17.6,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "can breathe",
+      "normalized_text": "can breathe",
+      "position": {
+        "x": 119.17,
+        "y": 222.57,
+        "width": 27.59,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "B. Explain in your own words why we can't breathe in outer space.",
+      "normalized_text": "B. Explain in your own words why we can't breathe in outer space.",
+      "position": {
+        "x": 17.94,
+        "y": 240.68,
+        "width": 148.11,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "76",
+      "normalized_text": "76",
+      "position": {
+        "x": 10.66,
+        "y": 274.53,
+        "width": 4.4,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 6873 • ㉢ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 6873 • ㉢ Evan-Moor Corp.",
+      "position": {
+        "x": 124.76,
+        "y": 274.87,
+        "width": 66.86,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_078_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 152.18,
+      "y_mm": 14.39,
+      "width_mm": 54.0,
+      "height_mm": 67.36,
+      "coverage_ratio": 0.058
+    },
+    {
+      "region_id": "IMG_078_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 10.83,
+      "y_mm": 35.04,
+      "width_mm": 122.05,
+      "height_mm": 24.54,
+      "coverage_ratio": 0.048
+    },
+    {
+      "region_id": "IMG_078_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 10.83,
+      "y_mm": 65.67,
+      "width_mm": 136.6,
+      "height_mm": 56.53,
+      "coverage_ratio": 0.124
+    },
+    {
+      "region_id": "IMG_078_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 15.4,
+      "y_mm": 129.65,
+      "width_mm": 136.1,
+      "height_mm": 107.48,
+      "coverage_ratio": 0.235
+    }
+  ]
+}

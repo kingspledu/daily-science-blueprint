@@ -1,0 +1,576 @@
+{
+  "page_id": "PAGE_131",
+  "page_number": 131,
+  "printed_page": "129",
+  "unit_id": "UNIT_006",
+  "big_idea_number": 6,
+  "week_number": 2,
+  "day_number": 4,
+  "section_id": "SEC_BI6_W2_D4",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 6 Week 2 Day 4 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_131.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.115
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "WeekIy Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 40.29,
+        "y": 33.51,
+        "width": 37.75,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day Why do electrical cords",
+      "normalized_text": "Day Why do electrical cords",
+      "position": {
+        "x": 18.62,
+        "y": 39.1,
+        "width": 113.08,
+        "height": 8.97,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "have metal pl“957",
+      "normalized_text": "have metal pl“957",
+      "position": {
+        "x": 39.95,
+        "y": 48.24,
+        "width": 71.1,
+        "height": 8.12,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "The electricity in your home comes from power",
+      "normalized_text": "The electricity in your home comes from power",
+      "position": {
+        "x": 22.51,
+        "y": 63.98,
+        "width": 110.03,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "stations in the city or town where you live. lt travels through",
+      "normalized_text": "stations in the city or town where you live. It travels through",
+      "position": {
+        "x": 13.88,
+        "y": 70.41,
+        "width": 134.4,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "별E&蠶",
+      "normalized_text": "별E&蠶",
+      "position": {
+        "x": 170.29,
+        "y": 71.09,
+        "width": 15.4,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "giant wires that are buried underground or attached tO",
+      "normalized_text": "giant wires that are buried underground or attached to",
+      "position": {
+        "x": 14.05,
+        "y": 76.84,
+        "width": 127.46,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "poles high above the ground. The wires are made of metal.",
+      "normalized_text": "poles high above the ground. The wires are made of metal.",
+      "position": {
+        "x": 14.05,
+        "y": 83.1,
+        "width": 137.28,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Sometimes, during storms or accidents, these Wires WiII",
+      "normalized_text": "Sometimes, during storms or accidents, these Wires WiII",
+      "position": {
+        "x": 22.68,
+        "y": 89.54,
+        "width": 125.09,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "fall to the ground. lfyou ever see a fallen power line, stay far",
+      "normalized_text": "fall to the ground. lfyou ever see a fallen power line, stay far",
+      "position": {
+        "x": 13.71,
+        "y": 95.97,
+        "width": 136.77,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "away from it! Your bOdy is a 900d conductor, SO electricity",
+      "normalized_text": "away from it! Your bOdy is a 900d conductor, SO electricity",
+      "position": {
+        "x": 14.05,
+        "y": 102.23,
+        "width": 132.54,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "from the wires could flow through you and injure you.",
+      "normalized_text": "from the wires could flow through you and injure you.",
+      "position": {
+        "x": 13.71,
+        "y": 108.66,
+        "width": 121.2,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "power plant",
+      "normalized_text": "power plant",
+      "position": {
+        "x": 31.15,
+        "y": 160.45,
+        "width": 24.04,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "electrical wires",
+      "normalized_text": "electrical wires",
+      "position": {
+        "x": 92.25,
+        "y": 160.62,
+        "width": 29.62,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "people's homes",
+      "normalized_text": "people's homes",
+      "position": {
+        "x": 152.69,
+        "y": 160.79,
+        "width": 30.98,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. Write true or false.",
+      "normalized_text": "A. Write true or false.",
+      "position": {
+        "x": 19.97,
+        "y": 172.47,
+        "width": 48.92,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Electrical wires that are not covered can be dangerous.",
+      "normalized_text": "1. Electrical wires that are not covered can be dangerous.",
+      "position": {
+        "x": 26.41,
+        "y": 184.32,
+        "width": 135.59,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Power stations use giant wires tO conduct electricity.",
+      "normalized_text": "2. Power stations use giant wires to conduct electricity.",
+      "position": {
+        "x": 26.24,
+        "y": 196.67,
+        "width": 129.16,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. Your house makes its own electricity.",
+      "normalized_text": "3. Your house makes its own electricity.",
+      "position": {
+        "x": 26.24,
+        "y": 208.52,
+        "width": 92.09,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "B. Ocean water is a better conductor than fresh water is. Your skin",
+      "normalized_text": "B. Ocean water is a better conductor than fresh water is. Your skin",
+      "position": {
+        "x": 20.48,
+        "y": 223.75,
+        "width": 148.11,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "isn't the best conductor, but your blood, which contains water",
+      "normalized_text": "isn't the best conductor, but your blood, which contains water",
+      "position": {
+        "x": 26.24,
+        "y": 230.02,
+        "width": 138.97,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "and salt, is better. What dO you think the \"secret ingredient\" is",
+      "normalized_text": "and salt, is better. What do you think the \"secret ingredient\" is",
+      "position": {
+        "x": 26.24,
+        "y": 236.28,
+        "width": 140.67,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "that makes ocean water and blood 900d conductors?",
+      "normalized_text": "that makes ocean water and blood 900d conductors?",
+      "position": {
+        "x": 25.9,
+        "y": 242.71,
+        "width": 120.52,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "@ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "normalized_text": "@ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "position": {
+        "x": 13.37,
+        "y": 273.34,
+        "width": 67.37,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "129",
+      "normalized_text": "129",
+      "position": {
+        "x": 188.06,
+        "y": 273.34,
+        "width": 6.43,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_131_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 154.89,
+      "y_mm": 12.02,
+      "width_mm": 51.46,
+      "height_mm": 68.21,
+      "coverage_ratio": 0.056
+    },
+    {
+      "region_id": "IMG_131_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 13.71,
+      "y_mm": 33.34,
+      "width_mm": 134.07,
+      "height_mm": 24.71,
+      "coverage_ratio": 0.053
+    },
+    {
+      "region_id": "IMG_131_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 13.71,
+      "y_mm": 63.98,
+      "width_mm": 137.79,
+      "height_mm": 50.44,
+      "coverage_ratio": 0.111
+    },
+    {
+      "region_id": "IMG_131_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 25.22,
+      "y_mm": 122.03,
+      "width_mm": 164.37,
+      "height_mm": 35.71,
+      "coverage_ratio": 0.094
+    },
+    {
+      "region_id": "IMG_131_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 20.48,
+      "y_mm": 223.75,
+      "width_mm": 148.11,
+      "height_mm": 24.37,
+      "coverage_ratio": 0.058
+    }
+  ]
+}

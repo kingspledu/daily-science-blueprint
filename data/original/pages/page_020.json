@@ -1,0 +1,394 @@
+{
+  "page_id": "PAGE_020",
+  "page_number": 20,
+  "printed_page": "18",
+  "unit_id": "UNIT_001",
+  "big_idea_number": 1,
+  "week_number": 2,
+  "day_number": 4,
+  "section_id": "SEC_BI1_W2_D4",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 1 Week 2 Day 4 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_020.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.107
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCiee,",
+      "normalized_text": "SCiee,",
+      "position": {
+        "x": 181.69,
+        "y": 11.01,
+        "width": 10.67,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "student_name_line",
+      "content_type": "form_label",
+      "original_text": "Name",
+      "normalized_text": "Name",
+      "position": {
+        "x": 15.75,
+        "y": 17.44,
+        "width": 9.31,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_name_line",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "WeekIy Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 41.49,
+        "y": 24.55,
+        "width": 38.1,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "BiS",
+      "normalized_text": "BiS",
+      "position": {
+        "x": 171.19,
+        "y": 22.18,
+        "width": 20.83,
+        "height": 11.18,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day Do monkeys really",
+      "normalized_text": "Day Do monkeys really",
+      "position": {
+        "x": 20.32,
+        "y": 29.63,
+        "width": 93.13,
+        "height": 9.82,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 1",
+      "normalized_text": "Idea 1",
+      "position": {
+        "x": 172.04,
+        "y": 33.7,
+        "width": 18.63,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "eat bananas?",
+      "normalized_text": "eat bananas?",
+      "position": {
+        "x": 41.15,
+        "y": 39.79,
+        "width": 51.82,
+        "height": 5.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Animals eat fOOd that is easy tO get.",
+      "normalized_text": "Animals eat fOOd that is easy to get.",
+      "position": {
+        "x": 15.58,
+        "y": 58.08,
+        "width": 100.07,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 2",
+      "normalized_text": "WEEK 2",
+      "position": {
+        "x": 172.55,
+        "y": 61.3,
+        "width": 19.98,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "CircIe the food that is easy for each animal t0 get.",
+      "normalized_text": "Circle the food that is easy for each animal t0 get.",
+      "position": {
+        "x": 24.21,
+        "y": 75.18,
+        "width": 127.51,
+        "height": 5.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "ØTaIk",
+      "normalized_text": "ØTaIk",
+      "position": {
+        "x": 25.06,
+        "y": 232.31,
+        "width": 19.98,
+        "height": 7.28,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Discuss with your partner what you like tO eat every day.",
+      "normalized_text": "Discuss with your partner what you like to eat every day.",
+      "position": {
+        "x": 33.7,
+        "y": 242.64,
+        "width": 143.76,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "18",
+      "normalized_text": "18",
+      "position": {
+        "x": 15.92,
+        "y": 263.47,
+        "width": 4.23,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Big ldea 1 • Week 2",
+      "normalized_text": "Big Idea 1 • Week 2",
+      "position": {
+        "x": 25.4,
+        "y": 263.64,
+        "width": 30.48,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp.",
+      "position": {
+        "x": 129.71,
+        "y": 263.81,
+        "width": 66.89,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_020_07",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 162.39,
+      "y_mm": 1.86,
+      "width_mm": 45.04,
+      "height_mm": 271.93,
+      "coverage_ratio": 0.212
+    },
+    {
+      "region_id": "IMG_020_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 15.41,
+      "y_mm": 24.38,
+      "width_mm": 113.79,
+      "height_mm": 24.38,
+      "coverage_ratio": 0.048
+    },
+    {
+      "region_id": "IMG_020_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 30.48,
+      "y_mm": 83.82,
+      "width_mm": 46.4,
+      "height_mm": 131.06,
+      "coverage_ratio": 0.105
+    },
+    {
+      "region_id": "IMG_020_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 137.33,
+      "y_mm": 87.2,
+      "width_mm": 46.23,
+      "height_mm": 127.5,
+      "coverage_ratio": 0.102
+    },
+    {
+      "region_id": "IMG_020_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 83.99,
+      "y_mm": 88.39,
+      "width_mm": 45.89,
+      "height_mm": 21.33,
+      "coverage_ratio": 0.017
+    },
+    {
+      "region_id": "IMG_020_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 83.99,
+      "y_mm": 113.45,
+      "width_mm": 46.06,
+      "height_mm": 101.26,
+      "coverage_ratio": 0.081
+    },
+    {
+      "region_id": "IMG_020_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 24.72,
+      "y_mm": 231.81,
+      "width_mm": 158.66,
+      "height_mm": 22.35,
+      "coverage_ratio": 0.061
+    }
+  ]
+}

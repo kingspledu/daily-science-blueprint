@@ -1,0 +1,556 @@
+{
+  "page_id": "PAGE_132",
+  "page_number": 132,
+  "printed_page": "130",
+  "unit_id": "UNIT_006",
+  "big_idea_number": 6,
+  "week_number": 2,
+  "day_number": 5,
+  "section_id": "SEC_BI6_W2_D5",
+  "page_type": "student_weekly_review",
+  "pedagogical_purpose": "Big Idea 6 Week 2 Day 5 cumulative weekly review and word-bank cloze",
+  "layout_id": "TPL_STUDENT_DAY_5",
+  "source_image": "assets/original_pages/page_132.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.106
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "9鬱`LY SCieo",
+      "normalized_text": "9鬱`LY Science",
+      "position": {
+        "x": 169.27,
+        "y": 23.19,
+        "width": 22.85,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "WeekIy Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 39.61,
+        "y": 35.71,
+        "width": 37.58,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Day • How can magnets move things",
+      "normalized_text": "Day • How can magnets move things",
+      "position": {
+        "x": 17.94,
+        "y": 41.97,
+        "width": 131.02,
+        "height": 8.46,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 6",
+      "normalized_text": "Idea 6",
+      "position": {
+        "x": 171.47,
+        "y": 45.7,
+        "width": 19.81,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "without touching them?",
+      "normalized_text": "without touching them?",
+      "position": {
+        "x": 38.93,
+        "y": 51.45,
+        "width": 87.68,
+        "height": 7.11,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. Write the letter Of the picture that answers",
+      "normalized_text": "A. Write the letter Of the picture that answers",
+      "position": {
+        "x": 19.3,
+        "y": 69.39,
+        "width": 100.21,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK",
+      "normalized_text": "WEEK",
+      "position": {
+        "x": 172.15,
+        "y": 73.29,
+        "width": 15.57,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "each question.",
+      "normalized_text": "each question.",
+      "position": {
+        "x": 25.9,
+        "y": 75.83,
+        "width": 31.65,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㈜",
+      "normalized_text": "㈜",
+      "position": {
+        "x": 120.52,
+        "y": 100.54,
+        "width": 3.05,
+        "height": 1.86,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Z",
+      "normalized_text": "Z",
+      "position": {
+        "x": 131.36,
+        "y": 100.54,
+        "width": 3.22,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Which picture shows magnets that will pull together?",
+      "normalized_text": "1. Which picture shows magnets that will pull together?",
+      "position": {
+        "x": 25.9,
+        "y": 127.96,
+        "width": 138.13,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Which picture shows magnets that will push apart?",
+      "normalized_text": "2. Which picture shows magnets that will push apart?",
+      "position": {
+        "x": 25.73,
+        "y": 141.5,
+        "width": 132.88,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "B. Write the word that completes each sentence.",
+      "normalized_text": "B. Write the word that completes each sentence.",
+      "position": {
+        "x": 19.97,
+        "y": 157.91,
+        "width": 108.67,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Two north poles will",
+      "normalized_text": "1. Two north poles will",
+      "position": {
+        "x": 25.73,
+        "y": 170.78,
+        "width": 56.03,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "each other.",
+      "normalized_text": "each other.",
+      "position": {
+        "x": 138.64,
+        "y": 170.95,
+        "width": 27.25,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. A north and a south",
+      "normalized_text": "2. A north and a south",
+      "position": {
+        "x": 25.73,
+        "y": 184.32,
+        "width": 56.03,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "will attract",
+      "normalized_text": "will attract",
+      "position": {
+        "x": 138.64,
+        "y": 184.49,
+        "width": 25.9,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "each other.",
+      "normalized_text": "each other.",
+      "position": {
+        "x": 32.16,
+        "y": 191.43,
+        "width": 27.25,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "C. Draw a magnetic field around this magnet. Draw tWO arrows",
+      "normalized_text": "C. Draw a magnetic field around this magnet. Draw tWO arrows",
+      "position": {
+        "x": 19.64,
+        "y": 207.84,
+        "width": 140.67,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "tO show where its field is the strongest. Then draw something",
+      "normalized_text": "to show where its field is the strongest. Then draw something",
+      "position": {
+        "x": 25.39,
+        "y": 214.28,
+        "width": 138.47,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "sticking tO the magnet.",
+      "normalized_text": "sticking to the magnet.",
+      "position": {
+        "x": 25.56,
+        "y": 220.71,
+        "width": 51.46,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "5",
+      "normalized_text": "5",
+      "position": {
+        "x": 126.96,
+        "y": 245.42,
+        "width": 2.88,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "130",
+      "normalized_text": "130",
+      "position": {
+        "x": 12.7,
+        "y": 275.21,
+        "width": 6.77,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 6872 • @ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 6872 • @ Evan-Moor Corp.",
+      "position": {
+        "x": 126.79,
+        "y": 275.71,
+        "width": 66.69,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_132_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 157.59,
+      "y_mm": 10.16,
+      "width_mm": 49.26,
+      "height_mm": 72.61,
+      "coverage_ratio": 0.057
+    },
+    {
+      "region_id": "IMG_132_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 12.86,
+      "y_mm": 35.88,
+      "width_mm": 138.64,
+      "height_mm": 24.71,
+      "coverage_ratio": 0.055
+    },
+    {
+      "region_id": "IMG_132_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 27.76,
+      "y_mm": 87.33,
+      "width_mm": 132.03,
+      "height_mm": 33.17,
+      "coverage_ratio": 0.07
+    },
+    {
+      "region_id": "IMG_132_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 19.64,
+      "y_mm": 207.84,
+      "width_mm": 144.22,
+      "height_mm": 17.94,
+      "coverage_ratio": 0.041
+    },
+    {
+      "region_id": "IMG_132_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 58.06,
+      "y_mm": 240.85,
+      "width_mm": 76.34,
+      "height_mm": 15.4,
+      "coverage_ratio": 0.019
+    }
+  ]
+}

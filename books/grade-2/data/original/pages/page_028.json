@@ -1,0 +1,847 @@
+{
+  "page_id": "PAGE_028",
+  "page_number": 28,
+  "printed_page": "26",
+  "unit_id": "UNIT_002",
+  "big_idea_number": 2,
+  "week_number": 1,
+  "day_number": 2,
+  "section_id": "SEC_BI2_W1_D2",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 2 Week 1 Day 2 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_028.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.14
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037",
+    "BLOCK_038",
+    "BLOCK_039"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCiet,",
+      "normalized_text": "SCiet,",
+      "position": {
+        "x": 176.89,
+        "y": 23.53,
+        "width": 10.66,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Weekly Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 37.92,
+        "y": 37.41,
+        "width": 37.92,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "BiS",
+      "normalized_text": "BiS",
+      "position": {
+        "x": 166.23,
+        "y": 34.7,
+        "width": 21.16,
+        "height": 11.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day What's the difference",
+      "normalized_text": "Day What's the difference",
+      "position": {
+        "x": 16.42,
+        "y": 43.67,
+        "width": 106.3,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "2 between a fox and a wolf?",
+      "normalized_text": "2 between a fox and a wolf?",
+      "position": {
+        "x": 20.82,
+        "y": 50.61,
+        "width": 121.2,
+        "height": 8.12,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 2",
+      "normalized_text": "Idea 2",
+      "position": {
+        "x": 167.24,
+        "y": 46.21,
+        "width": 19.47,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Wolves have certain traits. For example, wolves",
+      "normalized_text": "Wolves have certain traits. For example, wolves",
+      "position": {
+        "x": 20.14,
+        "y": 70.41,
+        "width": 117.98,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 1",
+      "normalized_text": "WEEK 1",
+      "position": {
+        "x": 168.09,
+        "y": 73.79,
+        "width": 19.64,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "9℃w very large. An adult wolf can weigh 140 pounds",
+      "normalized_text": "grow very large. An adult wolf can weigh 140 pounds",
+      "position": {
+        "x": 11.85,
+        "y": 77.52,
+        "width": 130.85,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "and be over 3 feet tall. WoIves live in packs, or groups,",
+      "normalized_text": "and be over 3 feet tall. Wolves live in packs, or groups,",
+      "position": {
+        "x": 12.02,
+        "y": 84.63,
+        "width": 135.08,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "of 6 to 10 wolves.",
+      "normalized_text": "of 6 to 10 wolves.",
+      "position": {
+        "x": 12.02,
+        "y": 92.07,
+        "width": 42.32,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Foxes have different traits. They don't 9℃w very",
+      "normalized_text": "Foxes have different traits. They don't grow very",
+      "position": {
+        "x": 20.82,
+        "y": 98.84,
+        "width": 119.0,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "vocabulary_header",
+      "content_type": "heading",
+      "original_text": "VocabuIary",
+      "normalized_text": "Vocabulary",
+      "position": {
+        "x": 159.12,
+        "y": 94.44,
+        "width": 26.24,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_HEAD",
+      "slot_id": "slot_vocab_header",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "pack",
+      "normalized_text": "pack",
+      "position": {
+        "x": 159.46,
+        "y": 102.74,
+        "width": 9.14,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "large. A fox can 0시y weigh up to 30 pounds. lt grows",
+      "normalized_text": "large. A fox can 0시y weigh up to 30 pounds. It grows",
+      "position": {
+        "x": 12.19,
+        "y": 105.95,
+        "width": 131.53,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "a group Of certain",
+      "normalized_text": "a group Of certain",
+      "position": {
+        "x": 159.46,
+        "y": 108.32,
+        "width": 30.64,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "to be about 1 foot tall. Foxes live by themselves.",
+      "normalized_text": "to be about 1 foot tall. Foxes live by themselves.",
+      "position": {
+        "x": 11.85,
+        "y": 112.89,
+        "width": 119.34,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "animals that live",
+      "normalized_text": "animals that live",
+      "position": {
+        "x": 159.63,
+        "y": 114.08,
+        "width": 27.59,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "together",
+      "normalized_text": "together",
+      "position": {
+        "x": 159.63,
+        "y": 119.66,
+        "width": 15.23,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. L00k at the chart below. Fill in the missing traits.",
+      "normalized_text": "A. L00k at the chart below. Fill in the missing traits.",
+      "position": {
+        "x": 18.28,
+        "y": 126.26,
+        "width": 114.77,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "traits",
+      "normalized_text": "traits",
+      "position": {
+        "x": 159.46,
+        "y": 130.66,
+        "width": 10.5,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "features Of",
+      "normalized_text": "features Of",
+      "position": {
+        "x": 159.79,
+        "y": 136.08,
+        "width": 18.79,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "something",
+      "normalized_text": "something",
+      "position": {
+        "x": 159.79,
+        "y": 141.83,
+        "width": 18.11,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "WoIf",
+      "normalized_text": "WoIf",
+      "position": {
+        "x": 64.66,
+        "y": 158.25,
+        "width": 10.83,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Fox",
+      "normalized_text": "Fox",
+      "position": {
+        "x": 115.95,
+        "y": 158.42,
+        "width": 8.13,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Weight",
+      "normalized_text": "Weight",
+      "position": {
+        "x": 26.58,
+        "y": 171.28,
+        "width": 16.93,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "140 pounds",
+      "normalized_text": "140 pounds",
+      "position": {
+        "x": 57.38,
+        "y": 171.12,
+        "width": 25.73,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Height",
+      "normalized_text": "Height",
+      "position": {
+        "x": 27.59,
+        "y": 188.38,
+        "width": 15.4,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "1 foot tall",
+      "normalized_text": "1 foot tall",
+      "position": {
+        "x": 109.69,
+        "y": 187.87,
+        "width": 20.82,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "B. Complete each sentence. Write wolf or fox.",
+      "normalized_text": "B. Complete each sentence. Write wolf or fox.",
+      "position": {
+        "x": 19.64,
+        "y": 210.21,
+        "width": 103.43,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. A",
+      "normalized_text": "1. A",
+      "position": {
+        "x": 25.39,
+        "y": 224.09,
+        "width": 9.99,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "lives alone.",
+      "normalized_text": "lives alone.",
+      "position": {
+        "x": 92.59,
+        "y": 223.25,
+        "width": 26.91,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "can weigh 140 pounds.",
+      "normalized_text": "can weigh 140 pounds.",
+      "position": {
+        "x": 92.59,
+        "y": 236.62,
+        "width": 57.55,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. A",
+      "normalized_text": "2. A",
+      "position": {
+        "x": 25.39,
+        "y": 237.46,
+        "width": 9.99,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "pack can have 8 animals in it.",
+      "normalized_text": "pack can have 8 animals in it.",
+      "position": {
+        "x": 92.76,
+        "y": 249.99,
+        "width": 72.28,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "4. An adult",
+      "normalized_text": "4. An adult",
+      "position": {
+        "x": 25.39,
+        "y": 264.04,
+        "width": 27.76,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "is about 1 foot tall.",
+      "normalized_text": "is about 1 foot tall.",
+      "position": {
+        "x": 110.37,
+        "y": 263.53,
+        "width": 46.21,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_038",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "26",
+      "normalized_text": "26",
+      "position": {
+        "x": 12.86,
+        "y": 277.07,
+        "width": 4.4,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_039",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 6872 • ㉢ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 6872 • ㉢ Evan-Moor Corp.",
+      "position": {
+        "x": 126.96,
+        "y": 276.39,
+        "width": 66.86,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_028_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 151.5,
+      "y_mm": 10.66,
+      "width_mm": 56.2,
+      "height_mm": 135.4,
+      "coverage_ratio": 0.122
+    },
+    {
+      "region_id": "IMG_028_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 11.51,
+      "y_mm": 37.41,
+      "width_mm": 136.94,
+      "height_mm": 24.71,
+      "coverage_ratio": 0.054
+    },
+    {
+      "region_id": "IMG_028_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 11.85,
+      "y_mm": 70.41,
+      "width_mm": 135.25,
+      "height_mm": 48.41,
+      "coverage_ratio": 0.105
+    },
+    {
+      "region_id": "IMG_028_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 18.28,
+      "y_mm": 126.26,
+      "width_mm": 126.96,
+      "height_mm": 72.95,
+      "coverage_ratio": 0.149
+    }
+  ]
+}

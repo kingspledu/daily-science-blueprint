@@ -1,0 +1,745 @@
+{
+  "page_id": "PAGE_004",
+  "page_number": 4,
+  "printed_page": "2",
+  "unit_id": "UNIT_001",
+  "big_idea_number": 1,
+  "week_number": 1,
+  "day_number": 2,
+  "section_id": "SEC_BI1_W1_D2",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 1 Week 1 Day 2 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_004.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.121
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCieo",
+      "normalized_text": "Science",
+      "position": {
+        "x": 176.38,
+        "y": 23.36,
+        "width": 10.83,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "WeekIy Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 37.07,
+        "y": 36.73,
+        "width": 37.92,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day Why d0 kangaroos carry",
+      "normalized_text": "Day Why d0 kangaroos carry",
+      "position": {
+        "x": 15.4,
+        "y": 42.99,
+        "width": 109.01,
+        "height": 8.46,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 1",
+      "normalized_text": "Idea 1",
+      "position": {
+        "x": 166.74,
+        "y": 45.87,
+        "width": 18.96,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "their babies in pouches?",
+      "normalized_text": "their babies in pouches?",
+      "position": {
+        "x": 36.56,
+        "y": 52.3,
+        "width": 87.18,
+        "height": 7.28,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Dogs, horses, and humans are mammals.",
+      "normalized_text": "Dogs, horses, and humans are mammals.",
+      "position": {
+        "x": 19.81,
+        "y": 70.07,
+        "width": 107.15,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 1",
+      "normalized_text": "WEEK 1",
+      "position": {
+        "x": 167.24,
+        "y": 73.63,
+        "width": 19.64,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "MammaIs have fur or hair. MammaI mothers feed their",
+      "normalized_text": "Mammals have fur or hair. Mammal mothers feed their",
+      "position": {
+        "x": 11.17,
+        "y": 77.01,
+        "width": 131.36,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "babies milk. They also care for their babies for a long",
+      "normalized_text": "babies milk. They also care for their babies for a long",
+      "position": {
+        "x": 11.0,
+        "y": 84.12,
+        "width": 127.97,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "time. Kangaroos are a special kind of mammal called",
+      "normalized_text": "time. Kangaroos are a special kind of mammal called",
+      "position": {
+        "x": 10.66,
+        "y": 91.23,
+        "width": 128.14,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "a marsupial. A marsupial is a mammal that has a pouch.",
+      "normalized_text": "a marsupial. A marsupial is a mammal that has a pouch.",
+      "position": {
+        "x": 11.0,
+        "y": 98.34,
+        "width": 135.59,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "vocabulary_header",
+      "content_type": "heading",
+      "original_text": "Vocabulary",
+      "normalized_text": "Vocabulary",
+      "position": {
+        "x": 158.61,
+        "y": 94.44,
+        "width": 26.24,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_HEAD",
+      "slot_id": "slot_vocab_header",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "an animal that is",
+      "normalized_text": "an animal that is",
+      "position": {
+        "x": 158.95,
+        "y": 108.32,
+        "width": 27.76,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. Circle the mammals. Draw a star by the marsupial.",
+      "normalized_text": "A. Circle the mammals. Draw a star by the marsupial.",
+      "position": {
+        "x": 17.27,
+        "y": 111.54,
+        "width": 118.49,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "warmblooded,",
+      "normalized_text": "warmblooded,",
+      "position": {
+        "x": 158.95,
+        "y": 113.91,
+        "width": 24.88,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "has a backbone,",
+      "normalized_text": "has a backbone,",
+      "position": {
+        "x": 158.95,
+        "y": 119.66,
+        "width": 27.59,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "and nurses itS",
+      "normalized_text": "and nurses itS",
+      "position": {
+        "x": 158.95,
+        "y": 125.25,
+        "width": 23.7,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "babies with milk",
+      "normalized_text": "babies with milk",
+      "position": {
+        "x": 159.12,
+        "y": 131.0,
+        "width": 27.76,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "marsupial",
+      "normalized_text": "marsupial",
+      "position": {
+        "x": 159.12,
+        "y": 141.83,
+        "width": 18.96,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "a mammal that",
+      "normalized_text": "a mammal that",
+      "position": {
+        "x": 159.12,
+        "y": 147.59,
+        "width": 25.73,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "carries itS babies",
+      "normalized_text": "carries itS babies",
+      "position": {
+        "x": 159.29,
+        "y": 153.17,
+        "width": 28.61,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "in a pouch",
+      "normalized_text": "in a pouch",
+      "position": {
+        "x": 159.29,
+        "y": 158.76,
+        "width": 17.6,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "B. Complete each sentence. Write mammal or marsupial.",
+      "normalized_text": "B. Complete each sentence. Write mammal or marsupial.",
+      "position": {
+        "x": 17.77,
+        "y": 168.75,
+        "width": 128.82,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. A cat is a",
+      "normalized_text": "1. A cat is a",
+      "position": {
+        "x": 24.21,
+        "y": 182.29,
+        "width": 28.61,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. A kangaroo is a special mammal called a",
+      "normalized_text": "2. A kangaroo is a special mammal called a",
+      "position": {
+        "x": 24.21,
+        "y": 195.32,
+        "width": 99.53,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "C. Read each sentence. Write yes or no next tO it.",
+      "normalized_text": "C. Read each sentence. Write yes or no next to it.",
+      "position": {
+        "x": 17.94,
+        "y": 211.91,
+        "width": 111.04,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. AII mammals have pouches.",
+      "normalized_text": "1. All mammals have pouches.",
+      "position": {
+        "x": 24.38,
+        "y": 224.77,
+        "width": 75.5,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. AII mammals have fur or hair.",
+      "normalized_text": "2. All mammals have fur or hair.",
+      "position": {
+        "x": 24.38,
+        "y": 238.14,
+        "width": 77.87,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. Marsupials feed their babies milk.",
+      "normalized_text": "3. Marsupials feed their babies milk.",
+      "position": {
+        "x": 24.38,
+        "y": 251.68,
+        "width": 89.88,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "4.",
+      "normalized_text": "4.",
+      "position": {
+        "x": 24.21,
+        "y": 266.74,
+        "width": 3.55,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Humans are mammals.",
+      "normalized_text": "Humans are mammals.",
+      "position": {
+        "x": 30.98,
+        "y": 265.22,
+        "width": 56.2,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "2",
+      "normalized_text": "2",
+      "position": {
+        "x": 11.51,
+        "y": 276.22,
+        "width": 2.03,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 6872 • ㉢ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 6872 • ㉢ Evan-Moor Corp.",
+      "position": {
+        "x": 125.6,
+        "y": 276.05,
+        "width": 66.86,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_004_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 151.67,
+      "y_mm": 11.0,
+      "width_mm": 55.52,
+      "height_mm": 152.67,
+      "coverage_ratio": 0.136
+    },
+    {
+      "region_id": "IMG_004_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 10.5,
+      "y_mm": 36.73,
+      "width_mm": 123.91,
+      "height_mm": 24.54,
+      "coverage_ratio": 0.049
+    },
+    {
+      "region_id": "IMG_004_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 10.66,
+      "y_mm": 70.07,
+      "width_mm": 135.93,
+      "height_mm": 34.19,
+      "coverage_ratio": 0.075
+    },
+    {
+      "region_id": "IMG_004_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 158.78,
+      "y_mm": 102.74,
+      "width_mm": 28.1,
+      "height_mm": 31.82,
+      "coverage_ratio": 0.014
+    },
+    {
+      "region_id": "IMG_004_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 103.26,
+      "y_mm": 120.0,
+      "width_mm": 44.86,
+      "height_mm": 41.64,
+      "coverage_ratio": 0.03
+    },
+    {
+      "region_id": "IMG_004_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 45.2,
+      "y_mm": 123.39,
+      "width_mm": 41.98,
+      "height_mm": 28.1,
+      "coverage_ratio": 0.019
+    }
+  ]
+}

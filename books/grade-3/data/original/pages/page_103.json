@@ -1,0 +1,516 @@
+{
+  "page_id": "PAGE_103",
+  "page_number": 103,
+  "printed_page": "101",
+  "unit_id": "UNIT_005",
+  "big_idea_number": 5,
+  "week_number": 1,
+  "day_number": 5,
+  "section_id": "SEC_BI5_W1_D5",
+  "page_type": "student_weekly_review",
+  "pedagogical_purpose": "Big Idea 5 Week 1 Day 5 cumulative weekly review and word-bank cloze",
+  "layout_id": "TPL_STUDENT_DAY_5",
+  "source_image": "assets/original_pages/page_103.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.109
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCieo",
+      "normalized_text": "Science",
+      "position": {
+        "x": 181.8,
+        "y": 22.68,
+        "width": 10.83,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Weekly Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 39.27,
+        "y": 35.04,
+        "width": 37.92,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Day Why does it get hot in a car on a",
+      "normalized_text": "Day Why does it get hot in a car on a",
+      "position": {
+        "x": 17.6,
+        "y": 40.62,
+        "width": 126.96,
+        "height": 8.29,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "sunny day when it is cold outside?",
+      "normalized_text": "sunny day when it is cold outside?",
+      "position": {
+        "x": 38.93,
+        "y": 50.27,
+        "width": 110.37,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 5",
+      "normalized_text": "Idea 5",
+      "position": {
+        "x": 171.98,
+        "y": 45.19,
+        "width": 19.64,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. Write whether each Object is opaque, translucent,",
+      "normalized_text": "A. Write whether each Object is opaque, translucent,",
+      "position": {
+        "x": 19.3,
+        "y": 66.01,
+        "width": 118.83,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "or transparent.",
+      "normalized_text": "or transparent.",
+      "position": {
+        "x": 25.9,
+        "y": 72.95,
+        "width": 34.19,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 1",
+      "normalized_text": "WEEK 1",
+      "position": {
+        "x": 172.49,
+        "y": 72.95,
+        "width": 19.81,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "B. Use the words in the box tO complete the sentences.",
+      "normalized_text": "B. Use the words in the box to complete the sentences.",
+      "position": {
+        "x": 19.81,
+        "y": 137.43,
+        "width": 123.91,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "absorb opaque ray translucent transparent",
+      "normalized_text": "absorb opaque ray translucent transparent",
+      "position": {
+        "x": 35.38,
+        "y": 149.96,
+        "width": 140.16,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Light passes completely through",
+      "normalized_text": "1. Light passes completely through",
+      "position": {
+        "x": 25.73,
+        "y": 166.21,
+        "width": 82.94,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "objects.",
+      "normalized_text": "objects.",
+      "position": {
+        "x": 165.21,
+        "y": 166.55,
+        "width": 17.94,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Light does not pass through",
+      "normalized_text": "2. Light does not pass through",
+      "position": {
+        "x": 25.56,
+        "y": 178.22,
+        "width": 72.45,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "objects.",
+      "normalized_text": "objects.",
+      "position": {
+        "x": 154.72,
+        "y": 178.56,
+        "width": 17.94,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. A car's dashboard will",
+      "normalized_text": "3. A car's dashboard will",
+      "position": {
+        "x": 25.39,
+        "y": 190.41,
+        "width": 57.21,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "light.",
+      "normalized_text": "light.",
+      "position": {
+        "x": 139.65,
+        "y": 190.58,
+        "width": 11.17,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "4. Some light will pass through",
+      "normalized_text": "4. Some light will pass through",
+      "position": {
+        "x": 25.39,
+        "y": 202.43,
+        "width": 73.13,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "objects.",
+      "normalized_text": "objects.",
+      "position": {
+        "x": 155.06,
+        "y": 202.6,
+        "width": 18.11,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "5. Light travels in a straight line called a",
+      "normalized_text": "5. Light travels in a straight line called a",
+      "position": {
+        "x": 25.39,
+        "y": 214.44,
+        "width": 93.78,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "C. Check the box next to the car that will be hotter on a sunny day.",
+      "normalized_text": "C. Check the box next to the car that will be hotter on a sunny day.",
+      "position": {
+        "x": 19.3,
+        "y": 229.51,
+        "width": 150.15,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "position": {
+        "x": 12.7,
+        "y": 275.04,
+        "width": 67.2,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "101",
+      "normalized_text": "101",
+      "position": {
+        "x": 187.22,
+        "y": 275.04,
+        "width": 5.92,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_103_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 157.93,
+      "y_mm": 12.69,
+      "width_mm": 48.75,
+      "height_mm": 69.56,
+      "coverage_ratio": 0.054
+    },
+    {
+      "region_id": "IMG_103_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 13.03,
+      "y_mm": 35.04,
+      "width_mm": 138.64,
+      "height_mm": 24.88,
+      "coverage_ratio": 0.055
+    },
+    {
+      "region_id": "IMG_103_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 32.84,
+      "y_mm": 81.24,
+      "width_mm": 37.75,
+      "height_mm": 33.51,
+      "coverage_ratio": 0.02
+    },
+    {
+      "region_id": "IMG_103_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 19.3,
+      "y_mm": 229.51,
+      "width_mm": 157.09,
+      "height_mm": 38.93,
+      "coverage_ratio": 0.098
+    },
+    {
+      "region_id": "IMG_103_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 37.07,
+      "y_mm": 237.12,
+      "width_mm": 64.32,
+      "height_mm": 32.16,
+      "coverage_ratio": 0.033
+    }
+  ]
+}

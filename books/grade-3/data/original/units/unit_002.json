@@ -1,0 +1,924 @@
+{
+  "book_id": "BOOK_003",
+  "unit_id": "UNIT_002",
+  "title": "Big Idea 2: Plants have many parts. Each part does a special job.",
+  "start_page": 27,
+  "end_page": 50,
+  "page_count": 24,
+  "vocabulary_blocks": [
+    {
+      "page_id": "PAGE_027",
+      "week": 1,
+      "day": 1,
+      "text": "fruit"
+    },
+    {
+      "page_id": "PAGE_027",
+      "week": 1,
+      "day": 1,
+      "text": "the part ofa"
+    },
+    {
+      "page_id": "PAGE_027",
+      "week": 1,
+      "day": 1,
+      "text": "flowering plant"
+    },
+    {
+      "page_id": "PAGE_027",
+      "week": 1,
+      "day": 1,
+      "text": "that includes the"
+    },
+    {
+      "page_id": "PAGE_027",
+      "week": 1,
+      "day": 1,
+      "text": "seeds"
+    },
+    {
+      "page_id": "PAGE_027",
+      "week": 1,
+      "day": 1,
+      "text": "vegetable"
+    },
+    {
+      "page_id": "PAGE_027",
+      "week": 1,
+      "day": 1,
+      "text": "a plant part that"
+    },
+    {
+      "page_id": "PAGE_027",
+      "week": 1,
+      "day": 1,
+      "text": "can be eaten"
+    },
+    {
+      "page_id": "PAGE_027",
+      "week": 1,
+      "day": 1,
+      "text": "has no seeds"
+    },
+    {
+      "page_id": "PAGE_028",
+      "week": 1,
+      "day": 2,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_028",
+      "week": 1,
+      "day": 2,
+      "text": "pollinate"
+    },
+    {
+      "page_id": "PAGE_028",
+      "week": 1,
+      "day": 2,
+      "text": "to bring pollen"
+    },
+    {
+      "page_id": "PAGE_028",
+      "week": 1,
+      "day": 2,
+      "text": "from one flower"
+    },
+    {
+      "page_id": "PAGE_028",
+      "week": 1,
+      "day": 2,
+      "text": "to another"
+    },
+    {
+      "page_id": "PAGE_028",
+      "week": 1,
+      "day": 2,
+      "text": "the parts of a plant"
+    },
+    {
+      "page_id": "PAGE_028",
+      "week": 1,
+      "day": 2,
+      "text": "that can grow into"
+    },
+    {
+      "page_id": "PAGE_028",
+      "week": 1,
+      "day": 2,
+      "text": "a new plant"
+    },
+    {
+      "page_id": "PAGE_029",
+      "week": 1,
+      "day": 3,
+      "text": "leaves"
+    },
+    {
+      "page_id": "PAGE_029",
+      "week": 1,
+      "day": 3,
+      "text": "the flat, green"
+    },
+    {
+      "page_id": "PAGE_029",
+      "week": 1,
+      "day": 3,
+      "text": "plant parts that"
+    },
+    {
+      "page_id": "PAGE_029",
+      "week": 1,
+      "day": 3,
+      "text": "grow above the"
+    },
+    {
+      "page_id": "PAGE_029",
+      "week": 1,
+      "day": 3,
+      "text": "ground and"
+    },
+    {
+      "page_id": "PAGE_029",
+      "week": 1,
+      "day": 3,
+      "text": "absorb sunlight"
+    },
+    {
+      "page_id": "PAGE_029",
+      "week": 1,
+      "day": 3,
+      "text": "『00t"
+    },
+    {
+      "page_id": "PAGE_029",
+      "week": 1,
+      "day": 3,
+      "text": "the plant part"
+    },
+    {
+      "page_id": "PAGE_029",
+      "week": 1,
+      "day": 3,
+      "text": "absorbs water"
+    },
+    {
+      "page_id": "PAGE_029",
+      "week": 1,
+      "day": 3,
+      "text": "in the soil that"
+    },
+    {
+      "page_id": "PAGE_029",
+      "week": 1,
+      "day": 3,
+      "text": "from the ground"
+    },
+    {
+      "page_id": "PAGE_029",
+      "week": 1,
+      "day": 3,
+      "text": "Stem"
+    },
+    {
+      "page_id": "PAGE_029",
+      "week": 1,
+      "day": 3,
+      "text": "the part of"
+    },
+    {
+      "page_id": "PAGE_029",
+      "week": 1,
+      "day": 3,
+      "text": "the plant that"
+    },
+    {
+      "page_id": "PAGE_029",
+      "week": 1,
+      "day": 3,
+      "text": "connects the"
+    },
+    {
+      "page_id": "PAGE_029",
+      "week": 1,
+      "day": 3,
+      "text": "roots and the"
+    },
+    {
+      "page_id": "PAGE_029",
+      "week": 1,
+      "day": 3,
+      "text": "leaves"
+    },
+    {
+      "page_id": "PAGE_030",
+      "week": 1,
+      "day": 4,
+      "text": "POPC0rn"
+    },
+    {
+      "page_id": "PAGE_031",
+      "week": 1,
+      "day": 5,
+      "text": "potato"
+    },
+    {
+      "page_id": "PAGE_033",
+      "week": 2,
+      "day": 2,
+      "text": "absorb"
+    },
+    {
+      "page_id": "PAGE_033",
+      "week": 2,
+      "day": 2,
+      "text": "to soak up"
+    },
+    {
+      "page_id": "PAGE_033",
+      "week": 2,
+      "day": 2,
+      "text": "diffuse 『00t"
+    },
+    {
+      "page_id": "PAGE_033",
+      "week": 2,
+      "day": 2,
+      "text": "a type of shallow"
+    },
+    {
+      "page_id": "PAGE_033",
+      "week": 2,
+      "day": 2,
+      "text": "root that spreads"
+    },
+    {
+      "page_id": "PAGE_033",
+      "week": 2,
+      "day": 2,
+      "text": "out far"
+    },
+    {
+      "page_id": "PAGE_033",
+      "week": 2,
+      "day": 2,
+      "text": "tap 『00t"
+    },
+    {
+      "page_id": "PAGE_033",
+      "week": 2,
+      "day": 2,
+      "text": "a type Of root that"
+    },
+    {
+      "page_id": "PAGE_033",
+      "week": 2,
+      "day": 2,
+      "text": "is long and extends"
+    },
+    {
+      "page_id": "PAGE_033",
+      "week": 2,
+      "day": 2,
+      "text": "deep into the"
+    },
+    {
+      "page_id": "PAGE_033",
+      "week": 2,
+      "day": 2,
+      "text": "ground"
+    },
+    {
+      "page_id": "PAGE_034",
+      "week": 2,
+      "day": 3,
+      "text": "substances"
+    },
+    {
+      "page_id": "PAGE_034",
+      "week": 2,
+      "day": 3,
+      "text": "found in soil"
+    },
+    {
+      "page_id": "PAGE_034",
+      "week": 2,
+      "day": 3,
+      "text": "that help a"
+    },
+    {
+      "page_id": "PAGE_034",
+      "week": 2,
+      "day": 3,
+      "text": "living thing stay"
+    },
+    {
+      "page_id": "PAGE_034",
+      "week": 2,
+      "day": 3,
+      "text": "healthy"
+    },
+    {
+      "page_id": "PAGE_035",
+      "week": 2,
+      "day": 4,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_035",
+      "week": 2,
+      "day": 4,
+      "text": "pores"
+    },
+    {
+      "page_id": "PAGE_035",
+      "week": 2,
+      "day": 4,
+      "text": "tiny hOles in leaves"
+    },
+    {
+      "page_id": "PAGE_035",
+      "week": 2,
+      "day": 4,
+      "text": "that can open and"
+    },
+    {
+      "page_id": "PAGE_035",
+      "week": 2,
+      "day": 4,
+      "text": "close"
+    },
+    {
+      "page_id": "PAGE_037",
+      "week": 3,
+      "day": 1,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_037",
+      "week": 3,
+      "day": 1,
+      "text": "distribute"
+    },
+    {
+      "page_id": "PAGE_037",
+      "week": 3,
+      "day": 1,
+      "text": "to scatter"
+    },
+    {
+      "page_id": "PAGE_037",
+      "week": 3,
+      "day": 1,
+      "text": "their seeds."
+    },
+    {
+      "page_id": "PAGE_038",
+      "week": 3,
+      "day": 2,
+      "text": "conditions"
+    },
+    {
+      "page_id": "PAGE_038",
+      "week": 3,
+      "day": 2,
+      "text": "things that are"
+    },
+    {
+      "page_id": "PAGE_038",
+      "week": 3,
+      "day": 2,
+      "text": "needed before"
+    },
+    {
+      "page_id": "PAGE_038",
+      "week": 3,
+      "day": 2,
+      "text": "something else"
+    },
+    {
+      "page_id": "PAGE_038",
+      "week": 3,
+      "day": 2,
+      "text": "can happen"
+    },
+    {
+      "page_id": "PAGE_038",
+      "week": 3,
+      "day": 2,
+      "text": "parachute"
+    },
+    {
+      "page_id": "PAGE_038",
+      "week": 3,
+      "day": 2,
+      "text": "the part ofa"
+    },
+    {
+      "page_id": "PAGE_038",
+      "week": 3,
+      "day": 2,
+      "text": "dandelion that"
+    },
+    {
+      "page_id": "PAGE_038",
+      "week": 3,
+      "day": 2,
+      "text": "causes the seed"
+    },
+    {
+      "page_id": "PAGE_038",
+      "week": 3,
+      "day": 2,
+      "text": "to float in the air"
+    },
+    {
+      "page_id": "PAGE_039",
+      "week": 3,
+      "day": 3,
+      "text": "seed coat"
+    },
+    {
+      "page_id": "PAGE_039",
+      "week": 3,
+      "day": 3,
+      "text": "the outer part"
+    },
+    {
+      "page_id": "PAGE_039",
+      "week": 3,
+      "day": 3,
+      "text": "of a seed that"
+    },
+    {
+      "page_id": "PAGE_039",
+      "week": 3,
+      "day": 3,
+      "text": "is hard and"
+    },
+    {
+      "page_id": "PAGE_039",
+      "week": 3,
+      "day": 3,
+      "text": "protects the rest"
+    },
+    {
+      "page_id": "PAGE_039",
+      "week": 3,
+      "day": 3,
+      "text": "of the seed"
+    },
+    {
+      "page_id": "PAGE_039",
+      "week": 3,
+      "day": 3,
+      "text": "seed germ"
+    },
+    {
+      "page_id": "PAGE_039",
+      "week": 3,
+      "day": 3,
+      "text": "the part ofa"
+    },
+    {
+      "page_id": "PAGE_039",
+      "week": 3,
+      "day": 3,
+      "text": "seed that grows"
+    },
+    {
+      "page_id": "PAGE_039",
+      "week": 3,
+      "day": 3,
+      "text": "into a new plant"
+    },
+    {
+      "page_id": "PAGE_041",
+      "week": 3,
+      "day": 5,
+      "text": "conditions"
+    },
+    {
+      "page_id": "PAGE_041",
+      "week": 3,
+      "day": 5,
+      "text": "distribute"
+    },
+    {
+      "page_id": "PAGE_041",
+      "week": 3,
+      "day": 5,
+      "text": "seed coat"
+    },
+    {
+      "page_id": "PAGE_041",
+      "week": 3,
+      "day": 5,
+      "text": "seed coat"
+    },
+    {
+      "page_id": "PAGE_041",
+      "week": 3,
+      "day": 5,
+      "text": "seed germ"
+    },
+    {
+      "page_id": "PAGE_041",
+      "week": 3,
+      "day": 5,
+      "text": "parachute"
+    },
+    {
+      "page_id": "PAGE_042",
+      "week": 4,
+      "day": 1,
+      "text": "cell"
+    },
+    {
+      "page_id": "PAGE_042",
+      "week": 4,
+      "day": 1,
+      "text": "the smallest unit"
+    },
+    {
+      "page_id": "PAGE_042",
+      "week": 4,
+      "day": 1,
+      "text": "ofa plant"
+    },
+    {
+      "page_id": "PAGE_042",
+      "week": 4,
+      "day": 1,
+      "text": "chlorophyll"
+    },
+    {
+      "page_id": "PAGE_042",
+      "week": 4,
+      "day": 1,
+      "text": "a green"
+    },
+    {
+      "page_id": "PAGE_042",
+      "week": 4,
+      "day": 1,
+      "text": "in plants that"
+    },
+    {
+      "page_id": "PAGE_042",
+      "week": 4,
+      "day": 1,
+      "text": "absorbs sunlight"
+    },
+    {
+      "page_id": "PAGE_043",
+      "week": 4,
+      "day": 2,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_043",
+      "week": 4,
+      "day": 2,
+      "text": "carbon dioxide"
+    },
+    {
+      "page_id": "PAGE_043",
+      "week": 4,
+      "day": 2,
+      "text": "a gas found in"
+    },
+    {
+      "page_id": "PAGE_043",
+      "week": 4,
+      "day": 2,
+      "text": "the air"
+    },
+    {
+      "page_id": "PAGE_043",
+      "week": 4,
+      "day": 2,
+      "text": "photosynthesis"
+    },
+    {
+      "page_id": "PAGE_043",
+      "week": 4,
+      "day": 2,
+      "text": "the process by"
+    },
+    {
+      "page_id": "PAGE_043",
+      "week": 4,
+      "day": 2,
+      "text": "which plants use"
+    },
+    {
+      "page_id": "PAGE_043",
+      "week": 4,
+      "day": 2,
+      "text": "sunlight to make"
+    },
+    {
+      "page_id": "PAGE_043",
+      "week": 4,
+      "day": 2,
+      "text": "their own food"
+    },
+    {
+      "page_id": "PAGE_043",
+      "week": 4,
+      "day": 2,
+      "text": "from carbon"
+    },
+    {
+      "page_id": "PAGE_043",
+      "week": 4,
+      "day": 2,
+      "text": "dioxide and water"
+    },
+    {
+      "page_id": "PAGE_045",
+      "week": 4,
+      "day": 4,
+      "text": "conserving"
+    },
+    {
+      "page_id": "PAGE_045",
+      "week": 4,
+      "day": 4,
+      "text": "saving or storing"
+    },
+    {
+      "page_id": "PAGE_049",
+      "week": 5,
+      "day": 3,
+      "text": "0"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE_027",
+      "page_number": 27,
+      "printed_page": "25",
+      "week_number": 1,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 36,
+      "full_text": "Science Weekly Question Day What's the difference between Idea 2 a fruit and a vegetable? You might know that carrots are a vegetable and grapes are a fruit. But did you know that tomatoes are also a fruit? W爨&蟹 1 SO are green beans and squash! They are all called fruits because they contain seeds. People eat many different parts of plants and say they are eating vegetables. But if the plant Vocabulary part contains seeds, scientists call it a fruit. fruit the part ofa A. Decide whether these foods are fruits or vegetables. flowering plant Write F for fruit or V for vegetable below the pictures. that includes the seeds vegetable a plant part that can be eaten has no seeds apple celery carrot cucumber spinach B. Write true or false. 1. Fruits 한OW only on trees. 2. You can tell if something is a fruit or a vegetable by its color. 3. Only fruits contain seeds. ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 25"
+    },
+    {
+      "page_id": "PAGE_028",
+      "page_number": 28,
+      "printed_page": "26",
+      "week_number": 1,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 34,
+      "full_text": "$Ci하 Weekly Question Day What's the difference between 2 Idea 2 a fruit and a vegetable? A fruit comes f℃m the flowers of a plant. Fruit grows after a flower is pollinated and forms seeds. The fruit WEEK 1 grows around the seeds and continues to grow even after the flower dies. Fruit tastes 900d, so birds and other animals carry fruit away to eat. This helps seeds move to VocabuIa『y new places where they can become new plants. pollinate to bring pollen from one flower to another 7 009 0009 q연읽 the parts of a plant that can grow into a new plant 0000 A. Complete the sentences. Use words from the paragraph above. 1. Flowers make seeds after they are 2. You will find inside fruit. 3. After a flower dies, the continues growing. 8. Explain how animals and plants that make fruit help each other. 26 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_029",
+      "page_number": 29,
+      "printed_page": "27",
+      "week_number": 1,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 62,
+      "full_text": "9쬬LY Science Week/y Question Day , What's the difference between Idea 2 a fruit and a vegetable? People eat other parts Of plants besides the fruit. These other parts are called vegetables. Vegetables can WEEK 1 be leaves, stems, or roots. Each part Of the plant has a special j0b t0 help the plant grow. People and animals eat these plant parts SO they can grow, t00! Vocabulary A. What part of the plant is each vegetable? Draw a line leaves the flat, green to match the vegetable to its plant part. plant parts that grow above the Lettuce • ROOt ground and This green This absorbs absorb sunlight vegetable is water from used in salads. the soil. 『00t the plant part Potato • Stem absorbs water in the soil that This vegetable ThiS connects from the ground grows under the roots to the ground. the leaves. Stem the part of Celery the plant that • Leaf connects the This vegetable grows above // This is usually roots and the the ground. / flat and green leaves and absorbs sunlight. B. Think of another vegetable. Write its name and the part Of the plant it comes from. \\/egetable: Plant part: ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 27"
+    },
+    {
+      "page_id": "PAGE_030",
+      "page_number": 30,
+      "printed_page": "28",
+      "week_number": 1,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 26,
+      "full_text": "9.``9 Science Weekly Question 4 Day What's the difference between Idea a fruit and a vegetable? Besides fruits and vegetables, plants make other things that we can eat. Cinnamon is a spice that comes WEEK 1 from the bark Of a tree. Sugar comes from the stem Of the sugarcane plant. Corn is a seed, and bread is made f℃m flour, which is the ground-up seeds of the wheat plant. A. ldentify the plant part that each food comes from. Write root, leaves, or seed. french fries tea POPC0rn B. Write true or false. 1. Plants give us food in many different ways. 2. Only fruits and vegetables come from plants. 3. Spices come from plants. C. Think about what you have eaten this week. List as many foods as you can think Of that came from a plant. 28 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_031",
+      "page_number": 31,
+      "printed_page": "29",
+      "week_number": 1,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 27,
+      "full_text": "SCiet, Weekly Question Day . What's the difference between Idea 2 a fruit and a vegetable? A. Use the words in the box to complete the sentences. WEEK 1 leaves seeds stem pollinated roots 1. ln order for a fruit to grow, a flower must be 2. Fruits are the 0시y plant parts that have 3. Vegetables can be the of the plant. B. LOOI< at the foods pictured below. Write fruit or vegetable beneath each one. 09k 2 0 kiWi brOCCOli squash potato C. What makes a plant part a fruit? Fill in the bubble next to the correct answer. ㉦ It must be sweet. ㉢ It must have seeds. ㉭ It must have 10ts Of juice. ㉧ It must be colorful. ㉢ Evan-Moor Corp. • 타여C 6873 • Daily Science 29"
+    },
+    {
+      "page_id": "PAGE_032",
+      "page_number": 32,
+      "printed_page": "30",
+      "week_number": 2,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 24,
+      "full_text": "Science Weekly Question Day How do plants get water Idea 2 ,/ from 『oots to leaves? Every living thing needs water in order to grow and survive. The water that plants need usually comes from rain WEEK falling on the ground and soaking int0 the soil. A plant's roots are able to get water. But the leaves and stems need water, tOO. SO, Since water can't move on itS own, different plant parts must work together to move the water. A. LOOk at the diagram. Draw arrows to show the path that water takes as it travels from the air to the leaves Of a plant. 6 •才尹 - stem roots 8. Write the answer to each question. 1. Which part of the plant gets water from the soil? 2. Which part of the plant is the last to get water? 3. Why d0 plants need water? 30 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_033",
+      "page_number": 33,
+      "printed_page": "31",
+      "week_number": 2,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 43,
+      "full_text": "9쬬`Y Science Weekly Question Day How do plants get water from 『oots to leaves? Idea 2 All roots absorb water from the ground. But not all plants have the same kind of ℃ots. Some plants have tap WEEK 2 roots that grow deep into the ground. Tap roots are 900d for finding water buried deep below the surface. PIants that live in dry areas with hard dirt often have tap roots. Other plants have diffuse roots. These roots spread out Vocabulary far and are 900d for making sure a plant is st℃ngly absorb to soak up supported. Plants that grow in mud or sand often have diffuse roots. diffuse 『00t a type of shallow root that spreads out far diffuse tap 『00t a type Of root that root is long and extends deep into the A. Use the vocabulary words to complete each sentence. ground 1. You could find roots close to the surface. 2. A ℃0t is best for finding water deep underground. 3. Plants have partS to water and minerals from the SOil. 8. Write which kind of root would work best for the places described below. 1. a wet, 50k marsh 2. a dry, rocky prairie ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science"
+    },
+    {
+      "page_id": "PAGE_034",
+      "page_number": 34,
+      "printed_page": "32",
+      "week_number": 2,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 35,
+      "full_text": "Science Weekly Question Day How do plants get water 3 from 『oots to leaves? Idea Water that is absorbed by a plant's roots must get to all the cells in the plant. The plant's stem helps with this WEEK 2 job. A plant's stem has two parts. The outside of the stem is made f℃rn tough fibers that protect it. The inside of the stem is made Of long tubes. These tubes move the water Vocabulary and nutrients upward from the roots. substances A. This diagram shows part of a stem. Use blue to color found in soil where the water and nutrients travel. Use green to that help a color the part of the stem that protects the plant. living thing stay healthy B. Use words from the paragraph above to complete each sentence. move from the roots 1. Water and to the leaves through the plant's 2. The outside Of the stem the stem, while long inside the stem move water upward. C. A plant's nutrients come from the soil. HOW do YOU get nutrients? Name two things that you get nutrients from. 1. 2. 32 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_035",
+      "page_number": 35,
+      "printed_page": "33",
+      "week_number": 2,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 29,
+      "full_text": "Science Weekly Question Day How do plants get water from 『oots to leaves? Water reaches the leaves of a plant by moving up the plant's stem. But the journey doesn't end there. Water WEEK returns to the air through tiny hOles in the leaves called pores. The pores open and close, letting water escape. NOW there are empty spaces in the leaves. Water moves up the stem to fill those spaces. If the pores did not open and VocabuIa『y pores let the water out, water would not move through the plant. tiny hOles in leaves that can open and close open pore closed pore A. Write true or false. 1. A plant 0시y needs roots to move water. 2. The pores are located in a plant's leaves. 3. The main purpose Of pores to let in light. B. A leaf's pores do not stay open all the time. Why do you think that is? ØTaIk Your skin has pores, just like a leaf does. How might your pores be the same as a leaf's? Discuss it with a partner. ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 33"
+    },
+    {
+      "page_id": "PAGE_036",
+      "page_number": 36,
+      "printed_page": "34",
+      "week_number": 2,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 25,
+      "full_text": "Science Weekly Question BiS Day 1) How do plants get water Idea 2 from 『oots to leaves? A. Number the steps in the correct order to describe how water moves through a plant. WEEK Water moves into the leaves. The ground absorbs water from rain. Water escapes into the air through pores in the leaves. The roots absorb water from the soil. Water moves from the roots up the stem Of the plant. B. Under each plant, write whether it has a tap 「00t or a diffuse root. Circle the roots. C. Write true or false. 1. A stem's main jOb is to move water and nutrients. 2. Pores in leaves let water escape. 3. Only a plant's leaves need water. 34 Daily Science • EMC 6873 • @ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_037",
+      "page_number": 37,
+      "printed_page": "35",
+      "week_number": 3,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 33,
+      "full_text": "9쬬`Y Science Weekly Question 1 Day Why do dandelions turn Idea 2 white and fluffy? ln spring, yellow-headed dandelions seem t0 POP up everywhere—along roadsides, in the cracks of sidewalks, and on grassy lawns. Where do the dandelions come from? WEEK 3 We know that new plants grow from seeds, but how did the dandelion seeds get to all these different places? VocabuIa『y If you have ever blown on a dandelion after the flower distribute has turned white and fluffy, you can guess how the wind to scatter helps dandelions distribute their seeds. A. L00k at the dandelion flowers below. Where do you think the seeds are? Circle and label them. Nt-no 열d',(뉘毒`교 (777?, •h고`듬천습 B. Use the words in the box to complete the sentences. distribute flower seed 1. A grow into a new plant. 2. Dandelions use the wind to their seeds. 3. A dandelion produces seeds. ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 35"
+    },
+    {
+      "page_id": "PAGE_038",
+      "page_number": 38,
+      "printed_page": "36",
+      "week_number": 3,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 38,
+      "full_text": "Science Weekly Question Day Why do dandelions turn Idea 2 노 white and fluffy? Every dandelion seed is attached to a fine white hair called a parachute. The parachute catches the wind and WEEK 3 carries the seed through the air. This way, seeds can travel to new places where they can grow. However, a dandelion seed won't grow until it finds the right conditions. It needs Vocabulary soil, sunlight, and water. conditions things that are parachute needed before something else can happen - seed parachute A. Use the vocabulary words to complete each sentence. the part ofa dandelion that 1. A dandelion seed can travel away f℃m its parent causes the seed to float in the air plant because it has a 2. A seed will only grow where the are just right. B. Write true or false. 1. Parachutes can grow into new dandelions. 2. A child blowing on a dandelion is helping the dandelion distribute its seeds. C. Do you thinl< dandelions would grow closer together or farther apart in places that have a lot of wind? Why? 36 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_039",
+      "page_number": 39,
+      "printed_page": "37",
+      "week_number": 3,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 43,
+      "full_text": "Science Weekly Question BiS Day ) Why do dandelions turn white and fluffy? Idea All seeds are covered by a seed coat. The seed coat p℃tects the living part of the seed, called the seed germ, WEEK 3 until it is time to grow. Seed coats protect seeds in many ways. For example, they are light and help seeds float 예 seed germ seed coat water. Seed coats are also hard, Vocabulary which protects the seed f℃m seed coat the outer part being damaged. And some seed of a seed that coats keep seeds from becoming is hard and t00 dry. protects the rest of the seed A. Write true or false. seed germ 1. Seed coats only protect seed germs the part ofa from water. seed that grows into a new plant 2. A seed germ without a seed coat would be easily damaged. 3. A seed coat grows into a new plant. 4. Seed coats keep plants from growing. 5. The seed germ is the part of the seed that is alive. B. Suppose a dandelion seed lands on dry soil. How could the seed coat help protect the seed until rain falls? ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 37"
+    },
+    {
+      "page_id": "PAGE_040",
+      "page_number": 40,
+      "printed_page": "38",
+      "week_number": 3,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 34,
+      "full_text": "鬱,i`월 Science Weekly Question BiS Day Why do dandelions turn Idea 2 white and fluffy? Dandelion seeds have special parts that allow them to be distributed by the wind. Because most seeds float, WEEK 3 seeds can alSO be distributed by water. Rivers, streams, and ocean waves carry some seeds great distances. Animals also help distribute seeds by eating them. The seed coats keep the seeds from being digested, so they pass through the animal. Read about each kind of seed. Then write whether you think it is distributed by wind, water, or animals. 1. A coconut is the giant seed Of a coconut tree. Coconuts are covered by a very hard shell, and they float. 2. Barley is a plant that is similar to wheat. lts seeds have hooks that can cling t0 fur or clothing. 3. Fruit from a blackberry plant has many tiny, hard seeds. The fruit is sweet when it is ripe. The fruit is heavy and will not scatter in the wind. • | 4. Milkweed seeds grow in pods. They develop fluffy parachutes, similar to dandelions. The seeds are very light. 38 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_041",
+      "page_number": 41,
+      "printed_page": "39",
+      "week_number": 3,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 28,
+      "full_text": "9쬬LY Science Weekly Question Day Why do dandelions turn Idea 2 white and fluffy? A. Use the words in the box to complete the paragraph. WEEK 3 Since plants cannot move, they need to find ways to their seeds. The conditions seeds travel by wind, water, or animals until they distribute seed coat find the right . As seeds travel, their protects the seed germ. B. Label the parts of the dandelion and its seed. Use the words in the box. seed coat seed germ parachute 4 C. Write wind, water, or animals to describe the way each seed is distributed. ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 39"
+    },
+    {
+      "page_id": "PAGE_042",
+      "page_number": 42,
+      "printed_page": "40",
+      "week_number": 4,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 30,
+      "full_text": "Science Weekly Question Day Why do leaves change Idea color in the fall? When you picture a leaf in your mind, what color is it? If you said ' green \" that's not surprising. Leaves spend WEEK 4 most Of their lives being green. The green color is from a chemical called chlorophyll. It is stored in the leaf's cells. ChIorophyIl absorbs sunlight and uses that energy to make Vocabulary food for the plant. cell A. Look at the diagram of the leaf. Color it green. the smallest unit Then complete the caption below. ofa plant chlorophyll a green in plants that absorbs sunlight ChIorophylI makes leaves look 8. Answer each question. 1. Where is chlorophyll stored in a leaf? 2. What two things do leaves need to make food? and 3. How would you be able to tell if a leaf did NOT have chlorophyll? 40 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_043",
+      "page_number": 43,
+      "printed_page": "41",
+      "week_number": 4,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 35,
+      "full_text": "Science Weekly Question 4 Day Why do leaves change Idea 2 (이or in the fall? Chlorophyll helps plants make food through a process called photosynthesis. During photosynthesis, chlorophyll WEEK 4 absorbs sunlight. This gives the plant cells energy. The plant cells use the energy to combine carbon dioxide, a gas in the air, with water. This becomes food for the plant. VocabuIa『y carbon dioxide a gas found in the air photosynthesis the process by which plants use sunlight to make their own food A. Use the words in the bOX to complete the sentences. from carbon dioxide and water carbon dioxide water photosynthesis sunlight 1. Chlorophyll absorbs during 2. During photosynthesis, and combine to make fOOd. B. Summer days are the longest of the year and have the most sunlight. Winter days are the shortest and have the least amount Of sunlight. When do you think plants make the most food? ㉢ Evan-Moor CO꾸. • EMC 6873 • Daily Science"
+    },
+    {
+      "page_id": "PAGE_044",
+      "page_number": 44,
+      "printed_page": "42",
+      "week_number": 4,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 24,
+      "full_text": "Science Weekly Question Day Why do leaves change Idea (0伺『 in the fall? ln the fall, days become shorter. There is less sunlight. The app℃ach of winter brings colder temperatures, and WEEK 4 there is less water in the air. With less water and less sunlight, photosynthesis slows down. Leaves stop making chlorophyll, so they stop making food. When the green chlo℃phyll disappears, other colors such as yellow and orange appear in the leaves. These colors were always there. They were Just covered up by the chlorophyll. A. Number the events below in the correct order. Days are shorter and there is less sunlight. Summer turns to fall. Ph0tosynthesis slows down. Leaves change COlor. Leaves stop making food and chlorophyll. 8. Some trees that change color in the fall in the north will stay green all year in the south. Why d0 you think this happens? 42 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_045",
+      "page_number": 45,
+      "printed_page": "43",
+      "week_number": 4,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 32,
+      "full_text": "9쬬`Y SCiet, Weekly Question Day Why do leaves change (0伺『 in the fall? Idea As 500n as leaves stop making chlorophyll, they change color, die, and fall from the tree. WEEK 4 But the tree is not dead. The tree is conserving energy. It lives on the extra fOOd it made during the summer. ln spring, the days grow longer. It is Vocabulary warmer, and there iS more water in conserving air. New leaves g℃w. They start producing saving or storing chlorophyll. The plant begins to make food again. A. Write true or false. 1. A runner in a race WOUld conserve energy by slowing down. 2. Warmer temperatures and more sunlight signal trees to make chlorophyll again. B. List three changes that happen in the spring that tell a plant it is time to grow new leaves. 2. 3. C. New leaves in spring sometimes lOOk light green or yellowish-green, but turn darker green by summer. What do you suppose is happening? ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 43"
+    },
+    {
+      "page_id": "PAGE_046",
+      "page_number": 46,
+      "printed_page": "44",
+      "week_number": 4,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 23,
+      "full_text": "9쑈`IY Science Weekly Question Day Why do leaves change Idea 넟- “로' (0伺『 in the fall? A. Use the words in the box to complete each sentence. WEEK 4 chlorophyll carbon dioxide photosynthesis 1. Most plants make their own food through the process of 2. Leaves use from the air to make fOOd. 3. 시| green leaves contain B. Write true or false. 1. When there is less sunlight, leaves produce more fOOd. 2. When chlorophyll is gone, other colors such as yellow appear. 3. Trees make 0시y enough f00d for the summer. 4. ln winter, leaves and trees bOth die. C. Why are leaves green in the summer? 44 Daily Science • EMC 6873 • @ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_047",
+      "page_number": 47,
+      "printed_page": "45",
+      "week_number": 5,
+      "day_number": 1,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 40,
+      "full_text": "Science BiS Unit )) Comprehension Idea Reviewq Show What You Know Read each item. Fill in the bubble next to the answer. WEEK 5 1. ln a plant, water travels from the ㉦ roots to the leaves ㉢ stem to the roots ㉭ leaves to the ground ㉧ roots to the soil 2. Leaves change COlor because ㉦ they release water ㉢ they produce food ㉭ chlorophyll turns yellow ㉧ chlorophyll is gone 3. All of the following are fruits except ㉦ tomatoes ㉢ watermelons ㉭ carrots ㉧ cherries 4. Seeds floating on water or air are examples Of how plants ㉦ make food ㉢ make seeds ㉭ distribute seeds ㉧ get water 5. What must all plants have to survive? ㉦ sunlight ㉢ nutrients ㉭ water ㉧ all of these 6. How does chlorophyll help plants? ㉦ It absorbs sunlight. ㉢ It distributes seeds. ㉭ It moves water. ㉧ It protects the plant. @ Evan-Moor Corp. • EMC 6873 • Daily Science 45"
+    },
+    {
+      "page_id": "PAGE_048",
+      "page_number": 48,
+      "printed_page": "46",
+      "week_number": 5,
+      "day_number": 2,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 33,
+      "full_text": "BiS Unit 1 Vocabulary Idea 2 Review Word Matching A. Match each word with its meaning. WEEK 5 1. chlorophyll • • the smallest unit Of a plant 2. fruit • tiny hOles in leaves that open and close 3. vegetable • the part Of a plant that contains seeds 4. cell • a green chemical that absorbs sunlight 5. seed coat • a stem, leaf, or ℃Ot that you can eat 6. pores • to scatter 7. nutrients • a covering that protects the seed germ 8. distribute • substances in SOil necessary for healthy plants B. Use the words in the box to complete each sentence. parachute photosynthesis pollen 1. A flower needs in order to make seeds. 2. The process by which plants make their own food is called helps plants use the wind to distribute seeds. 46 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_049",
+      "page_number": 49,
+      "printed_page": "47",
+      "week_number": 5,
+      "day_number": 3,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 19,
+      "full_text": "9쬬LY Science BiS Unit Visual Literacy Idea 2 Review Burrs and Fur Some plants make seeds that have little hooks. These hooks can attach t0 animals passing by. Barley W矍矍` 5 is a type Of grass that distributes its seeds this way. Look at each picture below. Then write the letter of the caption that matches that picture. How BarIey Distributes lts Seeds 0 a. The d09 scratches and sheds the seeds. b. The d09 rubs against the grass. c. Seeds land on the ground and later grow into new plants. d. Barley seeds attach themselves to the dog's fur. ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 47"
+    },
+    {
+      "page_id": "PAGE_050",
+      "page_number": 50,
+      "printed_page": "48",
+      "week_number": 5,
+      "day_number": 4,
+      "page_type": "unit_review_hands_on",
+      "layout_id": "TPL_HANDS_ON_ACTIVITY",
+      "text_block_count": 30,
+      "full_text": "9,i`월 Science Unit Hands-on Activity Idea ,Review Color a Carnation Here's how to create different-colored flowers by using a plant's ability to absorb water through its stem. WEEK 5 What You Need 1. Fill each vase halfway with water. white carnations 2. Put 10 to 20 d℃ps of food coloring in each vase. several vases or Use a different COIor for each vase. tall plastic cups 3. Ask an adult t0 help you cut the flower stems water an inch from the bottom. • food coloring 4. Put one or tWO flowers in each vase. Use all the flowers. 5. Leave the flowers in the water overnight. What Did Y에ㆍ Discover? 1. What happened to the flowers after they sat in the water overnight? 2. What does this activity shOW about how water moves through a plant? 3. What do you think would happen if you split the stem so that half was in one COlor Of water and half was in another COlor Of water? 48 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    }
+  ]
+}

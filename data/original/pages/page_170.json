@@ -1,0 +1,496 @@
+{
+  "page_id": "PAGE_170",
+  "page_number": 170,
+  "printed_page": "168",
+  "unit_id": "UNIT_006",
+  "big_idea_number": 6,
+  "week_number": 2,
+  "day_number": 4,
+  "section_id": "SEC_BI6_W2_D4",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 6 Week 2 Day 4 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_170.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.117
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCieo",
+      "normalized_text": "Science",
+      "position": {
+        "x": 181.18,
+        "y": 10.16,
+        "width": 10.67,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "WeekIy Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 40.81,
+        "y": 24.04,
+        "width": 38.1,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "4",
+      "normalized_text": "4",
+      "position": {
+        "x": 15.75,
+        "y": 28.79,
+        "width": 1.35,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day Why does a ball 90 far",
+      "normalized_text": "Day Why does a ball 90 far",
+      "position": {
+        "x": 19.81,
+        "y": 28.79,
+        "width": 109.9,
+        "height": 9.99,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 6",
+      "normalized_text": "Idea 6",
+      "position": {
+        "x": 171.53,
+        "y": 32.85,
+        "width": 19.47,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "when I kick it hard?",
+      "normalized_text": "when I kick it hard?",
+      "position": {
+        "x": 40.3,
+        "y": 39.11,
+        "width": 78.91,
+        "height": 5.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A kick is a big force. lt will make a ball 90 far.",
+      "normalized_text": "A kick is a big force. It will make a ball 90 far.",
+      "position": {
+        "x": 15.07,
+        "y": 57.06,
+        "width": 125.3,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK",
+      "normalized_text": "WEEK",
+      "position": {
+        "x": 172.04,
+        "y": 60.45,
+        "width": 15.41,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "lt will make a ball 90 fast. A tap is a little force.",
+      "normalized_text": "It will make a ball 90 fast. A tap is a little force.",
+      "position": {
+        "x": 15.75,
+        "y": 64.85,
+        "width": 129.54,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "lt will not make a ball 90 as far or as fast.",
+      "normalized_text": "It will not make a ball 90 as far or as fast.",
+      "position": {
+        "x": 15.75,
+        "y": 72.64,
+        "width": 112.27,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. L00k at the pictures. Predict what will happen.",
+      "normalized_text": "1. L00k at the pictures. Predict what will happen.",
+      "position": {
+        "x": 24.38,
+        "y": 88.73,
+        "width": 124.29,
+        "height": 6.27,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Put an )( next tO the correct answer.",
+      "normalized_text": "Put an )( next to the correct answer.",
+      "position": {
+        "x": 30.48,
+        "y": 96.01,
+        "width": 91.1,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "0",
+      "normalized_text": "0",
+      "position": {
+        "x": 116.33,
+        "y": 118.19,
+        "width": 8.97,
+        "height": 8.97,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "口 the ball goes far 口 the ball goes a short distance",
+      "normalized_text": "口 the ball goes far 口 the ball goes a short distance",
+      "position": {
+        "x": 34.37,
+        "y": 140.2,
+        "width": 155.61,
+        "height": 10.5,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "口 the ball goes far 口 the ball 90% a short distance",
+      "normalized_text": "口 the ball goes far 口 the ball 90% a short distance",
+      "position": {
+        "x": 34.54,
+        "y": 191.17,
+        "width": 155.45,
+        "height": 10.5,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Complete the sentences. Write kick or tap.",
+      "normalized_text": "2. Complete the sentences. Write kick or tap.",
+      "position": {
+        "x": 24.72,
+        "y": 215.55,
+        "width": 115.82,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "the ball hard to make it 90 far.",
+      "normalized_text": "the ball hard to make it 90 far.",
+      "position": {
+        "x": 81.11,
+        "y": 229.6,
+        "width": 85.0,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "the ball to move it a little bit.",
+      "normalized_text": "the ball to move it a little bit.",
+      "position": {
+        "x": 81.11,
+        "y": 244.67,
+        "width": 81.62,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "168",
+      "normalized_text": "168",
+      "position": {
+        "x": 15.75,
+        "y": 262.79,
+        "width": 6.6,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Big ldea 6 • Week 2",
+      "normalized_text": "Big Idea 6 • Week 2",
+      "position": {
+        "x": 27.43,
+        "y": 262.96,
+        "width": 30.48,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 5011 • @ Evan-Moor CO꾸•",
+      "normalized_text": "Daily Science • EMC 5011 • @ Evan-Moor CO꾸•",
+      "position": {
+        "x": 129.54,
+        "y": 262.79,
+        "width": 66.89,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_170_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 156.97,
+      "y_mm": 1.86,
+      "width_mm": 50.46,
+      "height_mm": 271.93,
+      "coverage_ratio": 0.237
+    },
+    {
+      "region_id": "IMG_170_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 14.9,
+      "y_mm": 23.71,
+      "width_mm": 128.35,
+      "height_mm": 24.38,
+      "coverage_ratio": 0.054
+    },
+    {
+      "region_id": "IMG_170_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 15.07,
+      "y_mm": 57.06,
+      "width_mm": 130.21,
+      "height_mm": 22.35,
+      "coverage_ratio": 0.05
+    },
+    {
+      "region_id": "IMG_170_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 24.38,
+      "y_mm": 88.73,
+      "width_mm": 124.29,
+      "height_mm": 48.93,
+      "coverage_ratio": 0.105
+    },
+    {
+      "region_id": "IMG_170_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 34.04,
+      "y_mm": 163.57,
+      "width_mm": 54.52,
+      "height_mm": 24.55,
+      "coverage_ratio": 0.023
+    }
+  ]
+}

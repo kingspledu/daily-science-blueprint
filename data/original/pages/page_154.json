@@ -1,0 +1,609 @@
+{
+  "page_id": "PAGE_154",
+  "page_number": 154,
+  "printed_page": "152",
+  "unit_id": "UNIT_005",
+  "big_idea_number": 5,
+  "week_number": 5,
+  "day_number": 1,
+  "section_id": "SEC_BI5_W5_COMPREHENSION",
+  "page_type": "unit_review_assessment",
+  "pedagogical_purpose": "Big Idea 5 Week 5 Unit Review — Comprehension",
+  "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+  "source_image": "assets/original_pages/page_154.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.108
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Unit",
+      "normalized_text": "Unit",
+      "position": {
+        "x": 20.32,
+        "y": 28.79,
+        "width": 11.35,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "(0 mprehension",
+      "normalized_text": "(0 mprehension",
+      "position": {
+        "x": 40.47,
+        "y": 27.6,
+        "width": 35.56,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Review",
+      "normalized_text": "Review",
+      "position": {
+        "x": 16.59,
+        "y": 34.71,
+        "width": 18.96,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "SoIids, Liquids, and Gases",
+      "normalized_text": "SoIids, Liquids, and Gases",
+      "position": {
+        "x": 40.47,
+        "y": 35.39,
+        "width": 100.07,
+        "height": 7.79,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 5",
+      "normalized_text": "Idea 5",
+      "position": {
+        "x": 171.53,
+        "y": 33.02,
+        "width": 19.3,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Read each sentence. Fill in the bubble next to",
+      "normalized_text": "Read each sentence. Fill in the bubble next to",
+      "position": {
+        "x": 15.41,
+        "y": 58.59,
+        "width": 116.5,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 5",
+      "normalized_text": "WEEK 5",
+      "position": {
+        "x": 171.87,
+        "y": 60.62,
+        "width": 19.98,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "the correct answer.",
+      "normalized_text": "the correct answer.",
+      "position": {
+        "x": 14.9,
+        "y": 65.02,
+        "width": 48.6,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. What does a solid do?",
+      "normalized_text": "1. What does a solid do?",
+      "position": {
+        "x": 24.04,
+        "y": 79.24,
+        "width": 68.92,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉦ lt keeps its shape.",
+      "normalized_text": "㉦ It keeps its shape.",
+      "position": {
+        "x": 34.71,
+        "y": 89.74,
+        "width": 58.25,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉭ lt flows.",
+      "normalized_text": "㉭ It flows.",
+      "position": {
+        "x": 34.71,
+        "y": 100.41,
+        "width": 29.29,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉢ lt fills a container.",
+      "normalized_text": "㉢ It fills a container.",
+      "position": {
+        "x": 34.71,
+        "y": 110.91,
+        "width": 56.56,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Heat turns liquid water intO a",
+      "normalized_text": "2. Heat turns liquid water into a",
+      "position": {
+        "x": 23.88,
+        "y": 126.82,
+        "width": 87.54,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉦ solid",
+      "normalized_text": "㉦ solid",
+      "position": {
+        "x": 34.71,
+        "y": 137.49,
+        "width": 20.83,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉭ liquid",
+      "normalized_text": "㉭ liquid",
+      "position": {
+        "x": 34.71,
+        "y": 148.16,
+        "width": 23.37,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉢ 9쑈",
+      "normalized_text": "㉢ 9쑈",
+      "position": {
+        "x": 34.71,
+        "y": 159.0,
+        "width": 17.61,
+        "height": 6.27,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. Which of these have mass?",
+      "normalized_text": "3. Which of these have mass?",
+      "position": {
+        "x": 23.88,
+        "y": 174.57,
+        "width": 81.96,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉦ liquid",
+      "normalized_text": "㉦ liquid",
+      "position": {
+        "x": 34.71,
+        "y": 185.24,
+        "width": 23.37,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉢ gas",
+      "normalized_text": "㉢ gas",
+      "position": {
+        "x": 104.65,
+        "y": 185.58,
+        "width": 17.44,
+        "height": 6.27,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉭ solid",
+      "normalized_text": "㉭ solid",
+      "position": {
+        "x": 34.71,
+        "y": 195.91,
+        "width": 20.83,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉧ ofthese",
+      "normalized_text": "㉧ ofthese",
+      "position": {
+        "x": 104.65,
+        "y": 195.91,
+        "width": 38.44,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "4. What d0 you get when you mi>( solids?",
+      "normalized_text": "4. What d0 you get when you mi>( solids?",
+      "position": {
+        "x": 23.88,
+        "y": 211.82,
+        "width": 115.31,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉦ a liquid",
+      "normalized_text": "㉦ a liquid",
+      "position": {
+        "x": 34.71,
+        "y": 222.49,
+        "width": 28.45,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉢ gas",
+      "normalized_text": "㉢ gas",
+      "position": {
+        "x": 103.8,
+        "y": 222.83,
+        "width": 22.52,
+        "height": 6.27,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉭ a mi>(ture",
+      "normalized_text": "㉭ a mi>(ture",
+      "position": {
+        "x": 34.71,
+        "y": 233.33,
+        "width": 33.87,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉧ steam",
+      "normalized_text": "㉧ steam",
+      "position": {
+        "x": 103.8,
+        "y": 233.5,
+        "width": 24.38,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "1 52 Big ldea 5 • Week 5",
+      "normalized_text": "1 52 Big Idea 5 • Week 5",
+      "position": {
+        "x": 14.9,
+        "y": 262.28,
+        "width": 41.49,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp.",
+      "position": {
+        "x": 128.52,
+        "y": 262.96,
+        "width": 66.89,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_154_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 156.8,
+      "y_mm": 1.86,
+      "width_mm": 50.63,
+      "height_mm": 271.93,
+      "coverage_ratio": 0.238
+    },
+    {
+      "region_id": "IMG_154_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 14.9,
+      "y_mm": 23.37,
+      "width_mm": 134.45,
+      "height_mm": 24.55,
+      "coverage_ratio": 0.057
+    }
+  ]
+}

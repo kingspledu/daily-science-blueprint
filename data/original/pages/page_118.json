@@ -1,0 +1,1158 @@
+{
+  "page_id": "PAGE_118",
+  "page_number": 118,
+  "printed_page": "116",
+  "unit_id": "UNIT_004",
+  "big_idea_number": 4,
+  "week_number": 4,
+  "day_number": null,
+  "section_id": "SEC_BI4_W4_PLAN",
+  "page_type": "weekly_teacher_plan",
+  "pedagogical_purpose": "Big Idea 4 Week 4 teacher lesson scripts, vocabulary, and materials",
+  "layout_id": "TPL_WEEKLY_TEACHER_PLAN",
+  "source_image": "assets/original_pages/page_118.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.165
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037",
+    "BLOCK_038",
+    "BLOCK_039",
+    "BLOCK_040",
+    "BLOCK_041",
+    "BLOCK_042",
+    "BLOCK_043",
+    "BLOCK_044",
+    "BLOCK_045",
+    "BLOCK_046",
+    "BLOCK_047",
+    "BLOCK_048",
+    "BLOCK_049",
+    "BLOCK_050",
+    "BLOCK_051",
+    "BLOCK_052",
+    "BLOCK_053",
+    "BLOCK_054",
+    "BLOCK_055"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "9쬬`Y SCieo",
+      "normalized_text": "9쬬`Y Science",
+      "position": {
+        "x": 20.49,
+        "y": 7.79,
+        "width": 25.06,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Week 4",
+      "normalized_text": "Week 4",
+      "position": {
+        "x": 65.19,
+        "y": 11.34,
+        "width": 36.24,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "BiS",
+      "normalized_text": "BiS",
+      "position": {
+        "x": 22.01,
+        "y": 19.98,
+        "width": 23.2,
+        "height": 12.19,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Why do some trees lose",
+      "normalized_text": "Why do some trees lose",
+      "position": {
+        "x": 65.36,
+        "y": 24.72,
+        "width": 114.81,
+        "height": 9.82,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "ldea 4",
+      "normalized_text": "Idea 4",
+      "position": {
+        "x": 23.2,
+        "y": 32.68,
+        "width": 22.35,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "their leaves in the fall?",
+      "normalized_text": "their leaves in the fall?",
+      "position": {
+        "x": 65.53,
+        "y": 36.57,
+        "width": 110.57,
+        "height": 7.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "ln the fall, or autumn, many living things begin preparations for",
+      "normalized_text": "ln the fall, or autumn, many living things begin preparations for",
+      "position": {
+        "x": 65.53,
+        "y": 49.44,
+        "width": 118.36,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "winter. This often means collecting and reserving fOOd for the winter.",
+      "normalized_text": "winter. This often means collecting and reserving fOOd for the winter.",
+      "position": {
+        "x": 65.36,
+        "y": 55.54,
+        "width": 124.8,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "lt 이50 means saving energy by becoming dormant, or being less active.",
+      "normalized_text": "It 이50 means saving energy by becoming dormant, or being less active.",
+      "position": {
+        "x": 65.53,
+        "y": 61.46,
+        "width": 129.2,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "teacher_meta",
+      "content_type": "vocabulary",
+      "original_text": "Different seasons",
+      "normalized_text": "Different seasons",
+      "position": {
+        "x": 14.73,
+        "y": 64.51,
+        "width": 31.33,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_teacher_meta",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "ln regions where the climate is varied, the leaves of deciduous trees",
+      "normalized_text": "ln regions where the climate is varied, the leaves of deciduous trees",
+      "position": {
+        "x": 65.53,
+        "y": 67.39,
+        "width": 121.24,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "teacher_meta",
+      "content_type": "vocabulary",
+      "original_text": "have different",
+      "normalized_text": "have different",
+      "position": {
+        "x": 14.73,
+        "y": 70.44,
+        "width": 25.4,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_teacher_meta",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "begin tO turn colors and fall off. This is because as the nights grow",
+      "normalized_text": "begin to turn colors and fall off. This is because as the nights grow",
+      "position": {
+        "x": 65.36,
+        "y": 73.49,
+        "width": 120.73,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "teacher_meta",
+      "content_type": "vocabulary",
+      "original_text": "weather.",
+      "normalized_text": "weather.",
+      "position": {
+        "x": 14.56,
+        "y": 76.53,
+        "width": 15.07,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_teacher_meta",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "longer and the weather becomes colder drier, leaves use more",
+      "normalized_text": "longer and the weather becomes colder drier, leaves use more",
+      "position": {
+        "x": 65.53,
+        "y": 79.58,
+        "width": 118.7,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "energy than they produce. Trees drop their leaves tO conserve energy",
+      "normalized_text": "energy than they produce. Trees drop their leaves to conserve energy",
+      "position": {
+        "x": 65.53,
+        "y": 85.51,
+        "width": 123.61,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "and water for the winter.",
+      "normalized_text": "and water for the winter.",
+      "position": {
+        "x": 65.53,
+        "y": 91.6,
+        "width": 43.86,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "teacher_day_label",
+      "content_type": "heading",
+      "original_text": "Day One",
+      "normalized_text": "Day One",
+      "position": {
+        "x": 14.9,
+        "y": 107.01,
+        "width": 22.01,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_teacher_day",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "Distribute page 117. Show students the phOtOS and read the introduction",
+      "normalized_text": "Distribute page 117. Show students the phOtOS and read the introduction",
+      "position": {
+        "x": 65.53,
+        "y": 106.51,
+        "width": 126.15,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "teacher_meta",
+      "content_type": "vocabulary",
+      "original_text": "VocabuIary: autumn, fall",
+      "normalized_text": "Vocabulary: autumn, fall",
+      "position": {
+        "x": 14.56,
+        "y": 113.79,
+        "width": 40.13,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_teacher_meta",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "aloud. Discuss what fall is like in your area. Distribute red, orange, yellow,",
+      "normalized_text": "aloud. Discuss what fall is like in your area. Distribute red, orange, yellow,",
+      "position": {
+        "x": 65.36,
+        "y": 111.92,
+        "width": 126.32,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "teacher_meta",
+      "content_type": "vocabulary",
+      "original_text": "MateriaIs: photos of",
+      "normalized_text": "Materials: photos of",
+      "position": {
+        "x": 14.9,
+        "y": 120.73,
+        "width": 33.19,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_teacher_meta",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "and brown crayons and have students complete the first activity. Then",
+      "normalized_text": "and brown crayons and have students complete the first activity. Then",
+      "position": {
+        "x": 65.36,
+        "y": 117.51,
+        "width": 121.41,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "read the directions for activity 2 aloud and have students complete it",
+      "normalized_text": "read the directions for activity 2 aloud and have students complete it",
+      "position": {
+        "x": 65.53,
+        "y": 122.93,
+        "width": 119.55,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "teacher_meta",
+      "content_type": "vocabulary",
+      "original_text": "trees in the fall",
+      "normalized_text": "trees in the fall",
+      "position": {
+        "x": 14.56,
+        "y": 125.13,
+        "width": 24.04,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_teacher_meta",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "independently.",
+      "normalized_text": "independently.",
+      "position": {
+        "x": 65.53,
+        "y": 128.52,
+        "width": 25.4,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "teacher_day_label",
+      "content_type": "heading",
+      "original_text": "Day TWO",
+      "normalized_text": "Day TWO",
+      "position": {
+        "x": 14.9,
+        "y": 138.0,
+        "width": 22.35,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_teacher_day",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "Distribute page 118 and read the introduction aloud. lJse the glObe tO",
+      "normalized_text": "Distribute page 118 and read the introduction aloud. lJse the glObe to",
+      "position": {
+        "x": 65.53,
+        "y": 137.49,
+        "width": 118.02,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "teacher_meta",
+      "content_type": "vocabulary",
+      "original_text": "MateriaIs: globe",
+      "normalized_text": "Materials: globe",
+      "position": {
+        "x": 14.9,
+        "y": 144.94,
+        "width": 26.75,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_teacher_meta",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "review Earth's tilt and orbit around the sun. For the first activity, remind",
+      "normalized_text": "review Earth's tilt and orbit around the sun. For the first activity, remind",
+      "position": {
+        "x": 65.53,
+        "y": 143.08,
+        "width": 118.53,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "students that fall comes after summer and before winter. POint out the",
+      "normalized_text": "students that fall comes after summer and before winter. POint out the",
+      "position": {
+        "x": 65.53,
+        "y": 148.5,
+        "width": 117.18,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "direction Of Earth's orbit. Say: Earth is moving this way. 50 where is Earth",
+      "normalized_text": "direction Of Earth's orbit. Say: Earth is moving this way. 50 where is Earth",
+      "position": {
+        "x": 65.53,
+        "y": 154.09,
+        "width": 126.49,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "after summer? Have students circle their answer. For the second activity,",
+      "normalized_text": "after summer? Have students circle their answer. For the second activity,",
+      "position": {
+        "x": 65.53,
+        "y": 159.5,
+        "width": 122.43,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "read the first cause and then each effect. Ask students tO match the effect",
+      "normalized_text": "read the first cause and then each effect. Ask students to match the effect",
+      "position": {
+        "x": 65.53,
+        "y": 164.92,
+        "width": 124.46,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "with the cause. Then read the second cause and the remaining effect. Ask",
+      "normalized_text": "with the cause. Then read the second cause and the remaining effect. Ask",
+      "position": {
+        "x": 65.36,
+        "y": 170.51,
+        "width": 124.29,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "students if the cause and effect match.",
+      "normalized_text": "students if the cause and effect match.",
+      "position": {
+        "x": 65.53,
+        "y": 175.93,
+        "width": 64.68,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "teacher_day_label",
+      "content_type": "heading",
+      "original_text": "Day Three",
+      "normalized_text": "Day Three",
+      "position": {
+        "x": 15.07,
+        "y": 185.41,
+        "width": 26.58,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_teacher_day",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_038",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "Distribute page 119 and read the introduction aloud. Have students stand",
+      "normalized_text": "Distribute page 119 and read the introduction aloud. Have students stand",
+      "position": {
+        "x": 65.7,
+        "y": 185.07,
+        "width": 124.8,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_039",
+      "component_type": "teacher_meta",
+      "content_type": "vocabulary",
+      "original_text": "VocabuIary: breeze,",
+      "normalized_text": "Vocabulary: breeze,",
+      "position": {
+        "x": 14.73,
+        "y": 192.52,
+        "width": 32.85,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_teacher_meta",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_040",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "and pretend a light breeze is blowing on them. Then have them pretend a",
+      "normalized_text": "and pretend a light breeze is blowing on them. Then have them pretend a",
+      "position": {
+        "x": 65.53,
+        "y": 190.49,
+        "width": 125.3,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_041",
+      "component_type": "teacher_meta",
+      "content_type": "vocabulary",
+      "original_text": "gust, wind",
+      "normalized_text": "gust, wind",
+      "position": {
+        "x": 14.9,
+        "y": 196.92,
+        "width": 16.93,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_teacher_meta",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_042",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "strong gust is blowing. Discuss the difference. Then distribute crayons and",
+      "normalized_text": "strong gust is blowing. Discuss the difference. Then distribute crayons and",
+      "position": {
+        "x": 65.53,
+        "y": 196.08,
+        "width": 125.98,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_043",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "volunteers t0 explain their thinking. Then read the poem for activity 2 and",
+      "normalized_text": "volunteers t0 explain their thinking. Then read the poem for activity 2 and",
+      "position": {
+        "x": 65.53,
+        "y": 206.91,
+        "width": 124.8,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_044",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "have students complete the first activity. When students have finished, ask",
+      "normalized_text": "have students complete the first activity. When students have finished, ask",
+      "position": {
+        "x": 65.7,
+        "y": 201.5,
+        "width": 125.81,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_045",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "have students write the correct words in the blanks.",
+      "normalized_text": "have students write the correct words in the blanks.",
+      "position": {
+        "x": 65.7,
+        "y": 212.67,
+        "width": 87.04,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_046",
+      "component_type": "teacher_day_label",
+      "content_type": "heading",
+      "original_text": "Day Four",
+      "normalized_text": "Day Four",
+      "position": {
+        "x": 15.07,
+        "y": 222.15,
+        "width": 23.54,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_teacher_day",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_047",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "Distribute page 120. Read the introduction and the sentences for activity 1,",
+      "normalized_text": "Distribute page 120. Read the introduction and the sentences for activity 1,",
+      "position": {
+        "x": 65.7,
+        "y": 221.65,
+        "width": 128.35,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_048",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "prompting students tO circle their answers. Then distribute crayons and",
+      "normalized_text": "prompting students to circle their answers. Then distribute crayons and",
+      "position": {
+        "x": 65.7,
+        "y": 227.06,
+        "width": 123.1,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_049",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "have students complete the second activity.",
+      "normalized_text": "have students complete the second activity.",
+      "position": {
+        "x": 65.7,
+        "y": 232.65,
+        "width": 75.69,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_050",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "Tell students they will review everything they've learned about trees in the",
+      "normalized_text": "Tell students they will review everything they've learned about trees in the",
+      "position": {
+        "x": 65.53,
+        "y": 242.81,
+        "width": 128.18,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_051",
+      "component_type": "teacher_day_label",
+      "content_type": "heading",
+      "original_text": "Day Five",
+      "normalized_text": "Day Five",
+      "position": {
+        "x": 15.24,
+        "y": 243.15,
+        "width": 21.5,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_teacher_day",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_052",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "fall. Guide them through the activities 이1 page 121.60 over the answers",
+      "normalized_text": "fall. Guide them through the activities 이1 page 121.60 over the answers",
+      "position": {
+        "x": 65.53,
+        "y": 248.4,
+        "width": 125.64,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_053",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "together.",
+      "normalized_text": "together.",
+      "position": {
+        "x": 65.53,
+        "y": 253.99,
+        "width": 15.41,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_054",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "116 Big ldea 4 • Week 4",
+      "normalized_text": "116 Big Idea 4 • Week 4",
+      "position": {
+        "x": 14.9,
+        "y": 261.94,
+        "width": 42.5,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_055",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•",
+      "normalized_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•",
+      "position": {
+        "x": 128.69,
+        "y": 262.11,
+        "width": 66.55,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_118_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 14.56,
+      "y_mm": 7.62,
+      "width_mm": 41.49,
+      "height_mm": 71.96,
+      "coverage_ratio": 0.052
+    },
+    {
+      "region_id": "IMG_118_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 65.36,
+      "y_mm": 24.72,
+      "width_mm": 55.37,
+      "height_mm": 19.64,
+      "coverage_ratio": 0.019
+    },
+    {
+      "region_id": "IMG_118_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 65.36,
+      "y_mm": 49.44,
+      "width_mm": 129.37,
+      "height_mm": 45.21,
+      "coverage_ratio": 0.101
+    }
+  ]
+}

@@ -1,0 +1,1087 @@
+{
+  "page_id": "PAGE_088",
+  "page_number": 88,
+  "printed_page": "86",
+  "unit_id": "UNIT_003",
+  "big_idea_number": 3,
+  "week_number": 4,
+  "day_number": null,
+  "section_id": "SEC_BI3_W4_PLAN",
+  "page_type": "weekly_teacher_plan",
+  "pedagogical_purpose": "Big Idea 3 Week 4 teacher lesson scripts, vocabulary, and materials",
+  "layout_id": "TPL_WEEKLY_TEACHER_PLAN",
+  "source_image": "assets/original_pages/page_088.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.21
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037",
+    "BLOCK_038",
+    "BLOCK_039",
+    "BLOCK_040",
+    "BLOCK_041",
+    "BLOCK_042",
+    "BLOCK_043",
+    "BLOCK_044",
+    "BLOCK_045",
+    "BLOCK_046",
+    "BLOCK_047",
+    "BLOCK_048",
+    "BLOCK_049",
+    "BLOCK_050",
+    "BLOCK_051"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Week 4",
+      "normalized_text": "Week 4",
+      "position": {
+        "x": 64.01,
+        "y": 12.87,
+        "width": 36.24,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "BiS",
+      "normalized_text": "BiS",
+      "position": {
+        "x": 20.83,
+        "y": 21.84,
+        "width": 23.2,
+        "height": 12.19,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Can anything live",
+      "normalized_text": "Can anything live",
+      "position": {
+        "x": 64.68,
+        "y": 26.08,
+        "width": 87.54,
+        "height": 9.99,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "ldea 3",
+      "normalized_text": "Idea 3",
+      "position": {
+        "x": 22.18,
+        "y": 34.37,
+        "width": 22.01,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "on the moon?",
+      "normalized_text": "on the moon?",
+      "position": {
+        "x": 64.51,
+        "y": 38.1,
+        "width": 69.59,
+        "height": 7.79,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Like Earth and other planets, the moon is made Of rock and minerals. lt",
+      "normalized_text": "Like Earth and other planets, the moon is made Of rock and minerals. It",
+      "position": {
+        "x": 64.51,
+        "y": 50.12,
+        "width": 130.21,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "has mountains, valleys, and craters. The moon is SO small that its weak",
+      "normalized_text": "has mountains, valleys, and craters. The moon is SO small that its weak",
+      "position": {
+        "x": 64.51,
+        "y": 55.88,
+        "width": 129.37,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "gravity cannot maintain an atmosphere. AS result, there iS no air or",
+      "normalized_text": "gravity cannot maintain an atmosphere. AS result, there iS no air or",
+      "position": {
+        "x": 64.51,
+        "y": 61.63,
+        "width": 126.83,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "teacher_meta",
+      "content_type": "vocabulary",
+      "original_text": "The sun, moon, and",
+      "normalized_text": "The sun, moon, and",
+      "position": {
+        "x": 13.89,
+        "y": 65.53,
+        "width": 36.58,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_teacher_meta",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "water on the moon, and it is extremely hot during the day and cold at",
+      "normalized_text": "water on the moon, and it is extremely hot during the day and cold at",
+      "position": {
+        "x": 64.51,
+        "y": 67.05,
+        "width": 126.66,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "teacher_meta",
+      "content_type": "vocabulary",
+      "original_text": "stars are objects in",
+      "normalized_text": "stars are objects in",
+      "position": {
+        "x": 13.72,
+        "y": 71.62,
+        "width": 34.37,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_teacher_meta",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "night. The moon rotates at the same rate that it orbits Earth. This",
+      "normalized_text": "night. The moon rotates at the same rate that it orbits Earth. This",
+      "position": {
+        "x": 64.51,
+        "y": 72.81,
+        "width": 118.36,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "teacher_meta",
+      "content_type": "vocabulary",
+      "original_text": "0브r Sky.",
+      "normalized_text": "0브r Sky.",
+      "position": {
+        "x": 13.72,
+        "y": 77.72,
+        "width": 13.72,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_teacher_meta",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "means that we always see the same side Of the moon. Humans have",
+      "normalized_text": "means that we always see the same side Of the moon. Humans have",
+      "position": {
+        "x": 64.68,
+        "y": 78.4,
+        "width": 123.1,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "landed on the moon, but without the presence Of water, it is unlikely",
+      "normalized_text": "landed on the moon, but without the presence Of water, it is unlikely",
+      "position": {
+        "x": 64.68,
+        "y": 84.15,
+        "width": 123.44,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "that a colony will ever be built.",
+      "normalized_text": "that a colony will ever be built.",
+      "position": {
+        "x": 64.68,
+        "y": 90.25,
+        "width": 55.71,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "teacher_day_label",
+      "content_type": "heading",
+      "original_text": "Day One",
+      "normalized_text": "Day One",
+      "position": {
+        "x": 14.22,
+        "y": 104.98,
+        "width": 22.01,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_teacher_day",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "Distribute page 87 and read the introduction. Point tO Earth in the picture",
+      "normalized_text": "Distribute page 87 and read the introduction. Point to Earth in the picture",
+      "position": {
+        "x": 65.02,
+        "y": 103.8,
+        "width": 127.67,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "on the page. Say: Here is Earth. Point to the moon and ask: What is this?",
+      "normalized_text": "on the page. Say: Here is Earth. Point to the moon and ask: What is this?",
+      "position": {
+        "x": 64.85,
+        "y": 109.38,
+        "width": 128.52,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "teacher_meta",
+      "content_type": "vocabulary",
+      "original_text": "Vocabulary: moon",
+      "normalized_text": "Vocabulary: moon",
+      "position": {
+        "x": 14.05,
+        "y": 112.09,
+        "width": 30.14,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_teacher_meta",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "(the moon) ls it the closest thing to Earth? (yes) Distribute crayons and",
+      "normalized_text": "(the moon) ls it the closest thing to Earth? (yes) Distribute crayons and",
+      "position": {
+        "x": 64.85,
+        "y": 115.14,
+        "width": 124.63,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "have students color the picture and complete activity 1. Then have them",
+      "normalized_text": "have students color the picture and complete activity 1. Then have them",
+      "position": {
+        "x": 65.02,
+        "y": 120.73,
+        "width": 125.13,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "complete activity 2. Provide assistance as needed.",
+      "normalized_text": "complete activity 2. Provide assistance as needed.",
+      "position": {
+        "x": 65.02,
+        "y": 126.65,
+        "width": 87.04,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "teacher_day_label",
+      "content_type": "heading",
+      "original_text": "Day TWO",
+      "normalized_text": "Day TWO",
+      "position": {
+        "x": 14.39,
+        "y": 136.98,
+        "width": 22.18,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_teacher_day",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "Distribute page 88 and read the introduction. POint tO the picture Of the",
+      "normalized_text": "Distribute page 88 and read the introduction. POint to the picture Of the",
+      "position": {
+        "x": 65.19,
+        "y": 135.8,
+        "width": 123.27,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "teacher_meta",
+      "content_type": "vocabulary",
+      "original_text": "Vocabulary: crater,",
+      "normalized_text": "Vocabulary: crater,",
+      "position": {
+        "x": 14.22,
+        "y": 144.09,
+        "width": 30.99,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_teacher_meta",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "craters on the moon and say: There are many rocks in space. Sometimes",
+      "normalized_text": "craters on the moon and say: There are many rocks in space. Sometimes",
+      "position": {
+        "x": 65.02,
+        "y": 141.56,
+        "width": 128.01,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "teacher_meta",
+      "content_type": "vocabulary",
+      "original_text": "mountain",
+      "normalized_text": "mountain",
+      "position": {
+        "x": 14.39,
+        "y": 148.5,
+        "width": 14.9,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_teacher_meta",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "these rocks fall onto the moon. When they hit the surface of the",
+      "normalized_text": "these rocks fall onto the moon. When they hit the surface of the",
+      "position": {
+        "x": 64.85,
+        "y": 147.14,
+        "width": 116.67,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "moon, they make holes. These holes are called craters. Have students",
+      "normalized_text": "moon, they make holes. These holes are called craters. Have students",
+      "position": {
+        "x": 65.19,
+        "y": 152.73,
+        "width": 124.63,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "complete the activities. Assist as needed.",
+      "normalized_text": "complete the activities. Assist as needed.",
+      "position": {
+        "x": 65.19,
+        "y": 158.66,
+        "width": 70.61,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "teacher_day_label",
+      "content_type": "heading",
+      "original_text": "Day Three",
+      "normalized_text": "Day Three",
+      "position": {
+        "x": 14.56,
+        "y": 168.82,
+        "width": 26.75,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_teacher_day",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "Distribute page 89 and read the introduction. POint out the diagram on",
+      "normalized_text": "Distribute page 89 and read the introduction. POint out the diagram on",
+      "position": {
+        "x": 65.36,
+        "y": 167.8,
+        "width": 122.93,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "the page and say: We have different names for the moon when it",
+      "normalized_text": "the page and say: We have different names for the moon when it",
+      "position": {
+        "x": 65.02,
+        "y": 173.39,
+        "width": 117.85,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "changes shape. This picture shows us the different shapes and names",
+      "normalized_text": "changes shape. This picture shows us the different shapes and names",
+      "position": {
+        "x": 65.19,
+        "y": 179.15,
+        "width": 127.34,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "of the moon. Guide students through the diagram, reading the name Of",
+      "normalized_text": "of the moon. Guide students through the diagram, reading the name Of",
+      "position": {
+        "x": 65.36,
+        "y": 184.56,
+        "width": 125.64,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "each phase as you point tO it. Discuss what each shape 100ks like and how",
+      "normalized_text": "each phase as you point to it. Discuss what each shape 100ks like and how",
+      "position": {
+        "x": 65.36,
+        "y": 190.32,
+        "width": 128.01,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_038",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "tO follow the arrows from one moon tO the next. Then distribute crayons",
+      "normalized_text": "to follow the arrows from one moon to the next. Then distribute crayons",
+      "position": {
+        "x": 65.19,
+        "y": 196.08,
+        "width": 125.13,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_039",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "and have students complete the first activity. For activity 2, read each",
+      "normalized_text": "and have students complete the first activity. For activity 2, read each",
+      "position": {
+        "x": 65.36,
+        "y": 201.83,
+        "width": 120.06,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_040",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "sentence aloud and have students circle their answers.",
+      "normalized_text": "sentence aloud and have students circle their answers.",
+      "position": {
+        "x": 65.36,
+        "y": 207.76,
+        "width": 94.15,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_041",
+      "component_type": "teacher_day_label",
+      "content_type": "heading",
+      "original_text": "Day Four",
+      "normalized_text": "Day Four",
+      "position": {
+        "x": 14.9,
+        "y": 217.92,
+        "width": 23.54,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_teacher_day",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_042",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "Distribute page 90 and read the introduction. Ask students if they knew that",
+      "normalized_text": "Distribute page 90 and read the introduction. Ask students if they knew that",
+      "position": {
+        "x": 65.7,
+        "y": 216.74,
+        "width": 128.35,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_043",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "we had visited the moon. Then say: Scientists want tO visit the moon",
+      "normalized_text": "we had visited the moon. Then say: Scientists want to visit the moon",
+      "position": {
+        "x": 65.53,
+        "y": 222.49,
+        "width": 118.87,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_044",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "again by 2018. Would you like tO visit the moon? Help students complete",
+      "normalized_text": "again by 2018. Would you like to visit the moon? Help students complete",
+      "position": {
+        "x": 65.53,
+        "y": 228.08,
+        "width": 128.35,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_045",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "the first item. Distribute crayons and have students color the picture.",
+      "normalized_text": "the first item. Distribute crayons and have students color the picture.",
+      "position": {
+        "x": 65.53,
+        "y": 233.84,
+        "width": 115.48,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_046",
+      "component_type": "teacher_day_label",
+      "content_type": "heading",
+      "original_text": "Day Five",
+      "normalized_text": "Day Five",
+      "position": {
+        "x": 15.24,
+        "y": 244.17,
+        "width": 21.5,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_teacher_day",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_047",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "Tell students they are going tO review everything they've learned about",
+      "normalized_text": "Tell students they are going to review everything they've learned about",
+      "position": {
+        "x": 65.53,
+        "y": 243.32,
+        "width": 123.78,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_048",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "the moon. Distribute page 91 and have students complete it. Then 90",
+      "normalized_text": "the moon. Distribute page 91 and have students complete it. Then 90",
+      "position": {
+        "x": 65.53,
+        "y": 248.91,
+        "width": 121.58,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_049",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "over the answers together.",
+      "normalized_text": "over the answers together.",
+      "position": {
+        "x": 65.7,
+        "y": 255.0,
+        "width": 45.55,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_050",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "86 Big ldea 3 • Week 4",
+      "normalized_text": "86 Big Idea 3 • Week 4",
+      "position": {
+        "x": 14.9,
+        "y": 263.81,
+        "width": 39.79,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_051",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•",
+      "normalized_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•",
+      "position": {
+        "x": 128.69,
+        "y": 263.47,
+        "width": 66.72,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_088_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 1.86,
+      "y_mm": 2.03,
+      "width_mm": 52.49,
+      "height_mm": 89.91,
+      "coverage_ratio": 0.082
+    },
+    {
+      "region_id": "IMG_088_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 86.53,
+      "y_mm": 26.25,
+      "width_mm": 47.58,
+      "height_mm": 19.47,
+      "coverage_ratio": 0.016
+    },
+    {
+      "region_id": "IMG_088_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 64.35,
+      "y_mm": 50.12,
+      "width_mm": 130.38,
+      "height_mm": 44.19,
+      "coverage_ratio": 0.1
+    },
+    {
+      "region_id": "IMG_088_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 0.0,
+      "y_mm": 92.11,
+      "width_mm": 195.91,
+      "height_mm": 181.69,
+      "coverage_ratio": 0.615
+    }
+  ]
+}

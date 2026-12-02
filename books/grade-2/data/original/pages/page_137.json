@@ -1,0 +1,467 @@
+{
+  "page_id": "PAGE_137",
+  "page_number": 137,
+  "printed_page": "135",
+  "unit_id": "UNIT_006",
+  "big_idea_number": 6,
+  "week_number": 3,
+  "day_number": 5,
+  "section_id": "SEC_BI6_W3_D5",
+  "page_type": "student_weekly_review",
+  "pedagogical_purpose": "Big Idea 6 Week 3 Day 5 cumulative weekly review and word-bank cloze",
+  "layout_id": "TPL_STUDENT_DAY_5",
+  "source_image": "assets/original_pages/page_137.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.102
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCiet,",
+      "normalized_text": "SCiet,",
+      "position": {
+        "x": 181.63,
+        "y": 22.51,
+        "width": 10.66,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "WeekIy Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 39.95,
+        "y": 35.71,
+        "width": 37.75,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Day Why are some magnets",
+      "normalized_text": "Day Why are some magnets",
+      "position": {
+        "x": 18.45,
+        "y": 41.97,
+        "width": 112.74,
+        "height": 7.95,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "stronger than others?",
+      "normalized_text": "stronger than others?",
+      "position": {
+        "x": 39.44,
+        "y": 50.27,
+        "width": 86.16,
+        "height": 7.79,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 6",
+      "normalized_text": "Idea 6",
+      "position": {
+        "x": 171.81,
+        "y": 45.02,
+        "width": 19.64,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. Complete the sentences. Use the words in the box.",
+      "normalized_text": "A. Complete the sentences. Use the words in the box.",
+      "position": {
+        "x": 20.14,
+        "y": 69.39,
+        "width": 117.65,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 3",
+      "normalized_text": "WEEK 3",
+      "position": {
+        "x": 172.49,
+        "y": 72.78,
+        "width": 20.14,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "electromagnet permanent temporary",
+      "normalized_text": "electromagnet permanent temporary",
+      "position": {
+        "x": 33.69,
+        "y": 83.78,
+        "width": 111.72,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. A",
+      "normalized_text": "1. A",
+      "position": {
+        "x": 26.58,
+        "y": 102.4,
+        "width": 9.99,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "magnet never loses",
+      "normalized_text": "magnet never loses",
+      "position": {
+        "x": 118.49,
+        "y": 102.06,
+        "width": 47.9,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "its magnetic field.",
+      "normalized_text": "its magnetic field.",
+      "position": {
+        "x": 33.01,
+        "y": 109.17,
+        "width": 43.67,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. EIectricity helps the",
+      "normalized_text": "2. EIectricity helps the",
+      "position": {
+        "x": 26.41,
+        "y": 122.71,
+        "width": 55.18,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "make its magnetic field.",
+      "normalized_text": "make its magnetic field.",
+      "position": {
+        "x": 33.01,
+        "y": 129.65,
+        "width": 58.4,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. You can use a permanent magnet tO make",
+      "normalized_text": "3. You can use a permanent magnet to make",
+      "position": {
+        "x": 26.41,
+        "y": 143.19,
+        "width": 111.55,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "magnet.",
+      "normalized_text": "magnet.",
+      "position": {
+        "x": 117.65,
+        "y": 156.73,
+        "width": 19.97,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "B. Write strong under the stronger magnet and weak under",
+      "normalized_text": "B. Write strong under the stronger magnet and weak under",
+      "position": {
+        "x": 20.48,
+        "y": 172.3,
+        "width": 134.91,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "the weaker magnet.",
+      "normalized_text": "the weaker magnet.",
+      "position": {
+        "x": 26.24,
+        "y": 178.73,
+        "width": 44.52,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "C. What happens to the magnetic field of a temporary magnet?",
+      "normalized_text": "C. What happens to the magnetic field of a temporary magnet?",
+      "position": {
+        "x": 20.31,
+        "y": 250.66,
+        "width": 142.19,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 6872 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 6872 • Daily Science",
+      "position": {
+        "x": 13.71,
+        "y": 275.54,
+        "width": 67.03,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "135",
+      "normalized_text": "135",
+      "position": {
+        "x": 187.89,
+        "y": 275.21,
+        "width": 6.43,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_137_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 157.59,
+      "y_mm": 10.16,
+      "width_mm": 48.75,
+      "height_mm": 71.93,
+      "coverage_ratio": 0.056
+    },
+    {
+      "region_id": "IMG_137_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 13.37,
+      "y_mm": 35.54,
+      "width_mm": 122.89,
+      "height_mm": 24.54,
+      "coverage_ratio": 0.048
+    },
+    {
+      "region_id": "IMG_137_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 34.53,
+      "y_mm": 188.38,
+      "width_mm": 63.65,
+      "height_mm": 40.62,
+      "coverage_ratio": 0.041
+    },
+    {
+      "region_id": "IMG_137_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 112.74,
+      "y_mm": 188.89,
+      "width_mm": 68.05,
+      "height_mm": 36.05,
+      "coverage_ratio": 0.039
+    }
+  ]
+}

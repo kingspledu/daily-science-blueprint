@@ -1,0 +1,556 @@
+{
+  "page_id": "PAGE_113",
+  "page_number": 113,
+  "printed_page": "111",
+  "unit_id": "UNIT_005",
+  "big_idea_number": 5,
+  "week_number": 3,
+  "day_number": 5,
+  "section_id": "SEC_BI5_W3_D5",
+  "page_type": "student_weekly_review",
+  "pedagogical_purpose": "Big Idea 5 Week 3 Day 5 cumulative weekly review and word-bank cloze",
+  "layout_id": "TPL_STUDENT_DAY_5",
+  "source_image": "assets/original_pages/page_113.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.102
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCieoe",
+      "normalized_text": "Science",
+      "position": {
+        "x": 182.14,
+        "y": 20.99,
+        "width": 12.86,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "BiS",
+      "normalized_text": "BiS",
+      "position": {
+        "x": 171.47,
+        "y": 32.16,
+        "width": 21.16,
+        "height": 11.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Weekly Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 40.12,
+        "y": 34.02,
+        "width": 37.92,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Day How does a movie",
+      "normalized_text": "Day How does a movie",
+      "position": {
+        "x": 18.62,
+        "y": 39.44,
+        "width": 92.09,
+        "height": 7.28,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 5",
+      "normalized_text": "Idea 5",
+      "position": {
+        "x": 172.49,
+        "y": 43.67,
+        "width": 19.47,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "pro恥(t㉧『 work?",
+      "normalized_text": "pro恥(t㉧『 work?",
+      "position": {
+        "x": 39.95,
+        "y": 48.91,
+        "width": 62.97,
+        "height": 7.79,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. Use the words in the box tO complete the sentences.",
+      "normalized_text": "A. Use the words in the box to complete the sentences.",
+      "position": {
+        "x": 20.14,
+        "y": 64.99,
+        "width": 124.08,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 3",
+      "normalized_text": "WEEK 3",
+      "position": {
+        "x": 173.17,
+        "y": 71.43,
+        "width": 19.97,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "focus projector film",
+      "normalized_text": "focus projector film",
+      "position": {
+        "x": 52.81,
+        "y": 77.18,
+        "width": 64.66,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. A",
+      "normalized_text": "1. A",
+      "position": {
+        "x": 27.08,
+        "y": 94.78,
+        "width": 9.48,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "iS used tO ShOW a movie on",
+      "normalized_text": "iS used to ShOW a movie on",
+      "position": {
+        "x": 92.93,
+        "y": 94.44,
+        "width": 63.14,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "a big screen.",
+      "normalized_text": "a big screen.",
+      "position": {
+        "x": 33.18,
+        "y": 102.23,
+        "width": 29.79,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. As the",
+      "normalized_text": "2. As the",
+      "position": {
+        "x": 26.91,
+        "y": 114.25,
+        "width": 20.99,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "passes in front of the light,",
+      "normalized_text": "passes in front of the light,",
+      "position": {
+        "x": 104.44,
+        "y": 114.08,
+        "width": 61.79,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "pictures are projected onto the screen.",
+      "normalized_text": "pictures are projected onto the screen.",
+      "position": {
+        "x": 33.35,
+        "y": 122.03,
+        "width": 90.73,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. lfthe picture on the screen 100ks unclear, you might",
+      "normalized_text": "3. lfthe picture on the screen 100ks unclear, you might",
+      "position": {
+        "x": 26.75,
+        "y": 134.05,
+        "width": 128.31,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "need tO",
+      "normalized_text": "need to",
+      "position": {
+        "x": 33.35,
+        "y": 144.71,
+        "width": 17.94,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "the lens.",
+      "normalized_text": "the lens.",
+      "position": {
+        "x": 107.66,
+        "y": 144.71,
+        "width": 19.64,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "B. Draw a line to show the path of light as it passes through",
+      "normalized_text": "B. Draw a line to show the path of light as it passes through",
+      "position": {
+        "x": 20.99,
+        "y": 159.78,
+        "width": 133.05,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "the projector and onto the screen.",
+      "normalized_text": "the projector and onto the screen.",
+      "position": {
+        "x": 26.58,
+        "y": 166.38,
+        "width": 76.68,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "C. Scientists are working on new kinds of light bulbs that are bright",
+      "normalized_text": "C. Scientists are working on new kinds of light bulbs that are bright",
+      "position": {
+        "x": 20.82,
+        "y": 238.99,
+        "width": 150.48,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "but not hot. DO you think these bulbs use more or less energy",
+      "normalized_text": "but not hot. DO you think these bulbs use more or less energy",
+      "position": {
+        "x": 26.91,
+        "y": 245.42,
+        "width": 138.97,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "than a movie projector bulb? Explain your answer.",
+      "normalized_text": "than a movie projector bulb? Explain your answer.",
+      "position": {
+        "x": 26.58,
+        "y": 252.02,
+        "width": 111.89,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "position": {
+        "x": 14.05,
+        "y": 274.02,
+        "width": 67.37,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_113_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 158.27,
+      "y_mm": 11.17,
+      "width_mm": 48.24,
+      "height_mm": 69.56,
+      "coverage_ratio": 0.054
+    },
+    {
+      "region_id": "IMG_113_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 13.54,
+      "y_mm": 34.02,
+      "width_mm": 113.58,
+      "height_mm": 24.71,
+      "coverage_ratio": 0.045
+    },
+    {
+      "region_id": "IMG_113_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 20.14,
+      "y_mm": 64.99,
+      "width_mm": 124.08,
+      "height_mm": 16.76,
+      "coverage_ratio": 0.033
+    },
+    {
+      "region_id": "IMG_113_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 34.7,
+      "y_mm": 175.85,
+      "width_mm": 47.4,
+      "height_mm": 36.9,
+      "coverage_ratio": 0.028
+    },
+    {
+      "region_id": "IMG_113_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 20.82,
+      "y_mm": 238.99,
+      "width_mm": 150.48,
+      "height_mm": 18.28,
+      "coverage_ratio": 0.044
+    }
+  ]
+}

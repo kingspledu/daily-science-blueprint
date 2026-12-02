@@ -1,0 +1,836 @@
+{
+  "page_id": "PAGE_080",
+  "page_number": 80,
+  "printed_page": "78",
+  "unit_id": "UNIT_004",
+  "big_idea_number": 4,
+  "week_number": 2,
+  "day_number": 1,
+  "section_id": "SEC_BI4_W2_D1",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 4 Week 2 Day 1 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_080.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.202
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037",
+    "BLOCK_038"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "9쬬`Y SCiet,",
+      "normalized_text": "9쬬`Y SCiet,",
+      "position": {
+        "x": 167.58,
+        "y": 22.85,
+        "width": 23.02,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "WeekIy Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 37.41,
+        "y": 35.54,
+        "width": 37.92,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day Why aren't stars always in the",
+      "normalized_text": "Day Why aren't stars always in the",
+      "position": {
+        "x": 15.57,
+        "y": 41.47,
+        "width": 130.17,
+        "height": 8.97,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 4",
+      "normalized_text": "Idea 4",
+      "position": {
+        "x": 169.78,
+        "y": 45.53,
+        "width": 19.81,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "same part 0f the sky at night?",
+      "normalized_text": "same part of the sky at night?",
+      "position": {
+        "x": 36.9,
+        "y": 51.28,
+        "width": 108.67,
+        "height": 7.28,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "We see stars at night. They look like tiny dots in the",
+      "normalized_text": "We see stars at night. They look like tiny dots in the",
+      "position": {
+        "x": 19.13,
+        "y": 69.06,
+        "width": 128.48,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 2",
+      "normalized_text": "WEEK 2",
+      "position": {
+        "x": 170.29,
+        "y": 73.12,
+        "width": 20.31,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "sky, but they are actually very big. They just look small",
+      "normalized_text": "sky, but they are actually very big. They just look small",
+      "position": {
+        "x": 10.66,
+        "y": 75.99,
+        "width": 133.56,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "because they are far away. Stars can be different sizes",
+      "normalized_text": "because they are far away. Stars can be different sizes",
+      "position": {
+        "x": 10.83,
+        "y": 83.1,
+        "width": 133.05,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "and different colors. They can be red, blue, or yellow.",
+      "normalized_text": "and different colors. They can be red, blue, or yellow.",
+      "position": {
+        "x": 10.83,
+        "y": 90.21,
+        "width": 131.53,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "VocabuIa『y",
+      "normalized_text": "VocabuIa『y",
+      "position": {
+        "x": 162.0,
+        "y": 93.6,
+        "width": 26.24,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. LOOk at the stars below. C010r the biggest stars",
+      "normalized_text": "A. LOOk at the stars below. C010r the biggest stars",
+      "position": {
+        "x": 16.93,
+        "y": 103.41,
+        "width": 113.24,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "stars",
+      "normalized_text": "stars",
+      "position": {
+        "x": 162.16,
+        "y": 102.4,
+        "width": 9.65,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "blue. CoIor the smallest stars red. Color the other",
+      "normalized_text": "blue. CoIor the smallest stars red. Color the other",
+      "position": {
+        "x": 23.7,
+        "y": 109.85,
+        "width": 111.04,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "big balls of very",
+      "normalized_text": "big balls of very",
+      "position": {
+        "x": 162.33,
+        "y": 107.48,
+        "width": 27.59,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "stars yellow.",
+      "normalized_text": "stars yellow.",
+      "position": {
+        "x": 23.53,
+        "y": 116.11,
+        "width": 27.08,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "h0t gas that give",
+      "normalized_text": "h0t gas that give",
+      "position": {
+        "x": 162.33,
+        "y": 113.23,
+        "width": 29.12,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "off light and heat",
+      "normalized_text": "off light and heat",
+      "position": {
+        "x": 162.33,
+        "y": 118.82,
+        "width": 29.62,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "0",
+      "normalized_text": "0",
+      "position": {
+        "x": 45.2,
+        "y": 133.37,
+        "width": 5.92,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "0",
+      "normalized_text": "0",
+      "position": {
+        "x": 61.62,
+        "y": 155.04,
+        "width": 6.94,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "0",
+      "normalized_text": "0",
+      "position": {
+        "x": 104.95,
+        "y": 159.1,
+        "width": 6.77,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "8. Read each sentence. Circle true or false.",
+      "normalized_text": "8. Read each sentence. Circle true or false.",
+      "position": {
+        "x": 17.44,
+        "y": 189.73,
+        "width": 96.32,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Stars are all the same size.",
+      "normalized_text": "1. Stars are all the same size.",
+      "position": {
+        "x": 23.19,
+        "y": 202.6,
+        "width": 71.43,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "true",
+      "normalized_text": "true",
+      "position": {
+        "x": 126.28,
+        "y": 203.78,
+        "width": 10.33,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "false",
+      "normalized_text": "false",
+      "position": {
+        "x": 145.24,
+        "y": 202.94,
+        "width": 11.68,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Stars can be pink, purple,",
+      "normalized_text": "2. Stars can be pink, purple,",
+      "position": {
+        "x": 23.02,
+        "y": 216.14,
+        "width": 70.08,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "or green.",
+      "normalized_text": "or green.",
+      "position": {
+        "x": 29.28,
+        "y": 224.77,
+        "width": 22.34,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "true",
+      "normalized_text": "true",
+      "position": {
+        "x": 126.28,
+        "y": 224.26,
+        "width": 10.33,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "false",
+      "normalized_text": "false",
+      "position": {
+        "x": 145.24,
+        "y": 223.58,
+        "width": 11.68,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. Stars 100k small because they",
+      "normalized_text": "3. Stars 100k small because they",
+      "position": {
+        "x": 23.02,
+        "y": 236.62,
+        "width": 80.07,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "are very far away.",
+      "normalized_text": "are very far away.",
+      "position": {
+        "x": 29.28,
+        "y": 243.73,
+        "width": 43.0,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "true",
+      "normalized_text": "true",
+      "position": {
+        "x": 126.28,
+        "y": 244.91,
+        "width": 10.33,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "false",
+      "normalized_text": "false",
+      "position": {
+        "x": 145.07,
+        "y": 244.06,
+        "width": 11.85,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "4. We see many stars during the day.",
+      "normalized_text": "4. We see many stars during the day.",
+      "position": {
+        "x": 22.85,
+        "y": 257.27,
+        "width": 92.59,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "true",
+      "normalized_text": "true",
+      "position": {
+        "x": 126.28,
+        "y": 258.28,
+        "width": 10.33,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "false",
+      "normalized_text": "false",
+      "position": {
+        "x": 145.07,
+        "y": 257.6,
+        "width": 11.85,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "78",
+      "normalized_text": "78",
+      "position": {
+        "x": 9.82,
+        "y": 274.7,
+        "width": 4.4,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_038",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 6872 • ㉢ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 6872 • ㉢ Evan-Moor Corp.",
+      "position": {
+        "x": 124.25,
+        "y": 275.38,
+        "width": 66.69,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_080_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 155.56,
+      "y_mm": 10.83,
+      "width_mm": 52.14,
+      "height_mm": 112.05,
+      "coverage_ratio": 0.094
+    },
+    {
+      "region_id": "IMG_080_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 10.66,
+      "y_mm": 35.54,
+      "width_mm": 139.31,
+      "height_mm": 24.88,
+      "coverage_ratio": 0.056
+    },
+    {
+      "region_id": "IMG_080_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 10.66,
+      "y_mm": 69.06,
+      "width_mm": 136.94,
+      "height_mm": 27.25,
+      "coverage_ratio": 0.06
+    },
+    {
+      "region_id": "IMG_080_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 16.93,
+      "y_mm": 103.41,
+      "width_mm": 117.81,
+      "height_mm": 17.94,
+      "coverage_ratio": 0.034
+    },
+    {
+      "region_id": "IMG_080_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 19.64,
+      "y_mm": 121.52,
+      "width_mm": 138.97,
+      "height_mm": 58.73,
+      "coverage_ratio": 0.131
+    }
+  ]
+}

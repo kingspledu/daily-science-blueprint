@@ -1,0 +1,33 @@
+{
+  "book_id": "BOOK_003",
+  "unit_id": "UNIT_000",
+  "title": "Front Matter & Cover",
+  "start_page": 1,
+  "end_page": 2,
+  "page_count": 2,
+  "vocabulary_blocks": [],
+  "pages": [
+    {
+      "page_id": "PAGE_001",
+      "page_number": 1,
+      "printed_page": "Cover",
+      "week_number": null,
+      "day_number": null,
+      "page_type": "cover",
+      "layout_id": "TPL_COVER",
+      "text_block_count": 6,
+      "full_text": "Daily Science Student Practice Book School Year"
+    },
+    {
+      "page_id": "PAGE_002",
+      "page_number": 2,
+      "printed_page": "Intro",
+      "week_number": null,
+      "day_number": null,
+      "page_type": "front_matter",
+      "layout_id": "TPL_FRONT_MATTER",
+      "text_block_count": 30,
+      "full_text": "Dear Student, Science is about asking the questions that interest us. This book is full of interesting questions—and answers—about the world around you. There are 6 units, 아, \"Big ldeas,” in this book. Each Big Idea explores topics that have *0 do with earth, life, or physical science. You will learn the answer to a different question every week. And you will do many different and fun activities, including SOtne experiments! Along with these big ideas, questions, and activities, you will learn new vocabulary words. These words will help you understand, and talk about, the things you learn. They'll also prepare you t0 d0 well in other classes. When you complete this book, you will know a lot about the world, and you'll be able to tell other people about it, t00! EMC 6873 man-Moor wo『ld. Reorder No. (5-Pack) EMC 6623 Common Core State Standards COrre/ated toState and 18 9394。-5746 contents@2예9"
+    }
+  ]
+}

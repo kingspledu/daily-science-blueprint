@@ -1,0 +1,596 @@
+{
+  "page_id": "PAGE_075",
+  "page_number": 75,
+  "printed_page": "73",
+  "unit_id": "UNIT_003",
+  "big_idea_number": 3,
+  "week_number": 1,
+  "day_number": 5,
+  "section_id": "SEC_BI3_W1_D5",
+  "page_type": "student_weekly_review",
+  "pedagogical_purpose": "Big Idea 3 Week 1 Day 5 cumulative weekly review and word-bank cloze",
+  "layout_id": "TPL_STUDENT_DAY_5",
+  "source_image": "assets/original_pages/page_075.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.096
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "9쬬`Y SCieoe",
+      "normalized_text": "9쬬`Y Science",
+      "position": {
+        "x": 173.9,
+        "y": 12.36,
+        "width": 24.72,
+        "height": 5.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "student_name_line",
+      "content_type": "form_label",
+      "original_text": "Name",
+      "normalized_text": "Name",
+      "position": {
+        "x": 17.1,
+        "y": 18.8,
+        "width": 9.14,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_name_line",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Weekly Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 42.5,
+        "y": 24.72,
+        "width": 38.1,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "BiS",
+      "normalized_text": "BiS",
+      "position": {
+        "x": 175.26,
+        "y": 23.37,
+        "width": 20.83,
+        "height": 11.18,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Day What causes day",
+      "normalized_text": "Day What causes day",
+      "position": {
+        "x": 21.34,
+        "y": 29.97,
+        "width": 86.53,
+        "height": 9.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "and night?",
+      "normalized_text": "and night?",
+      "position": {
+        "x": 41.99,
+        "y": 38.94,
+        "width": 42.84,
+        "height": 7.79,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 3",
+      "normalized_text": "Idea 3",
+      "position": {
+        "x": 176.1,
+        "y": 34.88,
+        "width": 19.13,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. L00k at the picture. Then complete",
+      "normalized_text": "1. L00k at the picture. Then complete",
+      "position": {
+        "x": 25.74,
+        "y": 58.76,
+        "width": 95.16,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 1",
+      "normalized_text": "WEEK 1",
+      "position": {
+        "x": 176.44,
+        "y": 62.48,
+        "width": 19.3,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "the sentences. Write the words.",
+      "normalized_text": "the sentences. Write the words.",
+      "position": {
+        "x": 31.16,
+        "y": 65.87,
+        "width": 81.11,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "day",
+      "normalized_text": "day",
+      "position": {
+        "x": 140.04,
+        "y": 83.31,
+        "width": 10.5,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "rotates",
+      "normalized_text": "rotates",
+      "position": {
+        "x": 134.79,
+        "y": 96.51,
+        "width": 20.83,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "night",
+      "normalized_text": "night",
+      "position": {
+        "x": 137.5,
+        "y": 108.03,
+        "width": 15.24,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Earth",
+      "normalized_text": "Earth",
+      "position": {
+        "x": 35.73,
+        "y": 133.43,
+        "width": 14.05,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "to make night and day.",
+      "normalized_text": "to make night and day.",
+      "position": {
+        "x": 113.11,
+        "y": 133.94,
+        "width": 64.01,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "The d09 is awake during the",
+      "normalized_text": "The d09 is awake during the",
+      "position": {
+        "x": 35.05,
+        "y": 153.58,
+        "width": 79.92,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "The d09 is asleep at",
+      "normalized_text": "The d09 is asleep at",
+      "position": {
+        "x": 34.88,
+        "y": 177.96,
+        "width": 57.23,
+        "height": 7.11,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Complete the sentences. Use the words from above.",
+      "normalized_text": "2. Complete the sentences. Use the words from above.",
+      "position": {
+        "x": 24.89,
+        "y": 196.25,
+        "width": 140.21,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "The Earth",
+      "normalized_text": "The Earth",
+      "position": {
+        "x": 34.88,
+        "y": 210.64,
+        "width": 26.92,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "like a spinning top.",
+      "normalized_text": "like a spinning top.",
+      "position": {
+        "x": 107.02,
+        "y": 210.98,
+        "width": 53.17,
+        "height": 7.11,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "When light from the sun hits Earth, it is",
+      "normalized_text": "When light from the sun hits Earth, it is",
+      "position": {
+        "x": 34.71,
+        "y": 223.34,
+        "width": 109.56,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "During the",
+      "normalized_text": "During the",
+      "position": {
+        "x": 35.22,
+        "y": 236.21,
+        "width": 29.63,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": ", we are on the other side.",
+      "normalized_text": ", we are on the other side.",
+      "position": {
+        "x": 106.68,
+        "y": 236.72,
+        "width": 73.66,
+        "height": 5.76,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "This is what causes day and night!",
+      "normalized_text": "This is what causes day and night!",
+      "position": {
+        "x": 34.71,
+        "y": 248.91,
+        "width": 95.33,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 5011 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 5011 • Daily Science",
+      "position": {
+        "x": 15.75,
+        "y": 263.81,
+        "width": 66.89,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Big ldea 3 • Week 7 73",
+      "normalized_text": "Big Idea 3 • Week 7 73",
+      "position": {
+        "x": 156.8,
+        "y": 264.65,
+        "width": 39.45,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_075_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 167.98,
+      "y_mm": 1.86,
+      "width_mm": 39.45,
+      "height_mm": 69.93,
+      "coverage_ratio": 0.048
+    },
+    {
+      "region_id": "IMG_075_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 16.76,
+      "y_mm": 21.17,
+      "width_mm": 113.45,
+      "height_mm": 28.28,
+      "coverage_ratio": 0.055
+    },
+    {
+      "region_id": "IMG_075_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 35.73,
+      "y_mm": 74.5,
+      "width_mm": 39.62,
+      "height_mm": 47.41,
+      "coverage_ratio": 0.032
+    },
+    {
+      "region_id": "IMG_075_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 35.73,
+      "y_mm": 123.61,
+      "width_mm": 141.39,
+      "height_mm": 17.1,
+      "coverage_ratio": 0.042
+    },
+    {
+      "region_id": "IMG_075_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 34.88,
+      "y_mm": 144.09,
+      "width_mm": 110.06,
+      "height_mm": 45.72,
+      "coverage_ratio": 0.087
+    }
+  ]
+}

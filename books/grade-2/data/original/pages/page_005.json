@@ -1,0 +1,607 @@
+{
+  "page_id": "PAGE_005",
+  "page_number": 5,
+  "printed_page": "3",
+  "unit_id": "UNIT_001",
+  "big_idea_number": 1,
+  "week_number": 1,
+  "day_number": 3,
+  "section_id": "SEC_BI1_W1_D3",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 1 Week 1 Day 3 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_005.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.112
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Weekly Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 40.12,
+        "y": 36.05,
+        "width": 37.75,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day Why d0 kangaroos carry",
+      "normalized_text": "Day Why d0 kangaroos carry",
+      "position": {
+        "x": 18.62,
+        "y": 41.81,
+        "width": 108.67,
+        "height": 9.48,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "their babies in pouches?",
+      "normalized_text": "their babies in pouches?",
+      "position": {
+        "x": 39.44,
+        "y": 51.79,
+        "width": 87.01,
+        "height": 7.45,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "When a kangaroo is born, it is small and helpless.",
+      "normalized_text": "When a kangaroo is born, it is small and helpless.",
+      "position": {
+        "x": 22.17,
+        "y": 69.39,
+        "width": 121.71,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 1",
+      "normalized_text": "WEEK 1",
+      "position": {
+        "x": 173.0,
+        "y": 74.13,
+        "width": 19.64,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "lt is the size 0f a jelly bean. lt crawls through its mother's",
+      "normalized_text": "It is the size of a jelly bean. It crawls through its mother's",
+      "position": {
+        "x": 14.05,
+        "y": 76.5,
+        "width": 135.08,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "fur until it reaches her pouch. There, it drinks her milk,",
+      "normalized_text": "fur until it reaches her pouch. There, it drinks her milk,",
+      "position": {
+        "x": 13.54,
+        "y": 83.44,
+        "width": 133.05,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "stays warm, and 9℃ws. The baby is protected inside the",
+      "normalized_text": "stays warm, and 9℃ws. The baby is protected inside the",
+      "position": {
+        "x": 13.54,
+        "y": 90.72,
+        "width": 139.31,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "pouch. AII marsupials spend time in their mothers' pouches.",
+      "normalized_text": "pouch. All marsupials spend time in their mothers' pouches.",
+      "position": {
+        "x": 13.71,
+        "y": 97.66,
+        "width": 144.22,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "0",
+      "normalized_text": "0",
+      "position": {
+        "x": 65.51,
+        "y": 142.17,
+        "width": 2.37,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A newborn kangaroo",
+      "normalized_text": "A newborn kangaroo",
+      "position": {
+        "x": 49.94,
+        "y": 166.04,
+        "width": 47.06,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "inside the pouch",
+      "normalized_text": "inside the pouch",
+      "position": {
+        "x": 50.27,
+        "y": 171.62,
+        "width": 36.39,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Fill in the bubble next tO the correct answer.",
+      "normalized_text": "Fill in the bubble next to the correct answer.",
+      "position": {
+        "x": 19.64,
+        "y": 186.35,
+        "width": 98.86,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. How does the baby kangaroo reach its mother's pouch?",
+      "normalized_text": "1. How does the baby kangaroo reach its mother's pouch?",
+      "position": {
+        "x": 25.9,
+        "y": 199.89,
+        "width": 145.75,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉦ lt hops.",
+      "normalized_text": "㉦ It hops.",
+      "position": {
+        "x": 32.33,
+        "y": 209.87,
+        "width": 25.22,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉭ lt crawls.",
+      "normalized_text": "㉭ It crawls.",
+      "position": {
+        "x": 75.33,
+        "y": 210.21,
+        "width": 28.27,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉢ The mother carries it.",
+      "normalized_text": "㉢ The mother carries it.",
+      "position": {
+        "x": 121.37,
+        "y": 210.55,
+        "width": 59.58,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Why does the baby kangaroo stay in its mother's pouch?",
+      "normalized_text": "2. Why does the baby kangaroo stay in its mother's pouch?",
+      "position": {
+        "x": 25.56,
+        "y": 225.45,
+        "width": 148.11,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉦ to get milk",
+      "normalized_text": "㉦ to get milk",
+      "position": {
+        "x": 31.99,
+        "y": 235.43,
+        "width": 33.85,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉭ tO stay warm",
+      "normalized_text": "㉭ to stay warm",
+      "position": {
+        "x": 83.28,
+        "y": 235.77,
+        "width": 38.59,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉢ both of these",
+      "normalized_text": "㉢ both of these",
+      "position": {
+        "x": 139.65,
+        "y": 236.11,
+        "width": 39.95,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. When a kangaroo is born, it is the size Of",
+      "normalized_text": "3. When a kangaroo is born, it is the size Of",
+      "position": {
+        "x": 25.39,
+        "y": 251.0,
+        "width": 108.5,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉦ a jelly bean",
+      "normalized_text": "㉦ a jelly bean",
+      "position": {
+        "x": 31.82,
+        "y": 260.99,
+        "width": 35.21,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉭ an apple",
+      "normalized_text": "㉭ an apple",
+      "position": {
+        "x": 84.81,
+        "y": 261.33,
+        "width": 28.61,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉢ a cupcake",
+      "normalized_text": "㉢ a cupcake",
+      "position": {
+        "x": 131.02,
+        "y": 261.67,
+        "width": 31.82,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 6872 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 6872 • Daily Science",
+      "position": {
+        "x": 12.36,
+        "y": 276.05,
+        "width": 67.37,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "3",
+      "normalized_text": "3",
+      "position": {
+        "x": 191.62,
+        "y": 276.73,
+        "width": 1.86,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_005_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 158.44,
+      "y_mm": 11.68,
+      "width_mm": 48.24,
+      "height_mm": 71.76,
+      "coverage_ratio": 0.056
+    },
+    {
+      "region_id": "IMG_005_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 13.71,
+      "y_mm": 35.88,
+      "width_mm": 129.16,
+      "height_mm": 25.22,
+      "coverage_ratio": 0.052
+    },
+    {
+      "region_id": "IMG_005_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 13.54,
+      "y_mm": 69.39,
+      "width_mm": 144.39,
+      "height_mm": 34.87,
+      "coverage_ratio": 0.081
+    },
+    {
+      "region_id": "IMG_005_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 60.6,
+      "y_mm": 109.0,
+      "width_mm": 115.11,
+      "height_mm": 67.19,
+      "coverage_ratio": 0.124
+    }
+  ]
+}

@@ -1,0 +1,663 @@
+{
+  "page_id": "PAGE_025",
+  "page_number": 25,
+  "printed_page": "23",
+  "unit_id": "UNIT_001",
+  "big_idea_number": 1,
+  "week_number": 5,
+  "day_number": 3,
+  "section_id": "SEC_BI1_W5_VISUAL_LITERACY",
+  "page_type": "unit_review_assessment",
+  "pedagogical_purpose": "Big Idea 1 Week 5 Unit Review — Visual Literacy",
+  "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+  "source_image": "assets/original_pages/page_025.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.106
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "9411월 SCieo",
+      "normalized_text": "9411월 Science",
+      "position": {
+        "x": 168.26,
+        "y": 24.54,
+        "width": 22.85,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Unit",
+      "normalized_text": "Unit",
+      "position": {
+        "x": 20.48,
+        "y": 41.64,
+        "width": 11.51,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "VisuaI Literacy",
+      "normalized_text": "Visual Literacy",
+      "position": {
+        "x": 41.13,
+        "y": 40.62,
+        "width": 33.52,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Revie",
+      "normalized_text": "Revie",
+      "position": {
+        "x": 16.25,
+        "y": 47.73,
+        "width": 14.56,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Life CycIes",
+      "normalized_text": "Life CycIes",
+      "position": {
+        "x": 40.8,
+        "y": 48.41,
+        "width": 40.12,
+        "height": 8.12,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 1",
+      "normalized_text": "Idea 1",
+      "position": {
+        "x": 170.46,
+        "y": 47.05,
+        "width": 18.79,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "You know that every plant and animal has a life",
+      "normalized_text": "You know that every plant and animal has a life",
+      "position": {
+        "x": 23.36,
+        "y": 69.22,
+        "width": 115.28,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 5",
+      "normalized_text": "WEEK 5",
+      "position": {
+        "x": 170.8,
+        "y": 74.64,
+        "width": 20.14,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "cycle, but living things aren't all the same. They 9℃w",
+      "normalized_text": "cycle, but living things aren't all the same. They grow",
+      "position": {
+        "x": 14.9,
+        "y": 76.16,
+        "width": 130.34,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "and change in different ways. The pictures below",
+      "normalized_text": "and change in different ways. The pictures below",
+      "position": {
+        "x": 14.73,
+        "y": 83.27,
+        "width": 121.54,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "show the life cycle of a f℃9.",
+      "normalized_text": "show the life cycle of a f℃9.",
+      "position": {
+        "x": 14.56,
+        "y": 90.38,
+        "width": 68.89,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "LOOk at each picture and read its caption. Then number the pictures",
+      "normalized_text": "LOOk at each picture and read its caption. Then number the pictures",
+      "position": {
+        "x": 14.56,
+        "y": 106.8,
+        "width": 152.01,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "in the correct order. The first one has been done for you.",
+      "normalized_text": "in the correct order. The first one has been done for you.",
+      "position": {
+        "x": 14.39,
+        "y": 113.23,
+        "width": 127.12,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "The Life Cycle of a Frog",
+      "normalized_text": "The Life Cycle of a Frog",
+      "position": {
+        "x": 77.19,
+        "y": 125.92,
+        "width": 54.68,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "1",
+      "normalized_text": "1",
+      "position": {
+        "x": 17.6,
+        "y": 135.06,
+        "width": 2.71,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A female f℃9 lays",
+      "normalized_text": "A female f℃9 lays",
+      "position": {
+        "x": 13.54,
+        "y": 183.3,
+        "width": 36.39,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "her eggs.",
+      "normalized_text": "her eggs.",
+      "position": {
+        "x": 13.71,
+        "y": 187.87,
+        "width": 18.28,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "The tadpole begins",
+      "normalized_text": "The tadpole begins",
+      "position": {
+        "x": 77.19,
+        "y": 183.98,
+        "width": 38.59,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "growing legs•",
+      "normalized_text": "growing legs•",
+      "position": {
+        "x": 77.36,
+        "y": 188.72,
+        "width": 26.91,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "The tadpole's legs get",
+      "normalized_text": "The tadpole's legs get",
+      "position": {
+        "x": 140.84,
+        "y": 184.49,
+        "width": 44.18,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "shorter.",
+      "normalized_text": "shorter.",
+      "position": {
+        "x": 140.84,
+        "y": 193.8,
+        "width": 15.07,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "longer and its tail gets",
+      "normalized_text": "longer and its tail gets",
+      "position": {
+        "x": 141.01,
+        "y": 189.06,
+        "width": 44.52,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A tadpole hatches",
+      "normalized_text": "A tadpole hatches",
+      "position": {
+        "x": 12.86,
+        "y": 251.0,
+        "width": 36.39,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "The tadpole becomes",
+      "normalized_text": "The tadpole becomes",
+      "position": {
+        "x": 76.68,
+        "y": 251.68,
+        "width": 43.16,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "from an egg•",
+      "normalized_text": "from an egg•",
+      "position": {
+        "x": 12.7,
+        "y": 255.57,
+        "width": 25.39,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "an adult frog.",
+      "normalized_text": "an adult frog.",
+      "position": {
+        "x": 76.68,
+        "y": 256.42,
+        "width": 27.08,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 6872 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 6872 • Daily Science",
+      "position": {
+        "x": 12.53,
+        "y": 276.22,
+        "width": 67.37,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "23",
+      "normalized_text": "23",
+      "position": {
+        "x": 189.59,
+        "y": 277.58,
+        "width": 4.06,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_025_08",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 155.56,
+      "y_mm": 12.02,
+      "width_mm": 52.14,
+      "height_mm": 72.27,
+      "coverage_ratio": 0.06
+    },
+    {
+      "region_id": "IMG_025_07",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 14.9,
+      "y_mm": 36.05,
+      "width_mm": 92.25,
+      "height_mm": 25.22,
+      "coverage_ratio": 0.037
+    },
+    {
+      "region_id": "IMG_025_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 14.56,
+      "y_mm": 69.22,
+      "width_mm": 130.85,
+      "height_mm": 27.59,
+      "coverage_ratio": 0.058
+    },
+    {
+      "region_id": "IMG_025_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 77.19,
+      "y_mm": 125.76,
+      "width_mm": 55.69,
+      "height_mm": 67.36,
+      "coverage_ratio": 0.06
+    },
+    {
+      "region_id": "IMG_025_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 13.37,
+      "y_mm": 132.36,
+      "width_mm": 56.2,
+      "height_mm": 59.92,
+      "coverage_ratio": 0.054
+    },
+    {
+      "region_id": "IMG_025_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 140.67,
+      "y_mm": 133.71,
+      "width_mm": 55.52,
+      "height_mm": 63.47,
+      "coverage_ratio": 0.057
+    },
+    {
+      "region_id": "IMG_025_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 12.7,
+      "y_mm": 204.29,
+      "width_mm": 56.2,
+      "height_mm": 55.85,
+      "coverage_ratio": 0.05
+    },
+    {
+      "region_id": "IMG_025_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 73.97,
+      "y_mm": 204.8,
+      "width_mm": 58.4,
+      "height_mm": 56.02,
+      "coverage_ratio": 0.052
+    }
+  ]
+}

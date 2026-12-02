@@ -1,0 +1,385 @@
+{
+  "page_id": "PAGE_074",
+  "page_number": 74,
+  "printed_page": "72",
+  "unit_id": "UNIT_003",
+  "big_idea_number": 3,
+  "week_number": 1,
+  "day_number": 4,
+  "section_id": "SEC_BI3_W1_D4",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 3 Week 1 Day 4 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_074.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.169
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "WeekIy Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 41.49,
+        "y": 24.21,
+        "width": 38.1,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day What causes day",
+      "normalized_text": "Day What causes day",
+      "position": {
+        "x": 20.32,
+        "y": 29.63,
+        "width": 86.53,
+        "height": 9.14,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "and night?",
+      "normalized_text": "and night?",
+      "position": {
+        "x": 41.15,
+        "y": 38.44,
+        "width": 42.84,
+        "height": 7.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Earth never stops rotating. SO we always have",
+      "normalized_text": "Earth never stops rotating. SO we always have",
+      "position": {
+        "x": 16.26,
+        "y": 58.42,
+        "width": 126.83,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 1",
+      "normalized_text": "WEEK 1",
+      "position": {
+        "x": 172.72,
+        "y": 61.13,
+        "width": 19.3,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "night and day!",
+      "normalized_text": "night and day!",
+      "position": {
+        "x": 16.26,
+        "y": 66.38,
+        "width": 39.45,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "L00k at the picture. Where is it day on Earth?",
+      "normalized_text": "L00k at the picture. Where is it day on Earth?",
+      "position": {
+        "x": 24.72,
+        "y": 83.31,
+        "width": 115.48,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Where is it night? Write the words from the box.",
+      "normalized_text": "Where is it night? Write the words from the box.",
+      "position": {
+        "x": 24.38,
+        "y": 90.42,
+        "width": 123.78,
+        "height": 5.76,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "day night",
+      "normalized_text": "day night",
+      "position": {
+        "x": 88.73,
+        "y": 103.8,
+        "width": 35.05,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "다 白 屳",
+      "normalized_text": "다 白 屳",
+      "position": {
+        "x": 51.48,
+        "y": 164.92,
+        "width": 27.43,
+        "height": 5.76,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "ØTaIk",
+      "normalized_text": "ØTaIk",
+      "position": {
+        "x": 25.4,
+        "y": 214.2,
+        "width": 19.81,
+        "height": 7.28,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "If it is day where you live, what do you think",
+      "normalized_text": "If it is day where you live, what do you think",
+      "position": {
+        "x": 34.04,
+        "y": 224.52,
+        "width": 111.59,
+        "height": 5.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "it is like on the other side of Earth? Why?",
+      "normalized_text": "it is like on the other side of Earth? Why?",
+      "position": {
+        "x": 34.2,
+        "y": 231.64,
+        "width": 104.98,
+        "height": 5.76,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "72 Big ldea 3 • Week 7",
+      "normalized_text": "72 Big Idea 3 • Week 7",
+      "position": {
+        "x": 16.09,
+        "y": 263.64,
+        "width": 39.45,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp.",
+      "position": {
+        "x": 130.05,
+        "y": 263.81,
+        "width": 66.72,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_074_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 130.05,
+      "y_mm": 1.86,
+      "width_mm": 77.38,
+      "height_mm": 271.93,
+      "coverage_ratio": 0.364
+    },
+    {
+      "region_id": "IMG_074_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 15.58,
+      "y_mm": 24.21,
+      "width_mm": 113.62,
+      "height_mm": 24.55,
+      "coverage_ratio": 0.048
+    },
+    {
+      "region_id": "IMG_074_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 16.26,
+      "y_mm": 58.42,
+      "width_mm": 126.83,
+      "height_mm": 14.56,
+      "coverage_ratio": 0.032
+    },
+    {
+      "region_id": "IMG_074_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 40.47,
+      "y_mm": 116.33,
+      "width_mm": 138.0,
+      "height_mm": 81.45,
+      "coverage_ratio": 0.194
+    },
+    {
+      "region_id": "IMG_074_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 154.43,
+      "y_mm": 121.74,
+      "width_mm": 31.16,
+      "height_mm": 30.82,
+      "coverage_ratio": 0.017
+    },
+    {
+      "region_id": "IMG_074_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 25.06,
+      "y_mm": 213.86,
+      "width_mm": 128.69,
+      "height_mm": 27.6,
+      "coverage_ratio": 0.061
+    }
+  ]
+}

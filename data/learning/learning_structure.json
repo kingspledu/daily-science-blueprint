@@ -1,0 +1,48 @@
+{
+  "book_id": "BOOK_001",
+  "grade_level": 1,
+  "curriculum_model": "6 Big Ideas × 5 Weeks (4 Inquiry Weeks + 1 Unit Review Week) = 30 Weeks",
+  "weekly_cycle": [
+    {
+      "day": 1,
+      "role": "Concept Introduction",
+      "new_vocab": "1-2 terms",
+      "focus": "Introduce Weekly Question & core observation"
+    },
+    {
+      "day": 2,
+      "role": "Classification / Mechanism",
+      "new_vocab": "1-2 terms",
+      "focus": "Categorize examples or explain how a process works"
+    },
+    {
+      "day": 3,
+      "role": "Application / Cause-Effect",
+      "new_vocab": "1-2 terms",
+      "focus": "Apply principle to specific organism, material, or system"
+    },
+    {
+      "day": 4,
+      "role": "Synthesis / Check",
+      "new_vocab": "1 term",
+      "focus": "Connect concepts via multiple-choice, listing, or constructed response"
+    },
+    {
+      "day": 5,
+      "role": "Cumulative Weekly Review",
+      "new_vocab": "0 terms",
+      "focus": "Visual check + Yes/No or True/False + Word Bank cloze"
+    }
+  ],
+  "unit_review_cycle": [
+    "Comprehension",
+    "Vocabulary",
+    "Visual Literacy",
+    "Hands-on Activity"
+  ],
+  "science_domains": [
+    "Life Science (Big Ideas 1–2)",
+    "Earth & Space Science (Big Ideas 3–4)",
+    "Physical Science (Big Ideas 5–6)"
+  ]
+}

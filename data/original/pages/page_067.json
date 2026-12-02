@@ -1,0 +1,518 @@
+{
+  "page_id": "PAGE_067",
+  "page_number": 67,
+  "printed_page": "65",
+  "unit_id": "UNIT_002",
+  "big_idea_number": 2,
+  "week_number": 5,
+  "day_number": 4,
+  "section_id": "SEC_BI2_W5_HANDS_ON_ACTIVITY",
+  "page_type": "unit_review_hands_on",
+  "pedagogical_purpose": "Big Idea 2 Week 5 Unit Review — Hands-on Activity",
+  "layout_id": "TPL_HANDS_ON_ACTIVITY",
+  "source_image": "assets/original_pages/page_067.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.096
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "9구LY SCieo",
+      "normalized_text": "9구LY Science",
+      "position": {
+        "x": 171.7,
+        "y": 10.5,
+        "width": 22.69,
+        "height": 5.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "student_name_line",
+      "content_type": "form_label",
+      "original_text": "Name",
+      "normalized_text": "Name",
+      "position": {
+        "x": 15.07,
+        "y": 18.63,
+        "width": 8.97,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_name_line",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "BiS",
+      "normalized_text": "BiS",
+      "position": {
+        "x": 173.06,
+        "y": 21.67,
+        "width": 20.83,
+        "height": 11.01,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Unit",
+      "normalized_text": "Unit",
+      "position": {
+        "x": 19.98,
+        "y": 29.46,
+        "width": 11.18,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Hands-on Activity",
+      "normalized_text": "Hands-on Activity",
+      "position": {
+        "x": 39.96,
+        "y": 27.94,
+        "width": 41.32,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Review [00k at a Leaf",
+      "normalized_text": "Review [00k at a Leaf",
+      "position": {
+        "x": 15.24,
+        "y": 35.39,
+        "width": 80.43,
+        "height": 6.27,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 2",
+      "normalized_text": "Idea 2",
+      "position": {
+        "x": 173.9,
+        "y": 33.19,
+        "width": 19.3,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A scientist looks closely at things. L00k closely at",
+      "normalized_text": "A scientist looks closely at things. L00k closely at",
+      "position": {
+        "x": 14.9,
+        "y": 60.28,
+        "width": 124.97,
+        "height": 5.76,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 5",
+      "normalized_text": "WEEK 5",
+      "position": {
+        "x": 174.41,
+        "y": 60.79,
+        "width": 19.98,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "a leaf. Use the questions t0 help you. Then draw",
+      "normalized_text": "a leaf. Use the questions t0 help you. Then draw",
+      "position": {
+        "x": 15.07,
+        "y": 66.54,
+        "width": 122.93,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "and label what you learn.",
+      "normalized_text": "and label what you learn.",
+      "position": {
+        "x": 15.07,
+        "y": 72.98,
+        "width": 63.16,
+        "height": 5.76,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "section_heading",
+      "content_type": "heading",
+      "original_text": "What You Need 1. Touch the leaf. ls it rough or smooth?",
+      "normalized_text": "What You Need 1. Touch the leaf. ls it rough or smooth?",
+      "position": {
+        "x": 14.9,
+        "y": 85.0,
+        "width": 163.06,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_section_heading",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "•aleaf",
+      "normalized_text": "•aleaf",
+      "position": {
+        "x": 15.24,
+        "y": 93.47,
+        "width": 18.46,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "• a hand lens",
+      "normalized_text": "• a hand lens",
+      "position": {
+        "x": 15.24,
+        "y": 102.27,
+        "width": 33.36,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Listen. What sounds can you make",
+      "normalized_text": "2. Listen. What sounds can you make",
+      "position": {
+        "x": 66.55,
+        "y": 110.4,
+        "width": 103.97,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "ㆍ crayons",
+      "normalized_text": "ㆍ crayons",
+      "position": {
+        "x": 15.24,
+        "y": 112.77,
+        "width": 23.71,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "with your leaf?",
+      "normalized_text": "with your leaf?",
+      "position": {
+        "x": 72.81,
+        "y": 121.07,
+        "width": 40.64,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. SmeII. What does your leaf smell like?",
+      "normalized_text": "3. SmeII. What does your leaf smell like?",
+      "position": {
+        "x": 66.55,
+        "y": 135.8,
+        "width": 112.94,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "4. Can you find lines, bumps, or holes?",
+      "normalized_text": "4. Can you find lines, bumps, or holes?",
+      "position": {
+        "x": 66.55,
+        "y": 161.37,
+        "width": 108.88,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Use crayons tO make a",
+      "normalized_text": "Use crayons to make a",
+      "position": {
+        "x": 15.24,
+        "y": 185.92,
+        "width": 56.89,
+        "height": 5.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "rubbing of your leaf.",
+      "normalized_text": "rubbing of your leaf.",
+      "position": {
+        "x": 15.07,
+        "y": 192.18,
+        "width": 51.65,
+        "height": 5.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 5011 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 5011 • Daily Science",
+      "position": {
+        "x": 14.9,
+        "y": 263.13,
+        "width": 66.89,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Big ldea 2 • Week 5 65",
+      "normalized_text": "Big Idea 2 • Week 5 65",
+      "position": {
+        "x": 155.95,
+        "y": 262.79,
+        "width": 39.62,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_067_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 0.0,
+      "y_mm": 1.86,
+      "width_mm": 128.69,
+      "height_mm": 271.93,
+      "coverage_ratio": 0.605
+    },
+    {
+      "region_id": "IMG_067_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 164.42,
+      "y_mm": 2.03,
+      "width_mm": 43.01,
+      "height_mm": 123.27,
+      "coverage_ratio": 0.092
+    },
+    {
+      "region_id": "IMG_067_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 14.9,
+      "y_mm": 60.28,
+      "width_mm": 124.97,
+      "height_mm": 18.46,
+      "coverage_ratio": 0.04
+    }
+  ]
+}

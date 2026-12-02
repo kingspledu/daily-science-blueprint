@@ -1,0 +1,507 @@
+{
+  "page_id": "PAGE_014",
+  "page_number": 14,
+  "printed_page": "12",
+  "unit_id": "UNIT_001",
+  "big_idea_number": 1,
+  "week_number": 1,
+  "day_number": 4,
+  "section_id": "SEC_BI1_W1_D4",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 1 Week 1 Day 4 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_014.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.079
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "student_name_line",
+      "content_type": "form_label",
+      "original_text": "Name",
+      "normalized_text": "Name",
+      "position": {
+        "x": 14.73,
+        "y": 17.44,
+        "width": 9.31,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_name_line",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Day Weekly Question",
+      "normalized_text": "Day Weekly Question",
+      "position": {
+        "x": 19.3,
+        "y": 28.45,
+        "width": 59.27,
+        "height": 7.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "4 Can a 『0(k 9 row?",
+      "normalized_text": "4 Can a 『0(k 9 row?",
+      "position": {
+        "x": 23.2,
+        "y": 36.07,
+        "width": 85.68,
+        "height": 7.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A rock is nonliving. lt does not 9[OW",
+      "normalized_text": "A rock is nonliving. It does not grow",
+      "position": {
+        "x": 14.56,
+        "y": 57.74,
+        "width": 101.94,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 1",
+      "normalized_text": "WEEK 1",
+      "position": {
+        "x": 171.53,
+        "y": 61.46,
+        "width": 19.47,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "and change. lt does not need food,",
+      "normalized_text": "and change. It does not need food,",
+      "position": {
+        "x": 14.9,
+        "y": 65.36,
+        "width": 98.04,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "water, air.",
+      "normalized_text": "water, air.",
+      "position": {
+        "x": 14.56,
+        "y": 73.66,
+        "width": 33.36,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Put an )( on the nonliving things.",
+      "normalized_text": "1. Put an )( on the nonliving things.",
+      "position": {
+        "x": 23.71,
+        "y": 86.19,
+        "width": 88.56,
+        "height": 5.76,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "vocabulary_header",
+      "content_type": "heading",
+      "original_text": "Vocabulary",
+      "normalized_text": "Vocabulary",
+      "position": {
+        "x": 161.2,
+        "y": 82.12,
+        "width": 26.08,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_HEAD",
+      "slot_id": "slot_vocab_header",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "nonliving",
+      "normalized_text": "nonliving",
+      "position": {
+        "x": 161.37,
+        "y": 90.42,
+        "width": 17.78,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "not having life",
+      "normalized_text": "not having life",
+      "position": {
+        "x": 161.54,
+        "y": 96.01,
+        "width": 24.21,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. How are all nonliving things alike?",
+      "normalized_text": "2. How are all nonliving things alike?",
+      "position": {
+        "x": 23.71,
+        "y": 124.11,
+        "width": 92.28,
+        "height": 5.76,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Fill in the bubble next to the correct answer.",
+      "normalized_text": "Fill in the bubble next to the correct answer.",
+      "position": {
+        "x": 29.8,
+        "y": 131.23,
+        "width": 112.44,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉦ They don't need food, water, or air.",
+      "normalized_text": "㉦ They don't need food, water, or air.",
+      "position": {
+        "x": 34.2,
+        "y": 143.25,
+        "width": 107.19,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉭ They move and breathe.",
+      "normalized_text": "㉭ They move and breathe.",
+      "position": {
+        "x": 34.2,
+        "y": 153.92,
+        "width": 76.54,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "㉢ They 9[ow and change.",
+      "normalized_text": "㉢ They 9[ow and change.",
+      "position": {
+        "x": 34.2,
+        "y": 164.58,
+        "width": 74.0,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. List four nonliving things in your classroom.",
+      "normalized_text": "3. List four nonliving things in your classroom.",
+      "position": {
+        "x": 23.71,
+        "y": 181.69,
+        "width": 115.99,
+        "height": 5.76,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "4. Complete the sentence. Write the word.",
+      "normalized_text": "4. Complete the sentence. Write the word.",
+      "position": {
+        "x": 23.71,
+        "y": 225.03,
+        "width": 108.54,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A rock is",
+      "normalized_text": "A rock is",
+      "position": {
+        "x": 33.7,
+        "y": 244.67,
+        "width": 24.04,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "12",
+      "normalized_text": "12",
+      "position": {
+        "x": 14.73,
+        "y": 263.3,
+        "width": 4.06,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Big ldea • Week 7",
+      "normalized_text": "Big Idea • Week 7",
+      "position": {
+        "x": 24.04,
+        "y": 263.47,
+        "width": 30.14,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp.",
+      "position": {
+        "x": 128.35,
+        "y": 263.81,
+        "width": 66.89,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_014_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 163.74,
+      "y_mm": 10.84,
+      "width_mm": 35.9,
+      "height_mm": 58.92,
+      "coverage_ratio": 0.037
+    },
+    {
+      "region_id": "IMG_014_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 14.39,
+      "y_mm": 24.38,
+      "width_mm": 113.79,
+      "height_mm": 24.21,
+      "coverage_ratio": 0.048
+    },
+    {
+      "region_id": "IMG_014_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 14.56,
+      "y_mm": 57.74,
+      "width_mm": 101.94,
+      "height_mm": 21.5,
+      "coverage_ratio": 0.038
+    },
+    {
+      "region_id": "IMG_014_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 33.7,
+      "y_mm": 234.51,
+      "width_mm": 102.78,
+      "height_mm": 21.5,
+      "coverage_ratio": 0.038
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "project_id": "REPRO_DS_G1_001",
+  "target_book_id": "BOOK_001",
+  "grade_level": 1,
+  "new_theme": "Ocean Explorers: How Sea Creatures Survive",
+  "notes": "Demonstrates 100% fixed edition geometry & slot preservation with completely original science content.",
+  "units": [
+    {
+      "unit_id": "UNIT_001",
+      "big_idea_number": 1,
+      "big_idea_statement": "Ocean animals have special body parts that help them live in water.",
+      "pages": [
+        {
+          "page_id": "PAGE_011",
+          "layout_id": "TPL_STUDENT_DAY_1_4",
+          "day_label": "Day 1",
+          "week_number": 1,
+          "big_idea_number": 1,
+          "slots": {
+            "eyebrow": "Weekly Question",
+            "weekly_question": "How do sea turtles swim?",
+            "vocabulary_items": [
+              {
+                "term": "flipper",
+                "definition": "a flat body part used for swimming"
+              }
+            ],
+            "science_intro": "A sea turtle lives in the ocean. It has flat **flippers** instead of feet. Flippers push water so the turtle can swim fast.",
+            "illustration_caption": "Labeled B&W line art of a sea turtle showing front and back flippers",
+            "activities": [
+              {
+                "label": "1.",
+                "prompt": "Circle the ocean animals that have flippers.",
+                "type": "visual_choice",
+                "items": [
+                  "Sea Turtle",
+                  "Penguin",
+                  "Cat",
+                  "Seal"
+                ]
+              },
+              {
+                "label": "2.",
+                "prompt": "Complete the sentence. Write the word.",
+                "type": "cloze",
+                "items": [
+                  "A sea turtle swims with its ______________."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "PAGE_014",
+          "layout_id": "TPL_STUDENT_DAY_1_4",
+          "day_label": "Day 4",
+          "week_number": 1,
+          "big_idea_number": 1,
+          "slots": {
+            "eyebrow": "Weekly Question",
+            "weekly_question": "How do sea turtles swim?",
+            "vocabulary_items": [
+              {
+                "term": "shell",
+                "definition": "a hard cover that keeps an animal safe"
+              }
+            ],
+            "science_intro": "A sea turtle has a smooth, flat **shell**. The smooth shape helps the turtle glide through the water easily.",
+            "illustration_caption": "Side-view line art of sea turtle gliding through water arrows",
+            "activities": [
+              {
+                "label": "1.",
+                "prompt": "How does a sea turtle's shell help it swim? Fill in the bubble.",
+                "type": "bubble_mc",
+                "items": [
+                  "A. It is smooth and flat.",
+                  "B. It is tall and heavy.",
+                  "C. It has sharp spikes."
+                ]
+              },
+              {
+                "label": "2.",
+                "prompt": "List two things that help a sea turtle in the ocean.",
+                "type": "write_lines",
+                "items": [
+                  "1. ________________________",
+                  "2. ________________________"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "PAGE_015",
+          "layout_id": "TPL_STUDENT_DAY_5",
+          "day_label": "Day 5",
+          "week_number": 1,
+          "big_idea_number": 1,
+          "slots": {
+            "eyebrow": "Weekly Question",
+            "weekly_question": "How do sea turtles swim?",
+            "vocabulary_items": [],
+            "visual_review_prompt": "1. Color the animal that swims in the ocean.",
+            "visual_choices": [
+              "Land Tortoise",
+              "Sea Turtle"
+            ],
+            "boolean_prompt": "2. Circle yes or no.",
+            "boolean_items": [
+              {
+                "statement": "Sea turtles have flat flippers.",
+                "mode": "yes / no"
+              },
+              {
+                "statement": "Sea turtles walk fast on land.",
+                "mode": "yes / no"
+              },
+              {
+                "statement": "A smooth shell helps turtles glide.",
+                "mode": "yes / no"
+              }
+            ],
+            "word_bank": [
+              "flipper",
+              "shell",
+              "ocean"
+            ],
+            "cloze_sentences": [
+              "A sea turtle lives in the ______________.",
+              "It pushes water with each ______________.",
+              "Its hard ______________ keeps it safe."
+            ]
+          }
+        },
+        {
+          "page_id": "PAGE_037",
+          "layout_id": "TPL_HANDS_ON_ACTIVITY",
+          "day_label": "Unit Review",
+          "week_number": 5,
+          "big_idea_number": 1,
+          "slots": {
+            "eyebrow": "Hands-on Activity",
+            "weekly_question": "Test a Flipper!",
+            "intro": "You can see why flat flippers push more water than fingers. Try this test.",
+            "materials": [
+              "plastic tub of water",
+              "plastic fork",
+              "plastic spoon",
+              "towel"
+            ],
+            "steps": [
+              "Pull the fork through the water. Feel how much water moves.",
+              "Pull the flat spoon through the water.",
+              "Compare which tool pushed more water.",
+              "Draw what happened below!"
+            ],
+            "discovery_prompt": "Circle the tool that moved more water like a sea turtle's flipper:  Fork   /   Spoon",
+            "talk_prompt": "Tell your partner why a wide, flat flipper helps a sea turtle swim."
+          }
+        }
+      ]
+    }
+  ]
+}

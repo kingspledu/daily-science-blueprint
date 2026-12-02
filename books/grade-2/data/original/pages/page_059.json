@@ -1,0 +1,596 @@
+{
+  "page_id": "PAGE_059",
+  "page_number": 59,
+  "printed_page": "57",
+  "unit_id": "UNIT_003",
+  "big_idea_number": 3,
+  "week_number": 2,
+  "day_number": 4,
+  "section_id": "SEC_BI3_W2_D4",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 3 Week 2 Day 4 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_059.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.104
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCieo",
+      "normalized_text": "Science",
+      "position": {
+        "x": 179.43,
+        "y": 23.86,
+        "width": 11.0,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Weekly Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 40.63,
+        "y": 35.88,
+        "width": 37.58,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day How much water is",
+      "normalized_text": "Day How much water is",
+      "position": {
+        "x": 18.79,
+        "y": 41.81,
+        "width": 96.66,
+        "height": 7.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "there on Earth?",
+      "normalized_text": "there on Earth?",
+      "position": {
+        "x": 39.95,
+        "y": 50.95,
+        "width": 61.11,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 3",
+      "normalized_text": "Idea 3",
+      "position": {
+        "x": 169.61,
+        "y": 46.38,
+        "width": 19.47,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Plants, animals, and people need fresh water.",
+      "normalized_text": "Plants, animals, and people need fresh water.",
+      "position": {
+        "x": 22.68,
+        "y": 69.56,
+        "width": 108.84,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK",
+      "normalized_text": "WEEK",
+      "position": {
+        "x": 169.95,
+        "y": 73.96,
+        "width": 15.4,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "But most ofthe water on Earth is t00 salty tO drink.",
+      "normalized_text": "But most ofthe water on Earth is t00 salty to drink.",
+      "position": {
+        "x": 14.22,
+        "y": 76.67,
+        "width": 122.55,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Most of the fresh water is frozen in ice caps and",
+      "normalized_text": "Most of the fresh water is frozen in ice caps and",
+      "position": {
+        "x": 14.05,
+        "y": 83.61,
+        "width": 117.14,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "glaciers, SO we can't drink that, either. That is why",
+      "normalized_text": "glaciers, SO we can't drink that, either. That is why",
+      "position": {
+        "x": 13.88,
+        "y": 90.72,
+        "width": 121.88,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "it is very important not tO waste the little water",
+      "normalized_text": "it is very important not to waste the little water",
+      "position": {
+        "x": 13.88,
+        "y": 98.17,
+        "width": 115.61,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "we can drink. We must keep it clean, t00.",
+      "normalized_text": "we can drink. We must keep it clean, t00.",
+      "position": {
+        "x": 13.54,
+        "y": 104.94,
+        "width": 101.73,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. Read each sentence. Circle yes or no.",
+      "normalized_text": "A. Read each sentence. Circle yes or no.",
+      "position": {
+        "x": 19.64,
+        "y": 118.14,
+        "width": 89.88,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. AII of Earth's water is fresh.",
+      "normalized_text": "1. All of Earth's water is fresh.",
+      "position": {
+        "x": 26.24,
+        "y": 131.0,
+        "width": 72.96,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "yes",
+      "normalized_text": "yes",
+      "position": {
+        "x": 129.83,
+        "y": 133.54,
+        "width": 8.13,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "no",
+      "normalized_text": "no",
+      "position": {
+        "x": 146.93,
+        "y": 133.54,
+        "width": 5.92,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. MOSt Of the fresh water is frozen.",
+      "normalized_text": "2. MOSt Of the fresh water is frozen.",
+      "position": {
+        "x": 25.9,
+        "y": 144.54,
+        "width": 87.85,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "yes",
+      "normalized_text": "yes",
+      "position": {
+        "x": 129.83,
+        "y": 146.91,
+        "width": 8.13,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. Plants need fresh water, but people",
+      "normalized_text": "3. Plants need fresh water, but people",
+      "position": {
+        "x": 25.73,
+        "y": 157.91,
+        "width": 95.13,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "can drink fresh and salty water.",
+      "normalized_text": "can drink fresh and salty water.",
+      "position": {
+        "x": 32.16,
+        "y": 165.19,
+        "width": 76.85,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "yes",
+      "normalized_text": "yes",
+      "position": {
+        "x": 129.66,
+        "y": 167.39,
+        "width": 8.13,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "B. Write about one way you can help save water",
+      "normalized_text": "B. Write about one way you can help save water",
+      "position": {
+        "x": 19.64,
+        "y": 181.61,
+        "width": 107.66,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "or keep water clean. Draw a picture tO 90",
+      "normalized_text": "or keep water clean. Draw a picture to 90",
+      "position": {
+        "x": 25.56,
+        "y": 187.87,
+        "width": 93.27,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "with your writing.",
+      "normalized_text": "with your writing.",
+      "position": {
+        "x": 25.22,
+        "y": 194.3,
+        "width": 39.1,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 6872 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 6872 • Daily Science",
+      "position": {
+        "x": 12.02,
+        "y": 275.71,
+        "width": 67.2,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "57",
+      "normalized_text": "57",
+      "position": {
+        "x": 189.08,
+        "y": 276.73,
+        "width": 4.06,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_059_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 154.72,
+      "y_mm": 11.34,
+      "width_mm": 52.48,
+      "height_mm": 72.27,
+      "coverage_ratio": 0.061
+    },
+    {
+      "region_id": "IMG_059_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 13.88,
+      "y_mm": 35.71,
+      "width_mm": 113.41,
+      "height_mm": 25.22,
+      "coverage_ratio": 0.046
+    },
+    {
+      "region_id": "IMG_059_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 13.54,
+      "y_mm": 69.56,
+      "width_mm": 123.23,
+      "height_mm": 41.47,
+      "coverage_ratio": 0.082
+    },
+    {
+      "region_id": "IMG_059_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 19.64,
+      "y_mm": 181.44,
+      "width_mm": 107.66,
+      "height_mm": 18.11,
+      "coverage_ratio": 0.031
+    },
+    {
+      "region_id": "IMG_059_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 135.42,
+      "y_mm": 182.62,
+      "width_mm": 58.74,
+      "height_mm": 82.76,
+      "coverage_ratio": 0.078
+    }
+  ]
+}

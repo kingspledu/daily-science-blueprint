@@ -1,0 +1,498 @@
+{
+  "page_id": "PAGE_127",
+  "page_number": 127,
+  "printed_page": "125",
+  "unit_id": "UNIT_006",
+  "big_idea_number": 6,
+  "week_number": 1,
+  "day_number": 5,
+  "section_id": "SEC_BI6_W1_D5",
+  "page_type": "student_weekly_review",
+  "pedagogical_purpose": "Big Idea 6 Week 1 Day 5 cumulative weekly review and word-bank cloze",
+  "layout_id": "TPL_STUDENT_DAY_5",
+  "source_image": "assets/original_pages/page_127.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.098
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCieo",
+      "normalized_text": "Science",
+      "position": {
+        "x": 181.8,
+        "y": 22.17,
+        "width": 10.83,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Weekly Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 39.27,
+        "y": 34.7,
+        "width": 37.58,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Day • Where does lightning",
+      "normalized_text": "Day • Where does lightning",
+      "position": {
+        "x": 17.6,
+        "y": 40.11,
+        "width": 106.13,
+        "height": 9.48,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 6",
+      "normalized_text": "Idea 6",
+      "position": {
+        "x": 171.81,
+        "y": 44.85,
+        "width": 19.81,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "come from 7",
+      "normalized_text": "come from 7",
+      "position": {
+        "x": 38.76,
+        "y": 49.59,
+        "width": 46.72,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. Use the words in the box to complete the paragraph•",
+      "normalized_text": "A. Use the words in the box to complete the paragraph•",
+      "position": {
+        "x": 18.96,
+        "y": 65.5,
+        "width": 125.43,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 1",
+      "normalized_text": "WEEK 1",
+      "position": {
+        "x": 172.32,
+        "y": 72.44,
+        "width": 19.64,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "charge protons electrons static",
+      "normalized_text": "charge protons electrons static",
+      "position": {
+        "x": 33.01,
+        "y": 78.03,
+        "width": 102.24,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Sari's class is studying electricity. T0day she learned that",
+      "normalized_text": "Sari's class is studying electricity. T0day she learned that",
+      "position": {
+        "x": 34.36,
+        "y": 94.95,
+        "width": 131.02,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "lightning is an example Of",
+      "normalized_text": "lightning is an example Of",
+      "position": {
+        "x": 25.73,
+        "y": 106.97,
+        "width": 60.26,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "electricity,",
+      "normalized_text": "electricity,",
+      "position": {
+        "x": 142.02,
+        "y": 107.48,
+        "width": 23.36,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "which occurs when partS Of an atom called",
+      "normalized_text": "which occurs when partS Of an atom called",
+      "position": {
+        "x": 25.22,
+        "y": 118.99,
+        "width": 99.87,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "and",
+      "normalized_text": "and",
+      "position": {
+        "x": 25.39,
+        "y": 131.0,
+        "width": 8.63,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "pull on each other. These parts have",
+      "normalized_text": "pull on each other. These parts have",
+      "position": {
+        "x": 90.73,
+        "y": 131.34,
+        "width": 84.81,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "an opposite",
+      "normalized_text": "an opposite",
+      "position": {
+        "x": 25.22,
+        "y": 143.53,
+        "width": 28.1,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "B. Write true or false.",
+      "normalized_text": "B. Write true or false.",
+      "position": {
+        "x": 19.3,
+        "y": 161.13,
+        "width": 48.58,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Thunder and lightning make atoms.",
+      "normalized_text": "1. Thunder and lightning make atoms.",
+      "position": {
+        "x": 25.22,
+        "y": 172.13,
+        "width": 90.22,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Atoms have protons and electrons.",
+      "normalized_text": "2. Atoms have protons and electrons.",
+      "position": {
+        "x": 24.88,
+        "y": 184.32,
+        "width": 88.87,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. Lightning is a giant spark Of static electricity.",
+      "normalized_text": "3. Lightning is a giant spark Of static electricity.",
+      "position": {
+        "x": 24.88,
+        "y": 196.16,
+        "width": 110.37,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "C. Label the diagram below. Write atom, electron, and 한0ton.",
+      "normalized_text": "C. Label the diagram below. Write atom, electron, and 한0ton.",
+      "position": {
+        "x": 18.96,
+        "y": 214.28,
+        "width": 140.84,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "position": {
+        "x": 12.02,
+        "y": 274.36,
+        "width": 67.2,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "125",
+      "normalized_text": "125",
+      "position": {
+        "x": 186.71,
+        "y": 274.87,
+        "width": 6.43,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_127_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 157.76,
+      "y_mm": 11.17,
+      "width_mm": 49.09,
+      "height_mm": 70.75,
+      "coverage_ratio": 0.056
+    },
+    {
+      "region_id": "IMG_127_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 12.86,
+      "y_mm": 34.53,
+      "width_mm": 127.29,
+      "height_mm": 24.88,
+      "coverage_ratio": 0.051
+    },
+    {
+      "region_id": "IMG_127_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 24.88,
+      "y_mm": 224.26,
+      "width_mm": 146.76,
+      "height_mm": 34.36,
+      "coverage_ratio": 0.081
+    }
+  ]
+}

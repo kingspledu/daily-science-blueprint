@@ -1,0 +1,816 @@
+{
+  "book_id": "BOOK_001",
+  "unit_id": "UNIT_003",
+  "title": "Big Idea 3: The sun, moon, and stars are objects in our sky.",
+  "start_page": 68,
+  "end_page": 97,
+  "page_count": 30,
+  "vocabulary_blocks": [
+    {
+      "page_id": "PAGE_071",
+      "week": 1,
+      "day": 1,
+      "text": "Earth"
+    },
+    {
+      "page_id": "PAGE_071",
+      "week": 1,
+      "day": 1,
+      "text": "the planet we"
+    },
+    {
+      "page_id": "PAGE_071",
+      "week": 1,
+      "day": 1,
+      "text": "on"
+    },
+    {
+      "page_id": "PAGE_071",
+      "week": 1,
+      "day": 1,
+      "text": "rotates"
+    },
+    {
+      "page_id": "PAGE_071",
+      "week": 1,
+      "day": 1,
+      "text": "spins around"
+    },
+    {
+      "page_id": "PAGE_072",
+      "week": 1,
+      "day": 2,
+      "text": "day"
+    },
+    {
+      "page_id": "PAGE_072",
+      "week": 1,
+      "day": 2,
+      "text": "the time after"
+    },
+    {
+      "page_id": "PAGE_072",
+      "week": 1,
+      "day": 2,
+      "text": "the sun rises and"
+    },
+    {
+      "page_id": "PAGE_072",
+      "week": 1,
+      "day": 2,
+      "text": "before it sets,"
+    },
+    {
+      "page_id": "PAGE_072",
+      "week": 1,
+      "day": 2,
+      "text": "when it is light"
+    },
+    {
+      "page_id": "PAGE_072",
+      "week": 1,
+      "day": 2,
+      "text": "outside"
+    },
+    {
+      "page_id": "PAGE_072",
+      "week": 1,
+      "day": 2,
+      "text": "evemng"
+    },
+    {
+      "page_id": "PAGE_073",
+      "week": 1,
+      "day": 3,
+      "text": "night"
+    },
+    {
+      "page_id": "PAGE_073",
+      "week": 1,
+      "day": 3,
+      "text": "the time after"
+    },
+    {
+      "page_id": "PAGE_073",
+      "week": 1,
+      "day": 3,
+      "text": "the sun sets and"
+    },
+    {
+      "page_id": "PAGE_073",
+      "week": 1,
+      "day": 3,
+      "text": "before it rises,"
+    },
+    {
+      "page_id": "PAGE_073",
+      "week": 1,
+      "day": 3,
+      "text": "when it is dark"
+    },
+    {
+      "page_id": "PAGE_073",
+      "week": 1,
+      "day": 3,
+      "text": "outside"
+    },
+    {
+      "page_id": "PAGE_073",
+      "week": 1,
+      "day": 3,
+      "text": "no"
+    },
+    {
+      "page_id": "PAGE_073",
+      "week": 1,
+      "day": 3,
+      "text": "no"
+    },
+    {
+      "page_id": "PAGE_073",
+      "week": 1,
+      "day": 3,
+      "text": "no"
+    },
+    {
+      "page_id": "PAGE_077",
+      "week": 2,
+      "day": 1,
+      "text": "stars"
+    },
+    {
+      "page_id": "PAGE_077",
+      "week": 2,
+      "day": 1,
+      "text": "objects in the sky"
+    },
+    {
+      "page_id": "PAGE_077",
+      "week": 2,
+      "day": 1,
+      "text": "that give off light"
+    },
+    {
+      "page_id": "PAGE_077",
+      "week": 2,
+      "day": 1,
+      "text": "sun"
+    },
+    {
+      "page_id": "PAGE_077",
+      "week": 2,
+      "day": 1,
+      "text": "the star closest"
+    },
+    {
+      "page_id": "PAGE_077",
+      "week": 2,
+      "day": 1,
+      "text": "to Earth"
+    },
+    {
+      "page_id": "PAGE_078",
+      "week": 2,
+      "day": 2,
+      "text": "moon"
+    },
+    {
+      "page_id": "PAGE_078",
+      "week": 2,
+      "day": 2,
+      "text": "a large Object near"
+    },
+    {
+      "page_id": "PAGE_078",
+      "week": 2,
+      "day": 2,
+      "text": "Earth that is made"
+    },
+    {
+      "page_id": "PAGE_078",
+      "week": 2,
+      "day": 2,
+      "text": "from rock and gets"
+    },
+    {
+      "page_id": "PAGE_078",
+      "week": 2,
+      "day": 2,
+      "text": "light from the sun"
+    },
+    {
+      "page_id": "PAGE_079",
+      "week": 2,
+      "day": 3,
+      "text": "planet"
+    },
+    {
+      "page_id": "PAGE_079",
+      "week": 2,
+      "day": 3,
+      "text": "a large object in"
+    },
+    {
+      "page_id": "PAGE_079",
+      "week": 2,
+      "day": 3,
+      "text": "space that does"
+    },
+    {
+      "page_id": "PAGE_079",
+      "week": 2,
+      "day": 3,
+      "text": "not make its"
+    },
+    {
+      "page_id": "PAGE_079",
+      "week": 2,
+      "day": 3,
+      "text": "own light"
+    },
+    {
+      "page_id": "PAGE_079",
+      "week": 2,
+      "day": 3,
+      "text": "bright."
+    },
+    {
+      "page_id": "PAGE_083",
+      "week": 3,
+      "day": 1,
+      "text": "energy"
+    },
+    {
+      "page_id": "PAGE_083",
+      "week": 3,
+      "day": 1,
+      "text": "power we can use"
+    },
+    {
+      "page_id": "PAGE_083",
+      "week": 3,
+      "day": 1,
+      "text": "heat"
+    },
+    {
+      "page_id": "PAGE_083",
+      "week": 3,
+      "day": 1,
+      "text": "energy we can"
+    },
+    {
+      "page_id": "PAGE_083",
+      "week": 3,
+      "day": 1,
+      "text": "feel"
+    },
+    {
+      "page_id": "PAGE_083",
+      "week": 3,
+      "day": 1,
+      "text": "energy we can"
+    },
+    {
+      "page_id": "PAGE_084",
+      "week": 3,
+      "day": 2,
+      "text": "and"
+    },
+    {
+      "page_id": "PAGE_086",
+      "week": 3,
+      "day": 4,
+      "text": "no"
+    },
+    {
+      "page_id": "PAGE_087",
+      "week": 3,
+      "day": 5,
+      "text": "to make food."
+    },
+    {
+      "page_id": "PAGE_089",
+      "week": 4,
+      "day": 1,
+      "text": "moon"
+    },
+    {
+      "page_id": "PAGE_089",
+      "week": 4,
+      "day": 1,
+      "text": "a large object"
+    },
+    {
+      "page_id": "PAGE_089",
+      "week": 4,
+      "day": 1,
+      "text": "near Earth that is"
+    },
+    {
+      "page_id": "PAGE_089",
+      "week": 4,
+      "day": 1,
+      "text": "made from rock"
+    },
+    {
+      "page_id": "PAGE_089",
+      "week": 4,
+      "day": 1,
+      "text": "and gets light"
+    },
+    {
+      "page_id": "PAGE_089",
+      "week": 4,
+      "day": 1,
+      "text": "from the sun"
+    },
+    {
+      "page_id": "PAGE_090",
+      "week": 4,
+      "day": 2,
+      "text": "crater"
+    },
+    {
+      "page_id": "PAGE_090",
+      "week": 4,
+      "day": 2,
+      "text": "a hole 예 the"
+    },
+    {
+      "page_id": "PAGE_090",
+      "week": 4,
+      "day": 2,
+      "text": "surface of the moon"
+    },
+    {
+      "page_id": "PAGE_090",
+      "week": 4,
+      "day": 2,
+      "text": "that is shaped like"
+    },
+    {
+      "page_id": "PAGE_090",
+      "week": 4,
+      "day": 2,
+      "text": "abowl"
+    },
+    {
+      "page_id": "PAGE_090",
+      "week": 4,
+      "day": 2,
+      "text": "mountain"
+    },
+    {
+      "page_id": "PAGE_090",
+      "week": 4,
+      "day": 2,
+      "text": "a very tall object"
+    },
+    {
+      "page_id": "PAGE_090",
+      "week": 4,
+      "day": 2,
+      "text": "made from dirt and"
+    },
+    {
+      "page_id": "PAGE_090",
+      "week": 4,
+      "day": 2,
+      "text": "rocks"
+    },
+    {
+      "page_id": "PAGE_090",
+      "week": 4,
+      "day": 2,
+      "text": "0"
+    },
+    {
+      "page_id": "PAGE_091",
+      "week": 4,
+      "day": 3,
+      "text": "crescent"
+    },
+    {
+      "page_id": "PAGE_091",
+      "week": 4,
+      "day": 3,
+      "text": "moon"
+    },
+    {
+      "page_id": "PAGE_091",
+      "week": 4,
+      "day": 3,
+      "text": "quarter"
+    },
+    {
+      "page_id": "PAGE_091",
+      "week": 4,
+      "day": 3,
+      "text": "moon"
+    },
+    {
+      "page_id": "PAGE_091",
+      "week": 4,
+      "day": 3,
+      "text": "gibbous"
+    },
+    {
+      "page_id": "PAGE_091",
+      "week": 4,
+      "day": 3,
+      "text": "moon"
+    },
+    {
+      "page_id": "PAGE_091",
+      "week": 4,
+      "day": 3,
+      "text": "yes"
+    },
+    {
+      "page_id": "PAGE_091",
+      "week": 4,
+      "day": 3,
+      "text": "yes"
+    },
+    {
+      "page_id": "PAGE_091",
+      "week": 4,
+      "day": 3,
+      "text": "yes"
+    },
+    {
+      "page_id": "PAGE_092",
+      "week": 4,
+      "day": 4,
+      "text": "0"
+    },
+    {
+      "page_id": "PAGE_093",
+      "week": 4,
+      "day": 5,
+      "text": "no"
+    },
+    {
+      "page_id": "PAGE_093",
+      "week": 4,
+      "day": 5,
+      "text": "no"
+    },
+    {
+      "page_id": "PAGE_096",
+      "week": 5,
+      "day": 3,
+      "text": "0"
+    },
+    {
+      "page_id": "PAGE_096",
+      "week": 5,
+      "day": 3,
+      "text": "0"
+    },
+    {
+      "page_id": "PAGE_096",
+      "week": 5,
+      "day": 3,
+      "text": "0"
+    },
+    {
+      "page_id": "PAGE_097",
+      "week": 5,
+      "day": 4,
+      "text": "3. quarter"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE_068",
+      "page_number": 68,
+      "printed_page": "66",
+      "week_number": 1,
+      "day_number": null,
+      "page_type": "big_idea_opener",
+      "layout_id": "TPL_BIG_IDEA_OPENER",
+      "text_block_count": 43,
+      "full_text": "The sun, moon, and stars are objects in our sky. Key Concept Objects in the Sky NationaI Standa『d The sun, mo이1, and stars all have properties, locations, and movements that can be observed and described. Objects in the sky have patterns Of movement. hen students 100k CTeacher Background 1 into the sky, they get a small glimpse Of The Earth rotates, causing night and day. During the the vast universe. ln this unit, day we see the sun, the closest star to Earth. lts light and students will develop a greater heat are responsible for sustaining all life on our planet. understanding Of the objects they see in the sky and the relationship At night we see Stars, the moon, and sometimes planets. between those objects and Earth. Stars are objects that give Off their own light. They are Students will learn about: incredibly massive but are SO distant from Earth that they appear as tiny lights in the sky. 수 objects in the night sky; The moon is the closest Object to Earth. Like Earth, it is 수 Earth's rotation; made from rock. It a150 gets its light from the sun, and 수 characteristics and importance its shape changes depending on where the moon is in 하 the sun; and relation to us. 수 characteristics Of the moon. Some planets can be seen from Earth, but they are hard to tell apart from stars. When planets are visible, they usually 100k like big stars. Like the moon, they reflect light from the sun. For specific background information on each week's concepts, refer to the notes on pp. 68, 74, 80, and 86. 66 Big Idea 3 • Week 7 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_069",
+      "page_number": 69,
+      "printed_page": "67",
+      "week_number": 1,
+      "day_number": null,
+      "page_type": "unit_overview",
+      "layout_id": "TPL_UNIT_OVERVIEW",
+      "text_block_count": 73,
+      "full_text": "Unit Overview WEEK 1: What causes day WEEK 4: Can anything live and night? on the moon? Connection to the Big Idea: Students Connection to the Big Idea: Students begin by discussing Earth as a planet in begin by comparing the sun to the moon. space. They discover that Earth rotates. They discover that the moon is made Of rock, As Earth rotates, different sides of it are like a planet. They discuss the fact that the exposed to the sun's light, which produces sun produces heat and light, whereas the day. The shaded side is night. The 24 hours moon reflects light. Because the moon is more like a planet in terms of `ⅵ10t it's made it takes for Earth to rotate all the way around creates day and night. of, students think about what the moon would need to support life. Content Vocabulary: day, Earth, night, rotates Content Vocabula『y: crater, moon, mountain WEEK 2: What do we see in the sky at night? WEEK 5: Unit Review Connection to the Big Idea: Students You may choose to do these activities begin by thinking Of what might be in the to review concepts about the sun, moon, sky that they can see at night. They talk and stars. about things in the sky, such QS stars, the moon, and planets. They learn that the sun p. 92: Comprehension Students answer questions about key concepts in the unit. is a star and that stars produce their own light. They alSO learn that the moon and 93: Vocabula『y Students use content planets reflect light from stars. vocabulary to complete sentences and Content VocabuIa『y: mo이1, planet, stars, match words to their definitions. sun 94: Visual Lite『acy Students match captions to pictures about the sun, moon, WEEK 3: Why d0 we need and sky. the sun? p. 95: Hands-on Activity Students C010r Connection to the Big Idea: Students different phases Of the moon 이1 paper plates learn that the sun is necessary to sustain and move around the classroom. Number life on Earth. They discuss plant's need students in 8 groups, one for each phase Of for sun t0 produce its fOOd and how the the moon. Show each group the moon phase sun's energy provides us with heat, light, that matches their number. Distribute the and ultimately our fOOd. plates and markers to each group. Use the Content Vocabula『y: energy, heat, instructions and the pictures Of the moon light phases on the student page t0 conduct the activity. ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 3 • Week 67"
+    },
+    {
+      "page_id": "PAGE_070",
+      "page_number": 70,
+      "printed_page": "68",
+      "week_number": 1,
+      "day_number": null,
+      "page_type": "weekly_teacher_plan",
+      "layout_id": "TPL_WEEKLY_TEACHER_PLAN",
+      "text_block_count": 52,
+      "full_text": "What causes day and night? Earth rotates once every 24 hours, spinning at about 1,000 miles per hour. As Earth rotates, the part Of the surface we are on turns toward, and then away fro窳1, the sun. This makes it seem as if the sun moves across the sky. The longest day in North America is during the summer. The sun, moon, and The longest night is during the winter. Students may wonder what causes stars are objects in the day's length to change throughout the year. This is because Of the our Sky. Earth's tilt and its orbit around the sun, not the speed Of Earth's rotation. Day One Ask students to describe the difference between night and day. (It's light Vocabulary: Earth, during the day and dark at night) Distribute page 69 and read the rotates introduction to students. POint out the picture Of Earth, and use a glObe Materials: globe to demonstrate how the Earth rotates. TO reinforce the concept, you may want to have students stand and pretend to be Earth, spinning slowly around. Have students complete the activities, and assist as needed. Day TWO Distribute page 70 and read the introduction aloud. Have students look Vocabulary: day at the first picture. Turn on the flashlight and point it at the globe. Say: Materials: globe and This flashlight is like the rays of the sun. If we are on this side Of flashlight Earth, will we see the sun? (yes) Will it be day or night? (day) Have students complete the first activity. For the next tWO activities, review the meanings Of morning, noon, and evening. DiSCUSS where the sun iS in sky during those times Of day. Then help students complete the sentence. Day Three Distribute page 71 and read the introduction aloud. Show students the Vocabulary: night picture, “ turn on the flashlight and point it at the globe. Then point to Materials: globe and the side of Earth not facing the sun. Ask: If we are on this side of Earth, flashlight (optional) will we see the sun? 이0) Will it be day or night? (night) Have students complete the activities, and assist them as needed. Day Four Distribute page 72 and read the introduction aloud. Have students complete the first activity. Then read aloud the question at the bottom Of the page and discuss it with students. Day Five Tell students they are going to review what they've learned about day and night. Distribute page 73 and have students complete it. 60 over the answers together. 68 8i9 Idea 3 • Week 1 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_071",
+      "page_number": 71,
+      "printed_page": "69",
+      "week_number": 1,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 23,
+      "full_text": "Name Weekly Question Day What causes day and night? Earth spins all the way around, or rotates, once WEEK 1 every day. Each day, the sun and moon seem to move across the sky. But they are not moving. Earth is! Vocabulary Earth the planet we 1. Complete the sentence about the picture. on rotates spins around rotates. 2. Complete each sentence. Write the word. Every 24 hours, Earth Every time the Earth have a new day. @ Evan-Moor Corp. • EMC 5011 • Daily Science 8i9 Idea 3 • Week 7 69"
+    },
+    {
+      "page_id": "PAGE_072",
+      "page_number": 72,
+      "printed_page": "70",
+      "week_number": 1,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 26,
+      "full_text": "Weekly Question BiS Day 1 What causes day and night? Idea 3 As Earth rotates, the side we live on turns WEEK 1 toward the sun. We see the sun. It is day. 1. LOOk at the picture. Complete the sentence. Vocabulary day the time after the sun rises and before it sets, when it is light outside ltis here. 2. CoIor the sun at each time Of day. morrung noon evemng 3. Complete the sentence. Write the word. the sun is straight over my head. 70 Big Idea 3 • Week Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_073",
+      "page_number": 73,
+      "printed_page": "71",
+      "week_number": 1,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 34,
+      "full_text": "Science Name Weekly Question Day What causes day and night? Idea 3 Earth keeps rotating all day. The side we live WEEK 1 on turns away from the sun. It becomes dark. It is night. We see the stars. Vocabulary 1. LOOk at the picture. Complete the sentence. night the time after the sun sets and before it rises, when it is dark outside here. ltis 2. Read each sentence. Circle yes or no. At night, our side of Earth is away from the sun. yes no At night, it is dark all over Earth. yes no At night, Earth stops rotating. yes no ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 3 • Week 71"
+    },
+    {
+      "page_id": "PAGE_074",
+      "page_number": 74,
+      "printed_page": "72",
+      "week_number": 1,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 15,
+      "full_text": "Weekly Question Day What causes day and night? Earth never stops rotating. SO we always have WEEK 1 night and day! L00k at the picture. Where is it day on Earth? Where is it night? Write the words from the box. day night 다 白 屳 ØTaIk If it is day where you live, what do you think it is like on the other side of Earth? Why? 72 Big Idea 3 • Week 7 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_075",
+      "page_number": 75,
+      "printed_page": "73",
+      "week_number": 1,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 26,
+      "full_text": "9쬬`Y Science Name Weekly Question BiS Day What causes day and night? Idea 3 1. L00k at the picture. Then complete WEEK 1 the sentences. Write the words. day rotates night Earth to make night and day. The d09 is awake during the The d09 is asleep at 2. Complete the sentences. Use the words from above. The Earth like a spinning top. When light from the sun hits Earth, it is During the , we are on the other side. This is what causes day and night! ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 3 • Week 7 73"
+    },
+    {
+      "page_id": "PAGE_076",
+      "page_number": 76,
+      "printed_page": "74",
+      "week_number": 2,
+      "day_number": null,
+      "page_type": "weekly_teacher_plan",
+      "layout_id": "TPL_WEEKLY_TEACHER_PLAN",
+      "text_block_count": 50,
+      "full_text": "What do we see in the sky at night? The night sky is full Of stars. Stars are huge balls Of superheated gas made mostly from hydrogen. They create an enormous amount Of The sun, moon, and heat that we see as light. The sun is the closest star to Earth. It is SO stars are objects in bright that it blocks the light Of other stars during the day. The sun our Sky. also reflects light Off the other objects we see in the night sky, such QS the moon. Day One Distribute page 75 and read the introduction aloud. Explain: Stars are always in the sky. We just can't see them until nighttime, when the Vocabulary: stars, sun sky is dark. You may choose to show students pictures Of stars. Then read stars at night (optional) Materials: pictures Of aloud each sentence in activity 1 and have students write the correct word in the boxes. Complete activity 2 as a group• Day TWO Distribute page 76 and read the introduction to students. Say: The moon Vocabulary: moon looks bright because it reflects the light of the sun. Turn off the lights Materials: flashlight and hold up the ball offoil. Say: This foil is like the moon. It doesn't and a ball offoil look very bright in the dark, does it? Shine the flashlight on the foil. Say: The flashlight makes the foil bright. This is like the sun shining on the moon. Help students complete the activities. Day Three Distribute page 77 and read the introduction to students. Then say: Earth Vocabulary: planet is a planet. Other planets 100k small, like stars, because they are far away from Earth. Help students complete the first activity. Then distribute crayons and have students complete the second activity independently. Day FO테『 Distribute page 78 and read the introduction to students. Then read aloud each riddle in the first activity and have students circle their answers. When they have finished, say: People have looked at the stars for thousands of years. They try to make pictures from the stars, much like when you connect the dOts to make a picture. Read the introduction to item 2 and help students complete the activity. Day Five Tell students they will review what they've learned this week about the things in the night sky. Distribute page 79 and have students complete the activities. 60 over the answers together. 74 8i9 Idea 3 • Week 2 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_077",
+      "page_number": 77,
+      "printed_page": "75",
+      "week_number": 2,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 30,
+      "full_text": "9傘`LY Name Weekly Question Day What do we see in the sky at night? Idea 3 We see stars shining at night. Stars give off WEEK 2 their own light. The sun is a star. It is the closest star to Earth. But we can't see it at night because we are facing away from it. Vocabulary stars objects in the sky that give off light (1 sun the star closest to Earth 1. Complete the sentences. Write the words. At night, you can see All give Off their own light. The are very far from Earth. iS a star. 2. Complete the rhyme. The nearest star is really very ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 3 • Week 2 75"
+    },
+    {
+      "page_id": "PAGE_078",
+      "page_number": 78,
+      "printed_page": "76",
+      "week_number": 2,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 32,
+      "full_text": "9쬬LY Science Weekly Question BiS Day What do we see in 2 Idea 3 the sky at night? We see the moon shining at night. It is made WEEK 2 f℃m rock. It does not make its own light. Light f℃m the sun makes the moon shine bright. Vocabulary 1. Complete the sentence. Write the word. moon a large Object near Earth that is made from rock and gets light from the sun We see the in the sky. 2. Complete the sentences. Circle the correct words. The moon is made of light cheese rock The moon gets light from Earth the sun people 76 Big Idea 3 • Week 2 Daily Science • EMC 5011 • @ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_079",
+      "page_number": 79,
+      "printed_page": "77",
+      "week_number": 2,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 32,
+      "full_text": "Science Weekly Question Big Day What do we see in 3 the sky at night? Idea 3 1 Sometimes you can see planets in the night sky. W鬱&蟹 2 They do not make their own light. But light from the sun makes them bright. The closest planets to Earth are Mars and Venus. Vocabulary planet 1. Complete each sentence. Write the word. a large object in space that does not make its Earth is a own light lane十 does not make its own light. Light from the sun makes a bright. 2. CoIor Venus brown. Color Earth blue and green. Color Mars red. 0 Venus Earth Mars ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 3 • Week 2 77"
+    },
+    {
+      "page_id": "PAGE_080",
+      "page_number": 80,
+      "printed_page": "78",
+      "week_number": 2,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 29,
+      "full_text": "Science Weekly Question BiS Day What do we see in 4 Idea 3 the sky at night? night, you can see stars. But during the day, WEEK you cannot see stars. That's because the sun is so bright. 1. Answer each riddle. Circle the correct picture. You can never see me during the day. Who am l? stars moon sun You can never see me at night. Who am l? stars moon sun 2. PeopIe like to find shapes in stars. One famous shape is the Big Dipper. Connect the stars. DO you see the Big Dipper? 1屳 白5 7 屳6 78 Big Idea 3 • Week 2 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_081",
+      "page_number": 81,
+      "printed_page": "79",
+      "week_number": 2,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 19,
+      "full_text": "9•``乶 Science Name Weekly Question Day What do we see in the sky at night? Idea 3 1. Answer each question. Circle yes or no. WEEK ls Mars a planet? yes Does the moon make its own light? yes DO we see stars at night? yes 2. What do we see in the night sky? Write the words. ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 3 • Week 2 79"
+    },
+    {
+      "page_id": "PAGE_082",
+      "page_number": 82,
+      "printed_page": "80",
+      "week_number": 3,
+      "day_number": null,
+      "page_type": "weekly_teacher_plan",
+      "layout_id": "TPL_WEEKLY_TEACHER_PLAN",
+      "text_block_count": 51,
+      "full_text": "9 Science Week 3 BiS Why do we need the 5,ㆍn? Idea 3 Without the sun there would be no life on Earth. The sun is our most important energy source. It provides us the warmth we need to survive. Plants use sunlight to make their fOOd. ln turn, plants are fOOd for us and the animals we eat. The sun, moon, and The sun is a giant ball Of superheated gas made mostly from hydrogen stars are objects in and helium. It takes eight minutes for light from the sun to reach Earth. our Sky. Day One Distribute page 81 and read the introduction aloud. Say: Energy means Vocabulary: energy, power that you can use. When you play outside, you are using your heat, light own energy. When you turn on the lights or plug in a heater, you are using energy from somewhere else to make light and heat. Have students complete the activities, and assist as needed. Day TWO Distribute page 82 and read the introduction aloud. Then say: The sun is important because we need its heat and light. But we also get heat and light from other things. Guide students through the first activity, discussing what should be circled and why. Point out that some things give off both light and heat. Then have students complete the second activity. Assist as needed. Day Three Distribute page 83 and read the introduction to students. You may want to draw a flowchart 이가 the board representing a fOOd chain that shows the relationship between the sun, plants, and animals. Then guide students through the activities. Day FO테『 Ask: What is the sun like, especially during the summer? ls it hot? ls it bright? (yes) Distribute page 84 and read the introduction to students. Then read the first sentence and ask: Which picture shows us how to keep from getting sunburned? Have students draw a line to the correct picture. Repeat for the Other tWO sentences. For activity 2, read each sentence aloud and have students circle their answers. For the discussion activity, have students brainstorm ways to Stay safe in the sun. (wear a hat and long-sleeved shirt, drink lots of liquids, stay inside during the hottest part of the day, and so on) Day Five Tell students they are going to review everything they've learned about the sun. Distribute page 85. Help students complete the activities. Then 90 over the answers together. 80 Big Idea 3 • Week 3 Daily Science • EMC 5011 • @ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_083",
+      "page_number": 83,
+      "printed_page": "81",
+      "week_number": 3,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 31,
+      "full_text": "s하하 Name BiS Day weekly Question 1 Why do we need the 54ㆍn? Idea 3 The sun gives us energy. We see the energy WEEK 3 as light. We feel the energy as heat. Vocabulary energy power we can use heat energy we can 1. Complete the sentences. Write the words. feel We get from the sun. energy we can The sun's helps us see. The sun's keeps us warm. 2. Answer the riddle. Write the word. I give off my 0₩n light. I give heat to Earth. Everyone needs me. What am l? I am the ㉧ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 3 • Week 3 81"
+    },
+    {
+      "page_id": "PAGE_084",
+      "page_number": 84,
+      "printed_page": "82",
+      "week_number": 3,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 17,
+      "full_text": "Science Day 1 Weekly Question 2 Why do we need the 54ㆍn? Idea 3 The sun gives us light and heat. We need light WEEK 3 and heat to live. 1. Circle all the things that can give us light or heat. 0 2. Answer the questions. Use the words in the box. light heat What helps us see at night? What helps us cool< our food? What do we get from fire? and 82 8i9 Idea 3 • Week 3 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_085",
+      "page_number": 85,
+      "printed_page": "83",
+      "week_number": 3,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 22,
+      "full_text": "9傘`IY Science Day Weekly Question 3 Why do we need the sun? Idea 3 The sun helps plants make food. Without the sun, WEEK 3 plants would not grow. Without plants, animals and people would not have food. 1. Circle the things that need the sun. 口口 0 0 2. Complete the sentences. Use the words in the box. food live plants Without the sun, would not grow. Without plants, we would not have Without the sun, we could not ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 3 • Week 3 83"
+    },
+    {
+      "page_id": "PAGE_086",
+      "page_number": 86,
+      "printed_page": "84",
+      "week_number": 3,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 30,
+      "full_text": "$Ci하. Name BiS Day Week1Y Question V4 Why do we need the 54m? Idea 3 The sun helps us live. But it is also very powerful. 구흐二D We must stay safe in the sun. 1. Read each sentence. Draw a line to the picture that shows what to do in the sun. DO this SO the sun doesn't burn your skin. Do this so you don't get thirsty in the sun. DO this SO the sun doesn't hurt your eyes. 2. Read each sentence. Circle yes or no. We could live without the sun. yes The sun is very weak. yes no We must be careful in the sun. yes ØTaIk What are other ways to stay safe in the sun? Tell your partner. 84 Big Idea 3 • Week 3 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_087",
+      "page_number": 87,
+      "printed_page": "85",
+      "week_number": 3,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 31,
+      "full_text": "Name Day ! Weekly Question 5 Why do we need the 5,ㆍn? 1. Complete each sentence. Fill in the WEEK 3 bubble next to the correct answer. sun gives LIS ㉦ water ㉭ energy ㉢ cold air Plants need the sun to ㉦ 9[ow ㉭ see ㉢ play Plants and animals need to live. ㉦ light and heat ㉭ toys and books 2. Complete the sentences. Use the words in the box. Earth sun heat Animals need light and from the sun. Plants need light from the to make food. There would be no life 예 without the sun. ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 3 • Week 3 85"
+    },
+    {
+      "page_id": "PAGE_088",
+      "page_number": 88,
+      "printed_page": "86",
+      "week_number": 4,
+      "day_number": null,
+      "page_type": "weekly_teacher_plan",
+      "layout_id": "TPL_WEEKLY_TEACHER_PLAN",
+      "text_block_count": 51,
+      "full_text": "Week 4 BiS Can anything live Idea 3 on the moon? Like Earth and other planets, the moon is made Of rock and minerals. It has mountains, valleys, and craters. The moon is SO small that its weak gravity cannot maintain an atmosphere. AS result, there iS no air or The sun, moon, and water on the moon, and it is extremely hot during the day and cold at stars are objects in night. The moon rotates at the same rate that it orbits Earth. This 0브r Sky. means that we always see the same side Of the moon. Humans have landed on the moon, but without the presence Of water, it is unlikely that a colony will ever be built. Day One Distribute page 87 and read the introduction. Point to Earth in the picture on the page. Say: Here is Earth. Point to the moon and ask: What is this? Vocabulary: moon (the moon) ls it the closest thing to Earth? (yes) Distribute crayons and have students color the picture and complete activity 1. Then have them complete activity 2. Provide assistance as needed. Day TWO Distribute page 88 and read the introduction. POint to the picture Of the Vocabulary: crater, craters on the moon and say: There are many rocks in space. Sometimes mountain these rocks fall onto the moon. When they hit the surface of the moon, they make holes. These holes are called craters. Have students complete the activities. Assist as needed. Day Three Distribute page 89 and read the introduction. POint out the diagram on the page and say: We have different names for the moon when it changes shape. This picture shows us the different shapes and names of the moon. Guide students through the diagram, reading the name Of each phase as you point to it. Discuss what each shape 100ks like and how to follow the arrows from one moon to the next. Then distribute crayons and have students complete the first activity. For activity 2, read each sentence aloud and have students circle their answers. Day Four Distribute page 90 and read the introduction. Ask students if they knew that we had visited the moon. Then say: Scientists want to visit the moon again by 2018. Would you like to visit the moon? Help students complete the first item. Distribute crayons and have students color the picture. Day Five Tell students they are going to review everything they've learned about the moon. Distribute page 91 and have students complete it. Then 90 over the answers together. 86 Big Idea 3 • Week 4 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_089",
+      "page_number": 89,
+      "printed_page": "87",
+      "week_number": 4,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 35,
+      "full_text": "Science Name Weekly Question Day Can anything live Idea 3 on the moon? The moon is close to Earth. It is much closer WEEK 4 to Earth than the sun is. But the moon is not like Earth. It is much smaller. It does not have air or water. Vocabulary moon 1. Color the picture. Circle the sun. a large object near Earth that is Draw a bO)( around the moon. made from rock and gets light from the sun 2. Complete the sentences. Circle the correct words. The moon iS Earth than the sun is. closer to farther from Earth is than the moon. bigger smaller There 6 no water or air on Earth the moon ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 3 • Week 4 87"
+    },
+    {
+      "page_id": "PAGE_090",
+      "page_number": 90,
+      "printed_page": "88",
+      "week_number": 4,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 31,
+      "full_text": "Weekly Question Day Can anything live on the moon? The moon is made Of rock. It has mountains and WEEK 4 craters. The craters look like bowls. They were made by things that crashed into the moon. Vocabulary 1. LOOk at the picture of the moon. crater Write the words. a hole 예 the surface of the moon that is shaped like abowl mountain a very tall object made from dirt and rocks 0 0 0 0 2. Complete the sentences. Use the words in the box. crater rocl( The moon is made of is like a big bowl. 88 Big Idea 3 • Week 4 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_091",
+      "page_number": 91,
+      "printed_page": "89",
+      "week_number": 4,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 33,
+      "full_text": "Name Weekly Question Day Can anything live on the moon? The moon gets light from the sun. But we can't WEEK 4 always see the side Of the moon that is in the sunlight. That is why the moon looks like it changes shape. 1. Color the picture. Use yellow for the part of the moon that is lit up. Use black for the part that is dark. 0-eon7@\\ crescent crescent moon moon quarter moon quarter moon gibbous gibbous moon moon 2. LOOk at the picture again. Circle yes or no. You can see the whole moon when it is full. yes You can see part Of the moon when it is new. yes A quarter moon is bigger than a crescent. yes ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 3 • Week 4 89"
+    },
+    {
+      "page_id": "PAGE_092",
+      "page_number": 92,
+      "printed_page": "90",
+      "week_number": 4,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 21,
+      "full_text": "The moon iS SO close that we can ViSit it. WEEK 4 We went to the moon in 1969. But we had to take our own air and water. Without air and water, we could not visit the moon. 1. Complete the rhymes. Use the words in the box. alr moon water Someday soon, You might 90 t0 the If you do 90 there, sure to take some The trip is longer than you think, So take to drink. 2. Color the picture. 0 0 90 Big Idea 3 • Week 4 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_093",
+      "page_number": 93,
+      "printed_page": "91",
+      "week_number": 4,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 25,
+      "full_text": "Weekly Question BiS Day Can anything live Idea 3 on the moon? WEEK 4 1. Read the sentences. Circle yes or no. The moon is made of rock. yes no moon has air and water. yes no moon has craters. yes The moon makes its own light. yes 2. Name each picture. Write the words from the box. full new crescent 3. Answer the question. Write yes or no. Can anything live on the moon? ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 3 • Week 4 91"
+    },
+    {
+      "page_id": "PAGE_094",
+      "page_number": 94,
+      "printed_page": "92",
+      "week_number": 5,
+      "day_number": 1,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 27,
+      "full_text": "9구IY Science Unit (0 Review Looking at the Sky Idea 3 Read each sentence. Fill in the bubble WEEK 5 next to the correct answer. 1. When can we see stars, planets, and the moon? ㉦ mostly during the day ㉭ mostly at night ㉢ all the time 2. We have day and night because ㉦ the sun spins ㉭ the sun moves across the sky ㉢ Earth rotates 3. The sun's energy gives Earth ㉦ light and heat ㉭ a moon and stars ㉢ rocks and water 4. The moon does not have ㉦ craters ㉭ air and water ㉢ rocks 92 Big Idea 3 • Week 5 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_095",
+      "page_number": 95,
+      "printed_page": "93",
+      "week_number": 5,
+      "day_number": 2,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 31,
+      "full_text": "Name Unit Vocabulary Review Be a Word Star! 1. Circle the word that completes each sentence. WEEK 5 Earth and Mars are both planets stars moons moon has mountains and energy planets craters Earth once every day. heats lights rotates 2. Match each word on the left to its meaning. heat • • the Object that is closest to Earth night • • the time after the sun rises moon ㆍ energy we can see light • • energy we can feel day • the time after the sun sets ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 3 • Week 5 93"
+    },
+    {
+      "page_id": "PAGE_096",
+      "page_number": 96,
+      "printed_page": "94",
+      "week_number": 5,
+      "day_number": 3,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 24,
+      "full_text": "Science Unit Visual Literacy Review Night and Day Idea 3 Look at each picture. Read the captions below it. WEEK 5 Fill in the bubble next to the caption that tells about the picture. 0 0 0 0 0 0 1. ㉦ It is day here. 2. ㉦ It day. ㉭ We see stars at night. ㉭ The moon is full. 3. ㉦ The moon gives us light. 4. ㉦ Earth rotates. ㉭ The sun gives us light. ㉭ We need the sun to live. 94 Big Idea 3 • Week 5 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_097",
+      "page_number": 97,
+      "printed_page": "95",
+      "week_number": 5,
+      "day_number": 4,
+      "page_type": "unit_review_hands_on",
+      "layout_id": "TPL_HANDS_ON_ACTIVITY",
+      "text_block_count": 32,
+      "full_text": "Science Name Unit Hands-on Activity Review Moon Phase Fun Idea 3 See how the moon lOOks to us as it goes WEEK 5 around Earth. What You Need 1. Get a number from your teacher. • a paper plate 2. Make your plate look like the moon that • yellow and matches your number. Color your plate black markers and add craters. or crayons 3. Stand in the right spot for your moon phase. Hold the plate high above your head! 1. moon 8. crescent moon 2. moon 7. quarter moon 3. quarter 6. gibbous moon 4. gibbous moon 5. full moon Which moon did you make? Write its name. ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science 8i9 Idea 3 • Week 5 95"
+    }
+  ]
+}

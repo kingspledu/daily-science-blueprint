@@ -1,0 +1,549 @@
+{
+  "page_id": "PAGE_017",
+  "page_number": 17,
+  "printed_page": "15",
+  "unit_id": "UNIT_001",
+  "big_idea_number": 1,
+  "week_number": 3,
+  "day_number": 5,
+  "section_id": "SEC_BI1_W3_D5",
+  "page_type": "student_weekly_review",
+  "pedagogical_purpose": "Big Idea 1 Week 3 Day 5 cumulative weekly review and word-bank cloze",
+  "layout_id": "TPL_STUDENT_DAY_5",
+  "source_image": "assets/original_pages/page_017.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.094
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCieo",
+      "normalized_text": "Science",
+      "position": {
+        "x": 183.49,
+        "y": 21.83,
+        "width": 10.66,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Weekly Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 40.96,
+        "y": 34.36,
+        "width": 37.75,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Day Why does a cactus",
+      "normalized_text": "Day Why does a cactus",
+      "position": {
+        "x": 19.64,
+        "y": 39.77,
+        "width": 92.93,
+        "height": 8.97,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 1",
+      "normalized_text": "Idea 1",
+      "position": {
+        "x": 173.68,
+        "y": 44.51,
+        "width": 18.79,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "have needles?",
+      "normalized_text": "have needles?",
+      "position": {
+        "x": 40.8,
+        "y": 49.08,
+        "width": 54.0,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. Describe two jObs that a cactus's spines can dO tO",
+      "normalized_text": "A. Describe two jObs that a cactus's spines can do to",
+      "position": {
+        "x": 21.16,
+        "y": 65.16,
+        "width": 117.31,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "help the cactus survive in the desert.",
+      "normalized_text": "help the cactus survive in the desert.",
+      "position": {
+        "x": 27.76,
+        "y": 71.43,
+        "width": 81.42,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 3",
+      "normalized_text": "WEEK 3",
+      "position": {
+        "x": 174.18,
+        "y": 72.1,
+        "width": 19.97,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "1.",
+      "normalized_text": "1.",
+      "position": {
+        "x": 27.76,
+        "y": 84.29,
+        "width": 3.39,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "2.",
+      "normalized_text": "2.",
+      "position": {
+        "x": 27.59,
+        "y": 95.97,
+        "width": 3.39,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "B. Use the words in the box to complete the paragraph.",
+      "normalized_text": "B. Use the words in the box to complete the paragraph.",
+      "position": {
+        "x": 21.67,
+        "y": 113.23,
+        "width": 124.42,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "evaporate survive fOIdS spines",
+      "normalized_text": "evaporate survive fOIdS spines",
+      "position": {
+        "x": 49.43,
+        "y": 126.94,
+        "width": 99.7,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A cactus is adapted tO",
+      "normalized_text": "A cactus is adapted to",
+      "position": {
+        "x": 35.72,
+        "y": 143.7,
+        "width": 52.48,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "in a h0t, dry",
+      "normalized_text": "in a h0t, dry",
+      "position": {
+        "x": 144.73,
+        "y": 144.03,
+        "width": 27.76,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "desert. lt stores up water and uses the water slowly. The thick,",
+      "normalized_text": "desert. It stores up water and uses the water slowly. The thick,",
+      "position": {
+        "x": 27.25,
+        "y": 155.54,
+        "width": 144.9,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "waxy skin Of the cactus helps make sure that the water doesn't",
+      "normalized_text": "waxy skin Of the cactus helps make sure that the water doesn't",
+      "position": {
+        "x": 27.08,
+        "y": 167.56,
+        "width": 146.25,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": ". Sharp",
+      "normalized_text": ". Sharp",
+      "position": {
+        "x": 78.54,
+        "y": 179.92,
+        "width": 16.08,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "protect the",
+      "normalized_text": "protect the",
+      "position": {
+        "x": 151.16,
+        "y": 180.26,
+        "width": 25.73,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "plant. They also help it collect water. The",
+      "normalized_text": "plant. They also help it collect water. The",
+      "position": {
+        "x": 27.25,
+        "y": 191.76,
+        "width": 95.64,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Of the cactus allow it tO store as much water as possible.",
+      "normalized_text": "Of the cactus allow it to store as much water as possible.",
+      "position": {
+        "x": 27.08,
+        "y": 203.61,
+        "width": 131.36,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "C. Which analogy is correct? Check the box next t0 it.",
+      "normalized_text": "C. Which analogy is correct? Check the box next t0 it.",
+      "position": {
+        "x": 20.82,
+        "y": 222.06,
+        "width": 120.18,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "口 Spines are tO cactus as flowers are tO plant.",
+      "normalized_text": "口 Spines are to cactus as flowers are to plant.",
+      "position": {
+        "x": 26.75,
+        "y": 232.05,
+        "width": 114.77,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Spines are tO cactus as 「oots are tO plant.",
+      "normalized_text": "Spines are to cactus as 「oots are to plant.",
+      "position": {
+        "x": 35.04,
+        "y": 242.54,
+        "width": 101.23,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "口 Spines are tO cactus as leaves are tO plant.",
+      "normalized_text": "口 Spines are to cactus as leaves are to plant.",
+      "position": {
+        "x": 26.75,
+        "y": 250.5,
+        "width": 111.89,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "position": {
+        "x": 13.88,
+        "y": 274.19,
+        "width": 67.37,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_017_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 159.46,
+      "y_mm": 13.37,
+      "width_mm": 47.23,
+      "height_mm": 68.04,
+      "coverage_ratio": 0.052
+    },
+    {
+      "region_id": "IMG_017_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 14.73,
+      "y_mm": 34.02,
+      "width_mm": 113.41,
+      "height_mm": 25.05,
+      "coverage_ratio": 0.046
+    }
+  ]
+}

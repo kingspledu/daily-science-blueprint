@@ -1,0 +1,541 @@
+{
+  "page_id": "PAGE_047",
+  "page_number": 47,
+  "printed_page": "45",
+  "unit_id": "UNIT_002",
+  "big_idea_number": 2,
+  "week_number": 2,
+  "day_number": 1,
+  "section_id": "SEC_BI2_W2_D1",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 2 Week 2 Day 1 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_047.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.103
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCieo",
+      "normalized_text": "Science",
+      "position": {
+        "x": 186.77,
+        "y": 11.68,
+        "width": 10.84,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "student_name_line",
+      "content_type": "form_label",
+      "original_text": "Name",
+      "normalized_text": "Name",
+      "position": {
+        "x": 17.95,
+        "y": 18.63,
+        "width": 9.14,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_name_line",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "WeekIy Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 43.52,
+        "y": 24.21,
+        "width": 38.1,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day Why do camels",
+      "normalized_text": "Day Why do camels",
+      "position": {
+        "x": 22.35,
+        "y": 29.46,
+        "width": 80.09,
+        "height": 8.97,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "12 have humps?",
+      "normalized_text": "12 have humps?",
+      "position": {
+        "x": 26.92,
+        "y": 36.4,
+        "width": 67.73,
+        "height": 10.16,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 2",
+      "normalized_text": "Idea 2",
+      "position": {
+        "x": 177.12,
+        "y": 34.37,
+        "width": 19.3,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A camel lives in the desert. The desert is hot",
+      "normalized_text": "A camel lives in the desert. The desert is hot",
+      "position": {
+        "x": 17.61,
+        "y": 58.42,
+        "width": 126.49,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 2",
+      "normalized_text": "WEEK 2",
+      "position": {
+        "x": 177.46,
+        "y": 61.97,
+        "width": 19.98,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "and dry. There is not much food or water.",
+      "normalized_text": "and dry. There is not much food or water.",
+      "position": {
+        "x": 17.95,
+        "y": 66.21,
+        "width": 114.64,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Which animal lives in the desert?",
+      "normalized_text": "1. Which animal lives in the desert?",
+      "position": {
+        "x": 26.25,
+        "y": 83.31,
+        "width": 89.41,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "vocabulary_header",
+      "content_type": "heading",
+      "original_text": "Vocabulary",
+      "normalized_text": "Vocabulary",
+      "position": {
+        "x": 168.82,
+        "y": 82.46,
+        "width": 26.08,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_HEAD",
+      "slot_id": "slot_vocab_header",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Circle the animal.",
+      "normalized_text": "Circle the animal.",
+      "position": {
+        "x": 32.51,
+        "y": 90.42,
+        "width": 43.69,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "camel",
+      "normalized_text": "camel",
+      "position": {
+        "x": 168.99,
+        "y": 90.76,
+        "width": 11.18,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Complete each sentence. Write the word.",
+      "normalized_text": "2. Complete each sentence. Write the word.",
+      "position": {
+        "x": 25.91,
+        "y": 140.2,
+        "width": 112.77,
+        "height": 5.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Some",
+      "normalized_text": "Some",
+      "position": {
+        "x": 36.74,
+        "y": 158.83,
+        "width": 15.75,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "have one hump.",
+      "normalized_text": "have one hump.",
+      "position": {
+        "x": 107.69,
+        "y": 159.0,
+        "width": 45.38,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Some",
+      "normalized_text": "Some",
+      "position": {
+        "x": 36.58,
+        "y": 177.96,
+        "width": 15.92,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "have tWO humps.",
+      "normalized_text": "have tWO humps.",
+      "position": {
+        "x": 107.69,
+        "y": 177.96,
+        "width": 47.58,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. Write how many humps each camel has.",
+      "normalized_text": "3. Write how many humps each camel has.",
+      "position": {
+        "x": 25.91,
+        "y": 196.08,
+        "width": 107.86,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 5011 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 5011 • Daily Science",
+      "position": {
+        "x": 17.44,
+        "y": 263.47,
+        "width": 66.72,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Big ldea 2 • Week 2 45",
+      "normalized_text": "Big Idea 2 • Week 2 45",
+      "position": {
+        "x": 158.49,
+        "y": 264.15,
+        "width": 39.45,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_047_10",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 0.0,
+      "y_mm": 1.86,
+      "width_mm": 25.57,
+      "height_mm": 271.93,
+      "coverage_ratio": 0.12
+    },
+    {
+      "region_id": "IMG_047_09",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 163.23,
+      "y_mm": 7.28,
+      "width_mm": 44.03,
+      "height_mm": 63.67,
+      "coverage_ratio": 0.048
+    },
+    {
+      "region_id": "IMG_047_08",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 17.78,
+      "y_mm": 21.17,
+      "width_mm": 113.45,
+      "height_mm": 27.94,
+      "coverage_ratio": 0.055
+    },
+    {
+      "region_id": "IMG_047_07",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 17.61,
+      "y_mm": 58.42,
+      "width_mm": 126.49,
+      "height_mm": 14.22,
+      "coverage_ratio": 0.031
+    },
+    {
+      "region_id": "IMG_047_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 168.82,
+      "y_mm": 90.76,
+      "width_mm": 26.25,
+      "height_mm": 27.09,
+      "coverage_ratio": 0.012
+    },
+    {
+      "region_id": "IMG_047_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 37.59,
+      "y_mm": 99.56,
+      "width_mm": 34.04,
+      "height_mm": 27.6,
+      "coverage_ratio": 0.016
+    },
+    {
+      "region_id": "IMG_047_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 36.74,
+      "y_mm": 148.67,
+      "width_mm": 116.33,
+      "height_mm": 17.1,
+      "coverage_ratio": 0.034
+    },
+    {
+      "region_id": "IMG_047_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 36.58,
+      "y_mm": 167.8,
+      "width_mm": 118.7,
+      "height_mm": 17.1,
+      "coverage_ratio": 0.035
+    },
+    {
+      "region_id": "IMG_047_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 27.26,
+      "y_mm": 205.73,
+      "width_mm": 55.03,
+      "height_mm": 48.09,
+      "coverage_ratio": 0.046
+    },
+    {
+      "region_id": "IMG_047_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 99.4,
+      "y_mm": 206.07,
+      "width_mm": 54.35,
+      "height_mm": 47.92,
+      "coverage_ratio": 0.045
+    }
+  ]
+}

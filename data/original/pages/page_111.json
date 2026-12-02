@@ -1,0 +1,727 @@
+{
+  "page_id": "PAGE_111",
+  "page_number": 111,
+  "printed_page": "109",
+  "unit_id": "UNIT_004",
+  "big_idea_number": 4,
+  "week_number": 2,
+  "day_number": 5,
+  "section_id": "SEC_BI4_W2_D5",
+  "page_type": "student_weekly_review",
+  "pedagogical_purpose": "Big Idea 4 Week 2 Day 5 cumulative weekly review and word-bank cloze",
+  "layout_id": "TPL_STUDENT_DAY_5",
+  "source_image": "assets/original_pages/page_111.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.111
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCieoe",
+      "normalized_text": "Science",
+      "position": {
+        "x": 184.23,
+        "y": 9.99,
+        "width": 12.87,
+        "height": 5.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "student_name_line",
+      "content_type": "form_label",
+      "original_text": "Name",
+      "normalized_text": "Name",
+      "position": {
+        "x": 15.58,
+        "y": 16.93,
+        "width": 8.97,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_name_line",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "Big",
+      "normalized_text": "Big",
+      "position": {
+        "x": 173.56,
+        "y": 21.0,
+        "width": 21.0,
+        "height": 11.18,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "WeekIy Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 40.98,
+        "y": 22.69,
+        "width": 38.1,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "4 Day ) Why does it snow in",
+      "normalized_text": "4 Day ) Why does it snow in",
+      "position": {
+        "x": 15.24,
+        "y": 27.77,
+        "width": 104.82,
+        "height": 12.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 4",
+      "normalized_text": "Idea 4",
+      "position": {
+        "x": 174.58,
+        "y": 32.51,
+        "width": 19.47,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "the winter?",
+      "normalized_text": "the winter?",
+      "position": {
+        "x": 40.3,
+        "y": 37.76,
+        "width": 46.06,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Complete each sentence. Circle the correct answer.",
+      "normalized_text": "1. Complete each sentence. Circle the correct answer.",
+      "position": {
+        "x": 24.38,
+        "y": 56.39,
+        "width": 132.75,
+        "height": 5.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "W矍&蟹 2",
+      "normalized_text": "W矍&蟹 2",
+      "position": {
+        "x": 174.92,
+        "y": 60.11,
+        "width": 19.98,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "The coldest season of the year is",
+      "normalized_text": "The coldest season of the year is",
+      "position": {
+        "x": 34.04,
+        "y": 68.58,
+        "width": 92.45,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "fall",
+      "normalized_text": "fall",
+      "position": {
+        "x": 82.63,
+        "y": 79.92,
+        "width": 8.13,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "winter",
+      "normalized_text": "winter",
+      "position": {
+        "x": 110.06,
+        "y": 80.43,
+        "width": 17.95,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "sumrner",
+      "normalized_text": "sumrner",
+      "position": {
+        "x": 40.64,
+        "y": 81.61,
+        "width": 23.03,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "The",
+      "normalized_text": "The",
+      "position": {
+        "x": 34.04,
+        "y": 93.64,
+        "width": 10.5,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "is hOW hOt or cold something is.",
+      "normalized_text": "is how hOt or cold something is.",
+      "position": {
+        "x": 68.58,
+        "y": 93.64,
+        "width": 89.41,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "winter",
+      "normalized_text": "winter",
+      "position": {
+        "x": 40.47,
+        "y": 105.15,
+        "width": 17.95,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "temperature",
+      "normalized_text": "temperature",
+      "position": {
+        "x": 77.55,
+        "y": 105.83,
+        "width": 35.73,
+        "height": 5.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "weather",
+      "normalized_text": "weather",
+      "position": {
+        "x": 132.59,
+        "y": 105.15,
+        "width": 23.54,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "is a tO이 that measures temperature.",
+      "normalized_text": "is a tO이 that measures temperature.",
+      "position": {
+        "x": 62.14,
+        "y": 118.7,
+        "width": 101.43,
+        "height": 7.11,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "snowflake",
+      "normalized_text": "snowflake",
+      "position": {
+        "x": 40.47,
+        "y": 130.04,
+        "width": 28.62,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "thermometer",
+      "normalized_text": "thermometer",
+      "position": {
+        "x": 88.05,
+        "y": 130.04,
+        "width": 37.93,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "ruler",
+      "normalized_text": "ruler",
+      "position": {
+        "x": 145.79,
+        "y": 130.21,
+        "width": 12.87,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "ln winter, our part Of Earth is tilted",
+      "normalized_text": "ln winter, our part Of Earth is tilted",
+      "position": {
+        "x": 34.37,
+        "y": 143.76,
+        "width": 95.5,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "the sun.",
+      "normalized_text": "the sun.",
+      "position": {
+        "x": 153.75,
+        "y": 144.09,
+        "width": 22.01,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "avvay from",
+      "normalized_text": "avvay from",
+      "position": {
+        "x": 40.47,
+        "y": 155.1,
+        "width": 29.29,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "toward",
+      "normalized_text": "toward",
+      "position": {
+        "x": 89.07,
+        "y": 155.27,
+        "width": 19.81,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "around",
+      "normalized_text": "around",
+      "position": {
+        "x": 128.52,
+        "y": 155.27,
+        "width": 19.98,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. LOOk at each thermometer. Does it show",
+      "normalized_text": "2. LOOk at each thermometer. Does it show",
+      "position": {
+        "x": 23.88,
+        "y": 171.19,
+        "width": 109.56,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "above or below freezing? Write the word.",
+      "normalized_text": "above or below freezing? Write the word.",
+      "position": {
+        "x": 29.8,
+        "y": 178.3,
+        "width": 107.36,
+        "height": 5.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "freezing",
+      "normalized_text": "freezing",
+      "position": {
+        "x": 52.15,
+        "y": 221.98,
+        "width": 23.03,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "freezing",
+      "normalized_text": "freezing",
+      "position": {
+        "x": 134.79,
+        "y": 222.15,
+        "width": 23.03,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "@ Evan-Moor Corp. • EMC 5011 • Daily Science",
+      "normalized_text": "@ Evan-Moor Corp. • EMC 5011 • Daily Science",
+      "position": {
+        "x": 14.73,
+        "y": 262.11,
+        "width": 67.05,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "8i9 ldea 4 • Week 2 109",
+      "normalized_text": "8i9 Idea 4 • Week 2 109",
+      "position": {
+        "x": 153.58,
+        "y": 262.11,
+        "width": 41.99,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_111_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 160.86,
+      "y_mm": 2.03,
+      "width_mm": 46.57,
+      "height_mm": 68.07,
+      "coverage_ratio": 0.055
+    },
+    {
+      "region_id": "IMG_111_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 15.24,
+      "y_mm": 19.3,
+      "width_mm": 127.67,
+      "height_mm": 27.94,
+      "coverage_ratio": 0.062
+    },
+    {
+      "region_id": "IMG_111_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 112.27,
+      "y_mm": 186.76,
+      "width_mm": 21.17,
+      "height_mm": 65.02,
+      "coverage_ratio": 0.024
+    },
+    {
+      "region_id": "IMG_111_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 32.17,
+      "y_mm": 187.1,
+      "width_mm": 21.34,
+      "height_mm": 64.68,
+      "coverage_ratio": 0.024
+    }
+  ]
+}

@@ -1,0 +1,736 @@
+{
+  "page_id": "PAGE_082",
+  "page_number": 82,
+  "printed_page": "80",
+  "unit_id": "UNIT_004",
+  "big_idea_number": 4,
+  "week_number": 2,
+  "day_number": 3,
+  "section_id": "SEC_BI4_W2_D3",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 4 Week 2 Day 3 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_082.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.108
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Weekly Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 37.24,
+        "y": 34.53,
+        "width": 37.92,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "( Day Why does a can of soda sometimes",
+      "normalized_text": "( Day Why does a can of soda sometimes",
+      "position": {
+        "x": 10.83,
+        "y": 40.11,
+        "width": 136.27,
+        "height": 9.14,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "explode when y에ㆍ open it?",
+      "normalized_text": "explode when y에ㆍ open it?",
+      "position": {
+        "x": 36.56,
+        "y": 49.76,
+        "width": 85.65,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Opening a can 0f soda is like releasing the air from a",
+      "normalized_text": "Opening a can of soda is like releasing the air from a",
+      "position": {
+        "x": 19.47,
+        "y": 65.16,
+        "width": 122.05,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "full balloon. The air comes out quickly and strongly until",
+      "normalized_text": "full balloon. The air comes out quickly and strongly until",
+      "position": {
+        "x": 10.83,
+        "y": 71.43,
+        "width": 129.66,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK",
+      "normalized_text": "WEEK",
+      "position": {
+        "x": 170.46,
+        "y": 72.27,
+        "width": 15.57,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "the pressure inside the balloon is the same as the pressure",
+      "normalized_text": "the pressure inside the balloon is the same as the pressure",
+      "position": {
+        "x": 10.66,
+        "y": 77.86,
+        "width": 136.6,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "outside. Air spreads out SO there are equal amounts Of air",
+      "normalized_text": "outside. Air spreads out SO there are equal amounts Of air",
+      "position": {
+        "x": 11.0,
+        "y": 84.29,
+        "width": 134.07,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "molecules everywhere. That's why a SOda sometimes",
+      "normalized_text": "molecules everywhere. That's why a SOda sometimes",
+      "position": {
+        "x": 11.0,
+        "y": 90.72,
+        "width": 122.55,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "explodes when you open it. Gas rushes out, and any liquid",
+      "normalized_text": "explodes when you open it. Gas rushes out, and any liquid",
+      "position": {
+        "x": 10.83,
+        "y": 96.98,
+        "width": 136.1,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "in its way is forced out, tOO. This can cause a huge spray!",
+      "normalized_text": "in its way is forced out, tOO. This can cause a huge spray!",
+      "position": {
+        "x": 11.0,
+        "y": 103.24,
+        "width": 131.36,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. Look at the pictures. Check the box next to the phrase",
+      "normalized_text": "A. Look at the pictures. Check the box next to the phrase",
+      "position": {
+        "x": 17.1,
+        "y": 115.94,
+        "width": 128.82,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "that completes the sentence.",
+      "normalized_text": "that completes the sentence.",
+      "position": {
+        "x": 23.36,
+        "y": 122.37,
+        "width": 65.17,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "more alr",
+      "normalized_text": "more alr",
+      "position": {
+        "x": 33.35,
+        "y": 143.87,
+        "width": 13.37,
+        "height": 1.86,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "less air",
+      "normalized_text": "less air",
+      "position": {
+        "x": 64.49,
+        "y": 143.02,
+        "width": 10.66,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "same alr",
+      "normalized_text": "same alr",
+      "position": {
+        "x": 118.15,
+        "y": 143.87,
+        "width": 13.2,
+        "height": 2.03,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "same alr",
+      "normalized_text": "same alr",
+      "position": {
+        "x": 155.56,
+        "y": 144.03,
+        "width": 13.2,
+        "height": 1.86,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "pressure",
+      "normalized_text": "pressure",
+      "position": {
+        "x": 33.18,
+        "y": 147.76,
+        "width": 13.54,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "pressure",
+      "normalized_text": "pressure",
+      "position": {
+        "x": 63.14,
+        "y": 147.93,
+        "width": 13.2,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "pressure",
+      "normalized_text": "pressure",
+      "position": {
+        "x": 117.98,
+        "y": 147.42,
+        "width": 13.37,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "442",
+      "normalized_text": "442",
+      "position": {
+        "x": 143.88,
+        "y": 148.77,
+        "width": 4.91,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "pressure",
+      "normalized_text": "pressure",
+      "position": {
+        "x": 155.56,
+        "y": 147.59,
+        "width": 13.37,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "When air pressure inside the balloon goes down,",
+      "normalized_text": "When air pressure inside the balloon goes down,",
+      "position": {
+        "x": 23.19,
+        "y": 169.25,
+        "width": 115.28,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "口 the balloon gets bigger Othe balloon gets smaller",
+      "normalized_text": "口 the balloon gets bigger Othe balloon gets smaller",
+      "position": {
+        "x": 29.96,
+        "y": 179.58,
+        "width": 145.41,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "8. Write true or false.",
+      "normalized_text": "8. Write true or false.",
+      "position": {
+        "x": 17.6,
+        "y": 195.83,
+        "width": 48.07,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. When you open a can Of SOda, air pressure",
+      "normalized_text": "1. When you open a can Of SOda, air pressure",
+      "position": {
+        "x": 23.19,
+        "y": 206.83,
+        "width": 107.15,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "inside the can stays the same.",
+      "normalized_text": "inside the can stays the same.",
+      "position": {
+        "x": 29.62,
+        "y": 214.61,
+        "width": 70.08,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Air molecules try tO spread out evenly.",
+      "normalized_text": "2. Air molecules try to spread out evenly.",
+      "position": {
+        "x": 23.02,
+        "y": 226.63,
+        "width": 96.66,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "ØTaIk",
+      "normalized_text": "ØTaIk",
+      "position": {
+        "x": 17.77,
+        "y": 238.65,
+        "width": 19.13,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "When you leave a can Of SOda open overnight, the soda becomes",
+      "normalized_text": "When you leave a can Of SOda open overnight, the soda becomes",
+      "position": {
+        "x": 25.56,
+        "y": 248.46,
+        "width": 154.04,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "\"flat.\" Why do you thinl< that happens? Discuss it with a partner.",
+      "normalized_text": "\"flat.\" Why do you thinl< that happens? Discuss it with a partner.",
+      "position": {
+        "x": 26.07,
+        "y": 255.4,
+        "width": 148.96,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "80",
+      "normalized_text": "80",
+      "position": {
+        "x": 10.16,
+        "y": 273.85,
+        "width": 4.4,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 6873 • ㉢ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 6873 • ㉢ Evan-Moor Corp.",
+      "position": {
+        "x": 124.25,
+        "y": 274.53,
+        "width": 66.86,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_082_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 156.07,
+      "y_mm": 14.89,
+      "width_mm": 50.44,
+      "height_mm": 66.86,
+      "coverage_ratio": 0.054
+    },
+    {
+      "region_id": "IMG_082_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 10.83,
+      "y_mm": 34.53,
+      "width_mm": 141.17,
+      "height_mm": 24.88,
+      "coverage_ratio": 0.056
+    },
+    {
+      "region_id": "IMG_082_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 10.66,
+      "y_mm": 65.16,
+      "width_mm": 136.6,
+      "height_mm": 44.18,
+      "coverage_ratio": 0.097
+    },
+    {
+      "region_id": "IMG_082_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 24.54,
+      "y_mm": 129.65,
+      "width_mm": 60.94,
+      "height_mm": 34.19,
+      "coverage_ratio": 0.033
+    },
+    {
+      "region_id": "IMG_082_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 17.44,
+      "y_mm": 238.31,
+      "width_mm": 168.77,
+      "height_mm": 28.43,
+      "coverage_ratio": 0.077
+    }
+  ]
+}

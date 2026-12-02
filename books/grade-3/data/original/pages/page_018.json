@@ -1,0 +1,785 @@
+{
+  "page_id": "PAGE_018",
+  "page_number": 18,
+  "printed_page": "16",
+  "unit_id": "UNIT_001",
+  "big_idea_number": 1,
+  "week_number": 4,
+  "day_number": 1,
+  "section_id": "SEC_BI1_W4_D1",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 1 Week 4 Day 1 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_018.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.152
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCieo",
+      "normalized_text": "Science",
+      "position": {
+        "x": 179.77,
+        "y": 21.66,
+        "width": 10.83,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Weekly Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 37.41,
+        "y": 38.76,
+        "width": 37.92,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day",
+      "normalized_text": "Day",
+      "position": {
+        "x": 15.74,
+        "y": 40.11,
+        "width": 13.2,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 1",
+      "normalized_text": "Idea 1",
+      "position": {
+        "x": 170.12,
+        "y": 44.18,
+        "width": 18.79,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "1 Why do birds migrate?",
+      "normalized_text": "1 Why do birds migrate?",
+      "position": {
+        "x": 20.48,
+        "y": 47.05,
+        "width": 107.15,
+        "height": 7.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "AS the seasons change, some animals migrate, or move",
+      "normalized_text": "AS the seasons change, some animals migrate, or move",
+      "position": {
+        "x": 19.47,
+        "y": 65.33,
+        "width": 131.53,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "from one place tO another. Birds are 900d at migrating.",
+      "normalized_text": "from one place to another. Birds are 900d at migrating.",
+      "position": {
+        "x": 11.17,
+        "y": 71.76,
+        "width": 130.0,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 4",
+      "normalized_text": "WEEK 4",
+      "position": {
+        "x": 170.63,
+        "y": 71.76,
+        "width": 20.31,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "They can fly anywhere! Some birds travel 0시y a few hundred",
+      "normalized_text": "They can fly anywhere! Some birds travel 0시y a few hundred",
+      "position": {
+        "x": 11.0,
+        "y": 78.2,
+        "width": 139.65,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "miles, while others take routes that cover thousands Of",
+      "normalized_text": "miles, while others take routes that cover thousands Of",
+      "position": {
+        "x": 11.34,
+        "y": 84.63,
+        "width": 128.99,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "miles. The Arctic tern is the long-distance champ. lt leaves",
+      "normalized_text": "miles. The Arctic tern is the long-distance champ. It leaves",
+      "position": {
+        "x": 11.51,
+        "y": 91.06,
+        "width": 136.6,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "vocabulary_header",
+      "content_type": "heading",
+      "original_text": "VocabuIary",
+      "normalized_text": "Vocabulary",
+      "position": {
+        "x": 162.5,
+        "y": 92.41,
+        "width": 26.07,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_HEAD",
+      "slot_id": "slot_vocab_header",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "its nesting place in the Arctic and migrates tO Antarctica.",
+      "normalized_text": "its nesting place in the Arctic and migrates to Antarctica.",
+      "position": {
+        "x": 11.51,
+        "y": 97.49,
+        "width": 133.05,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "That's a trip of more than 10,000 miles!",
+      "normalized_text": "That's a trip of more than 10,000 miles!",
+      "position": {
+        "x": 11.17,
+        "y": 103.75,
+        "width": 91.24,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "migrate",
+      "normalized_text": "migrate",
+      "position": {
+        "x": 162.67,
+        "y": 100.71,
+        "width": 15.4,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "to travel from",
+      "normalized_text": "to travel from",
+      "position": {
+        "x": 162.67,
+        "y": 106.29,
+        "width": 23.53,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. Write true or false.",
+      "normalized_text": "A. Write true or false.",
+      "position": {
+        "x": 17.6,
+        "y": 116.95,
+        "width": 49.43,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "one place tO",
+      "normalized_text": "one place to",
+      "position": {
+        "x": 162.84,
+        "y": 112.05,
+        "width": 21.16,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "another when",
+      "normalized_text": "another when",
+      "position": {
+        "x": 162.84,
+        "y": 117.63,
+        "width": 23.36,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Birds often migrate when the",
+      "normalized_text": "1. Birds often migrate when the",
+      "position": {
+        "x": 24.38,
+        "y": 127.45,
+        "width": 75.33,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "the seasons",
+      "normalized_text": "the seasons",
+      "position": {
+        "x": 162.84,
+        "y": 123.22,
+        "width": 19.97,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "change",
+      "normalized_text": "change",
+      "position": {
+        "x": 162.84,
+        "y": 128.97,
+        "width": 12.36,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "seasons change.",
+      "normalized_text": "seasons change.",
+      "position": {
+        "x": 30.64,
+        "y": 134.73,
+        "width": 38.76,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "route",
+      "normalized_text": "route",
+      "position": {
+        "x": 162.84,
+        "y": 140.31,
+        "width": 10.5,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Migrating always means flying",
+      "normalized_text": "2. Migrating always means flying",
+      "position": {
+        "x": 24.21,
+        "y": 146.07,
+        "width": 79.22,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "a path or course",
+      "normalized_text": "a path or course",
+      "position": {
+        "x": 162.84,
+        "y": 145.39,
+        "width": 27.93,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "tO Antarctica.",
+      "normalized_text": "to Antarctica.",
+      "position": {
+        "x": 30.47,
+        "y": 153.51,
+        "width": 31.48,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. Birds follow routes, but people don't.",
+      "normalized_text": "3. Birds follow routes, but people don't.",
+      "position": {
+        "x": 24.21,
+        "y": 164.68,
+        "width": 94.96,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "B. LOOk at the map. Color the arrows that show the route",
+      "normalized_text": "B. LOOk at the map. Color the arrows that show the route",
+      "position": {
+        "x": 18.28,
+        "y": 179.58,
+        "width": 129.33,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "of the Arctic tern. Then complete the caption below.",
+      "normalized_text": "of the Arctic tern. Then complete the caption below.",
+      "position": {
+        "x": 24.21,
+        "y": 186.18,
+        "width": 118.32,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "7",
+      "normalized_text": "7",
+      "position": {
+        "x": 87.85,
+        "y": 231.88,
+        "width": 2.54,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "This is the",
+      "normalized_text": "This is the",
+      "position": {
+        "x": 24.38,
+        "y": 264.54,
+        "width": 19.81,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "of the Arctic tern when it",
+      "normalized_text": "of the Arctic tern when it",
+      "position": {
+        "x": 91.75,
+        "y": 264.37,
+        "width": 50.27,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "16",
+      "normalized_text": "16",
+      "position": {
+        "x": 11.34,
+        "y": 274.19,
+        "width": 4.23,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 6873 • @ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 6873 • @ Evan-Moor Corp.",
+      "position": {
+        "x": 125.26,
+        "y": 274.36,
+        "width": 66.69,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_018_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 156.07,
+      "y_mm": 13.37,
+      "width_mm": 51.46,
+      "height_mm": 67.53,
+      "coverage_ratio": 0.056
+    },
+    {
+      "region_id": "IMG_018_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 11.0,
+      "y_mm": 34.53,
+      "width_mm": 122.05,
+      "height_mm": 24.54,
+      "coverage_ratio": 0.048
+    },
+    {
+      "region_id": "IMG_018_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 11.0,
+      "y_mm": 65.33,
+      "width_mm": 139.99,
+      "height_mm": 44.01,
+      "coverage_ratio": 0.099
+    },
+    {
+      "region_id": "IMG_018_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 123.57,
+      "y_mm": 81.58,
+      "width_mm": 33.18,
+      "height_mm": 68.55,
+      "coverage_ratio": 0.036
+    },
+    {
+      "region_id": "IMG_018_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 162.67,
+      "y_mm": 100.71,
+      "width_mm": 23.53,
+      "height_mm": 32.67,
+      "coverage_ratio": 0.012
+    },
+    {
+      "region_id": "IMG_018_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 31.82,
+      "y_mm": 194.13,
+      "width_mm": 92.42,
+      "height_mm": 62.12,
+      "coverage_ratio": 0.092
+    }
+  ]
+}

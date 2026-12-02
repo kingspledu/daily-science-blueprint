@@ -1,0 +1,818 @@
+{
+  "page_id": "PAGE_100",
+  "page_number": 100,
+  "printed_page": "98",
+  "unit_id": "UNIT_005",
+  "big_idea_number": 5,
+  "week_number": 1,
+  "day_number": 2,
+  "section_id": "SEC_BI5_W1_D2",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 5 Week 1 Day 2 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_100.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.119
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037",
+    "BLOCK_038"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "WeekIy Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 38.93,
+        "y": 35.04,
+        "width": 37.92,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "BiS",
+      "normalized_text": "BiS",
+      "position": {
+        "x": 167.92,
+        "y": 33.0,
+        "width": 21.16,
+        "height": 11.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day Why does it get h0t in a car on a",
+      "normalized_text": "Day Why does it get h0t in a car on a",
+      "position": {
+        "x": 17.44,
+        "y": 40.79,
+        "width": 126.79,
+        "height": 7.95,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 5",
+      "normalized_text": "Idea 5",
+      "position": {
+        "x": 168.77,
+        "y": 44.51,
+        "width": 19.64,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "sunny day when it is cold outside?",
+      "normalized_text": "sunny day when it is cold outside?",
+      "position": {
+        "x": 38.59,
+        "y": 50.1,
+        "width": 108.34,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "When a ray 0f sunlight hits a transparent object,",
+      "normalized_text": "When a ray of sunlight hits a transparent object,",
+      "position": {
+        "x": 21.33,
+        "y": 62.96,
+        "width": 111.04,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "such as a window, it passes th℃ugh the object. If a ray hits",
+      "normalized_text": "such as a window, it passes th℃ugh the object. If a ray hits",
+      "position": {
+        "x": 12.86,
+        "y": 69.22,
+        "width": 132.88,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 1",
+      "normalized_text": "WEEK 1",
+      "position": {
+        "x": 169.44,
+        "y": 72.1,
+        "width": 19.64,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "an opaque 0bJect, such as a wall, the object absorbs the",
+      "normalized_text": "an opaque 0bJect, such as a wall, the object absorbs the",
+      "position": {
+        "x": 13.03,
+        "y": 75.66,
+        "width": 129.83,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "sun's energy. A car's windows are transparent, but the things",
+      "normalized_text": "sun's energy. A car's windows are transparent, but the things",
+      "position": {
+        "x": 12.86,
+        "y": 81.92,
+        "width": 137.62,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "inside, such as the seats and dashboard, are opaque. They",
+      "normalized_text": "inside, such as the seats and dashboard, are opaque. They",
+      "position": {
+        "x": 13.2,
+        "y": 88.35,
+        "width": 132.88,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "vocabulary_header",
+      "content_type": "heading",
+      "original_text": "VocabuIary",
+      "normalized_text": "Vocabulary",
+      "position": {
+        "x": 160.47,
+        "y": 92.58,
+        "width": 26.24,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_HEAD",
+      "slot_id": "slot_vocab_header",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "absorb the sun's energy. Heat builds up in the car.",
+      "normalized_text": "absorb the sun's energy. Heat builds up in the car.",
+      "position": {
+        "x": 13.03,
+        "y": 94.78,
+        "width": 113.41,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "absorb",
+      "normalized_text": "absorb",
+      "position": {
+        "x": 160.64,
+        "y": 100.88,
+        "width": 13.71,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. LOOk at each object below. Write whether it is",
+      "normalized_text": "A. LOOk at each object below. Write whether it is",
+      "position": {
+        "x": 19.13,
+        "y": 107.81,
+        "width": 109.18,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "tO soak up or take",
+      "normalized_text": "to soak up or take",
+      "position": {
+        "x": 160.81,
+        "y": 106.63,
+        "width": 31.32,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "transparent or opaque.",
+      "normalized_text": "transparent or opaque.",
+      "position": {
+        "x": 25.56,
+        "y": 114.92,
+        "width": 53.15,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "in completely",
+      "normalized_text": "in completely",
+      "position": {
+        "x": 160.81,
+        "y": 112.22,
+        "width": 23.19,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "1.",
+      "normalized_text": "1.",
+      "position": {
+        "x": 26.07,
+        "y": 127.96,
+        "width": 3.39,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "opaque",
+      "normalized_text": "opaque",
+      "position": {
+        "x": 160.81,
+        "y": 124.06,
+        "width": 14.73,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "something that",
+      "normalized_text": "something that",
+      "position": {
+        "x": 160.81,
+        "y": 128.63,
+        "width": 26.07,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "does not allow",
+      "normalized_text": "does not allow",
+      "position": {
+        "x": 160.98,
+        "y": 134.39,
+        "width": 25.22,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "light to pass",
+      "normalized_text": "light to pass",
+      "position": {
+        "x": 160.98,
+        "y": 139.97,
+        "width": 20.99,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "through it",
+      "normalized_text": "through it",
+      "position": {
+        "x": 160.98,
+        "y": 145.73,
+        "width": 16.93,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "2.",
+      "normalized_text": "2.",
+      "position": {
+        "x": 25.9,
+        "y": 149.11,
+        "width": 3.55,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "transparent",
+      "normalized_text": "transparent",
+      "position": {
+        "x": 160.81,
+        "y": 156.9,
+        "width": 23.19,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "something that",
+      "normalized_text": "something that",
+      "position": {
+        "x": 160.98,
+        "y": 162.14,
+        "width": 26.07,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "3.",
+      "normalized_text": "3.",
+      "position": {
+        "x": 25.9,
+        "y": 170.44,
+        "width": 3.55,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "allows light t0",
+      "normalized_text": "allows light t0",
+      "position": {
+        "x": 160.98,
+        "y": 167.73,
+        "width": 24.04,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "pass through it",
+      "normalized_text": "pass through it",
+      "position": {
+        "x": 160.98,
+        "y": 173.48,
+        "width": 25.73,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "B. Number the steps below in the correct order tO show",
+      "normalized_text": "B. Number the steps below in the correct order to show",
+      "position": {
+        "x": 19.97,
+        "y": 216.81,
+        "width": 125.6,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "how a car getS hOt inside.",
+      "normalized_text": "how a car getS hOt inside.",
+      "position": {
+        "x": 25.56,
+        "y": 223.25,
+        "width": 57.38,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "The temperature inside the car goes up.",
+      "normalized_text": "The temperature inside the car goes up.",
+      "position": {
+        "x": 35.38,
+        "y": 232.89,
+        "width": 95.13,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Things inside the car absorb the light and heat.",
+      "normalized_text": "Things inside the car absorb the light and heat.",
+      "position": {
+        "x": 35.21,
+        "y": 242.88,
+        "width": 111.89,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Sunlight shines on the car.",
+      "normalized_text": "Sunlight shines on the car.",
+      "position": {
+        "x": 35.55,
+        "y": 252.7,
+        "width": 61.62,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "The light passes through the windshield.",
+      "normalized_text": "The light passes through the windshield.",
+      "position": {
+        "x": 35.21,
+        "y": 262.85,
+        "width": 89.55,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "98",
+      "normalized_text": "98",
+      "position": {
+        "x": 12.86,
+        "y": 274.53,
+        "width": 4.4,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_038",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 6873 • ㉢ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 6873 • ㉢ Evan-Moor Corp.",
+      "position": {
+        "x": 127.29,
+        "y": 274.53,
+        "width": 66.52,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_100_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 154.04,
+      "y_mm": 10.49,
+      "width_mm": 52.48,
+      "height_mm": 166.88,
+      "coverage_ratio": 0.14
+    },
+    {
+      "region_id": "IMG_100_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 12.7,
+      "y_mm": 35.04,
+      "width_mm": 138.13,
+      "height_mm": 24.37,
+      "coverage_ratio": 0.054
+    },
+    {
+      "region_id": "IMG_100_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 12.86,
+      "y_mm": 62.79,
+      "width_mm": 137.62,
+      "height_mm": 37.41,
+      "coverage_ratio": 0.083
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "edition_name": "Daily Science, Grade 2",
+  "emc_code": "EMC 6872",
+  "print_mode": "monochrome_reproducible_interior_with_color_cover",
+  "tokens": {
+    "color.ink.primary": "#1A1A1A",
+    "color.ink.secondary": "#4A4A4A",
+    "color.gray.badge": "#C8C8C8",
+    "color.gray.sidebar": "#E6E6E6",
+    "color.gray.border": "#9E9E9E",
+    "color.paper": "#FFFFFF",
+    "color.cover.accent": "#9C1F8B",
+    "radius.banner": "8px",
+    "radius.pill": "999px",
+    "radius.discovery_box": "10px",
+    "border.banner": "1.5pt solid #9E9E9E",
+    "border.divider": "1.2pt dotted #777777",
+    "border.wordbank": "1.5pt dotted #888888",
+    "page.width_mm": 209.9,
+    "page.height_mm": 297.04
+  }
+}

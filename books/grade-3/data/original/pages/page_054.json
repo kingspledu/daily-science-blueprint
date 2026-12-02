@@ -1,0 +1,834 @@
+{
+  "page_id": "PAGE_054",
+  "page_number": 54,
+  "printed_page": "52",
+  "unit_id": "UNIT_003",
+  "big_idea_number": 3,
+  "week_number": 1,
+  "day_number": 4,
+  "section_id": "SEC_BI3_W1_D4",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 3 Week 1 Day 4 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_054.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.129
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "9쬬IY SCieo",
+      "normalized_text": "9쬬IY Science",
+      "position": {
+        "x": 166.06,
+        "y": 21.33,
+        "width": 22.85,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "BiS",
+      "normalized_text": "BiS",
+      "position": {
+        "x": 167.41,
+        "y": 32.33,
+        "width": 21.16,
+        "height": 11.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "WeekIy Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 38.43,
+        "y": 33.51,
+        "width": 37.92,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day . How does something",
+      "normalized_text": "Day . How does something",
+      "position": {
+        "x": 16.76,
+        "y": 39.1,
+        "width": 103.26,
+        "height": 9.31,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 3",
+      "normalized_text": "Idea 3",
+      "position": {
+        "x": 168.26,
+        "y": 43.84,
+        "width": 19.47,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "become a f055i17",
+      "normalized_text": "become a f055i17",
+      "position": {
+        "x": 38.09,
+        "y": 48.24,
+        "width": 64.15,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "lmagine that it is 90 million years ago. A soft, sticky",
+      "normalized_text": "lmagine that it is 90 million years ago. A soft, sticky",
+      "position": {
+        "x": 20.99,
+        "y": 63.98,
+        "width": 118.15,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "liquid called resin drips from a tree. A tiny insect lands on",
+      "normalized_text": "liquid called resin drips from a tree. A tiny insect lands on",
+      "position": {
+        "x": 12.19,
+        "y": 70.41,
+        "width": 133.9,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 1",
+      "normalized_text": "WEEK 1",
+      "position": {
+        "x": 168.6,
+        "y": 71.43,
+        "width": 19.81,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "the tree trunk and becomes trapped in the resin. The",
+      "normalized_text": "the tree trunk and becomes trapped in the resin. The",
+      "position": {
+        "x": 11.85,
+        "y": 76.67,
+        "width": 123.91,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "insect dies, and more resln covers it SO that the insect",
+      "normalized_text": "insect dies, and more resln covers it SO that the insect",
+      "position": {
+        "x": 12.19,
+        "y": 83.1,
+        "width": 124.76,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "doesn't decay. Eventually the tree dies, falls int0 a",
+      "normalized_text": "doesn't decay. Eventually the tree dies, falls int0 a",
+      "position": {
+        "x": 12.02,
+        "y": 89.54,
+        "width": 115.61,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "VocabuIa『y",
+      "normalized_text": "VocabuIa『y",
+      "position": {
+        "x": 159.63,
+        "y": 91.9,
+        "width": 26.07,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "swamp, and is covered by sediment. MiIlions of years",
+      "normalized_text": "swamp, and is covered by sediment. MiIlions of years",
+      "position": {
+        "x": 11.85,
+        "y": 95.8,
+        "width": 123.23,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "pass. The resin has turned int0 a clear yellow fossil called",
+      "normalized_text": "pass. The resin has turned int0 a clear yellow fossil called",
+      "position": {
+        "x": 12.02,
+        "y": 102.23,
+        "width": 131.86,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "amber",
+      "normalized_text": "amber",
+      "position": {
+        "x": 159.63,
+        "y": 100.2,
+        "width": 12.7,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "amber. The tiny insect can still be seen inside!",
+      "normalized_text": "amber. The tiny insect can still be seen inside!",
+      "position": {
+        "x": 11.85,
+        "y": 108.66,
+        "width": 107.32,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "a yellow or",
+      "normalized_text": "a yellow or",
+      "position": {
+        "x": 159.63,
+        "y": 105.95,
+        "width": 18.96,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "brownish-yellow",
+      "normalized_text": "brownish-yellow",
+      "position": {
+        "x": 159.79,
+        "y": 111.54,
+        "width": 27.93,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. Number the pictures tO show the order in which",
+      "normalized_text": "A. Number the pictures to show the order in which",
+      "position": {
+        "x": 17.94,
+        "y": 121.52,
+        "width": 113.92,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "fossil made from",
+      "normalized_text": "fossil made from",
+      "position": {
+        "x": 159.63,
+        "y": 117.12,
+        "width": 28.61,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "an amber fOSSil forms.",
+      "normalized_text": "an amber fOSSil forms.",
+      "position": {
+        "x": 24.71,
+        "y": 127.96,
+        "width": 49.09,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "resin",
+      "normalized_text": "resin",
+      "position": {
+        "x": 167.75,
+        "y": 123.22,
+        "width": 8.13,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "res•n",
+      "normalized_text": "res•n",
+      "position": {
+        "x": 159.63,
+        "y": 134.73,
+        "width": 9.31,
+        "height": 2.2,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "a soft, thick, sticky",
+      "normalized_text": "a soft, thick, sticky",
+      "position": {
+        "x": 159.63,
+        "y": 139.3,
+        "width": 31.99,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "substance that",
+      "normalized_text": "substance that",
+      "position": {
+        "x": 159.63,
+        "y": 144.88,
+        "width": 25.22,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "flOWS from some",
+      "normalized_text": "flOWS from some",
+      "position": {
+        "x": 159.63,
+        "y": 150.47,
+        "width": 28.61,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "trees",
+      "normalized_text": "trees",
+      "position": {
+        "x": 159.63,
+        "y": 156.9,
+        "width": 8.63,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "8. Write a vocabulary word tO complete each sentence.",
+      "normalized_text": "8. Write a vocabulary word to complete each sentence.",
+      "position": {
+        "x": 18.45,
+        "y": 198.03,
+        "width": 123.57,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Resin pressed in sediment becomes",
+      "normalized_text": "1. Resin pressed in sediment becomes",
+      "position": {
+        "x": 24.38,
+        "y": 209.2,
+        "width": 90.9,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. lnsects trapped in",
+      "normalized_text": "2. lnsects trapped in",
+      "position": {
+        "x": 24.21,
+        "y": 221.38,
+        "width": 48.07,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "may become",
+      "normalized_text": "may become",
+      "position": {
+        "x": 130.51,
+        "y": 221.72,
+        "width": 30.13,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "fossils millions Of years from now.",
+      "normalized_text": "fossils millions Of years from now.",
+      "position": {
+        "x": 30.3,
+        "y": 229.0,
+        "width": 78.2,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "C. What is one thing an amber fossil can tell scientists that a trace",
+      "normalized_text": "C. What is one thing an amber fossil can tell scientists that a trace",
+      "position": {
+        "x": 17.94,
+        "y": 244.23,
+        "width": 143.88,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "fOSSil cannot?",
+      "normalized_text": "fOSSil cannot?",
+      "position": {
+        "x": 23.87,
+        "y": 250.5,
+        "width": 30.3,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "52",
+      "normalized_text": "52",
+      "position": {
+        "x": 11.0,
+        "y": 272.84,
+        "width": 4.4,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 6873 • ㉢ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 6873 • ㉢ Evan-Moor Corp.",
+      "position": {
+        "x": 125.26,
+        "y": 273.68,
+        "width": 66.86,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_054_07",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 153.36,
+      "y_mm": 11.34,
+      "width_mm": 53.32,
+      "height_mm": 69.56,
+      "coverage_ratio": 0.059
+    },
+    {
+      "region_id": "IMG_054_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 11.85,
+      "y_mm": 33.34,
+      "width_mm": 114.09,
+      "height_mm": 25.05,
+      "coverage_ratio": 0.046
+    },
+    {
+      "region_id": "IMG_054_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 11.85,
+      "y_mm": 63.98,
+      "width_mm": 134.23,
+      "height_mm": 50.1,
+      "coverage_ratio": 0.108
+    },
+    {
+      "region_id": "IMG_054_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 159.63,
+      "y_mm": 133.71,
+      "width_mm": 31.99,
+      "height_mm": 26.07,
+      "coverage_ratio": 0.013
+    },
+    {
+      "region_id": "IMG_054_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 24.38,
+      "y_mm": 136.76,
+      "width_mm": 38.26,
+      "height_mm": 51.28,
+      "coverage_ratio": 0.031
+    },
+    {
+      "region_id": "IMG_054_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 67.37,
+      "y_mm": 136.93,
+      "width_mm": 38.43,
+      "height_mm": 51.96,
+      "coverage_ratio": 0.032
+    },
+    {
+      "region_id": "IMG_054_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 110.54,
+      "y_mm": 137.43,
+      "width_mm": 38.93,
+      "height_mm": 51.79,
+      "coverage_ratio": 0.032
+    }
+  ]
+}

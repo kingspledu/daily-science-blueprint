@@ -1,0 +1,1078 @@
+{
+  "page_id": "PAGE_082",
+  "page_number": 82,
+  "printed_page": "80",
+  "unit_id": "UNIT_003",
+  "big_idea_number": 3,
+  "week_number": 3,
+  "day_number": null,
+  "section_id": "SEC_BI3_W3_PLAN",
+  "page_type": "weekly_teacher_plan",
+  "pedagogical_purpose": "Big Idea 3 Week 3 teacher lesson scripts, vocabulary, and materials",
+  "layout_id": "TPL_WEEKLY_TEACHER_PLAN",
+  "source_image": "assets/original_pages/page_082.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.187
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037",
+    "BLOCK_038",
+    "BLOCK_039",
+    "BLOCK_040",
+    "BLOCK_041",
+    "BLOCK_042",
+    "BLOCK_043",
+    "BLOCK_044",
+    "BLOCK_045",
+    "BLOCK_046",
+    "BLOCK_047",
+    "BLOCK_048",
+    "BLOCK_049",
+    "BLOCK_050",
+    "BLOCK_051"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "9",
+      "normalized_text": "9",
+      "position": {
+        "x": 19.47,
+        "y": 13.04,
+        "width": 3.22,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "SCieo",
+      "normalized_text": "Science",
+      "position": {
+        "x": 32.68,
+        "y": 9.82,
+        "width": 11.85,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Week 3",
+      "normalized_text": "Week 3",
+      "position": {
+        "x": 64.18,
+        "y": 12.7,
+        "width": 35.9,
+        "height": 7.11,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "BiS",
+      "normalized_text": "BiS",
+      "position": {
+        "x": 21.0,
+        "y": 22.01,
+        "width": 23.2,
+        "height": 12.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Why do we need the 5,ㆍn?",
+      "normalized_text": "Why do we need the 5,ㆍn?",
+      "position": {
+        "x": 64.51,
+        "y": 25.74,
+        "width": 129.54,
+        "height": 10.5,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "ldea 3",
+      "normalized_text": "Idea 3",
+      "position": {
+        "x": 22.35,
+        "y": 34.54,
+        "width": 22.01,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Without the sun there would be no life on Earth. The sun is our most",
+      "normalized_text": "Without the sun there would be no life on Earth. The sun is our most",
+      "position": {
+        "x": 64.51,
+        "y": 38.78,
+        "width": 124.8,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "important energy source. lt provides us the warmth we need tO survive.",
+      "normalized_text": "important energy source. It provides us the warmth we need to survive.",
+      "position": {
+        "x": 64.68,
+        "y": 45.04,
+        "width": 128.35,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Plants use sunlight tO make their fOOd. ln turn, plants are fOOd for us",
+      "normalized_text": "Plants use sunlight to make their fOOd. ln turn, plants are fOOd for us",
+      "position": {
+        "x": 64.68,
+        "y": 51.31,
+        "width": 124.63,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "and the animals we eat.",
+      "normalized_text": "and the animals we eat.",
+      "position": {
+        "x": 64.68,
+        "y": 58.25,
+        "width": 43.35,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "teacher_meta",
+      "content_type": "vocabulary",
+      "original_text": "The sun, moon, and",
+      "normalized_text": "The sun, moon, and",
+      "position": {
+        "x": 14.05,
+        "y": 63.67,
+        "width": 36.58,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_teacher_meta",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "The sun is a giant ball Of superheated gas made mostly from hydrogen",
+      "normalized_text": "The sun is a giant ball Of superheated gas made mostly from hydrogen",
+      "position": {
+        "x": 64.68,
+        "y": 67.05,
+        "width": 128.35,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "teacher_meta",
+      "content_type": "vocabulary",
+      "original_text": "stars are objects in",
+      "normalized_text": "stars are objects in",
+      "position": {
+        "x": 13.89,
+        "y": 69.42,
+        "width": 34.54,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_teacher_meta",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "and helium. lt takes eight minutes for light from the sun tO reach Earth.",
+      "normalized_text": "and helium. It takes eight minutes for light from the sun to reach Earth.",
+      "position": {
+        "x": 64.85,
+        "y": 73.32,
+        "width": 129.71,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "teacher_meta",
+      "content_type": "vocabulary",
+      "original_text": "our Sky.",
+      "normalized_text": "our Sky.",
+      "position": {
+        "x": 14.05,
+        "y": 75.18,
+        "width": 13.55,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_teacher_meta",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "teacher_day_label",
+      "content_type": "heading",
+      "original_text": "Day One",
+      "normalized_text": "Day One",
+      "position": {
+        "x": 14.39,
+        "y": 89.06,
+        "width": 22.01,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_teacher_day",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "Distribute page 81 and read the introduction aloud. Say: Energy means",
+      "normalized_text": "Distribute page 81 and read the introduction aloud. Say: Energy means",
+      "position": {
+        "x": 64.85,
+        "y": 88.05,
+        "width": 124.63,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "teacher_meta",
+      "content_type": "vocabulary",
+      "original_text": "VocabuIary: energy,",
+      "normalized_text": "Vocabulary: energy,",
+      "position": {
+        "x": 14.05,
+        "y": 96.18,
+        "width": 32.85,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_teacher_meta",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "power that you can use. When you play outside, you are using your",
+      "normalized_text": "power that you can use. When you play outside, you are using your",
+      "position": {
+        "x": 64.68,
+        "y": 93.64,
+        "width": 123.1,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "teacher_meta",
+      "content_type": "vocabulary",
+      "original_text": "heat, light",
+      "normalized_text": "heat, light",
+      "position": {
+        "x": 14.39,
+        "y": 100.41,
+        "width": 16.26,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_teacher_meta",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "own energy. When you turn on the lights or plug in a heater, you are",
+      "normalized_text": "own energy. When you turn on the lights or plug in a heater, you are",
+      "position": {
+        "x": 64.68,
+        "y": 99.22,
+        "width": 125.64,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "using energy from somewhere else tO make light and heat. Have",
+      "normalized_text": "using energy from somewhere else to make light and heat. Have",
+      "position": {
+        "x": 64.85,
+        "y": 104.81,
+        "width": 117.85,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "students complete the activities, and assist as needed.",
+      "normalized_text": "students complete the activities, and assist as needed.",
+      "position": {
+        "x": 64.85,
+        "y": 110.57,
+        "width": 94.49,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "teacher_day_label",
+      "content_type": "heading",
+      "original_text": "Day TWO",
+      "normalized_text": "Day TWO",
+      "position": {
+        "x": 14.56,
+        "y": 121.07,
+        "width": 22.18,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_teacher_day",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "Distribute page 82 and read the introduction aloud. Then say: The sun is",
+      "normalized_text": "Distribute page 82 and read the introduction aloud. Then say: The sun is",
+      "position": {
+        "x": 65.02,
+        "y": 119.71,
+        "width": 126.32,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "important because we need its heat and light. But we also get heat",
+      "normalized_text": "important because we need its heat and light. But we also get heat",
+      "position": {
+        "x": 64.85,
+        "y": 125.3,
+        "width": 123.78,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "and light from other things. Guide students through the first activity,",
+      "normalized_text": "and light from other things. Guide students through the first activity,",
+      "position": {
+        "x": 64.85,
+        "y": 131.06,
+        "width": 121.92,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "discussing what should be circled and why. Point out that some things",
+      "normalized_text": "discussing what should be circled and why. Point out that some things",
+      "position": {
+        "x": 65.02,
+        "y": 136.64,
+        "width": 121.07,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "give off both light and heat. Then have students complete the second",
+      "normalized_text": "give off both light and heat. Then have students complete the second",
+      "position": {
+        "x": 65.02,
+        "y": 142.23,
+        "width": 121.07,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "activity. Assist as needed.",
+      "normalized_text": "activity. Assist as needed.",
+      "position": {
+        "x": 65.02,
+        "y": 148.5,
+        "width": 44.2,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "teacher_day_label",
+      "content_type": "heading",
+      "original_text": "Day Three",
+      "normalized_text": "Day Three",
+      "position": {
+        "x": 14.9,
+        "y": 158.32,
+        "width": 26.58,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_teacher_day",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "Distribute page 83 and read the introduction tO students. You may want",
+      "normalized_text": "Distribute page 83 and read the introduction to students. You may want",
+      "position": {
+        "x": 65.19,
+        "y": 157.3,
+        "width": 124.8,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "tO draw a flowchart 이가 the board representing a fOOd chain that shows the",
+      "normalized_text": "to draw a flowchart 이가 the board representing a fOOd chain that shows the",
+      "position": {
+        "x": 65.02,
+        "y": 162.72,
+        "width": 128.86,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "relationship between the sun, plants, and animals. Then guide students",
+      "normalized_text": "relationship between the sun, plants, and animals. Then guide students",
+      "position": {
+        "x": 65.36,
+        "y": 168.48,
+        "width": 123.27,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "through the activities.",
+      "normalized_text": "through the activities.",
+      "position": {
+        "x": 65.02,
+        "y": 174.74,
+        "width": 37.42,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "teacher_meta",
+      "content_type": "vocabulary",
+      "original_text": "Day FO테『",
+      "normalized_text": "Day FO테『",
+      "position": {
+        "x": 15.07,
+        "y": 184.56,
+        "width": 23.37,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_teacher_meta",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "Ask: What is the sun like, especially during the summer? ls it hot? ls it",
+      "normalized_text": "Ask: What is the sun like, especially during the summer? ls it hot? ls it",
+      "position": {
+        "x": 65.19,
+        "y": 183.21,
+        "width": 127.17,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_038",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "bright? (yes) Distribute page 84 and read the introduction tO students.",
+      "normalized_text": "bright? (yes) Distribute page 84 and read the introduction to students.",
+      "position": {
+        "x": 65.36,
+        "y": 188.97,
+        "width": 122.59,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_039",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "Then read the first sentence and ask: Which picture shows us hOW tO",
+      "normalized_text": "Then read the first sentence and ask: Which picture shows us how to",
+      "position": {
+        "x": 65.19,
+        "y": 194.55,
+        "width": 121.92,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_040",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "keep from getting sunburned? Have students draw a line tO the correct",
+      "normalized_text": "keep from getting sunburned? Have students draw a line to the correct",
+      "position": {
+        "x": 65.53,
+        "y": 200.31,
+        "width": 126.49,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_041",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "picture. Repeat for the Other tWO sentences. For activity 2, read each",
+      "normalized_text": "picture. Repeat for the Other tWO sentences. For activity 2, read each",
+      "position": {
+        "x": 65.53,
+        "y": 205.9,
+        "width": 118.7,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_042",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "sentence aloud and have students circle their answers. For the discussion",
+      "normalized_text": "sentence aloud and have students circle their answers. For the discussion",
+      "position": {
+        "x": 65.53,
+        "y": 211.66,
+        "width": 126.32,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_043",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "activity, have students brainstorm ways tO Stay safe in the sun. (wear a hat",
+      "normalized_text": "activity, have students brainstorm ways to Stay safe in the sun. (wear a hat",
+      "position": {
+        "x": 65.53,
+        "y": 217.24,
+        "width": 127.17,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_044",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "and long-sleeved shirt, drink lots of liquids, stay inside during the hottest",
+      "normalized_text": "and long-sleeved shirt, drink lots of liquids, stay inside during the hottest",
+      "position": {
+        "x": 65.53,
+        "y": 223.0,
+        "width": 126.49,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_045",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "part of the day, and so on)",
+      "normalized_text": "part of the day, and so on)",
+      "position": {
+        "x": 65.7,
+        "y": 229.1,
+        "width": 45.04,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_046",
+      "component_type": "teacher_day_label",
+      "content_type": "heading",
+      "original_text": "Day Five",
+      "normalized_text": "Day Five",
+      "position": {
+        "x": 15.41,
+        "y": 239.09,
+        "width": 21.67,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_teacher_day",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_047",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "Tell students they are going tO review everything they've learned about",
+      "normalized_text": "Tell students they are going to review everything they've learned about",
+      "position": {
+        "x": 65.53,
+        "y": 237.9,
+        "width": 123.78,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_048",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "the sun. Distribute page 85. Help students complete the activities. Then",
+      "normalized_text": "the sun. Distribute page 85. Help students complete the activities. Then",
+      "position": {
+        "x": 65.53,
+        "y": 243.49,
+        "width": 124.8,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_049",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "90 over the answers together.",
+      "normalized_text": "90 over the answers together.",
+      "position": {
+        "x": 65.7,
+        "y": 249.75,
+        "width": 51.31,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_050",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "80 Big ldea 3 • Week 3",
+      "normalized_text": "80 Big Idea 3 • Week 3",
+      "position": {
+        "x": 15.24,
+        "y": 263.98,
+        "width": 38.61,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_051",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 5011 • @ Evan-Moor Corp•",
+      "normalized_text": "Daily Science • EMC 5011 • @ Evan-Moor Corp•",
+      "position": {
+        "x": 129.03,
+        "y": 263.47,
+        "width": 66.89,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_082_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 12.19,
+      "y_mm": 5.76,
+      "width_mm": 40.64,
+      "height_mm": 74.16,
+      "coverage_ratio": 0.052
+    },
+    {
+      "region_id": "IMG_082_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 64.51,
+      "y_mm": 26.41,
+      "width_mm": 124.8,
+      "height_mm": 15.92,
+      "coverage_ratio": 0.034
+    },
+    {
+      "region_id": "IMG_082_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 9.48,
+      "y_mm": 84.49,
+      "width_mm": 186.77,
+      "height_mm": 169.49,
+      "coverage_ratio": 0.547
+    }
+  ]
+}

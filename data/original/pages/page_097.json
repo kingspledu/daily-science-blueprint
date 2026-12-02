@@ -1,0 +1,725 @@
+{
+  "page_id": "PAGE_097",
+  "page_number": 97,
+  "printed_page": "95",
+  "unit_id": "UNIT_003",
+  "big_idea_number": 3,
+  "week_number": 5,
+  "day_number": 4,
+  "section_id": "SEC_BI3_W5_HANDS_ON_ACTIVITY",
+  "page_type": "unit_review_hands_on",
+  "pedagogical_purpose": "Big Idea 3 Week 5 Unit Review — Hands-on Activity",
+  "layout_id": "TPL_HANDS_ON_ACTIVITY",
+  "source_image": "assets/original_pages/page_097.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.105
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCieo",
+      "normalized_text": "Science",
+      "position": {
+        "x": 185.92,
+        "y": 11.18,
+        "width": 10.67,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "student_name_line",
+      "content_type": "form_label",
+      "original_text": "Name",
+      "normalized_text": "Name",
+      "position": {
+        "x": 17.1,
+        "y": 18.29,
+        "width": 9.14,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_name_line",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Unit",
+      "normalized_text": "Unit",
+      "position": {
+        "x": 22.01,
+        "y": 28.95,
+        "width": 11.51,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Hands-on Activity",
+      "normalized_text": "Hands-on Activity",
+      "position": {
+        "x": 42.16,
+        "y": 27.77,
+        "width": 41.32,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Review",
+      "normalized_text": "Review",
+      "position": {
+        "x": 18.46,
+        "y": 35.05,
+        "width": 18.96,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Moon Phase Fun",
+      "normalized_text": "Moon Phase Fun",
+      "position": {
+        "x": 42.33,
+        "y": 35.56,
+        "width": 63.5,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 3",
+      "normalized_text": "Idea 3",
+      "position": {
+        "x": 176.1,
+        "y": 33.86,
+        "width": 19.3,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "See hOW the moon lOOks tO us as it goes",
+      "normalized_text": "See how the moon lOOks to us as it goes",
+      "position": {
+        "x": 16.93,
+        "y": 60.28,
+        "width": 102.78,
+        "height": 5.76,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 5",
+      "normalized_text": "WEEK 5",
+      "position": {
+        "x": 176.61,
+        "y": 61.46,
+        "width": 19.98,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "around Earth.",
+      "normalized_text": "around Earth.",
+      "position": {
+        "x": 16.93,
+        "y": 66.54,
+        "width": 34.37,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "section_heading",
+      "content_type": "heading",
+      "original_text": "What You Need",
+      "normalized_text": "What You Need",
+      "position": {
+        "x": 16.76,
+        "y": 78.57,
+        "width": 41.66,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_section_heading",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Get a number from your teacher.",
+      "normalized_text": "1. Get a number from your teacher.",
+      "position": {
+        "x": 69.26,
+        "y": 78.74,
+        "width": 97.87,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "• a paper plate",
+      "normalized_text": "• a paper plate",
+      "position": {
+        "x": 16.93,
+        "y": 87.03,
+        "width": 38.78,
+        "height": 5.76,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Make your plate look like the moon that",
+      "normalized_text": "2. Make your plate look like the moon that",
+      "position": {
+        "x": 69.09,
+        "y": 89.23,
+        "width": 118.87,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "• yellow and",
+      "normalized_text": "• yellow and",
+      "position": {
+        "x": 16.93,
+        "y": 96.18,
+        "width": 32.0,
+        "height": 5.76,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "matches your number. Color your plate",
+      "normalized_text": "matches your number. Color your plate",
+      "position": {
+        "x": 75.18,
+        "y": 97.7,
+        "width": 110.06,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "black markers",
+      "normalized_text": "black markers",
+      "position": {
+        "x": 22.18,
+        "y": 102.95,
+        "width": 34.71,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "and add craters.",
+      "normalized_text": "and add craters.",
+      "position": {
+        "x": 75.18,
+        "y": 106.17,
+        "width": 45.04,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "or crayons",
+      "normalized_text": "or crayons",
+      "position": {
+        "x": 22.01,
+        "y": 111.25,
+        "width": 26.08,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. Stand in the right spot for your moon phase.",
+      "normalized_text": "3. Stand in the right spot for your moon phase.",
+      "position": {
+        "x": 69.09,
+        "y": 116.83,
+        "width": 128.18,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Hold the plate high above your head!",
+      "normalized_text": "Hold the plate high above your head!",
+      "position": {
+        "x": 75.35,
+        "y": 125.3,
+        "width": 103.12,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. moon",
+      "normalized_text": "1. moon",
+      "position": {
+        "x": 91.27,
+        "y": 139.35,
+        "width": 28.45,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "8. crescent moon",
+      "normalized_text": "8. crescent moon",
+      "position": {
+        "x": 28.45,
+        "y": 164.58,
+        "width": 38.61,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. moon",
+      "normalized_text": "2. moon",
+      "position": {
+        "x": 145.62,
+        "y": 164.75,
+        "width": 38.1,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "7. quarter moon",
+      "normalized_text": "7. quarter moon",
+      "position": {
+        "x": 16.76,
+        "y": 187.95,
+        "width": 35.9,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "3. quarter",
+      "normalized_text": "3. quarter",
+      "position": {
+        "x": 159.0,
+        "y": 188.29,
+        "width": 22.01,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "6. gibbous moon",
+      "normalized_text": "6. gibbous moon",
+      "position": {
+        "x": 29.29,
+        "y": 211.99,
+        "width": 37.93,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "4. gibbous moon",
+      "normalized_text": "4. gibbous moon",
+      "position": {
+        "x": 146.47,
+        "y": 212.16,
+        "width": 37.76,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "5. full moon",
+      "normalized_text": "5. full moon",
+      "position": {
+        "x": 92.28,
+        "y": 236.88,
+        "width": 26.08,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Which moon did you make? Write its name.",
+      "normalized_text": "Which moon did you make? Write its name.",
+      "position": {
+        "x": 16.43,
+        "y": 248.91,
+        "width": 123.1,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 5011 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 5011 • Daily Science",
+      "position": {
+        "x": 16.43,
+        "y": 263.47,
+        "width": 67.05,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "8i9 ldea 3 • Week 5 95",
+      "normalized_text": "8i9 Idea 3 • Week 5 95",
+      "position": {
+        "x": 157.82,
+        "y": 263.47,
+        "width": 39.45,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_097_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 168.65,
+      "y_mm": 10.84,
+      "width_mm": 38.61,
+      "height_mm": 57.91,
+      "coverage_ratio": 0.039
+    },
+    {
+      "region_id": "IMG_097_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 16.76,
+      "y_mm": 20.66,
+      "width_mm": 114.13,
+      "height_mm": 27.94,
+      "coverage_ratio": 0.055
+    },
+    {
+      "region_id": "IMG_097_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 28.45,
+      "y_mm": 156.46,
+      "width_mm": 61.3,
+      "height_mm": 19.98,
+      "coverage_ratio": 0.021
+    },
+    {
+      "region_id": "IMG_097_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 123.44,
+      "y_mm": 156.63,
+      "width_mm": 60.28,
+      "height_mm": 19.98,
+      "coverage_ratio": 0.021
+    },
+    {
+      "region_id": "IMG_097_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 136.48,
+      "y_mm": 179.99,
+      "width_mm": 58.59,
+      "height_mm": 19.98,
+      "coverage_ratio": 0.02
+    },
+    {
+      "region_id": "IMG_097_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 123.61,
+      "y_mm": 203.53,
+      "width_mm": 60.62,
+      "height_mm": 19.98,
+      "coverage_ratio": 0.021
+    }
+  ]
+}

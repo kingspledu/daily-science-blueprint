@@ -1,0 +1,718 @@
+{
+  "page_id": "PAGE_010",
+  "page_number": 10,
+  "printed_page": "8",
+  "unit_id": "UNIT_001",
+  "big_idea_number": 1,
+  "week_number": 2,
+  "day_number": 3,
+  "section_id": "SEC_BI1_W2_D3",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 1 Week 2 Day 3 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_010.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.112
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCiet,",
+      "normalized_text": "SCiet,",
+      "position": {
+        "x": 177.91,
+        "y": 24.2,
+        "width": 10.66,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "9",
+      "normalized_text": "9",
+      "position": {
+        "x": 165.89,
+        "y": 27.08,
+        "width": 2.88,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "WeekIy Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 37.07,
+        "y": 37.74,
+        "width": 37.24,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "BiS",
+      "normalized_text": "BiS",
+      "position": {
+        "x": 167.24,
+        "y": 35.2,
+        "width": 20.99,
+        "height": 11.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day How do dolphins sleep",
+      "normalized_text": "Day How do dolphins sleep",
+      "position": {
+        "x": 15.57,
+        "y": 43.5,
+        "width": 108.67,
+        "height": 8.46,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 1",
+      "normalized_text": "Idea 1",
+      "position": {
+        "x": 168.26,
+        "y": 46.54,
+        "width": 18.79,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "without drowning?",
+      "normalized_text": "without drowning?",
+      "position": {
+        "x": 36.56,
+        "y": 52.13,
+        "width": 75.33,
+        "height": 7.79,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "You breathe automatically when you sleep, but a",
+      "normalized_text": "You breathe automatically when you sleep, but a",
+      "position": {
+        "x": 19.3,
+        "y": 67.7,
+        "width": 111.38,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "dolphin does not. A dolphin must be awake t0 control its",
+      "normalized_text": "dolphin does not. A dolphin must be awake t0 control its",
+      "position": {
+        "x": 11.34,
+        "y": 73.96,
+        "width": 128.31,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 2",
+      "normalized_text": "WEEK 2",
+      "position": {
+        "x": 168.94,
+        "y": 73.96,
+        "width": 19.97,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "blowhole. So how does a dolphin ever rest? When a dolphin",
+      "normalized_text": "blowhole. So how does a dolphin ever rest? When a dolphin",
+      "position": {
+        "x": 11.34,
+        "y": 80.23,
+        "width": 135.25,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "sleeps, 0시y half of its brain rests. The other half stays awake.",
+      "normalized_text": "sleeps, 0시y half of its brain rests. The other half stays awake.",
+      "position": {
+        "x": 11.34,
+        "y": 86.66,
+        "width": 135.59,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "After a few hours, the halves the brain trade jobs.",
+      "normalized_text": "After a few hours, the halves the brain trade jobs.",
+      "position": {
+        "x": 11.17,
+        "y": 92.92,
+        "width": 116.46,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "Vocabula『y",
+      "normalized_text": "Vocabula『y",
+      "position": {
+        "x": 160.98,
+        "y": 94.27,
+        "width": 25.9,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "D01phins also keep one eye open to 100k out for danger.",
+      "normalized_text": "D01phins also keep one eye open to 100k out for danger.",
+      "position": {
+        "x": 19.97,
+        "y": 99.18,
+        "width": 129.83,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "automatically",
+      "normalized_text": "automatically",
+      "position": {
+        "x": 161.15,
+        "y": 102.57,
+        "width": 26.41,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "And they still have to swim so they can be near the surface",
+      "normalized_text": "And they still have to swim so they can be near the surface",
+      "position": {
+        "x": 11.34,
+        "y": 105.44,
+        "width": 134.74,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "without thinking",
+      "normalized_text": "without thinking",
+      "position": {
+        "x": 161.32,
+        "y": 107.98,
+        "width": 27.59,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "of the water. But when they're resting, dolphins don't move",
+      "normalized_text": "of the water. But when they're resting, dolphins don't move",
+      "position": {
+        "x": 11.51,
+        "y": 111.88,
+        "width": 135.76,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "or being aware",
+      "normalized_text": "or being aware",
+      "position": {
+        "x": 161.32,
+        "y": 113.74,
+        "width": 25.56,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "very fast.",
+      "normalized_text": "very fast.",
+      "position": {
+        "x": 11.34,
+        "y": 118.65,
+        "width": 20.65,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. Write two reasons why a dolphin must Stay half-awake when it rests.",
+      "normalized_text": "A. Write two reasons why a dolphin must Stay half-awake when it rests.",
+      "position": {
+        "x": 17.6,
+        "y": 131.51,
+        "width": 156.92,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "1.",
+      "normalized_text": "1.",
+      "position": {
+        "x": 24.38,
+        "y": 144.37,
+        "width": 3.39,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "2.",
+      "normalized_text": "2.",
+      "position": {
+        "x": 24.38,
+        "y": 156.05,
+        "width": 3.39,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "B. Write true or false.",
+      "normalized_text": "B. Write true or false.",
+      "position": {
+        "x": 18.45,
+        "y": 170.78,
+        "width": 47.74,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. D01phins breathe automatically.",
+      "normalized_text": "1. D01phins breathe automatically.",
+      "position": {
+        "x": 24.54,
+        "y": 180.93,
+        "width": 79.39,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. If both halves of a dolphin's brain slept,",
+      "normalized_text": "2. If both halves of a dolphin's brain slept,",
+      "position": {
+        "x": 24.38,
+        "y": 192.1,
+        "width": 97.5,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "the dolphin couldn't swim.",
+      "normalized_text": "the dolphin couldn't swim.",
+      "position": {
+        "x": 30.81,
+        "y": 199.89,
+        "width": 61.62,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. Dolphins keep one eye open when they",
+      "normalized_text": "3. Dolphins keep one eye open when they",
+      "position": {
+        "x": 24.54,
+        "y": 211.06,
+        "width": 99.36,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "sleep because they are afraid of the dark.",
+      "normalized_text": "sleep because they are afraid of the dark.",
+      "position": {
+        "x": 30.98,
+        "y": 218.68,
+        "width": 96.15,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "C. Describe one thing a dolphin does while it is sleeping.",
+      "normalized_text": "C. Describe one thing a dolphin does while it is sleeping.",
+      "position": {
+        "x": 18.62,
+        "y": 235.77,
+        "width": 125.26,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "8",
+      "normalized_text": "8",
+      "position": {
+        "x": 11.34,
+        "y": 277.07,
+        "width": 2.03,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 6873 • ㉢ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 6873 • ㉢ Evan-Moor Corp.",
+      "position": {
+        "x": 125.6,
+        "y": 276.73,
+        "width": 66.69,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_010_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 154.21,
+      "y_mm": 11.34,
+      "width_mm": 52.98,
+      "height_mm": 106.46,
+      "coverage_ratio": 0.09
+    },
+    {
+      "region_id": "IMG_010_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 11.0,
+      "y_mm": 37.57,
+      "width_mm": 121.2,
+      "height_mm": 24.54,
+      "coverage_ratio": 0.048
+    },
+    {
+      "region_id": "IMG_010_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 11.17,
+      "y_mm": 67.7,
+      "width_mm": 138.64,
+      "height_mm": 56.36,
+      "coverage_ratio": 0.125
+    }
+  ]
+}

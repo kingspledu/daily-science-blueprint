@@ -1,0 +1,1198 @@
+{
+  "page_id": "PAGE_002",
+  "page_number": 2,
+  "printed_page": "Front",
+  "unit_id": "UNIT_000",
+  "big_idea_number": null,
+  "week_number": null,
+  "day_number": null,
+  "section_id": "SEC_FRONT_MATTER",
+  "page_type": "front_matter",
+  "pedagogical_purpose": "Title, copyright, contents table, and teacher orientation guide",
+  "layout_id": "TPL_FRONT_MATTER",
+  "source_image": "assets/original_pages/page_002.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.201
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037",
+    "BLOCK_038",
+    "BLOCK_039",
+    "BLOCK_040",
+    "BLOCK_041",
+    "BLOCK_042",
+    "BLOCK_043",
+    "BLOCK_044",
+    "BLOCK_045",
+    "BLOCK_046",
+    "BLOCK_047",
+    "BLOCK_048",
+    "BLOCK_049",
+    "BLOCK_050",
+    "BLOCK_051",
+    "BLOCK_052",
+    "BLOCK_053",
+    "BLOCK_054",
+    "BLOCK_055",
+    "BLOCK_056",
+    "BLOCK_057"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "CorreIated",
+      "normalized_text": "CorreIated",
+      "position": {
+        "x": 142.07,
+        "y": 15.41,
+        "width": 40.64,
+        "height": 6.27,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "to State Standards",
+      "normalized_text": "to State Standards",
+      "position": {
+        "x": 141.56,
+        "y": 21.84,
+        "width": 40.47,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "ViSit",
+      "normalized_text": "ViSit",
+      "position": {
+        "x": 158.66,
+        "y": 29.63,
+        "width": 6.43,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "This book is also available",
+      "normalized_text": "This book is also available",
+      "position": {
+        "x": 14.05,
+        "y": 36.57,
+        "width": 78.74,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "WWW. teaching-standards.com",
+      "normalized_text": "WWW. teaching-standards.com",
+      "position": {
+        "x": 136.82,
+        "y": 33.36,
+        "width": 49.78,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "tO View a correlation Of",
+      "normalized_text": "to View a correlation Of",
+      "position": {
+        "x": 144.95,
+        "y": 37.76,
+        "width": 33.7,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "in a consumable student",
+      "normalized_text": "in a consumable student",
+      "position": {
+        "x": 14.39,
+        "y": 43.35,
+        "width": 71.97,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "this b00k's activities",
+      "normalized_text": "this b00k's activities",
+      "position": {
+        "x": 146.98,
+        "y": 41.99,
+        "width": 29.8,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "practice book edition.",
+      "normalized_text": "practice book edition.",
+      "position": {
+        "x": 14.39,
+        "y": 50.12,
+        "width": 63.84,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "tO your state's standards.",
+      "normalized_text": "to your state's standards.",
+      "position": {
+        "x": 143.08,
+        "y": 46.23,
+        "width": 37.25,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "ThiS iS free service.",
+      "normalized_text": "ThiS iS free service.",
+      "position": {
+        "x": 145.96,
+        "y": 50.46,
+        "width": 31.66,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Benefit 十『㉧m the same targeted skills practice",
+      "normalized_text": "Benefit 十『㉧m the same targeted skills practice",
+      "position": {
+        "x": 14.39,
+        "y": 66.38,
+        "width": 117.01,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "in time- and money-saving format.",
+      "normalized_text": "in time- and money-saving format.",
+      "position": {
+        "x": 14.39,
+        "y": 72.3,
+        "width": 95.16,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Save money",
+      "normalized_text": "Save money",
+      "position": {
+        "x": 14.39,
+        "y": 83.65,
+        "width": 31.66,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Consumable books reduce the cost 0f copying",
+      "normalized_text": "Consumable books reduce the cost of copying",
+      "position": {
+        "x": 19.64,
+        "y": 88.56,
+        "width": 83.48,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "t0 your school by at least 30%.",
+      "normalized_text": "t0 your school by at least 30%.",
+      "position": {
+        "x": 19.64,
+        "y": 93.98,
+        "width": 56.39,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Save time",
+      "normalized_text": "Save time",
+      "position": {
+        "x": 14.39,
+        "y": 101.09,
+        "width": 25.06,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Say goodbye to copying, collating, and stapling,",
+      "normalized_text": "Say goodbye to copying, collating, and stapling,",
+      "position": {
+        "x": 19.81,
+        "y": 106.34,
+        "width": 88.05,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "and save at least 30 minutes 0 week.",
+      "normalized_text": "and save at least 30 minutes 0 week.",
+      "position": {
+        "x": 19.81,
+        "y": 111.42,
+        "width": 67.39,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Daily",
+      "normalized_text": "Daily",
+      "position": {
+        "x": 136.14,
+        "y": 116.5,
+        "width": 9.65,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Save student work",
+      "normalized_text": "Save student work",
+      "position": {
+        "x": 14.56,
+        "y": 118.53,
+        "width": 48.26,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "SCienc",
+      "normalized_text": "SCienc",
+      "position": {
+        "x": 135.63,
+        "y": 122.08,
+        "width": 23.37,
+        "height": 8.64,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Student practice bOOks work great as student",
+      "normalized_text": "Student practice bOOks work great as student",
+      "position": {
+        "x": 19.81,
+        "y": 124.11,
+        "width": 81.45,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Of each student's skill acquisition.",
+      "normalized_text": "Of each student's skill acquisition.",
+      "position": {
+        "x": 19.81,
+        "y": 134.44,
+        "width": 59.27,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "portfolios and give YOU easy access tO 0 record",
+      "normalized_text": "portfolios and give YOU easy access to 0 record",
+      "position": {
+        "x": 19.98,
+        "y": 129.19,
+        "width": 85.68,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "1",
+      "normalized_text": "1",
+      "position": {
+        "x": 129.54,
+        "y": 136.48,
+        "width": 1.19,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "P『actiCß",
+      "normalized_text": "P『actiCß",
+      "position": {
+        "x": 133.09,
+        "y": 140.03,
+        "width": 12.19,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Stuøent",
+      "normalized_text": "Stuøent",
+      "position": {
+        "x": 133.43,
+        "y": 135.63,
+        "width": 11.51,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Scienc",
+      "normalized_text": "Science",
+      "position": {
+        "x": 120.06,
+        "y": 152.9,
+        "width": 23.37,
+        "height": 7.79,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "DaiIy",
+      "normalized_text": "Daily",
+      "position": {
+        "x": 120.39,
+        "y": 147.31,
+        "width": 9.65,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Daily Science",
+      "normalized_text": "Daily Science",
+      "position": {
+        "x": 14.39,
+        "y": 159.0,
+        "width": 28.79,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Student Practice Books",
+      "normalized_text": "Student Practice Books",
+      "position": {
+        "x": 14.22,
+        "y": 164.75,
+        "width": 50.29,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Practjce",
+      "normalized_text": "Practjce",
+      "position": {
+        "x": 118.19,
+        "y": 170.85,
+        "width": 12.02,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Student",
+      "normalized_text": "Student",
+      "position": {
+        "x": 118.36,
+        "y": 166.45,
+        "width": 11.35,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Student Practice B00k5 are 50년",
+      "normalized_text": "Student Practice B00k5 are 50년",
+      "position": {
+        "x": 14.39,
+        "y": 176.44,
+        "width": 57.06,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "144 pages in each individual 600k.",
+      "normalized_text": "144 pages in each individual 600k.",
+      "position": {
+        "x": 14.9,
+        "y": 171.36,
+        "width": 65.36,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "in 5-packs.",
+      "normalized_text": "in 5-packs.",
+      "position": {
+        "x": 14.39,
+        "y": 181.85,
+        "width": 19.47,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_038",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Scienc",
+      "normalized_text": "Science",
+      "position": {
+        "x": 102.44,
+        "y": 186.43,
+        "width": 23.2,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_039",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "6+",
+      "normalized_text": "6+",
+      "position": {
+        "x": 136.65,
+        "y": 185.07,
+        "width": 7.62,
+        "height": 5.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_040",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Grade 1",
+      "normalized_text": "Grade 1",
+      "position": {
+        "x": 14.22,
+        "y": 194.22,
+        "width": 11.35,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_041",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "EMC 6621-PRO",
+      "normalized_text": "EMC 6621-PRO",
+      "position": {
+        "x": 34.88,
+        "y": 194.22,
+        "width": 22.01,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_042",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Grade 2",
+      "normalized_text": "Grade 2",
+      "position": {
+        "x": 14.22,
+        "y": 199.13,
+        "width": 11.85,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_043",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "EMC 6622-PRO",
+      "normalized_text": "EMC 6622-PRO",
+      "position": {
+        "x": 34.88,
+        "y": 199.13,
+        "width": 22.35,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_044",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Student",
+      "normalized_text": "Student",
+      "position": {
+        "x": 101.26,
+        "y": 200.14,
+        "width": 11.18,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_045",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Grade 3",
+      "normalized_text": "Grade 3",
+      "position": {
+        "x": 14.39,
+        "y": 204.21,
+        "width": 11.68,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_046",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "EMC 6623-PRO",
+      "normalized_text": "EMC 6623-PRO",
+      "position": {
+        "x": 34.88,
+        "y": 204.21,
+        "width": 22.52,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_047",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Pracuce",
+      "normalized_text": "Pracuce",
+      "position": {
+        "x": 101.26,
+        "y": 204.54,
+        "width": 12.02,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_048",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Grade 4",
+      "normalized_text": "Grade 4",
+      "position": {
+        "x": 14.39,
+        "y": 209.12,
+        "width": 11.85,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_049",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "EMC 6624•PRO",
+      "normalized_text": "EMC 6624•PRO",
+      "position": {
+        "x": 35.05,
+        "y": 209.12,
+        "width": 22.52,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_050",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Grade 5",
+      "normalized_text": "Grade 5",
+      "position": {
+        "x": 14.39,
+        "y": 214.03,
+        "width": 11.85,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_051",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Grade 6+",
+      "normalized_text": "Grade 6+",
+      "position": {
+        "x": 14.39,
+        "y": 218.94,
+        "width": 13.89,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_052",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "EMC 6625-PRO",
+      "normalized_text": "EMC 6625-PRO",
+      "position": {
+        "x": 35.05,
+        "y": 214.03,
+        "width": 22.52,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_053",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "EMC 6626-PRO",
+      "normalized_text": "EMC 6626-PRO",
+      "position": {
+        "x": 35.05,
+        "y": 219.11,
+        "width": 22.52,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_054",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Student practice books are 0 sole SOLJrCe product",
+      "normalized_text": "Student practice books are 0 sole SOLJrCe product",
+      "position": {
+        "x": 14.56,
+        "y": 230.79,
+        "width": 68.58,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_055",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "and are 이위y available for purchase directly from",
+      "normalized_text": "and are 이위y available for purchase directly from",
+      "position": {
+        "x": 14.56,
+        "y": 234.68,
+        "width": 68.41,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_056",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Evan-Moor Educational Publishers. To purchase",
+      "normalized_text": "Evan-Moor Educational Publishers. To purchase",
+      "position": {
+        "x": 14.56,
+        "y": 238.58,
+        "width": 66.04,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_057",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "StLJdent bOOkS, ViSit www.evan-moor.com/",
+      "normalized_text": "StLJdent bOOkS, ViSit www.evan-moor.com/",
+      "position": {
+        "x": 14.56,
+        "y": 242.64,
+        "width": 57.57,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_002_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 136.82,
+      "y_mm": 29.46,
+      "width_mm": 49.78,
+      "height_mm": 24.04,
+      "coverage_ratio": 0.021
+    },
+    {
+      "region_id": "IMG_002_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 14.22,
+      "y_mm": 159.0,
+      "width_mm": 66.04,
+      "height_mm": 27.6,
+      "coverage_ratio": 0.032
+    },
+    {
+      "region_id": "IMG_002_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 14.56,
+      "y_mm": 230.62,
+      "width_mm": 68.58,
+      "height_mm": 15.41,
+      "coverage_ratio": 0.018
+    }
+  ]
+}

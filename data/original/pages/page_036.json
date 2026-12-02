@@ -1,0 +1,376 @@
+{
+  "page_id": "PAGE_036",
+  "page_number": 36,
+  "printed_page": "34",
+  "unit_id": "UNIT_001",
+  "big_idea_number": 1,
+  "week_number": 5,
+  "day_number": 3,
+  "section_id": "SEC_BI1_W5_VISUAL_LITERACY",
+  "page_type": "unit_review_assessment",
+  "pedagogical_purpose": "Big Idea 1 Week 5 Unit Review — Visual Literacy",
+  "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+  "source_image": "assets/original_pages/page_036.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.091
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCieoe",
+      "normalized_text": "Science",
+      "position": {
+        "x": 181.18,
+        "y": 11.51,
+        "width": 12.87,
+        "height": 5.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Unit",
+      "normalized_text": "Unit",
+      "position": {
+        "x": 21.0,
+        "y": 31.16,
+        "width": 11.35,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "VisuaI Literacy",
+      "normalized_text": "Visual Literacy",
+      "position": {
+        "x": 41.32,
+        "y": 29.63,
+        "width": 33.87,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Review",
+      "normalized_text": "Review",
+      "position": {
+        "x": 17.27,
+        "y": 37.08,
+        "width": 18.96,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Picture This!",
+      "normalized_text": "Picture This!",
+      "position": {
+        "x": 41.32,
+        "y": 37.25,
+        "width": 48.6,
+        "height": 6.27,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 1",
+      "normalized_text": "Idea 1",
+      "position": {
+        "x": 171.7,
+        "y": 34.03,
+        "width": 18.63,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Use the words tO write the parts of the plant.",
+      "normalized_text": "1. Use the words to write the parts of the plant.",
+      "position": {
+        "x": 16.09,
+        "y": 62.31,
+        "width": 121.58,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 5",
+      "normalized_text": "WEEK 5",
+      "position": {
+        "x": 172.21,
+        "y": 61.63,
+        "width": 20.15,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "leaf",
+      "normalized_text": "leaf",
+      "position": {
+        "x": 177.63,
+        "y": 92.11,
+        "width": 10.67,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "roots",
+      "normalized_text": "roots",
+      "position": {
+        "x": 175.43,
+        "y": 108.71,
+        "width": 15.07,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "stem",
+      "normalized_text": "stem",
+      "position": {
+        "x": 175.93,
+        "y": 124.28,
+        "width": 13.89,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Use the words t0 write the parts of the fish.",
+      "normalized_text": "2. Use the words t0 write the parts of the fish.",
+      "position": {
+        "x": 16.59,
+        "y": 171.69,
+        "width": 117.52,
+        "height": 6.27,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "mouth",
+      "normalized_text": "mouth",
+      "position": {
+        "x": 174.07,
+        "y": 180.5,
+        "width": 18.46,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "34 Big ldea 7 • Week 5",
+      "normalized_text": "34 Big Idea 7 • Week 5",
+      "position": {
+        "x": 16.59,
+        "y": 264.65,
+        "width": 39.79,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp.",
+      "position": {
+        "x": 130.38,
+        "y": 264.15,
+        "width": 66.89,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_036_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 157.48,
+      "y_mm": 1.86,
+      "width_mm": 49.95,
+      "height_mm": 271.93,
+      "coverage_ratio": 0.235
+    },
+    {
+      "region_id": "IMG_036_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 15.24,
+      "y_mm": 21.67,
+      "width_mm": 113.45,
+      "height_mm": 28.28,
+      "coverage_ratio": 0.055
+    },
+    {
+      "region_id": "IMG_036_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 35.39,
+      "y_mm": 72.64,
+      "width_mm": 117.35,
+      "height_mm": 85.51,
+      "coverage_ratio": 0.173
+    },
+    {
+      "region_id": "IMG_036_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 31.66,
+      "y_mm": 186.09,
+      "width_mm": 132.42,
+      "height_mm": 62.65,
+      "coverage_ratio": 0.143
+    },
+    {
+      "region_id": "IMG_036_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 103.8,
+      "y_mm": 222.49,
+      "width_mm": 59.77,
+      "height_mm": 26.75,
+      "coverage_ratio": 0.028
+    }
+  ]
+}

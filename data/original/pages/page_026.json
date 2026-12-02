@@ -1,0 +1,554 @@
+{
+  "page_id": "PAGE_026",
+  "page_number": 26,
+  "printed_page": "24",
+  "unit_id": "UNIT_001",
+  "big_idea_number": 1,
+  "week_number": 3,
+  "day_number": 4,
+  "section_id": "SEC_BI1_W3_D4",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 1 Week 3 Day 4 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_026.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.097
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "1",
+      "normalized_text": "1",
+      "position": {
+        "x": 204.89,
+        "y": 1.86,
+        "width": 2.54,
+        "height": 7.11,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCieo",
+      "normalized_text": "Science",
+      "position": {
+        "x": 183.55,
+        "y": 11.18,
+        "width": 10.84,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Day weekly Question",
+      "normalized_text": "Day weekly Question",
+      "position": {
+        "x": 22.35,
+        "y": 28.79,
+        "width": 59.27,
+        "height": 7.79,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "4 DO plants have mouths?",
+      "normalized_text": "4 DO plants have mouths?",
+      "position": {
+        "x": 26.25,
+        "y": 36.4,
+        "width": 112.1,
+        "height": 7.79,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 1",
+      "normalized_text": "Idea 1",
+      "position": {
+        "x": 174.07,
+        "y": 33.7,
+        "width": 18.63,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Plants use their stems tO move fOOd and water.",
+      "normalized_text": "Plants use their stems to move fOOd and water.",
+      "position": {
+        "x": 18.12,
+        "y": 57.23,
+        "width": 129.88,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 3",
+      "normalized_text": "WEEK 3",
+      "position": {
+        "x": 174.58,
+        "y": 61.3,
+        "width": 19.81,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Water moves from the roots up the stem.",
+      "normalized_text": "Water moves from the roots up the stem.",
+      "position": {
+        "x": 17.61,
+        "y": 65.02,
+        "width": 114.81,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "FOOd moves from the leaves down the stem.",
+      "normalized_text": "FOOd moves from the leaves down the stem.",
+      "position": {
+        "x": 18.12,
+        "y": 72.81,
+        "width": 123.61,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. CoIor the food blocks green.",
+      "normalized_text": "1. CoIor the food blocks green.",
+      "position": {
+        "x": 26.92,
+        "y": 89.91,
+        "width": 78.74,
+        "height": 5.76,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Color the water drops blue.",
+      "normalized_text": "Color the water drops blue.",
+      "position": {
+        "x": 32.68,
+        "y": 97.02,
+        "width": 70.27,
+        "height": 5.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "0",
+      "normalized_text": "0",
+      "position": {
+        "x": 155.11,
+        "y": 97.02,
+        "width": 4.06,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Complete the sentence.",
+      "normalized_text": "Complete the sentence.",
+      "position": {
+        "x": 32.85,
+        "y": 104.13,
+        "width": 60.79,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Leaves make food.",
+      "normalized_text": "Leaves make food.",
+      "position": {
+        "x": 78.23,
+        "y": 122.59,
+        "width": 52.66,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "6",
+      "normalized_text": "6",
+      "position": {
+        "x": 147.83,
+        "y": 126.15,
+        "width": 3.22,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Stems move the",
+      "normalized_text": "Stems move the",
+      "position": {
+        "x": 37.59,
+        "y": 139.52,
+        "width": 45.38,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "and the",
+      "normalized_text": "and the",
+      "position": {
+        "x": 37.08,
+        "y": 152.39,
+        "width": 21.34,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Roots get water.",
+      "normalized_text": "Roots get water.",
+      "position": {
+        "x": 57.74,
+        "y": 178.13,
+        "width": 46.74,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Complete each sentence. Write the word stem.",
+      "normalized_text": "2. Complete each sentence. Write the word stem.",
+      "position": {
+        "x": 27.09,
+        "y": 206.58,
+        "width": 126.66,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Water 90% up the",
+      "normalized_text": "Water 90% up the",
+      "position": {
+        "x": 37.08,
+        "y": 226.22,
+        "width": 52.32,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Food 90% down the",
+      "normalized_text": "Food 90% down the",
+      "position": {
+        "x": 37.76,
+        "y": 245.35,
+        "width": 58.25,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "24 Big ldea 7 • Week 3",
+      "normalized_text": "24 Big Idea 7 • Week 3",
+      "position": {
+        "x": 17.95,
+        "y": 263.64,
+        "width": 39.62,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp.",
+      "position": {
+        "x": 131.91,
+        "y": 263.81,
+        "width": 66.72,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_026_07",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 162.56,
+      "y_mm": 1.86,
+      "width_mm": 44.87,
+      "height_mm": 271.77,
+      "coverage_ratio": 0.211
+    },
+    {
+      "region_id": "IMG_026_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 17.44,
+      "y_mm": 24.55,
+      "width_mm": 125.81,
+      "height_mm": 24.04,
+      "coverage_ratio": 0.052
+    },
+    {
+      "region_id": "IMG_026_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 17.61,
+      "y_mm": 57.23,
+      "width_mm": 130.38,
+      "height_mm": 20.83,
+      "coverage_ratio": 0.047
+    },
+    {
+      "region_id": "IMG_026_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 37.59,
+      "y_mm": 85.0,
+      "width_mm": 153.41,
+      "height_mm": 106.34,
+      "coverage_ratio": 0.282
+    },
+    {
+      "region_id": "IMG_026_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 26.92,
+      "y_mm": 89.91,
+      "width_mm": 78.91,
+      "height_mm": 20.32,
+      "coverage_ratio": 0.028
+    },
+    {
+      "region_id": "IMG_026_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 37.08,
+      "y_mm": 216.23,
+      "width_mm": 90.25,
+      "height_mm": 16.93,
+      "coverage_ratio": 0.026
+    },
+    {
+      "region_id": "IMG_026_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 37.76,
+      "y_mm": 235.36,
+      "width_mm": 96.18,
+      "height_mm": 16.59,
+      "coverage_ratio": 0.028
+    }
+  ]
+}

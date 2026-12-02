@@ -1,0 +1,394 @@
+{
+  "page_id": "PAGE_097",
+  "page_number": 97,
+  "printed_page": "95",
+  "unit_id": "UNIT_004",
+  "big_idea_number": 4,
+  "week_number": 5,
+  "day_number": 3,
+  "section_id": "SEC_BI4_W5_VISUAL_LITERACY",
+  "page_type": "unit_review_assessment",
+  "pedagogical_purpose": "Big Idea 4 Week 5 Unit Review — Visual Literacy",
+  "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+  "source_image": "assets/original_pages/page_097.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.104
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "9•11, SCieo",
+      "normalized_text": "9•11, Science",
+      "position": {
+        "x": 165.38,
+        "y": 22.85,
+        "width": 22.85,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "BiS",
+      "normalized_text": "BiS",
+      "position": {
+        "x": 166.74,
+        "y": 34.02,
+        "width": 20.99,
+        "height": 11.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Unit Visual Literacy",
+      "normalized_text": "Unit Visual Literacy",
+      "position": {
+        "x": 17.27,
+        "y": 39.61,
+        "width": 54.34,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Review How a Plane Flies",
+      "normalized_text": "Review How a Plane Flies",
+      "position": {
+        "x": 13.37,
+        "y": 46.88,
+        "width": 92.09,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 4",
+      "normalized_text": "Idea 4",
+      "position": {
+        "x": 167.58,
+        "y": 45.53,
+        "width": 19.64,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "The people who invented airplanes studied how birds",
+      "normalized_text": "The people who invented airplanes studied how birds",
+      "position": {
+        "x": 20.14,
+        "y": 67.19,
+        "width": 125.26,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "fly. Even today, airplanes are still built like giant metal birds.",
+      "normalized_text": "fly. Even today, airplanes are still built like giant metal birds.",
+      "position": {
+        "x": 11.85,
+        "y": 73.63,
+        "width": 137.45,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 5",
+      "normalized_text": "WEEK 5",
+      "position": {
+        "x": 168.09,
+        "y": 73.12,
+        "width": 20.14,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "They have wings and a tail, and they use the forces of air",
+      "normalized_text": "They have wings and a tail, and they use the forces of air",
+      "position": {
+        "x": 11.85,
+        "y": 79.89,
+        "width": 130.85,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "to fly the same way that birds do.",
+      "normalized_text": "to fly the same way that birds do.",
+      "position": {
+        "x": 11.85,
+        "y": 86.32,
+        "width": 76.85,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "L00k at the pictures of the airplanes below. On the first airplane,",
+      "normalized_text": "L00k at the pictures of the airplanes below. On the first airplane,",
+      "position": {
+        "x": 19.97,
+        "y": 97.15,
+        "width": 143.88,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "label each wing and the tail. On the second airplane, label each",
+      "normalized_text": "label each wing and the tail. On the second airplane, label each",
+      "position": {
+        "x": 19.97,
+        "y": 103.58,
+        "width": 141.68,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "arrow tO tell whether it is showing thrust, drag, or lift.",
+      "normalized_text": "arrow to tell whether it is showing thrust, drag, or lift.",
+      "position": {
+        "x": 19.81,
+        "y": 110.01,
+        "width": 120.86,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "position": {
+        "x": 11.34,
+        "y": 275.21,
+        "width": 67.03,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "95",
+      "normalized_text": "95",
+      "position": {
+        "x": 187.89,
+        "y": 275.54,
+        "width": 4.23,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_097_07",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 152.85,
+      "y_mm": 12.02,
+      "width_mm": 53.49,
+      "height_mm": 70.58,
+      "coverage_ratio": 0.061
+    },
+    {
+      "region_id": "IMG_097_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 11.0,
+      "y_mm": 35.2,
+      "width_mm": 115.61,
+      "height_mm": 24.88,
+      "coverage_ratio": 0.046
+    },
+    {
+      "region_id": "IMG_097_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 37.75,
+      "y_mm": 39.61,
+      "width_mm": 67.71,
+      "height_mm": 15.06,
+      "coverage_ratio": 0.016
+    },
+    {
+      "region_id": "IMG_097_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 11.85,
+      "y_mm": 67.19,
+      "width_mm": 137.45,
+      "height_mm": 24.71,
+      "coverage_ratio": 0.054
+    },
+    {
+      "region_id": "IMG_097_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 19.81,
+      "y_mm": 97.15,
+      "width_mm": 144.05,
+      "height_mm": 18.28,
+      "coverage_ratio": 0.042
+    },
+    {
+      "region_id": "IMG_097_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 59.58,
+      "y_mm": 127.11,
+      "width_mm": 87.18,
+      "height_mm": 55.85,
+      "coverage_ratio": 0.078
+    },
+    {
+      "region_id": "IMG_097_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 23.53,
+      "y_mm": 204.97,
+      "width_mm": 130.68,
+      "height_mm": 50.44,
+      "coverage_ratio": 0.106
+    }
+  ]
+}

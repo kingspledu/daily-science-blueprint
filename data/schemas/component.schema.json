@@ -1,0 +1,32 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://daily-science-blueprint.local/schemas/component.schema.json",
+  "title": "Textbook Component Library Schema (Daily Science)",
+  "type": "object",
+  "required": ["library_version", "components"],
+  "properties": {
+    "library_version": { "type": "string" },
+    "components": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["component_id", "name", "category", "is_fixed_structure", "slots", "style_refs"],
+        "properties": {
+          "component_id": { "type": "string" },
+          "name": { "type": "string" },
+          "category": { "type": "string" },
+          "description": { "type": "string" },
+          "is_fixed_structure": { "type": "boolean" },
+          "slots": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["slot_id", "type", "mutable", "constraints"]
+            }
+          },
+          "style_refs": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,725 @@
+{
+  "page_id": "PAGE_008",
+  "page_number": 8,
+  "printed_page": "6",
+  "unit_id": "UNIT_001",
+  "big_idea_number": 1,
+  "week_number": 2,
+  "day_number": 1,
+  "section_id": "SEC_BI1_W2_D1",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 1 Week 2 Day 1 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_008.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.125
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "9구W SCieo",
+      "normalized_text": "9구W Science",
+      "position": {
+        "x": 167.07,
+        "y": 23.36,
+        "width": 22.85,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Weekly Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 36.73,
+        "y": 37.07,
+        "width": 38.09,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "BiS",
+      "normalized_text": "BiS",
+      "position": {
+        "x": 168.43,
+        "y": 34.53,
+        "width": 21.16,
+        "height": 11.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day How does a caterpillar",
+      "normalized_text": "Day How does a caterpillar",
+      "position": {
+        "x": 15.57,
+        "y": 43.33,
+        "width": 109.35,
+        "height": 8.46,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 1",
+      "normalized_text": "Idea 1",
+      "position": {
+        "x": 169.44,
+        "y": 46.04,
+        "width": 18.79,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "turn into a butterfly?",
+      "normalized_text": "turn into a butterfly?",
+      "position": {
+        "x": 36.39,
+        "y": 51.96,
+        "width": 84.81,
+        "height": 7.79,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A butterfly is an insect. lnsects have special life",
+      "normalized_text": "A butterfly is an insect. lnsects have special life",
+      "position": {
+        "x": 19.3,
+        "y": 70.07,
+        "width": 114.43,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK",
+      "normalized_text": "WEEK",
+      "position": {
+        "x": 170.12,
+        "y": 73.63,
+        "width": 15.57,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "cycles. AII insects come from eggs. The egg is the first",
+      "normalized_text": "cycles. All insects come from eggs. The egg is the first",
+      "position": {
+        "x": 11.0,
+        "y": 77.18,
+        "width": 132.2,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "stage of a butterfly's life cycle. Adult butterflies lay their",
+      "normalized_text": "stage of a butterfly's life cycle. Adult butterflies lay their",
+      "position": {
+        "x": 10.83,
+        "y": 84.29,
+        "width": 135.08,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "eggs on plants.",
+      "normalized_text": "eggs on plants.",
+      "position": {
+        "x": 11.0,
+        "y": 91.74,
+        "width": 37.24,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "vocabulary_header",
+      "content_type": "heading",
+      "original_text": "VocabuIary",
+      "normalized_text": "Vocabulary",
+      "position": {
+        "x": 162.16,
+        "y": 94.1,
+        "width": 26.07,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_HEAD",
+      "slot_id": "slot_vocab_header",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "egg",
+      "normalized_text": "egg",
+      "position": {
+        "x": 162.33,
+        "y": 103.58,
+        "width": 7.45,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "a round Object",
+      "normalized_text": "a round Object",
+      "position": {
+        "x": 162.5,
+        "y": 108.15,
+        "width": 25.05,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "where baby insects",
+      "normalized_text": "where baby insects",
+      "position": {
+        "x": 162.5,
+        "y": 113.74,
+        "width": 32.67,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "and other baby",
+      "normalized_text": "and other baby",
+      "position": {
+        "x": 162.5,
+        "y": 119.49,
+        "width": 26.41,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "animals start tO",
+      "normalized_text": "animals start to",
+      "position": {
+        "x": 162.67,
+        "y": 125.08,
+        "width": 26.24,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "butterfly",
+      "normalized_text": "butterfly",
+      "position": {
+        "x": 117.81,
+        "y": 132.69,
+        "width": 18.96,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "grow",
+      "normalized_text": "grow",
+      "position": {
+        "x": 162.5,
+        "y": 132.02,
+        "width": 8.97,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "insect",
+      "normalized_text": "insect",
+      "position": {
+        "x": 162.67,
+        "y": 141.67,
+        "width": 11.51,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "egg",
+      "normalized_text": "egg",
+      "position": {
+        "x": 81.59,
+        "y": 150.47,
+        "width": 8.46,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "a creature with",
+      "normalized_text": "a creature with",
+      "position": {
+        "x": 162.84,
+        "y": 147.25,
+        "width": 25.39,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "six legs and three",
+      "normalized_text": "six legs and three",
+      "position": {
+        "x": 162.84,
+        "y": 152.84,
+        "width": 30.13,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "body parts",
+      "normalized_text": "body parts",
+      "position": {
+        "x": 162.84,
+        "y": 158.59,
+        "width": 18.62,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. Complete each sentence. Write egg or insect.",
+      "normalized_text": "A. Complete each sentence. Write egg or insect.",
+      "position": {
+        "x": 17.6,
+        "y": 167.22,
+        "width": 109.69,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. A butterfly is a type 0f",
+      "normalized_text": "1. A butterfly is a type of",
+      "position": {
+        "x": 24.21,
+        "y": 180.09,
+        "width": 62.63,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. The first stage 0f a butterfly's life cycle is the",
+      "normalized_text": "2. The first stage of a butterfly's life cycle is the",
+      "position": {
+        "x": 24.21,
+        "y": 193.29,
+        "width": 117.81,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. An adult butterfly will lay its",
+      "normalized_text": "3. An adult butterfly will lay its",
+      "position": {
+        "x": 24.21,
+        "y": 207.0,
+        "width": 75.83,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "on a plant.",
+      "normalized_text": "on a plant.",
+      "position": {
+        "x": 144.05,
+        "y": 206.66,
+        "width": 26.24,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "B. CircIe the animals that lay eggs. Then color them.",
+      "normalized_text": "B. Circle the animals that lay eggs. Then color them.",
+      "position": {
+        "x": 18.62,
+        "y": 222.23,
+        "width": 116.12,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "6",
+      "normalized_text": "6",
+      "position": {
+        "x": 11.85,
+        "y": 276.56,
+        "width": 2.2,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 6872 • ㉢ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 6872 • ㉢ Evan-Moor Corp.",
+      "position": {
+        "x": 126.28,
+        "y": 276.22,
+        "width": 66.52,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_008_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 155.06,
+      "y_mm": 10.66,
+      "width_mm": 52.14,
+      "height_mm": 152.84,
+      "coverage_ratio": 0.128
+    },
+    {
+      "region_id": "IMG_008_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 10.5,
+      "y_mm": 37.24,
+      "width_mm": 119.68,
+      "height_mm": 24.37,
+      "coverage_ratio": 0.047
+    },
+    {
+      "region_id": "IMG_008_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 10.83,
+      "y_mm": 70.07,
+      "width_mm": 135.08,
+      "height_mm": 27.76,
+      "coverage_ratio": 0.06
+    },
+    {
+      "region_id": "IMG_008_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 47.23,
+      "y_mm": 93.09,
+      "width_mm": 89.55,
+      "height_mm": 68.55,
+      "coverage_ratio": 0.098
+    },
+    {
+      "region_id": "IMG_008_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 162.33,
+      "y_mm": 103.58,
+      "width_mm": 33.01,
+      "height_mm": 25.05,
+      "coverage_ratio": 0.013
+    },
+    {
+      "region_id": "IMG_008_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 142.36,
+      "y_mm": 219.18,
+      "width_mm": 53.49,
+      "height_mm": 49.59,
+      "coverage_ratio": 0.043
+    }
+  ]
+}

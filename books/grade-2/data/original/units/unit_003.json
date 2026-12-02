@@ -1,0 +1,696 @@
+{
+  "book_id": "BOOK_002",
+  "unit_id": "UNIT_003",
+  "title": "Big Idea 3: Earth contains rock, water, and air. People use all of these things.",
+  "start_page": 51,
+  "end_page": 74,
+  "page_count": 24,
+  "vocabulary_blocks": [
+    {
+      "page_id": "PAGE_051",
+      "week": 1,
+      "day": 1,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_051",
+      "week": 1,
+      "day": 1,
+      "text": "atmosphere"
+    },
+    {
+      "page_id": "PAGE_051",
+      "week": 1,
+      "day": 1,
+      "text": "the layer Of air"
+    },
+    {
+      "page_id": "PAGE_051",
+      "week": 1,
+      "day": 1,
+      "text": "around Earth"
+    },
+    {
+      "page_id": "PAGE_051",
+      "week": 1,
+      "day": 1,
+      "text": "gas"
+    },
+    {
+      "page_id": "PAGE_051",
+      "week": 1,
+      "day": 1,
+      "text": "a form of matter"
+    },
+    {
+      "page_id": "PAGE_051",
+      "week": 1,
+      "day": 1,
+      "text": "that expands."
+    },
+    {
+      "page_id": "PAGE_051",
+      "week": 1,
+      "day": 1,
+      "text": "Air iS from"
+    },
+    {
+      "page_id": "PAGE_051",
+      "week": 1,
+      "day": 1,
+      "text": "different gases."
+    },
+    {
+      "page_id": "PAGE_053",
+      "week": 1,
+      "day": 3,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_053",
+      "week": 1,
+      "day": 3,
+      "text": "gravity"
+    },
+    {
+      "page_id": "PAGE_053",
+      "week": 1,
+      "day": 3,
+      "text": "a force that pulls"
+    },
+    {
+      "page_id": "PAGE_053",
+      "week": 1,
+      "day": 3,
+      "text": "all things closer"
+    },
+    {
+      "page_id": "PAGE_053",
+      "week": 1,
+      "day": 3,
+      "text": "to Earth"
+    },
+    {
+      "page_id": "PAGE_056",
+      "week": 2,
+      "day": 1,
+      "text": "glacier"
+    },
+    {
+      "page_id": "PAGE_056",
+      "week": 2,
+      "day": 1,
+      "text": "a very large"
+    },
+    {
+      "page_id": "PAGE_056",
+      "week": 2,
+      "day": 1,
+      "text": "body of ice"
+    },
+    {
+      "page_id": "PAGE_056",
+      "week": 2,
+      "day": 1,
+      "text": "ice caps"
+    },
+    {
+      "page_id": "PAGE_056",
+      "week": 2,
+      "day": 1,
+      "text": "very large areas"
+    },
+    {
+      "page_id": "PAGE_056",
+      "week": 2,
+      "day": 1,
+      "text": "Of ice at the"
+    },
+    {
+      "page_id": "PAGE_056",
+      "week": 2,
+      "day": 1,
+      "text": "North and South"
+    },
+    {
+      "page_id": "PAGE_056",
+      "week": 2,
+      "day": 1,
+      "text": "Poles"
+    },
+    {
+      "page_id": "PAGE_056",
+      "week": 2,
+      "day": 1,
+      "text": "surface"
+    },
+    {
+      "page_id": "PAGE_056",
+      "week": 2,
+      "day": 1,
+      "text": "the top layer"
+    },
+    {
+      "page_id": "PAGE_056",
+      "week": 2,
+      "day": 1,
+      "text": "of something"
+    },
+    {
+      "page_id": "PAGE_057",
+      "week": 2,
+      "day": 2,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_057",
+      "week": 2,
+      "day": 2,
+      "text": "evaporate"
+    },
+    {
+      "page_id": "PAGE_057",
+      "week": 2,
+      "day": 2,
+      "text": "t0 change from"
+    },
+    {
+      "page_id": "PAGE_057",
+      "week": 2,
+      "day": 2,
+      "text": "a liquid to a gas"
+    },
+    {
+      "page_id": "PAGE_057",
+      "week": 2,
+      "day": 2,
+      "text": "water cycle"
+    },
+    {
+      "page_id": "PAGE_057",
+      "week": 2,
+      "day": 2,
+      "text": "how the water"
+    },
+    {
+      "page_id": "PAGE_057",
+      "week": 2,
+      "day": 2,
+      "text": "moves around"
+    },
+    {
+      "page_id": "PAGE_057",
+      "week": 2,
+      "day": 2,
+      "text": "between places"
+    },
+    {
+      "page_id": "PAGE_057",
+      "week": 2,
+      "day": 2,
+      "text": "on Earth"
+    },
+    {
+      "page_id": "PAGE_057",
+      "week": 2,
+      "day": 2,
+      "text": "false"
+    },
+    {
+      "page_id": "PAGE_057",
+      "week": 2,
+      "day": 2,
+      "text": "false"
+    },
+    {
+      "page_id": "PAGE_057",
+      "week": 2,
+      "day": 2,
+      "text": "false"
+    },
+    {
+      "page_id": "PAGE_057",
+      "week": 2,
+      "day": 2,
+      "text": "false"
+    },
+    {
+      "page_id": "PAGE_061",
+      "week": 3,
+      "day": 1,
+      "text": "mineral"
+    },
+    {
+      "page_id": "PAGE_061",
+      "week": 3,
+      "day": 1,
+      "text": "a natural, solid,"
+    },
+    {
+      "page_id": "PAGE_061",
+      "week": 3,
+      "day": 1,
+      "text": "nonliving thing"
+    },
+    {
+      "page_id": "PAGE_061",
+      "week": 3,
+      "day": 1,
+      "text": "quartz"
+    },
+    {
+      "page_id": "PAGE_061",
+      "week": 3,
+      "day": 1,
+      "text": "a hard, clear"
+    },
+    {
+      "page_id": "PAGE_061",
+      "week": 3,
+      "day": 1,
+      "text": "mineral that is the"
+    },
+    {
+      "page_id": "PAGE_061",
+      "week": 3,
+      "day": 1,
+      "text": "most common"
+    },
+    {
+      "page_id": "PAGE_061",
+      "week": 3,
+      "day": 1,
+      "text": "mineral on Earth"
+    },
+    {
+      "page_id": "PAGE_062",
+      "week": 3,
+      "day": 2,
+      "text": "weathering"
+    },
+    {
+      "page_id": "PAGE_062",
+      "week": 3,
+      "day": 2,
+      "text": "the process of"
+    },
+    {
+      "page_id": "PAGE_062",
+      "week": 3,
+      "day": 2,
+      "text": "breaking something"
+    },
+    {
+      "page_id": "PAGE_062",
+      "week": 3,
+      "day": 2,
+      "text": "down with wind or"
+    },
+    {
+      "page_id": "PAGE_062",
+      "week": 3,
+      "day": 2,
+      "text": "water"
+    },
+    {
+      "page_id": "PAGE_066",
+      "week": 4,
+      "day": 1,
+      "text": "Vocabula『y"
+    },
+    {
+      "page_id": "PAGE_066",
+      "week": 4,
+      "day": 1,
+      "text": "recycle"
+    },
+    {
+      "page_id": "PAGE_066",
+      "week": 4,
+      "day": 1,
+      "text": "to use Old"
+    },
+    {
+      "page_id": "PAGE_066",
+      "week": 4,
+      "day": 1,
+      "text": "products to"
+    },
+    {
+      "page_id": "PAGE_066",
+      "week": 4,
+      "day": 1,
+      "text": "make new ones"
+    },
+    {
+      "page_id": "PAGE_067",
+      "week": 4,
+      "day": 2,
+      "text": "tire"
+    },
+    {
+      "page_id": "PAGE_067",
+      "week": 4,
+      "day": 2,
+      "text": "recycled"
+    },
+    {
+      "page_id": "PAGE_067",
+      "week": 4,
+      "day": 2,
+      "text": "car"
+    },
+    {
+      "page_id": "PAGE_068",
+      "week": 4,
+      "day": 3,
+      "text": "decompose"
+    },
+    {
+      "page_id": "PAGE_068",
+      "week": 4,
+      "day": 3,
+      "text": "to decay or rot"
+    },
+    {
+      "page_id": "PAGE_069",
+      "week": 4,
+      "day": 4,
+      "text": "natural resources"
+    },
+    {
+      "page_id": "PAGE_069",
+      "week": 4,
+      "day": 4,
+      "text": "the things in nature"
+    },
+    {
+      "page_id": "PAGE_069",
+      "week": 4,
+      "day": 4,
+      "text": "that people use"
+    },
+    {
+      "page_id": "PAGE_070",
+      "week": 4,
+      "day": 5,
+      "text": "false"
+    },
+    {
+      "page_id": "PAGE_070",
+      "week": 4,
+      "day": 5,
+      "text": "false"
+    },
+    {
+      "page_id": "PAGE_070",
+      "week": 4,
+      "day": 5,
+      "text": "false"
+    },
+    {
+      "page_id": "PAGE_070",
+      "week": 4,
+      "day": 5,
+      "text": "false"
+    },
+    {
+      "page_id": "PAGE_071",
+      "week": 5,
+      "day": 1,
+      "text": "false"
+    },
+    {
+      "page_id": "PAGE_071",
+      "week": 5,
+      "day": 1,
+      "text": "false"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE_051",
+      "page_number": 51,
+      "printed_page": "49",
+      "week_number": 1,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 38,
+      "full_text": "Weekly Question BiS Day How far up does 5 Idea 3 the sky reach? When you look at the sky, you are looking at a WEEK 1 giant layer of air around Earth. This layer is called the atmosphere. The atmosphere is full of many kinds of gas. We breathe these gases. When they move, we feel them as wind. These gases cover Earth like a blanket. VocabuIa『y atmosphere A. LOOk at the picture. Where is the atmosphere? the layer Of air around Earth Label it by writing atmosphere and drawing an arrow to the correct place. Then color the picture. gas a form of matter that expands. Air iS from different gases. B. Complete each sentence. Circle the correct word. 1. The is the layer of air around Earth. atmosphere cloud Wind 2. The air we breathe and the wind we feel are in the atmosphere. blankets gases skies ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 49"
+    },
+    {
+      "page_id": "PAGE_052",
+      "page_number": 52,
+      "printed_page": "50",
+      "week_number": 1,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 20,
+      "full_text": "Science Weekly Question Day How far up does the sky reach? Idea 3 Our atmosphere protects us and keeps us alive. W國&蟹 1 It keeps Earth from getting t00 hot or t00 cold. All of Earth's weather happens in the atmosphere. Without the atmosphere, we wouldn't have rain, wind, or snow. A. Name tWO ways the atmosphere helps us. 1. 2. B. Look at this picture of the sky. Label the things in the picture. Use the words in the box. atmosphere clouds raln 50 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_053",
+      "page_number": 53,
+      "printed_page": "51",
+      "week_number": 1,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 33,
+      "full_text": "Science Weekly Question Day How far up does Idea 3 the sky reach? The atmosphere stays close to Earth because of WEEK 1 gravity. Gravity pulls on everything. It pulls on the gases and keeps them close to Earth's surface. But gravity gets weaker the higher up you 90. There is less 90S at the top of the atmosphere because there VocabuIa『y gravity is less gravity. a force that pulls less gas all things closer less gravity to Earth 4 more gravity mor.e• gas Read each sentence. Write true or false. 1. The atmosphere stays close to Earth because gases are heavy. 2. Gravity gets weaker the higher up you move. 3. When there is less gravity, there is less gas. ØTaIk When people climb tall mountains, it becomes hard for them to breathe near the top. Why do you think this happens? TeII your partner. ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science"
+    },
+    {
+      "page_id": "PAGE_054",
+      "page_number": 54,
+      "printed_page": "52",
+      "week_number": 1,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 21,
+      "full_text": "Weekly Question Day How far up does Idea 3 the sky reach? Earth's atmosphere stretches more than 60 miles WEEK 1 above the ground. But the thickest part, where the air is most dense, 0시y goes up about 7 miles. All the weather on Earth happens in this bottom layen What we think of as the \"sky\" ends at this point. Planes cannot fly above it. Beyond it, the atmosphere fades into outer space. A. LOOk at the picture. Then answer the questions. Level A LevetlB 교… 1. ln which layer would you find rain, A or B? 2. Which layer goes up higher, A or B? B. Read each question. Write yes or no. 1. Can a plane fly 10 miles above the ground? 2. Are there clouds in outer space? 52 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_055",
+      "page_number": 55,
+      "printed_page": "53",
+      "week_number": 1,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 22,
+      "full_text": "Weekly Question BiS Day How far 4ㆍp does Idea 3 the sky reach? A. LOOk at the picture. Draw at least tWO things that could WEEK 1 be in the bottom layer of Earth's atmosphere. B. Complete each sentence. Use the words in the box. gravity atmosphere gases 1. Earth's gives us air and weather. 2. The atmosphere is full of that we call \"air.\" 3. Earth's keeps the atmosphere close to the surface. C. Describe two ways life would be different without the atmosphere. 1. 2. ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 53"
+    },
+    {
+      "page_id": "PAGE_056",
+      "page_number": 56,
+      "printed_page": "54",
+      "week_number": 2,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 43,
+      "full_text": "Weekly Question BiS Day How much water iS 1 Idea 3 there on Earth? Most of Earth's surface is covered by water. Water WEEK 2 can be salty or fresh. The water in oceans is full salt. Fresh water is found in lakes and rivers, under the ground, in the air, or frozen in ice caps and glaciers. The water we have now on Earth is all the water we will ever have. Vocabulary glacier a very large A. Complete the chart to tell where each type of water can body of ice be found. Use the paragraph above to help you. ice caps Where it is very large areas Of ice at the Fresh North and South water Poles Salt surface water the top layer of something B. lmagine that the buckets below held all the water on Earth. CoIor 9 buckets blue for the salt water. Color 1 bucket green for the fresh water. Then write the numbers to complete the paragraph. ln this picture, buckets have salt water, and bucket has fresh water. There are more buckets Of salt water than fresh water. 54 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_057",
+      "page_number": 57,
+      "printed_page": "55",
+      "week_number": 2,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 40,
+      "full_text": "9구`Y Science Weekly Question BiS Day How much water is Idea 3 there on Earth? The water on Earth is always moving through the W國&蟹 water cycle A cycle is something that repeats over and over. Water starts in the ocean or on land. It then evaporates, or changes from a liquid t0 a gas. The gas forms clouds. Water changes from a gas to a liquid VocabuIa『y evaporate when it rains. It falls back to land or into the oceans. t0 change from a liquid to a gas Look at the diagram of the water cycle. Then read the sentences. Circle true or false. water cycle how the water moves around between places on Earth 1. Only a small amount of water goes through the water cycle. true false 2. When water evaporates, it changes from a liquid a gas. true false 3. Rain returns only to the ocean. true false 4. Water in lakes and rivers can evaporate. true false ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 55"
+    },
+    {
+      "page_id": "PAGE_058",
+      "page_number": 58,
+      "printed_page": "56",
+      "week_number": 2,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 23,
+      "full_text": "鬱.i`월 scjeo Weekly Question BiS Day How much water is 3 Idea 3 there on Earth? Many things can happen to water as it falls from the WEEK clouds t0 Earth. ln cold places, the water freezes. It makes snow or ice. It can become part Of a glacier or an ice cap. ln warmer places, water falls as rain. Some Of the rain fIOWS into oceans, rlvers, and lakes. Some Of it soaks into the ground. A. Read each question. Put a check next to the correct answer. 1. HOW do plants, animals, and people use water? 口 They freeze it. 口 They drink it. 2. What happens to water that falls as rain? 口 It goes into rivers. 口 It goes into glaciers. B. Use blue to color the arrows that show where snow goes. Use red to color the arrows that show where rain goes. 56 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_059",
+      "page_number": 59,
+      "printed_page": "57",
+      "week_number": 2,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 26,
+      "full_text": "Science Weekly Question Day How much water is there on Earth? Idea 3 Plants, animals, and people need fresh water. WEEK But most ofthe water on Earth is t00 salty to drink. Most of the fresh water is frozen in ice caps and glaciers, SO we can't drink that, either. That is why it is very important not to waste the little water we can drink. We must keep it clean, t00. A. Read each sentence. Circle yes or no. 1. All of Earth's water is fresh. yes no 2. MOSt Of the fresh water is frozen. yes 3. Plants need fresh water, but people can drink fresh and salty water. yes B. Write about one way you can help save water or keep water clean. Draw a picture to 90 with your writing. ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 57"
+    },
+    {
+      "page_id": "PAGE_060",
+      "page_number": 60,
+      "printed_page": "58",
+      "week_number": 2,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 27,
+      "full_text": "Science Weekly Question BiS Day How much water iS 5 Idea 3 there on Earth? A. Complete the paragraph. Use the words in the box. WEEK glaciers oceans surface evaporating Most of Earth's is covered by water. Most Of the salt water is in Most Of the fresh water is frozen in large ice caps and Water is always and moving through the water cycle. 8. Put the steps Of the water cycle in order. The first one is shown for you. Write 2, 3, or 4 next t0 the other steps. 1 Rain clouds form over land and the oceans. Water evaporates from oceans, lakes, or rivers. Rain falls into the ocean or onto the land. Rain that falls on land freezes, goes under the ground, flows into lakes or rivers, or is used by plants and animals. 58 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_061",
+      "page_number": 61,
+      "printed_page": "59",
+      "week_number": 3,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 32,
+      "full_text": "9교Y Science Weekly Question Day Why do beaches and deserts have sand? Idea 3 Earth is full of rocks. Rocks are made of minerals. WEEK Minerals are kinds of solids found 예 Earth. The most common kind Of mineral in rocks iS called quartz. Quartz is a hard crystal that looks like glass. Most ofthe sand on beaches and in the desert is made Vocabulary from quartz. mineral a natural, solid, nonliving thing A. Complete each sentence. Use the words in the paragraph. quartz 1. A common mineral that looks like glass a hard, clear mineral that is the is called most common mineral on Earth 2. All nonliving solids found on Earth are made of B. Look at the close-up picture of the sand. What can you say about it? Write tWO sentences that describe it. a。:夕岧夕4 0음D ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 59"
+    },
+    {
+      "page_id": "PAGE_062",
+      "page_number": 62,
+      "printed_page": "60",
+      "week_number": 3,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 34,
+      "full_text": "Science Weekly Question BiS Day Why do beaches and 2 deserts have sand? Idea 3 1 Most rocks are very hard, but they can be changed. WEEK 3 Water can change the shape and size of rocks. This is called weathering. Waves Of water crash against the rocks on ocean shores. Bit by bit, the minerals in rocks breal< apart. It takes many years for the rocks t0 get Vocabulary weathering smaller. Over time, they become smooth and rounded. the process of Then they become sand. breaking something down with wind or Look at the pictures showing weathering. Then read the water sentences. Write the number Of each picture next to the sentence that describes it. The rock is weathered by the ocean and breaks into even smaller pieces. The wave crashes against the rock. Water runs down the rock and breaks off some Of the minerals. ØTaIk Do you think weathering happens faster with st℃ng waves or weal< waves? Why? TeII your partner. 60 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_063",
+      "page_number": 63,
+      "printed_page": "61",
+      "week_number": 3,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 27,
+      "full_text": "9,i`월 Science Weekly Question BiS Day Why do beaches and deserts have sand? Idea 3 Wind is another thing that causes weathering. WEEK 3 Desert winds blow against the rocks in mountains. 卜: Wind carries small rocks. The small rocks hit larger rocks, which break down over time. The rocks get smaller and smoother. After a long time, the big ℃cks become tiny grains Of sand. They are carried by the wind into the desert. A. Read each question. Circle the answer. 1. Which of these does NOT break up rocks? clouds water Wind 2. Which rock shows the most weathering? B. Read each sentence. Write yes or no. 1. Large rocks blow against small rocks to make sand. 2. Wind can cause weathering. 3. Wind can blow sand into the desert. ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science"
+    },
+    {
+      "page_id": "PAGE_064",
+      "page_number": 64,
+      "printed_page": "62",
+      "week_number": 3,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 24,
+      "full_text": "9구`Y Science Weekly Question Day Why do beaches and 4 deserts have sand? Idea 3 Water and wind aren't the 0시y things that cause 별&矍K 3 weathering. Gravity causes weathering by pulling down on rocks. When they fall, they break. lce causes weathering, tOO. When water freezes, it gets bigger. It pushes against rocks and breaks them apart. Draw a line from each picture to the word that tells what kind Of weathering it shows. Then complete the sentence. ㆍ Wind /幻 \\ lCe • gravity 0 water (월|,넓피||1川 Wind, water, gravity, and ice can all cause 62 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_065",
+      "page_number": 65,
+      "printed_page": "63",
+      "week_number": 3,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 29,
+      "full_text": "Science Weekly Question BiS Day Why do beaches and deserts have sand? Idea 3 A. Read each sentence. Write true or false. W爨&蟹 3 1. Water can make rocks bigger. 2. Wind can make rocks smoother. 3. Most sand is full of quartz. B. Complete the paragraph. Use the words in the box. minerals water weathering winds The sand in deserts and on beaches comes from a process called . one cause for weathering iS desert that blow against rocks. Waves of alSO cause weathering on ocean shores. Bit by bit, the in rocks break apart. C. Which Of these can cause weathering? Circle the answer. Wind water gravity all of these ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 63"
+    },
+    {
+      "page_id": "PAGE_066",
+      "page_number": 66,
+      "printed_page": "64",
+      "week_number": 4,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 32,
+      "full_text": "Science BiS Day Weekly Question 1 Why do people recycle? Idea 3 Have you ever seen the symbol on the right? WEEK 4 Sometimes it iS on trash cans. Sometimes it iS on the bottoms Of the things we use, such as cans, bottles, and other containers. The symbol means recycle, or reuse Old things to make Vocabula『y recycle new ones. to use Old products to A. Guess which pictures show things that you can recycle. make new ones Circle them. 딘鬱白o를& B. Read each sentence. Write yes or no. 1. We can use Old newspaper tÖ make more paper. 2. Everything we throw out gets recycled. C. Complete the sentence. Something I can recycle is ØTaIk Why do you think the recycling symbol shows three arrows making a circle? HOW does this symbOl explain what recycling is? TeIl your partner. 64 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_067",
+      "page_number": 67,
+      "printed_page": "65",
+      "week_number": 4,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 29,
+      "full_text": "BiS Day weekly Question 2 , Why d0 people recycle? Idea 3 Some things, such as bottles and cans, are easy to WEEK 4 recycle. Other things, such as Old computers, batteries, tires, and cellphones, are not as easy. But they don't always have to be thrown out. lnstead, people try to use them again in different ways. Parts from Old computers can sometimes be used in new computers. Tires be shredded and used in doormats and even floors! A. Circle the tWO things that are the easiest to recycle. 8. Circle the word that completes each sentence. 1. A can be used to make a mat. bottle tire 2. A computer has parts that can be reused recycled 3. It is easy to recycle a can car ØTaIk Think of some other things that might be reused instead of being th℃wn away. Tell your partner. ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 65"
+    },
+    {
+      "page_id": "PAGE_068",
+      "page_number": 68,
+      "printed_page": "66",
+      "week_number": 4,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 32,
+      "full_text": "9구IY Science Day Week1y Question 3 Why d0 people recycle? Idea 3 Nature is a \"recycler\" in some ways. When plants WEEK 4 and animals die, they decompose, or rot. They become part of the soil and get reused. But other things, such as metals, plastic, and glass, d0 not decompose. They stay in our garbage dumps. Even though nature can't recycle Vocabulary these things, we can. Recycling keeps those pieces of decompose to decay or rot trash off the ground and out of the oceans. A. Circle the things that will decompose. SOda can apple flower tire worm plastic bag B. Write a word from above to complete each sentence. will decompose. 2. A will NOT decompose. C. Write the word that answers each question. 1. What stays in a landfill, plants or plastic? 2. What decomposes, lettuce or a light bulb? 3. What recycles, nature, people, or both? 66 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_069",
+      "page_number": 69,
+      "printed_page": "67",
+      "week_number": 4,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 37,
+      "full_text": "Science Day weekly Question 4 Why d0 people recycle? Idea 3 Earth's natural resources are limited. That means WEEK 4 they can't be replaced. Natural resources include air, water, minerals, plants, and animals. Everything that people make comes from natural resources. But some resources, like minerals, replaced. need Vocabulary minerals to make glass bottles and metal cans. Because natural resources Earth does not make new minerals, we won't always be the things in nature that people use able to make new things. But we can recycle Old ones! A. Complete the sentence. Minerals are resources that cannot be replaced. B. LOOk at the chart. Use it to complete each sentence. Things we use What they are made from glass bottles sand aluminum cans metal plastic bags 1. Sand is used to make bottles. 2. An aluminum can iS made from 3. is used t0 make plastic bags. ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 67"
+    },
+    {
+      "page_id": "PAGE_070",
+      "page_number": 70,
+      "printed_page": "68",
+      "week_number": 4,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 36,
+      "full_text": "Science Day • weekly Question 5 Why d0 people recycle? Idea 3 A. Read each sentence. Circle true or false. WEEK 4 1. When garbage decomposes, it rots and breaks down. true false 2. Earth's natural resources are limited. true false 3. Tires and computers can be easily recycled. true false 4. GIass and metal are made from minerals. true false B. LOOk at the chart. Put a check in the correct box to tell about each thing. Easily recycled Not easily recycled TeIevision AILIrninUm can Newspaper C. Complete the sentences. Use the words in the box. decompose recycle 1. When you , you reuse something. 2. Bottles can't but plants can. 68 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_071",
+      "page_number": 71,
+      "printed_page": "69",
+      "week_number": 5,
+      "day_number": 1,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 32,
+      "full_text": "9구`Y Science Unit Comprehension eview Ea『th, Sky, and Water Idea 3 A. Read each question. Fill in the bubble next to the W爨&蟹 5 correct answer. 1. Where would you be if you went above the atmosphere? ㉦ in the ocean ㉭ in outer space ㉢ in an airplane 2. Where is most of Earth's water? ㉦ in oceans and glaciers ㉭ underthe ground ㉢ in clouds 3. Weathering changes ℃cks into ㉦ ice and water ㉭ sandy deserts and beaches ㉢ gravity and wind 4. People recycle because ㉦ Earth is making new minerals ㉭ garbage decomposes and breaks down ㉢ natural resources are limited B. Read each sentence. Circle true or false. 1. The water cycle makes more water for Earth. true false 2. Quartz is a mineral that is found in sand. false true ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 69"
+    },
+    {
+      "page_id": "PAGE_072",
+      "page_number": 72,
+      "printed_page": "70",
+      "week_number": 5,
+      "day_number": 2,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 26,
+      "full_text": "Science Unit Vocabulary Revie Either/Or Questions Idea 3 WEEK 5 Write the answer to each question. 1. WouId it be hot or cold on a glacier? 2. Are minerals living or nonliving? 3. Which one would decompose, a glass bottle or a dead plant? 4. Which one would evaporate, a puddle or a rock? 5. DO people use natural resources to make cars or to make water? 6. What causes weathering, wind and water or bottles and plants? 7. ls the atmosphere made of air or mountains? 8. Does gravity push or pull things on Earth? 9. What covers most of Earth's surface, water or plants? 70 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_073",
+      "page_number": 73,
+      "printed_page": "71",
+      "week_number": 5,
+      "day_number": 3,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 14,
+      "full_text": "9쬬`Y Science Unit Visual Literacy Review The Water CycIe Idea 3 This diagram shows how the water cycle happens over WEEK 5 and over. Label the diagram. Use the words in the box. land clouds sun evaporation ocean raln @ Evan-Moor Corp. • EMC 6872 • Daily Science"
+    },
+    {
+      "page_id": "PAGE_074",
+      "page_number": 74,
+      "printed_page": "72",
+      "week_number": 5,
+      "day_number": 4,
+      "page_type": "unit_review_hands_on",
+      "layout_id": "TPL_HANDS_ON_ACTIVITY",
+      "text_block_count": 35,
+      "full_text": "9쬬W Science Unit Hands-on Activity .Revie Weathering Rocks Idea 3 Rocks in a stream or lake become weathered when they are tumbled by the water. Here's how you can \"weather\" WEEK 5 rocks yourself! What You Need 1. PIace halfthe gravel in each jar, and fill the jars with water. • 1/2 cup gravel • 2 small jars with 2. Shake one jar as many times as you can tight lids in 2 minutes. DO not shake the Other jar. • 2 coffee filters 3. PIace a coffee filter inside the strainer. Hold it a strainer over the bowl. Pour everything from the jar you shook into the filter. Let the water drain. • abowl 4. Take the rocks out of the filter, but leave the water sand. Then lay the sandy filter flat to dry. 5. Repeat steps 3 and 4 with the unshaken jar. What Did You Discover? 1. What did the coffee filters catch? 2. What effect did shaking the jar have? 3. Why did one filter have more sand? 72 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "grade_level": 2,
+  "numbering_style": "Section letters (A., B., C.) with numbered sub-items (1., 2., 3.)",
+  "canonical_patterns": [
+    {
+      "pattern": "Visual Identification",
+      "example": "Circle / Put an X / Color the living things",
+      "grades": [
+        1,
+        2
+      ]
+    },
+    {
+      "pattern": "Bubble Multiple Choice",
+      "example": "Fill in the bubble next to the correct answer (A/B/C)",
+      "grades": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "pattern": "Boolean Verification",
+      "example": "Circle yes or no / Write true or false",
+      "grades": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "pattern": "Dotted Word Bank Cloze",
+      "example": "Complete the sentences. Use the words in the box.",
+      "grades": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "pattern": "Constructed Short Response",
+      "example": "Write two reasons why... / Describe one thing...",
+      "grades": [
+        2,
+        3
+      ]
+    },
+    {
+      "pattern": "Hands-on Discovery Lab",
+      "example": "What You Need + Steps 1–4 + What Did You Discover? + Talk",
+      "grades": [
+        1,
+        2,
+        3
+      ]
+    }
+  ]
+}

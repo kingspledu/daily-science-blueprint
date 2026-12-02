@@ -1,0 +1,758 @@
+{
+  "page_id": "PAGE_081",
+  "page_number": 81,
+  "printed_page": "79",
+  "unit_id": "UNIT_004",
+  "big_idea_number": 4,
+  "week_number": 2,
+  "day_number": 2,
+  "section_id": "SEC_BI4_W2_D2",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 4 Week 2 Day 2 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_081.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.12
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "鬱•i`乶 SCieo",
+      "normalized_text": "鬱•i`乶 Science",
+      "position": {
+        "x": 167.24,
+        "y": 21.5,
+        "width": 22.85,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Weekly Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 39.95,
+        "y": 34.7,
+        "width": 37.92,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day Why does a can of soda sometimes",
+      "normalized_text": "Day Why does a can of soda sometimes",
+      "position": {
+        "x": 18.45,
+        "y": 40.45,
+        "width": 131.19,
+        "height": 8.12,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 4",
+      "normalized_text": "Idea 4",
+      "position": {
+        "x": 169.44,
+        "y": 44.18,
+        "width": 19.81,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "explode when you open it?",
+      "normalized_text": "explode when you open it?",
+      "position": {
+        "x": 39.61,
+        "y": 49.93,
+        "width": 85.31,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Compared tO most Other kinds Of matter,",
+      "normalized_text": "Compared to most Other kinds Of matter,",
+      "position": {
+        "x": 22.68,
+        "y": 65.33,
+        "width": 95.13,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "the air in the atmosphere doesn't weigh",
+      "normalized_text": "the air in the atmosphere doesn't weigh",
+      "position": {
+        "x": 13.88,
+        "y": 71.76,
+        "width": 92.59,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "AIR",
+      "normalized_text": "AIR",
+      "position": {
+        "x": 127.29,
+        "y": 74.47,
+        "width": 8.97,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "W國&蟹",
+      "normalized_text": "W國&蟹",
+      "position": {
+        "x": 170.12,
+        "y": 71.76,
+        "width": 15.57,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "much. Even SO, there is SO much air that it",
+      "normalized_text": "much. Even SO, there is SO much air that it",
+      "position": {
+        "x": 14.22,
+        "y": 78.03,
+        "width": 96.15,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "?RESSURE",
+      "normalized_text": "?RESSURE",
+      "position": {
+        "x": 121.88,
+        "y": 80.06,
+        "width": 23.02,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "pushes down on everything. We call this",
+      "normalized_text": "pushes down on everything. We call this",
+      "position": {
+        "x": 14.05,
+        "y": 84.46,
+        "width": 93.61,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "push air pressure. Air pressure iS the",
+      "normalized_text": "push air pressure. Air pressure iS the",
+      "position": {
+        "x": 14.05,
+        "y": 90.89,
+        "width": 86.33,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "VocabuIa『y",
+      "normalized_text": "VocabuIa『y",
+      "position": {
+        "x": 161.15,
+        "y": 92.24,
+        "width": 26.24,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "strongest at sea level. As you 90 higher in",
+      "normalized_text": "strongest at sea level. As you 90 higher in",
+      "position": {
+        "x": 14.05,
+        "y": 97.15,
+        "width": 96.99,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "the atmosphere, the air pressure lessens.",
+      "normalized_text": "the atmosphere, the air pressure lessens.",
+      "position": {
+        "x": 13.88,
+        "y": 103.58,
+        "width": 95.3,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "pressure",
+      "normalized_text": "pressure",
+      "position": {
+        "x": 167.75,
+        "y": 101.72,
+        "width": 16.93,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "\\Ne can create air pressure by forcing air intO",
+      "normalized_text": "\\Ne can create air pressure by forcing air into",
+      "position": {
+        "x": 22.51,
+        "y": 109.85,
+        "width": 103.43,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "the force, “ push,",
+      "normalized_text": "the force, “ push,",
+      "position": {
+        "x": 161.32,
+        "y": 106.12,
+        "width": 31.48,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "things, such as soda cans or balloons. When you blow",
+      "normalized_text": "things, such as soda cans or balloons. When you blow",
+      "position": {
+        "x": 13.88,
+        "y": 116.28,
+        "width": 125.26,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "Of air",
+      "normalized_text": "Of air",
+      "position": {
+        "x": 161.49,
+        "y": 111.88,
+        "width": 8.8,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "up a balloon, you force air inside it. Dissolving carbon",
+      "normalized_text": "up a balloon, you force air inside it. Dissolving carbon",
+      "position": {
+        "x": 14.22,
+        "y": 122.71,
+        "width": 124.08,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "dioxide intO SOda alSO creates pressure inside the can.",
+      "normalized_text": "dioxide into SOda alSO creates pressure inside the can.",
+      "position": {
+        "x": 14.22,
+        "y": 128.97,
+        "width": 125.43,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. Look at the diagram. Complete the labels to tell where",
+      "normalized_text": "A. Look at the diagram. Complete the labels to tell where",
+      "position": {
+        "x": 20.31,
+        "y": 142.0,
+        "width": 128.82,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "the air pressure is highest and where it is lowest.",
+      "normalized_text": "the air pressure is highest and where it is lowest.",
+      "position": {
+        "x": 26.75,
+        "y": 148.44,
+        "width": 109.52,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "pressure",
+      "normalized_text": "pressure",
+      "position": {
+        "x": 169.1,
+        "y": 162.14,
+        "width": 18.62,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "alr",
+      "normalized_text": "alr",
+      "position": {
+        "x": 168.94,
+        "y": 169.76,
+        "width": 5.42,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "pressure",
+      "normalized_text": "pressure",
+      "position": {
+        "x": 169.1,
+        "y": 174.84,
+        "width": 18.62,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "8. Answer each question.",
+      "normalized_text": "8. Answer each question.",
+      "position": {
+        "x": 21.16,
+        "y": 211.23,
+        "width": 56.2,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. lfyou put air intO a tire, will the pressure",
+      "normalized_text": "1. lfyou put air into a tire, will the pressure",
+      "position": {
+        "x": 27.08,
+        "y": 222.4,
+        "width": 100.89,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "in the tire 90 up or down?",
+      "normalized_text": "in the tire 90 up or down?",
+      "position": {
+        "x": 33.52,
+        "y": 230.18,
+        "width": 61.28,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. IS air pressure stronger inside a",
+      "normalized_text": "2. IS air pressure stronger inside a",
+      "position": {
+        "x": 26.91,
+        "y": 242.2,
+        "width": 79.39,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Of SOda or an empty one?",
+      "normalized_text": "Of SOda or an empty one?",
+      "position": {
+        "x": 33.35,
+        "y": 249.99,
+        "width": 60.6,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "@ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "normalized_text": "@ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "position": {
+        "x": 14.39,
+        "y": 274.36,
+        "width": 67.2,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "79",
+      "normalized_text": "79",
+      "position": {
+        "x": 190.94,
+        "y": 274.02,
+        "width": 4.4,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_081_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 13.71,
+      "y_mm": 11.34,
+      "width_mm": 192.63,
+      "height_mm": 104.09,
+      "coverage_ratio": 0.322
+    },
+    {
+      "region_id": "IMG_081_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 13.71,
+      "y_mm": 64.49,
+      "width_mm": 137.79,
+      "height_mm": 74.47,
+      "coverage_ratio": 0.165
+    },
+    {
+      "region_id": "IMG_081_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 27.08,
+      "y_mm": 179.92,
+      "width_mm": 93.95,
+      "height_mm": 19.46,
+      "coverage_ratio": 0.029
+    }
+  ]
+}

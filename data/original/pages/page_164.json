@@ -1,0 +1,736 @@
+{
+  "page_id": "PAGE_164",
+  "page_number": 164,
+  "printed_page": "162",
+  "unit_id": "UNIT_006",
+  "big_idea_number": 6,
+  "week_number": 1,
+  "day_number": 4,
+  "section_id": "SEC_BI6_W1_D4",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 6 Week 1 Day 4 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_164.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.132
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "9鬱`LY SCieoe",
+      "normalized_text": "9鬱`LY Science",
+      "position": {
+        "x": 169.16,
+        "y": 9.99,
+        "width": 24.55,
+        "height": 6.27,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "student_name_line",
+      "content_type": "form_label",
+      "original_text": "Name",
+      "normalized_text": "Name",
+      "position": {
+        "x": 15.07,
+        "y": 16.42,
+        "width": 9.31,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_name_line",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Weekly Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 40.81,
+        "y": 23.71,
+        "width": 38.1,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day Why d0 shopping",
+      "normalized_text": "Day Why d0 shopping",
+      "position": {
+        "x": 19.81,
+        "y": 28.45,
+        "width": 89.74,
+        "height": 10.16,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 6",
+      "normalized_text": "Idea 6",
+      "position": {
+        "x": 171.36,
+        "y": 32.68,
+        "width": 19.47,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "carts have wheels?",
+      "normalized_text": "carts have wheels?",
+      "position": {
+        "x": 40.47,
+        "y": 38.94,
+        "width": 73.66,
+        "height": 5.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Big, heavy things need a lot of force to move",
+      "normalized_text": "Big, heavy things need a lot of force to move",
+      "position": {
+        "x": 15.58,
+        "y": 57.23,
+        "width": 124.63,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 1",
+      "normalized_text": "WEEK 1",
+      "position": {
+        "x": 171.87,
+        "y": 60.28,
+        "width": 19.47,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "them. Small, light things don't need as much",
+      "normalized_text": "them. Small, light things don't need as much",
+      "position": {
+        "x": 15.07,
+        "y": 64.85,
+        "width": 124.29,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "force. A full shopping cart is harder to move",
+      "normalized_text": "force. A full shopping cart is harder to move",
+      "position": {
+        "x": 15.07,
+        "y": 72.64,
+        "width": 122.76,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "than an empty shopping cart.",
+      "normalized_text": "than an empty shopping cart.",
+      "position": {
+        "x": 15.07,
+        "y": 80.43,
+        "width": 82.63,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Look at each pair of pictures. Circle the object",
+      "normalized_text": "1. Look at each pair of pictures. Circle the object",
+      "position": {
+        "x": 24.38,
+        "y": 97.53,
+        "width": 123.78,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "that needs more force tO move.",
+      "normalized_text": "that needs more force to move.",
+      "position": {
+        "x": 29.97,
+        "y": 104.64,
+        "width": 80.6,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "` •|h싢影'彩%參'貂矛,/4",
+      "normalized_text": "` •|h싢影'彩%參'貂矛,/4",
+      "position": {
+        "x": 126.66,
+        "y": 126.15,
+        "width": 24.21,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "WI,艪|'4多%,/4影茗豸",
+      "normalized_text": "WI,艪|'4多%,/4影茗豸",
+      "position": {
+        "x": 128.35,
+        "y": 132.24,
+        "width": 21.17,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "VIIIIIIIIIIM",
+      "normalized_text": "VIIIIIIIIIIM",
+      "position": {
+        "x": 167.47,
+        "y": 134.95,
+        "width": 20.15,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "0",
+      "normalized_text": "0",
+      "position": {
+        "x": 37.08,
+        "y": 144.43,
+        "width": 2.54,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "0",
+      "normalized_text": "0",
+      "position": {
+        "x": 49.11,
+        "y": 144.43,
+        "width": 2.54,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "0",
+      "normalized_text": "0",
+      "position": {
+        "x": 77.38,
+        "y": 144.43,
+        "width": 2.54,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "0",
+      "normalized_text": "0",
+      "position": {
+        "x": 89.24,
+        "y": 144.43,
+        "width": 2.54,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Read each sentence. Circle yes or no.",
+      "normalized_text": "2. Read each sentence. Circle yes or no.",
+      "position": {
+        "x": 24.38,
+        "y": 171.02,
+        "width": 101.26,
+        "height": 5.76,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A stick is easier to pull than a 109.",
+      "normalized_text": "A stick is easier to pull than a 109.",
+      "position": {
+        "x": 34.37,
+        "y": 187.44,
+        "width": 94.49,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "yes",
+      "normalized_text": "yes",
+      "position": {
+        "x": 168.82,
+        "y": 189.14,
+        "width": 9.14,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "no",
+      "normalized_text": "no",
+      "position": {
+        "x": 188.13,
+        "y": 189.14,
+        "width": 6.6,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "You need a lot of force t0 push a toy car.",
+      "normalized_text": "You need a lot of force t0 push a toy car.",
+      "position": {
+        "x": 34.37,
+        "y": 202.34,
+        "width": 114.3,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "yes",
+      "normalized_text": "yes",
+      "position": {
+        "x": 168.82,
+        "y": 204.04,
+        "width": 9.31,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "You need a little force to pull an emptY cart.",
+      "normalized_text": "You need a little force to pull an emptY cart.",
+      "position": {
+        "x": 34.37,
+        "y": 217.07,
+        "width": 123.95,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "yes",
+      "normalized_text": "yes",
+      "position": {
+        "x": 168.82,
+        "y": 218.94,
+        "width": 9.31,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A marble needs a bigger push than",
+      "normalized_text": "A marble needs a bigger push than",
+      "position": {
+        "x": 34.54,
+        "y": 232.14,
+        "width": 99.57,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "a bowling ball.",
+      "normalized_text": "a bowling ball.",
+      "position": {
+        "x": 34.71,
+        "y": 240.61,
+        "width": 40.98,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "yes",
+      "normalized_text": "yes",
+      "position": {
+        "x": 168.82,
+        "y": 242.3,
+        "width": 9.31,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "162 Big ldea 6 • Week 7",
+      "normalized_text": "162 Big Idea 6 • Week 7",
+      "position": {
+        "x": 15.41,
+        "y": 262.28,
+        "width": 40.64,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor CO꾸•",
+      "normalized_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor CO꾸•",
+      "position": {
+        "x": 129.03,
+        "y": 262.45,
+        "width": 66.89,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_164_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 158.49,
+      "y_mm": 1.86,
+      "width_mm": 48.94,
+      "height_mm": 271.93,
+      "coverage_ratio": 0.23
+    },
+    {
+      "region_id": "IMG_164_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 14.73,
+      "y_mm": 23.37,
+      "width_mm": 113.79,
+      "height_mm": 24.21,
+      "coverage_ratio": 0.048
+    },
+    {
+      "region_id": "IMG_164_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 15.07,
+      "y_mm": 57.06,
+      "width_mm": 125.13,
+      "height_mm": 29.97,
+      "coverage_ratio": 0.065
+    },
+    {
+      "region_id": "IMG_164_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 117.52,
+      "y_mm": 115.48,
+      "width_mm": 78.91,
+      "height_mm": 38.44,
+      "coverage_ratio": 0.052
+    },
+    {
+      "region_id": "IMG_164_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 29.97,
+      "y_mm": 115.65,
+      "width_mm": 82.97,
+      "height_mm": 38.44,
+      "coverage_ratio": 0.055
+    }
+  ]
+}

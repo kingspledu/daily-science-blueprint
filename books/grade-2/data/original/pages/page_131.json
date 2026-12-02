@@ -1,0 +1,378 @@
+{
+  "page_id": "PAGE_131",
+  "page_number": 131,
+  "printed_page": "129",
+  "unit_id": "UNIT_006",
+  "big_idea_number": 6,
+  "week_number": 2,
+  "day_number": 4,
+  "section_id": "SEC_BI6_W2_D4",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 6 Week 2 Day 4 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_131.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.104
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "WeekIy Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 39.27,
+        "y": 36.22,
+        "width": 37.92,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day How can magnets move things",
+      "normalized_text": "Day How can magnets move things",
+      "position": {
+        "x": 17.94,
+        "y": 42.14,
+        "width": 130.68,
+        "height": 8.8,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "without touching them?",
+      "normalized_text": "without touching them?",
+      "position": {
+        "x": 38.76,
+        "y": 51.96,
+        "width": 87.51,
+        "height": 7.11,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A magnet's magnetic field can be used for lots",
+      "normalized_text": "A magnet's magnetic field can be used for lots",
+      "position": {
+        "x": 21.5,
+        "y": 69.56,
+        "width": 115.11,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK",
+      "normalized_text": "WEEK",
+      "position": {
+        "x": 168.94,
+        "y": 73.46,
+        "width": 15.4,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Of things. Some bracelets have magnets instead Of",
+      "normalized_text": "Of things. Some bracelets have magnets instead Of",
+      "position": {
+        "x": 13.2,
+        "y": 76.5,
+        "width": 125.09,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "clasps t0 keep the ends closed. An electric can",
+      "normalized_text": "clasps t0 keep the ends closed. An electric can",
+      "position": {
+        "x": 13.2,
+        "y": 83.61,
+        "width": 115.78,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "opener has a magnet that attaches tO a can's top",
+      "normalized_text": "opener has a magnet that attaches to a can's top",
+      "position": {
+        "x": 13.2,
+        "y": 90.72,
+        "width": 120.86,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "When the turns around.",
+      "normalized_text": "When the turns around.",
+      "position": {
+        "x": 13.03,
+        "y": 97.83,
+        "width": 67.37,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Magnets are even used in SOrne trains tO make",
+      "normalized_text": "Magnets are even used in SOrne trains to make",
+      "position": {
+        "x": 21.84,
+        "y": 104.94,
+        "width": 114.77,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "trains move very fast. train rides on a cushion",
+      "normalized_text": "trains move very fast. train rides on a cushion",
+      "position": {
+        "x": 22.68,
+        "y": 111.88,
+        "width": 121.71,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "of air while the magnets push it down the track.",
+      "normalized_text": "of air while the magnets push it down the track.",
+      "position": {
+        "x": 13.2,
+        "y": 118.99,
+        "width": 117.14,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Work with a partner tO make your own invention that uses",
+      "normalized_text": "Work with a partner to make your own invention that uses",
+      "position": {
+        "x": 19.3,
+        "y": 132.19,
+        "width": 129.16,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "magnets. Draw it below and tell how it works.",
+      "normalized_text": "magnets. Draw it below and tell how it works.",
+      "position": {
+        "x": 19.47,
+        "y": 138.62,
+        "width": 101.73,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 6872 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 6872 • Daily Science",
+      "position": {
+        "x": 12.86,
+        "y": 276.22,
+        "width": 67.2,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "129",
+      "normalized_text": "129",
+      "position": {
+        "x": 187.22,
+        "y": 276.05,
+        "width": 6.43,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_131_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 13.03,
+      "y_mm": 10.49,
+      "width_mm": 193.82,
+      "height_mm": 72.27,
+      "coverage_ratio": 0.225
+    },
+    {
+      "region_id": "IMG_131_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 13.03,
+      "y_mm": 69.56,
+      "width_mm": 131.36,
+      "height_mm": 55.18,
+      "coverage_ratio": 0.116
+    },
+    {
+      "region_id": "IMG_131_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 25.05,
+      "y_mm": 150.64,
+      "width_mm": 156.92,
+      "height_mm": 87.17,
+      "coverage_ratio": 0.219
+    }
+  ]
+}

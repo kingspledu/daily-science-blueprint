@@ -1,0 +1,687 @@
+{
+  "page_id": "PAGE_104",
+  "page_number": 104,
+  "printed_page": "102",
+  "unit_id": "UNIT_004",
+  "big_idea_number": 4,
+  "week_number": 1,
+  "day_number": 4,
+  "section_id": "SEC_BI4_W1_D4",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 4 Week 1 Day 4 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_104.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.128
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "9”`IY SCieo",
+      "normalized_text": "9”`IY Science",
+      "position": {
+        "x": 170.68,
+        "y": 10.84,
+        "width": 22.69,
+        "height": 5.76,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "WeekIy Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 42.33,
+        "y": 24.38,
+        "width": 38.27,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day) Why is it hOt in",
+      "normalized_text": "Day) Why is it hOt in",
+      "position": {
+        "x": 21.34,
+        "y": 28.11,
+        "width": 81.28,
+        "height": 11.18,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 4",
+      "normalized_text": "Idea 4",
+      "position": {
+        "x": 173.06,
+        "y": 33.53,
+        "width": 19.47,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "the summer?",
+      "normalized_text": "the summer?",
+      "position": {
+        "x": 41.99,
+        "y": 39.62,
+        "width": 51.65,
+        "height": 5.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "extra sunshine we get in summer makes",
+      "normalized_text": "extra sunshine we get in summer makes",
+      "position": {
+        "x": 29.29,
+        "y": 57.91,
+        "width": 111.25,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 1",
+      "normalized_text": "WEEK 1",
+      "position": {
+        "x": 173.56,
+        "y": 60.96,
+        "width": 19.47,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "the weather hot. lt makes the days longer, t00.",
+      "normalized_text": "the weather hot. It makes the days longer, t00.",
+      "position": {
+        "x": 16.59,
+        "y": 65.7,
+        "width": 129.54,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Lool< at the chart. Read each cause. Circle the effect.",
+      "normalized_text": "1. Lool< at the chart. Read each cause. Circle the effect.",
+      "position": {
+        "x": 25.91,
+        "y": 82.63,
+        "width": 140.37,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Cause",
+      "normalized_text": "Cause",
+      "position": {
+        "x": 60.28,
+        "y": 96.68,
+        "width": 17.61,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Effect",
+      "normalized_text": "Effect",
+      "position": {
+        "x": 149.18,
+        "y": 96.35,
+        "width": 17.44,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Earth is tilted toward",
+      "normalized_text": "Earth is tilted toward",
+      "position": {
+        "x": 35.39,
+        "y": 107.18,
+        "width": 57.74,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "We get",
+      "normalized_text": "We get",
+      "position": {
+        "x": 120.22,
+        "y": 107.52,
+        "width": 21.0,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "sunshine.",
+      "normalized_text": "sunshine.",
+      "position": {
+        "x": 164.76,
+        "y": 107.18,
+        "width": 25.57,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "the sun in summer.",
+      "normalized_text": "the sun in summer.",
+      "position": {
+        "x": 34.88,
+        "y": 115.65,
+        "width": 52.83,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "alotof alittle",
+      "normalized_text": "alotof alittle",
+      "position": {
+        "x": 133.43,
+        "y": 118.36,
+        "width": 48.6,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "We get a lot of sunshine",
+      "normalized_text": "We get a lot of sunshine",
+      "position": {
+        "x": 34.88,
+        "y": 131.9,
+        "width": 68.41,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "sunshine makes",
+      "normalized_text": "sunshine makes",
+      "position": {
+        "x": 133.09,
+        "y": 131.9,
+        "width": 44.2,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "during summer.",
+      "normalized_text": "during summer.",
+      "position": {
+        "x": 35.05,
+        "y": 140.54,
+        "width": 43.69,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "the weather",
+      "normalized_text": "the weather",
+      "position": {
+        "x": 120.39,
+        "y": 140.37,
+        "width": 34.04,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "cool hot",
+      "normalized_text": "cool hot",
+      "position": {
+        "x": 140.88,
+        "y": 151.71,
+        "width": 33.7,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "We get a lot of light",
+      "normalized_text": "We get a lot of light",
+      "position": {
+        "x": 34.88,
+        "y": 164.41,
+        "width": 56.73,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "The light makes the days",
+      "normalized_text": "The light makes the days",
+      "position": {
+        "x": 120.39,
+        "y": 164.41,
+        "width": 70.44,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "during summer.",
+      "normalized_text": "during summer.",
+      "position": {
+        "x": 35.05,
+        "y": 173.05,
+        "width": 43.69,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "short long",
+      "normalized_text": "short long",
+      "position": {
+        "x": 138.0,
+        "y": 184.22,
+        "width": 39.62,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Complete the sentences. Write the words.",
+      "normalized_text": "2. Complete the sentences. Write the words.",
+      "position": {
+        "x": 25.91,
+        "y": 210.3,
+        "width": 113.62,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "We get more light and heat in",
+      "normalized_text": "We get more light and heat in",
+      "position": {
+        "x": 35.9,
+        "y": 223.51,
+        "width": 84.67,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "ThiS iS because we get more",
+      "normalized_text": "ThiS iS because we get more",
+      "position": {
+        "x": 36.07,
+        "y": 238.41,
+        "width": 79.92,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "ln summer.",
+      "normalized_text": "ln summer.",
+      "position": {
+        "x": 148.16,
+        "y": 240.1,
+        "width": 29.8,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "102 8i9 ldea 4 • Week",
+      "normalized_text": "102 8i9 Idea 4 • Week",
+      "position": {
+        "x": 16.76,
+        "y": 263.13,
+        "width": 38.1,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•",
+      "normalized_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•",
+      "position": {
+        "x": 130.55,
+        "y": 263.47,
+        "width": 66.72,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_104_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 159.68,
+      "y_mm": 1.86,
+      "width_mm": 47.75,
+      "height_mm": 271.93,
+      "coverage_ratio": 0.225
+    },
+    {
+      "region_id": "IMG_104_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 16.43,
+      "y_mm": 24.04,
+      "width_mm": 113.62,
+      "height_mm": 24.38,
+      "coverage_ratio": 0.048
+    },
+    {
+      "region_id": "IMG_104_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 16.59,
+      "y_mm": 57.91,
+      "width_mm": 129.54,
+      "height_mm": 14.22,
+      "coverage_ratio": 0.032
+    },
+    {
+      "region_id": "IMG_104_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 31.5,
+      "y_mm": 93.64,
+      "width_mm": 166.45,
+      "height_mm": 100.58,
+      "coverage_ratio": 0.289
+    }
+  ]
+}

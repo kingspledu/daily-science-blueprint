@@ -1,0 +1,133 @@
+{
+  "project_id": "REPRO_DS_G2_001",
+  "target_book_id": "BOOK_002",
+  "grade_level": 2,
+  "new_theme": "Pollinators & Backyard Ecosystems",
+  "notes": "Demonstrates 100% fixed edition geometry & slot preservation with completely original science content.",
+  "units": [
+    {
+      "unit_id": "UNIT_001",
+      "big_idea_number": 1,
+      "big_idea_statement": "Insects and flowering plants depend on each other to grow and make seeds.",
+      "pages": [
+        {
+          "page_id": "PAGE_008",
+          "layout_id": "TPL_STUDENT_DAY_1_4",
+          "day_label": "Day 1",
+          "week_number": 2,
+          "big_idea_number": 1,
+          "slots": {
+            "eyebrow": "Weekly Question",
+            "weekly_question": "Why do bees visit bright flowers?",
+            "vocabulary_items": [
+              {
+                "term": "nectar",
+                "definition": "a sweet liquid inside a flower"
+              },
+              {
+                "term": "pollen",
+                "definition": "yellow dust that helps plants make seeds"
+              }
+            ],
+            "science_intro": "Honeybees fly from flower to flower looking for sweet **nectar** to drink. While a bee drinks, sticky yellow **pollen** brushes onto its fuzzy legs. When the bee visits the next flower, some pollen rubs off and helps the plant make seeds.",
+            "illustration_caption": "Labeled B&W diagram of a honeybee on a blossom with callouts: pollen, nectar, petal",
+            "activities": [
+              {
+                "label": "A.",
+                "prompt": "Complete each sentence. Write nectar or pollen.",
+                "type": "cloze",
+                "items": [
+                  "1. Bees drink sweet ______________ from flowers.",
+                  "2. Yellow ______________ sticks to a bee's fuzzy legs.",
+                  "3. Flowers need ______________ to make new seeds."
+                ]
+              },
+              {
+                "label": "B.",
+                "prompt": "Circle the parts of a flower that attract bees.",
+                "type": "visual_choice",
+                "items": [
+                  "Bright petals",
+                  "Sweet scent",
+                  "Dry rock",
+                  "Nectar"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "PAGE_012",
+          "layout_id": "TPL_STUDENT_DAY_5",
+          "day_label": "Day 5",
+          "week_number": 2,
+          "big_idea_number": 1,
+          "slots": {
+            "eyebrow": "Weekly Question",
+            "weekly_question": "Why do bees visit bright flowers?",
+            "vocabulary_items": [],
+            "visual_review_prompt": "A. Number the pictures 1, 2, 3 to show how a bee helps a flower make seeds.",
+            "visual_choices": [
+              "1. Bee drinks nectar",
+              "2. Pollen sticks to legs",
+              "3. New seeds form"
+            ],
+            "boolean_prompt": "B. Write true or false.",
+            "boolean_items": [
+              {
+                "statement": "Bees carry pollen on their fuzzy bodies.",
+                "mode": "true / false"
+              },
+              {
+                "statement": "Flowers do not need pollen to make seeds.",
+                "mode": "true / false"
+              },
+              {
+                "statement": "Nectar is a sweet food for honeybees.",
+                "mode": "true / false"
+              }
+            ],
+            "word_bank": [
+              "nectar",
+              "pollen",
+              "pollinator",
+              "seeds"
+            ],
+            "cloze_sentences": [
+              "A honeybee is an important ______________.",
+              "Bees collect sweet ______________ inside blossoms.",
+              "Sticky ______________ travels from flower to flower.",
+              "Pollinated flowers grow fruit and ______________."
+            ]
+          }
+        },
+        {
+          "page_id": "PAGE_026",
+          "layout_id": "TPL_HANDS_ON_ACTIVITY",
+          "day_label": "Unit Review",
+          "week_number": 5,
+          "big_idea_number": 1,
+          "slots": {
+            "eyebrow": "Hands-on Activity",
+            "weekly_question": "Model a Honeybee!",
+            "intro": "You can model how pollen sticks to a bee's fuzzy body. Try this activity.",
+            "materials": [
+              "cotton swab",
+              "paper flower cutouts",
+              "cheese powder or chalk dust",
+              "small cup"
+            ],
+            "steps": [
+              "Place a spoonful of chalk dust in the center of Flower 1.",
+              "Tap the fuzzy cotton swab gently onto Flower 1.",
+              "Fly the swab over and tap it onto clean Flower 2.",
+              "Observe how much 'pollen' transferred to Flower 2."
+            ],
+            "discovery_prompt": "Draw the dust you saw on Flower 2 after your cotton-swab bee visited it.",
+            "talk_prompt": "Explain to a partner how a bee's fuzzy hairs help plants reproduce."
+          }
+        }
+      ]
+    }
+  ]
+}

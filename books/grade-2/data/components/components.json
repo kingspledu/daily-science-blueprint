@@ -1,0 +1,313 @@
+{
+  "library_version": "2.0.0",
+  "series": "Evan-Moor Daily Science",
+  "components": [
+    {
+      "component_id": "CMP_DAY_BADGE",
+      "name": "Circular Day / Unit Review Badge",
+      "category": "header",
+      "description": "Gray circular badge (24 mm diameter) overlapping the left edge of the Weekly Question banner.",
+      "is_fixed_structure": true,
+      "slots": [
+        {
+          "slot_id": "day_label",
+          "type": "enum",
+          "mutable": false,
+          "constraints": "Day 1..5 | Unit Review"
+        }
+      ],
+      "style_refs": [
+        "STYLE_DAY_BADGE"
+      ]
+    },
+    {
+      "component_id": "CMP_WEEKLY_QUESTION_BANNER",
+      "name": "Weekly Question Rounded Banner",
+      "category": "header",
+      "description": "Rounded-rectangle bordered banner displaying the Weekly Question eyebrow and bold inquiry question.",
+      "is_fixed_structure": true,
+      "slots": [
+        {
+          "slot_id": "eyebrow",
+          "type": "string",
+          "mutable": false,
+          "constraints": "Weekly Question | Comprehension | Vocabulary | Visual Literacy | Hands-on Activity"
+        },
+        {
+          "slot_id": "weekly_question",
+          "type": "string",
+          "mutable": true,
+          "constraints": "5-11 words interrogative"
+        }
+      ],
+      "style_refs": [
+        "STYLE_EYEBROW",
+        "STYLE_QUESTION_TITLE"
+      ]
+    },
+    {
+      "component_id": "CMP_BIG_IDEA_LIGHTBULB",
+      "name": "Big Idea Lightbulb & Week Pill",
+      "category": "sidebar",
+      "description": "Top-right shaded panel containing the arched Daily Science lightbulb icon, Big Idea number, and white WEEK N pill.",
+      "is_fixed_structure": true,
+      "slots": [
+        {
+          "slot_id": "big_idea_number",
+          "type": "integer",
+          "mutable": false,
+          "constraints": "1..6"
+        },
+        {
+          "slot_id": "week_number",
+          "type": "integer",
+          "mutable": false,
+          "constraints": "1..5"
+        }
+      ],
+      "style_refs": [
+        "STYLE_DAY_BADGE"
+      ]
+    },
+    {
+      "component_id": "CMP_VOCABULARY_SIDEBAR",
+      "name": "Vocabulary Sidebar Box",
+      "category": "sidebar",
+      "description": "Right-column glossary separated by a vertical dotted line; displays 1-2 bold terms with italic definitions (Days 1-4 only).",
+      "is_fixed_structure": true,
+      "slots": [
+        {
+          "slot_id": "vocabulary_items",
+          "type": "array",
+          "mutable": true,
+          "constraints": "1-2 items {term, definition}"
+        }
+      ],
+      "style_refs": [
+        "STYLE_VOCAB_HEAD",
+        "STYLE_VOCAB_TERM"
+      ]
+    },
+    {
+      "component_id": "CMP_SCIENCE_INTRO",
+      "name": "Daily Science Reading Passage",
+      "category": "content",
+      "description": "Grade-calibrated science concept paragraph with target vocabulary terms bolded inline.",
+      "is_fixed_structure": true,
+      "slots": [
+        {
+          "slot_id": "science_intro",
+          "type": "string",
+          "mutable": true,
+          "constraints": "G1: 18-35w | G2: 35-65w | G3: 65-110w"
+        }
+      ],
+      "style_refs": [
+        "STYLE_SCIENCE_INTRO"
+      ]
+    },
+    {
+      "component_id": "CMP_LINE_ART_DIAGRAM",
+      "name": "Reproducible Line-Art Illustration",
+      "category": "visual",
+      "description": "Black-and-white scientific line-art figure or labeled diagram designed for coloring, circling, or labeling.",
+      "is_fixed_structure": true,
+      "slots": [
+        {
+          "slot_id": "illustration_prompt",
+          "type": "string",
+          "mutable": true,
+          "constraints": "B&W 1.2pt ink outline"
+        },
+        {
+          "slot_id": "labels",
+          "type": "array",
+          "mutable": true,
+          "constraints": "0-6 diagram callouts"
+        }
+      ],
+      "style_refs": [
+        "STYLE_ACTIVITY_ITEM"
+      ]
+    },
+    {
+      "component_id": "CMP_MULTIPLE_CHOICE_BUBBLE",
+      "name": "Bubble Multiple-Choice Block",
+      "category": "exercise",
+      "description": "Standardized-test style bubble options (A, B, C or A-D) with prompt.",
+      "is_fixed_structure": true,
+      "slots": [
+        {
+          "slot_id": "prompt",
+          "type": "string",
+          "mutable": true,
+          "constraints": "1 question"
+        },
+        {
+          "slot_id": "options",
+          "type": "array",
+          "mutable": true,
+          "constraints": "3-4 choices"
+        }
+      ],
+      "style_refs": [
+        "STYLE_ACTIVITY_PROMPT",
+        "STYLE_ACTIVITY_ITEM"
+      ]
+    },
+    {
+      "component_id": "CMP_BOOLEAN_CHECK",
+      "name": "Yes/No or True/False Checklist",
+      "category": "exercise",
+      "description": "3-4 concept statements with right-aligned yes/no (G1) or true/false write-in lines (G2-G3).",
+      "is_fixed_structure": true,
+      "slots": [
+        {
+          "slot_id": "statements",
+          "type": "array",
+          "mutable": true,
+          "constraints": "3-4 items"
+        }
+      ],
+      "style_refs": [
+        "STYLE_ACTIVITY_PROMPT",
+        "STYLE_ACTIVITY_ITEM"
+      ]
+    },
+    {
+      "component_id": "CMP_WORD_BANK_CLOZE",
+      "name": "Dotted Word Bank & Cloze Sentences",
+      "category": "exercise",
+      "description": "Day 5 signature review component: rounded dotted-border word bank pill paired 1:1 with fill-in-the-blank sentences.",
+      "is_fixed_structure": true,
+      "slots": [
+        {
+          "slot_id": "word_bank",
+          "type": "array",
+          "mutable": true,
+          "constraints": "3-5 terms from Week Days 1-4"
+        },
+        {
+          "slot_id": "cloze_sentences",
+          "type": "array",
+          "mutable": true,
+          "constraints": "Exact count == word_bank.length"
+        }
+      ],
+      "style_refs": [
+        "STYLE_ACTIVITY_PROMPT",
+        "STYLE_ACTIVITY_ITEM"
+      ]
+    },
+    {
+      "component_id": "CMP_WORD_SHAPE_BOX",
+      "name": "Letter-Shape Spelling Box",
+      "category": "exercise",
+      "description": "Grade 1 sentence-completion box whose cell heights encode ascenders/descenders of the target vocabulary word.",
+      "is_fixed_structure": true,
+      "slots": [
+        {
+          "slot_id": "sentence_stem",
+          "type": "string",
+          "mutable": true,
+          "constraints": "1 short stem"
+        },
+        {
+          "slot_id": "target_word",
+          "type": "string",
+          "mutable": true,
+          "constraints": "Day's vocabulary term"
+        }
+      ],
+      "style_refs": [
+        "STYLE_ACTIVITY_ITEM"
+      ]
+    },
+    {
+      "component_id": "CMP_HANDS_ON_LAB",
+      "name": "Hands-on Activity Two-Column Procedure",
+      "category": "hands_on",
+      "description": "Week 5 experiment block: left 'What You Need' materials list separated by vertical rule from numbered steps.",
+      "is_fixed_structure": true,
+      "slots": [
+        {
+          "slot_id": "materials",
+          "type": "array",
+          "mutable": true,
+          "constraints": "4-6 safe items"
+        },
+        {
+          "slot_id": "steps",
+          "type": "array",
+          "mutable": true,
+          "constraints": "4-5 numbered steps"
+        }
+      ],
+      "style_refs": [
+        "STYLE_ACTIVITY_PROMPT",
+        "STYLE_ACTIVITY_ITEM"
+      ]
+    },
+    {
+      "component_id": "CMP_DISCOVERY_TALK_BOX",
+      "name": "What Did You Discover? + Talk Box",
+      "category": "hands_on",
+      "description": "Rounded bottom observation panel with drawing/recording canvas and 'Talk' partner discussion pill.",
+      "is_fixed_structure": true,
+      "slots": [
+        {
+          "slot_id": "discovery_prompt",
+          "type": "string",
+          "mutable": true,
+          "constraints": "1-2 sentences"
+        },
+        {
+          "slot_id": "talk_prompt",
+          "type": "string",
+          "mutable": true,
+          "constraints": "1 partner question"
+        }
+      ],
+      "style_refs": [
+        "STYLE_ACTIVITY_PROMPT",
+        "STYLE_ACTIVITY_ITEM"
+      ]
+    },
+    {
+      "component_id": "CMP_TEACHER_LESSON_TABLE",
+      "name": "Weekly Teacher Script Table (Days 1-5)",
+      "category": "teacher",
+      "description": "Grade 1 TE 2-column script table pairing Day One-Five vocabulary/materials on left with classroom scripts on right.",
+      "is_fixed_structure": true,
+      "slots": [
+        {
+          "slot_id": "day_scripts",
+          "type": "array",
+          "mutable": true,
+          "constraints": "5 day objects"
+        }
+      ],
+      "style_refs": [
+        "STYLE_TEACHER_BODY"
+      ]
+    },
+    {
+      "component_id": "CMP_RUNNING_FOOTER",
+      "name": "Evan-Moor Running Footer",
+      "category": "footer",
+      "description": "Bottom metadata bar containing printed page number, Big Idea/Week tag, EMC code, and copyright notice.",
+      "is_fixed_structure": true,
+      "slots": [
+        {
+          "slot_id": "page_number",
+          "type": "string",
+          "mutable": false,
+          "constraints": "Sequential"
+        }
+      ],
+      "style_refs": [
+        "STYLE_FOOTER"
+      ]
+    }
+  ]
+}

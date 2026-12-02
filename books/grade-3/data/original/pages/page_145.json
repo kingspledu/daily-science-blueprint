@@ -1,0 +1,554 @@
+{
+  "page_id": "PAGE_145",
+  "page_number": 145,
+  "printed_page": "143",
+  "unit_id": "UNIT_006",
+  "big_idea_number": 6,
+  "week_number": 5,
+  "day_number": 3,
+  "section_id": "SEC_BI6_W5_VISUAL_LITERACY",
+  "page_type": "unit_review_assessment",
+  "pedagogical_purpose": "Big Idea 6 Week 5 Unit Review — Visual Literacy",
+  "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+  "source_image": "assets/original_pages/page_145.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.109
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "$Ci하",
+      "normalized_text": "$Ci하",
+      "position": {
+        "x": 176.72,
+        "y": 21.16,
+        "width": 10.83,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Unit VisuaI Literacy",
+      "normalized_text": "Unit Visual Literacy",
+      "position": {
+        "x": 16.42,
+        "y": 38.42,
+        "width": 54.51,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 6",
+      "normalized_text": "Idea 6",
+      "position": {
+        "x": 166.9,
+        "y": 43.67,
+        "width": 19.64,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Review The Path of EIectricity",
+      "normalized_text": "Review The Path of EIectricity",
+      "position": {
+        "x": 12.36,
+        "y": 45.7,
+        "width": 111.72,
+        "height": 8.46,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "LOOk at the pictures. Complete a caption for each one,",
+      "normalized_text": "LOOk at the pictures. Complete a caption for each one,",
+      "position": {
+        "x": 11.34,
+        "y": 67.53,
+        "width": 121.88,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "using a phrase from the box. Then number the pictures",
+      "normalized_text": "using a phrase from the box. Then number the pictures",
+      "position": {
+        "x": 11.34,
+        "y": 73.79,
+        "width": 122.89,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 5",
+      "normalized_text": "WEEK 5",
+      "position": {
+        "x": 167.41,
+        "y": 71.43,
+        "width": 20.31,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "in the correct order tO show hOW electricity travels.",
+      "normalized_text": "in the correct order to show how electricity travels.",
+      "position": {
+        "x": 11.17,
+        "y": 80.23,
+        "width": 113.75,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "• huge amounts Of electrical energy",
+      "normalized_text": "• huge amounts Of electrical energy",
+      "position": {
+        "x": 24.38,
+        "y": 94.27,
+        "width": 81.08,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "• insulated cord tO the computer",
+      "normalized_text": "• insulated cord to the computer",
+      "position": {
+        "x": 24.38,
+        "y": 102.74,
+        "width": 73.97,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "• carry electricity tO the outlets",
+      "normalized_text": "• carry electricity to the outlets",
+      "position": {
+        "x": 24.38,
+        "y": 111.2,
+        "width": 70.76,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "• from the power plant tO a house",
+      "normalized_text": "• from the power plant to a house",
+      "position": {
+        "x": 24.38,
+        "y": 119.66,
+        "width": 76.68,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "HOW Electricity TraveIs",
+      "normalized_text": "HOW Electricity TraveIs",
+      "position": {
+        "x": 106.64,
+        "y": 136.93,
+        "width": 53.15,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "뇩口",
+      "normalized_text": "뇩口",
+      "position": {
+        "x": 17.27,
+        "y": 143.53,
+        "width": 54.0,
+        "height": 29.11,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Wires in the walls",
+      "normalized_text": "Wires in the walls",
+      "position": {
+        "x": 74.14,
+        "y": 150.47,
+        "width": 40.8,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "dlllI[IIILlttlI",
+      "normalized_text": "dlllI[IIILlttlI",
+      "position": {
+        "x": 37.07,
+        "y": 182.79,
+        "width": 16.76,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 62.46,
+        "y": 182.46,
+        "width": 8.8,
+        "height": 8.63,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A power plant uses machines tO make",
+      "normalized_text": "A power plant uses machines to make",
+      "position": {
+        "x": 74.14,
+        "y": 182.29,
+        "width": 89.38,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "口 Electricity flows through the",
+      "normalized_text": "口 Electricity flows through the",
+      "position": {
+        "x": 62.46,
+        "y": 214.11,
+        "width": 77.19,
+        "height": 8.97,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 62.29,
+        "y": 246.26,
+        "width": 8.8,
+        "height": 8.63,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Power lines carry electrical energy",
+      "normalized_text": "Power lines carry electrical energy",
+      "position": {
+        "x": 74.65,
+        "y": 246.09,
+        "width": 79.56,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "position": {
+        "x": 11.0,
+        "y": 273.85,
+        "width": 67.37,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "143",
+      "normalized_text": "143",
+      "position": {
+        "x": 185.52,
+        "y": 273.68,
+        "width": 6.43,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_145_07",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 152.01,
+      "y_mm": 11.0,
+      "width_mm": 53.83,
+      "height_mm": 69.73,
+      "coverage_ratio": 0.06
+    },
+    {
+      "region_id": "IMG_145_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 11.0,
+      "y_mm": 34.02,
+      "width_mm": 118.66,
+      "height_mm": 24.54,
+      "coverage_ratio": 0.047
+    },
+    {
+      "region_id": "IMG_145_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 11.17,
+      "y_mm": 67.53,
+      "width_mm": 123.06,
+      "height_mm": 17.94,
+      "coverage_ratio": 0.035
+    },
+    {
+      "region_id": "IMG_145_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 17.27,
+      "y_mm": 143.53,
+      "width_mm": 36.22,
+      "height_mm": 29.11,
+      "coverage_ratio": 0.017
+    },
+    {
+      "region_id": "IMG_145_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 17.44,
+      "y_mm": 174.33,
+      "width_mm": 37.24,
+      "height_mm": 26.57,
+      "coverage_ratio": 0.016
+    },
+    {
+      "region_id": "IMG_145_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 18.28,
+      "y_mm": 209.87,
+      "width_mm": 35.72,
+      "height_mm": 24.2,
+      "coverage_ratio": 0.014
+    },
+    {
+      "region_id": "IMG_145_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 17.77,
+      "y_mm": 239.83,
+      "width_mm": 36.39,
+      "height_mm": 26.74,
+      "coverage_ratio": 0.016
+    }
+  ]
+}

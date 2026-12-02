@@ -1,0 +1,745 @@
+{
+  "page_id": "PAGE_122",
+  "page_number": 122,
+  "printed_page": "120",
+  "unit_id": "UNIT_005",
+  "big_idea_number": 5,
+  "week_number": 5,
+  "day_number": 4,
+  "section_id": "SEC_BI5_W5_HANDS_ON_ACTIVITY",
+  "page_type": "unit_review_hands_on",
+  "pedagogical_purpose": "Big Idea 5 Week 5 Unit Review — Hands-on Activity",
+  "layout_id": "TPL_HANDS_ON_ACTIVITY",
+  "source_image": "assets/original_pages/page_122.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.119
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCieo",
+      "normalized_text": "Science",
+      "position": {
+        "x": 179.94,
+        "y": 22.0,
+        "width": 10.83,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Unit",
+      "normalized_text": "Unit",
+      "position": {
+        "x": 16.76,
+        "y": 40.62,
+        "width": 11.85,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Hands-on Activity",
+      "normalized_text": "Hands-on Activity",
+      "position": {
+        "x": 37.24,
+        "y": 39.1,
+        "width": 41.3,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 5",
+      "normalized_text": "Idea 5",
+      "position": {
+        "x": 170.29,
+        "y": 44.68,
+        "width": 19.47,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Review",
+      "normalized_text": "Review",
+      "position": {
+        "x": 13.03,
+        "y": 46.71,
+        "width": 19.47,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Liquid Lens",
+      "normalized_text": "Liquid Lens",
+      "position": {
+        "x": 37.41,
+        "y": 47.22,
+        "width": 43.84,
+        "height": 7.95,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "You can use water's ability tO refract light tO make your own",
+      "normalized_text": "You can use water's ability to refract light to make your own",
+      "position": {
+        "x": 11.34,
+        "y": 68.21,
+        "width": 133.73,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "liquid magnifying glass!",
+      "normalized_text": "liquid magnifying glass!",
+      "position": {
+        "x": 11.68,
+        "y": 74.64,
+        "width": 52.31,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "W爨&蟹 5",
+      "normalized_text": "W爨&蟹 5",
+      "position": {
+        "x": 170.8,
+        "y": 72.27,
+        "width": 20.31,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "What Y이ㆍ Need",
+      "normalized_text": "What Y이ㆍ Need",
+      "position": {
+        "x": 11.51,
+        "y": 86.15,
+        "width": 41.81,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. FiII the plastic bag two-thirds full with water.",
+      "normalized_text": "1. Fill the plastic bag two-thirds full with water.",
+      "position": {
+        "x": 71.94,
+        "y": 85.98,
+        "width": 108.0,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "• sealable plastic bag",
+      "normalized_text": "• sealable plastic bag",
+      "position": {
+        "x": 11.85,
+        "y": 94.1,
+        "width": 48.75,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Seal the bag, leaving it open at the corner just",
+      "normalized_text": "2. Seal the bag, leaving it open at the corner just",
+      "position": {
+        "x": 71.94,
+        "y": 95.12,
+        "width": 114.09,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "• tape",
+      "normalized_text": "• tape",
+      "position": {
+        "x": 11.85,
+        "y": 102.91,
+        "width": 15.23,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "enough t0 squeeze 궤 the air out of the top.",
+      "normalized_text": "enough t0 squeeze 궤 the air out of the top.",
+      "position": {
+        "x": 78.37,
+        "y": 101.21,
+        "width": 102.58,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "• water",
+      "normalized_text": "• water",
+      "position": {
+        "x": 11.85,
+        "y": 110.52,
+        "width": 17.77,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Then seal the bag the rest of the way.",
+      "normalized_text": "Then seal the bag the rest of the way.",
+      "position": {
+        "x": 78.04,
+        "y": 107.14,
+        "width": 87.01,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. FoId over the sealed top ofthe bag 50 that the",
+      "normalized_text": "3. FoId over the sealed top ofthe bag 50 that the",
+      "position": {
+        "x": 71.94,
+        "y": 116.45,
+        "width": 115.61,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "• small objects (to",
+      "normalized_text": "• small objects (to",
+      "position": {
+        "x": 11.85,
+        "y": 117.46,
+        "width": 41.3,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "water is tightly contained. Tape the top down.",
+      "normalized_text": "water is tightly contained. Tape the top down.",
+      "position": {
+        "x": 78.2,
+        "y": 122.37,
+        "width": 106.81,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "study through the",
+      "normalized_text": "study through the",
+      "position": {
+        "x": 17.1,
+        "y": 123.05,
+        "width": 39.44,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "magnifying bag)",
+      "normalized_text": "magnifying bag)",
+      "position": {
+        "x": 17.27,
+        "y": 128.8,
+        "width": 35.72,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "This will keep the bag from leaking water.",
+      "normalized_text": "This will keep the bag from leaking water.",
+      "position": {
+        "x": 78.2,
+        "y": 128.46,
+        "width": 96.49,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "4. Test your \"magnifying glass\" by placing it over",
+      "normalized_text": "4. Test your \"magnifying glass\" by placing it over",
+      "position": {
+        "x": 71.94,
+        "y": 137.6,
+        "width": 115.28,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "the words on this page. Then test it with other",
+      "normalized_text": "the words on this page. Then test it with other",
+      "position": {
+        "x": 78.2,
+        "y": 143.7,
+        "width": 107.83,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "objects.",
+      "normalized_text": "objects.",
+      "position": {
+        "x": 78.37,
+        "y": 149.79,
+        "width": 18.11,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "section_heading",
+      "content_type": "heading",
+      "original_text": "What Did You Discover?",
+      "normalized_text": "What Did You Discover?",
+      "position": {
+        "x": 16.42,
+        "y": 166.04,
+        "width": 77.02,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_section_heading",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Describe what you saw through the bag. How did the objects look?",
+      "normalized_text": "1. Describe what you saw through the bag. How did the objects look?",
+      "position": {
+        "x": 17.1,
+        "y": 182.46,
+        "width": 160.81,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. How dO you think the bag works? What role does refraction play?",
+      "normalized_text": "2. How do you think the bag works? What role does refraction play?",
+      "position": {
+        "x": 17.1,
+        "y": 205.81,
+        "width": 160.13,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. What do you think would happen if you added food coloring to",
+      "normalized_text": "3. What do you think would happen if you added food coloring to",
+      "position": {
+        "x": 17.1,
+        "y": 229.34,
+        "width": 152.01,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "the water? How might it change what you see through the bag?",
+      "normalized_text": "the water? How might it change what you see through the bag?",
+      "position": {
+        "x": 23.36,
+        "y": 236.45,
+        "width": 148.96,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "120",
+      "normalized_text": "120",
+      "position": {
+        "x": 11.34,
+        "y": 274.7,
+        "width": 6.77,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 6873 • @ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 6873 • @ Evan-Moor Corp.",
+      "position": {
+        "x": 125.6,
+        "y": 274.7,
+        "width": 66.69,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_122_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 155.9,
+      "y_mm": 10.49,
+      "width_mm": 50.44,
+      "height_mm": 71.09,
+      "coverage_ratio": 0.058
+    },
+    {
+      "region_id": "IMG_122_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 11.0,
+      "y_mm": 35.2,
+      "width_mm": 113.75,
+      "height_mm": 24.54,
+      "coverage_ratio": 0.045
+    },
+    {
+      "region_id": "IMG_122_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 71.94,
+      "y_mm": 95.12,
+      "width_mm": 114.26,
+      "height_mm": 17.6,
+      "coverage_ratio": 0.032
+    },
+    {
+      "region_id": "IMG_122_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 78.2,
+      "y_mm": 116.45,
+      "width_mm": 109.35,
+      "height_mm": 17.43,
+      "coverage_ratio": 0.031
+    },
+    {
+      "region_id": "IMG_122_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 78.2,
+      "y_mm": 137.6,
+      "width_mm": 109.01,
+      "height_mm": 17.6,
+      "coverage_ratio": 0.031
+    },
+    {
+      "region_id": "IMG_122_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 11.0,
+      "y_mm": 162.99,
+      "width_mm": 182.65,
+      "height_mm": 100.03,
+      "coverage_ratio": 0.293
+    }
+  ]
+}

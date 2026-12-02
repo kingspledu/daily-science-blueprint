@@ -1,0 +1,84 @@
+{
+  "book_id": "BOOK_001",
+  "title": "Daily Science, Grade 1",
+  "edition_type": "teacher",
+  "total_pages": 196,
+  "unit_count": 6,
+  "pages_per_unit": 30,
+  "units": [
+    {
+      "unit_id": "UNIT_000",
+      "title": "Front Matter & Cover",
+      "start_page": 1,
+      "end_page": 7,
+      "page_count": 7
+    },
+    {
+      "unit_id": "UNIT_001",
+      "title": "Big Idea 1: Living things have basic needs that help them stay alive.",
+      "start_page": 8,
+      "end_page": 37,
+      "page_count": 30
+    },
+    {
+      "unit_id": "UNIT_002",
+      "title": "Big Idea 2: Plants and animals live in many different places.",
+      "start_page": 38,
+      "end_page": 67,
+      "page_count": 30
+    },
+    {
+      "unit_id": "UNIT_003",
+      "title": "Big Idea 3: The sun, moon, and stars are objects in our sky.",
+      "start_page": 68,
+      "end_page": 97,
+      "page_count": 30
+    },
+    {
+      "unit_id": "UNIT_004",
+      "title": "Big Idea 4: Different seasons have different weather.",
+      "start_page": 98,
+      "end_page": 127,
+      "page_count": 30
+    },
+    {
+      "unit_id": "UNIT_005",
+      "title": "Big Idea 5: Objects can be solid, liquid, or gas.",
+      "start_page": 128,
+      "end_page": 157,
+      "page_count": 30
+    },
+    {
+      "unit_id": "UNIT_006",
+      "title": "Big Idea 6: An object's motion can be changed by using force.",
+      "start_page": 158,
+      "end_page": 187,
+      "page_count": 30
+    },
+    {
+      "unit_id": "UNIT_BACK",
+      "title": "Answer Key & Back Matter",
+      "start_page": 188,
+      "end_page": 196,
+      "page_count": 9
+    }
+  ],
+  "layout_distribution": {
+    "TPL_COVER": 1,
+    "TPL_FRONT_MATTER": 8,
+    "TPL_BIG_IDEA_OPENER": 6,
+    "TPL_UNIT_OVERVIEW": 6,
+    "TPL_WEEKLY_TEACHER_PLAN": 24,
+    "TPL_STUDENT_DAY_1_4": 96,
+    "TPL_STUDENT_DAY_5": 24,
+    "TPL_UNIT_REVIEW_ASSESSMENT": 18,
+    "TPL_HANDS_ON_ACTIVITY": 6,
+    "TPL_ANSWER_KEY": 7
+  },
+  "fixed_principles": [
+    "6 Big Ideas × 5 Weeks (4 Inquiry Weeks + 1 Unit Review Week)",
+    "Asymmetric 72% Main Canvas / 23% Right Sidebar on all student pages",
+    "Monochrome reproducible black-and-white interior for photocopying",
+    "Day 5 has zero new vocabulary and always ends with Word Bank cloze"
+  ]
+}

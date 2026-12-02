@@ -1,0 +1,1470 @@
+{
+  "page_id": "PAGE_006",
+  "page_number": 6,
+  "printed_page": "4",
+  "unit_id": "UNIT_000",
+  "big_idea_number": null,
+  "week_number": null,
+  "day_number": null,
+  "section_id": "SEC_FRONT_MATTER",
+  "page_type": "front_matter",
+  "pedagogical_purpose": "Title, copyright, contents table, and teacher orientation guide",
+  "layout_id": "TPL_FRONT_MATTER",
+  "source_image": "assets/original_pages/page_006.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.177
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037",
+    "BLOCK_038",
+    "BLOCK_039",
+    "BLOCK_040",
+    "BLOCK_041",
+    "BLOCK_042",
+    "BLOCK_043",
+    "BLOCK_044",
+    "BLOCK_045",
+    "BLOCK_046",
+    "BLOCK_047",
+    "BLOCK_048",
+    "BLOCK_049",
+    "BLOCK_050",
+    "BLOCK_051",
+    "BLOCK_052",
+    "BLOCK_053",
+    "BLOCK_054",
+    "BLOCK_055",
+    "BLOCK_056",
+    "BLOCK_057",
+    "BLOCK_058",
+    "BLOCK_059",
+    "BLOCK_060",
+    "BLOCK_061",
+    "BLOCK_062",
+    "BLOCK_063",
+    "BLOCK_064",
+    "BLOCK_065",
+    "BLOCK_066",
+    "BLOCK_067",
+    "BLOCK_068",
+    "BLOCK_069",
+    "BLOCK_070",
+    "BLOCK_071",
+    "BLOCK_072"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "What's in This Book?)",
+      "normalized_text": "What's in This Book?)",
+      "position": {
+        "x": 20.83,
+        "y": 18.12,
+        "width": 88.05,
+        "height": 9.14,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Daily Science provides daily activity pages grouped intO six units, called Big ldeas, that explore",
+      "normalized_text": "Daily Science provides daily activity pages grouped into six units, called Big ldeas, that explore",
+      "position": {
+        "x": 16.26,
+        "y": 32.17,
+        "width": 170.35,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "a wide range oftopics based on the national standards for life, earth, and physical sciences.",
+      "normalized_text": "a wide range oftopics based on the national standards for life, earth, and physical sciences.",
+      "position": {
+        "x": 16.09,
+        "y": 37.42,
+        "width": 166.11,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Every Big ldea includes five weekly lessons. The first four weeks each center around an engaging",
+      "normalized_text": "Every Big Idea includes five weekly lessons. The first four weeks each center around an engaging",
+      "position": {
+        "x": 16.09,
+        "y": 42.84,
+        "width": 174.24,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "question that taps intO students' natural curiosity about the world to develop essential concepts",
+      "normalized_text": "question that taps into students' natural curiosity about the world to develop essential concepts",
+      "position": {
+        "x": 16.09,
+        "y": 48.09,
+        "width": 172.38,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "and content vocabulary. The fifth week Of each unit offers a hands-on activity and review pages",
+      "normalized_text": "and content vocabulary. The fifth week Of each unit offers a hands-on activity and review pages",
+      "position": {
+        "x": 16.09,
+        "y": 53.34,
+        "width": 174.58,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "for assessment and extra practice.",
+      "normalized_text": "for assessment and extra practice.",
+      "position": {
+        "x": 16.09,
+        "y": 58.76,
+        "width": 61.3,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "The short 10- to 15-minute activities in Daily Science allow you tO supplement your science",
+      "normalized_text": "The short 10- to 15-minute activities in Daily Science allow you to supplement your science",
+      "position": {
+        "x": 16.09,
+        "y": 67.05,
+        "width": 159.85,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "instruction every day while developing reading comprehension and practicing content vocabulary.",
+      "normalized_text": "instruction every day while developing reading comprehension and practicing content vocabulary.",
+      "position": {
+        "x": 16.09,
+        "y": 72.47,
+        "width": 176.1,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Unit lntroduction",
+      "normalized_text": "Unit lntroduction",
+      "position": {
+        "x": 16.26,
+        "y": 87.03,
+        "width": 47.07,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Key science concepts",
+      "normalized_text": "Key science concepts",
+      "position": {
+        "x": 16.26,
+        "y": 97.87,
+        "width": 31.33,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "An overview 하 the",
+      "normalized_text": "An overview 하 the",
+      "position": {
+        "x": 162.39,
+        "y": 97.7,
+        "width": 28.11,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "and national science",
+      "normalized_text": "and national science",
+      "position": {
+        "x": 16.09,
+        "y": 101.93,
+        "width": 30.48,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Livin9 |1“四, basic n€*ds",
+      "normalized_text": "Livin9 |1“四, basic n€*ds",
+      "position": {
+        "x": 78.91,
+        "y": 99.9,
+        "width": 22.35,
+        "height": 1.86,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "heip them Stay auve,",
+      "normalized_text": "heip them Stay auve,",
+      "position": {
+        "x": 82.46,
+        "y": 102.27,
+        "width": 14.9,
+        "height": 1.69,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "four weekly lessons",
+      "normalized_text": "four weekly lessons",
+      "position": {
+        "x": 162.39,
+        "y": 101.93,
+        "width": 28.62,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "standards COVered in",
+      "normalized_text": "standards COVered in",
+      "position": {
+        "x": 16.09,
+        "y": 106.34,
+        "width": 30.82,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "the unit are indicated.",
+      "normalized_text": "the unit are indicated.",
+      "position": {
+        "x": 16.09,
+        "y": 110.4,
+        "width": 32.85,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "ShOWS you each",
+      "normalized_text": "ShOWS you each",
+      "position": {
+        "x": 162.56,
+        "y": 106.17,
+        "width": 23.2,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "weekly question,",
+      "normalized_text": "weekly question,",
+      "position": {
+        "x": 162.56,
+        "y": 110.4,
+        "width": 24.72,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "explains what",
+      "normalized_text": "explains what",
+      "position": {
+        "x": 162.56,
+        "y": 114.63,
+        "width": 20.32,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "students will learn,",
+      "normalized_text": "students will learn,",
+      "position": {
+        "x": 162.56,
+        "y": 118.87,
+        "width": 27.6,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "vocabulary.",
+      "normalized_text": "vocabulary.",
+      "position": {
+        "x": 162.39,
+        "y": 127.5,
+        "width": 16.93,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "and lists content",
+      "normalized_text": "and lists content",
+      "position": {
+        "x": 162.56,
+        "y": 123.27,
+        "width": 24.38,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Background",
+      "normalized_text": "Background",
+      "position": {
+        "x": 16.26,
+        "y": 132.75,
+        "width": 17.61,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "information iS",
+      "normalized_text": "information iS",
+      "position": {
+        "x": 16.26,
+        "y": 136.98,
+        "width": 20.32,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Week five review",
+      "normalized_text": "Week five review",
+      "position": {
+        "x": 162.39,
+        "y": 138.34,
+        "width": 25.06,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "giving you the",
+      "normalized_text": "giving you the",
+      "position": {
+        "x": 16.09,
+        "y": 145.45,
+        "width": 21.5,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "provided 이1 the topic,",
+      "normalized_text": "provided 이1 the topic,",
+      "position": {
+        "x": 16.26,
+        "y": 141.22,
+        "width": 33.36,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "activities are",
+      "normalized_text": "activities are",
+      "position": {
+        "x": 162.56,
+        "y": 142.74,
+        "width": 18.29,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "summarized.",
+      "normalized_text": "summarized.",
+      "position": {
+        "x": 162.56,
+        "y": 146.8,
+        "width": 18.8,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "knowledge you need",
+      "normalized_text": "knowledge you need",
+      "position": {
+        "x": 16.26,
+        "y": 149.68,
+        "width": 31.16,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "tO present the unit",
+      "normalized_text": "to present the unit",
+      "position": {
+        "x": 16.09,
+        "y": 153.92,
+        "width": 27.94,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "concepts confidently.",
+      "normalized_text": "concepts confidently.",
+      "position": {
+        "x": 16.09,
+        "y": 158.15,
+        "width": 31.83,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "WeekIy Lessons (Weeks 1-4)",
+      "normalized_text": "Weekly Lessons (Weeks 1-4)",
+      "position": {
+        "x": 16.09,
+        "y": 174.23,
+        "width": 76.54,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "The student activity",
+      "normalized_text": "The student activity",
+      "position": {
+        "x": 162.39,
+        "y": 180.67,
+        "width": 29.46,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Each week begins with",
+      "normalized_text": "Each week begins with",
+      "position": {
+        "x": 16.26,
+        "y": 184.9,
+        "width": 33.87,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_038",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Can a rock grow?",
+      "normalized_text": "Can a rock grow?",
+      "position": {
+        "x": 68.75,
+        "y": 188.63,
+        "width": 21.67,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_039",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "BiS",
+      "normalized_text": "BiS",
+      "position": {
+        "x": 150.03,
+        "y": 187.78,
+        "width": 5.08,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_040",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "pages for Days 1-4",
+      "normalized_text": "pages for Days 1-4",
+      "position": {
+        "x": 162.56,
+        "y": 184.9,
+        "width": 28.11,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_041",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "a teacher page that",
+      "normalized_text": "a teacher page that",
+      "position": {
+        "x": 16.09,
+        "y": 189.14,
+        "width": 29.12,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_042",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "provides additional",
+      "normalized_text": "provides additional",
+      "position": {
+        "x": 16.26,
+        "y": 193.37,
+        "width": 28.45,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_043",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Can a 『鬱(k grow?",
+      "normalized_text": "Can a 『鬱(k grow?",
+      "position": {
+        "x": 116.67,
+        "y": 191.17,
+        "width": 17.27,
+        "height": 2.03,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_044",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Of eaCh week use",
+      "normalized_text": "Of eaCh week use",
+      "position": {
+        "x": 162.39,
+        "y": 189.14,
+        "width": 25.23,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_045",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "an inquiry-based",
+      "normalized_text": "an inquiry-based",
+      "position": {
+        "x": 162.39,
+        "y": 193.37,
+        "width": 24.89,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_046",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "background information",
+      "normalized_text": "background information",
+      "position": {
+        "x": 16.26,
+        "y": 197.77,
+        "width": 34.88,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_047",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "5(”* things •nd things dO",
+      "normalized_text": "5(”* things •nd things do",
+      "position": {
+        "x": 110.57,
+        "y": 196.75,
+        "width": 27.43,
+        "height": 1.69,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_048",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "model to help",
+      "normalized_text": "model to help",
+      "position": {
+        "x": 162.56,
+        "y": 197.6,
+        "width": 20.66,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_049",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "weekly question.",
+      "normalized_text": "weekly question.",
+      "position": {
+        "x": 16.09,
+        "y": 206.24,
+        "width": 25.06,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_050",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "specific tO the",
+      "normalized_text": "specific to the",
+      "position": {
+        "x": 16.26,
+        "y": 202.0,
+        "width": 20.66,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_051",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "the weekly question",
+      "normalized_text": "the weekly question",
+      "position": {
+        "x": 162.39,
+        "y": 206.07,
+        "width": 29.63,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_052",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "answer",
+      "normalized_text": "answer",
+      "position": {
+        "x": 176.1,
+        "y": 202.68,
+        "width": 10.5,
+        "height": 1.86,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_053",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "and understand",
+      "normalized_text": "and understand",
+      "position": {
+        "x": 162.39,
+        "y": 210.3,
+        "width": 23.54,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_054",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "ldeas are given for",
+      "normalized_text": "ldeas are given for",
+      "position": {
+        "x": 16.26,
+        "y": 216.9,
+        "width": 27.43,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_055",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "fundamental",
+      "normalized_text": "fundamental",
+      "position": {
+        "x": 162.22,
+        "y": 214.53,
+        "width": 18.96,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_056",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "concepts related",
+      "normalized_text": "concepts related",
+      "position": {
+        "x": 162.39,
+        "y": 218.94,
+        "width": 24.21,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_057",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "presenting the daily",
+      "normalized_text": "presenting the daily",
+      "position": {
+        "x": 16.26,
+        "y": 220.97,
+        "width": 29.8,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_058",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "5”• things",
+      "normalized_text": "5”• things",
+      "position": {
+        "x": 115.14,
+        "y": 219.61,
+        "width": 8.81,
+        "height": 1.69,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_059",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "tO the Big ldea.",
+      "normalized_text": "to the Big Idea.",
+      "position": {
+        "x": 162.39,
+        "y": 223.0,
+        "width": 22.52,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_060",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "activity pages,",
+      "normalized_text": "activity pages,",
+      "position": {
+        "x": 16.26,
+        "y": 225.37,
+        "width": 21.17,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_061",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "including content",
+      "normalized_text": "including content",
+      "position": {
+        "x": 16.26,
+        "y": 229.6,
+        "width": 26.42,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_062",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "vocabulary and",
+      "normalized_text": "vocabulary and",
+      "position": {
+        "x": 16.09,
+        "y": 233.84,
+        "width": 22.86,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_063",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "You may wish tO",
+      "normalized_text": "You may wish to",
+      "position": {
+        "x": 162.39,
+        "y": 231.64,
+        "width": 24.21,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_064",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "have students",
+      "normalized_text": "have students",
+      "position": {
+        "x": 162.56,
+        "y": 235.7,
+        "width": 20.32,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_065",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "materials needed for",
+      "normalized_text": "materials needed for",
+      "position": {
+        "x": 16.26,
+        "y": 238.07,
+        "width": 30.65,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_066",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "any demonstrations",
+      "normalized_text": "any demonstrations",
+      "position": {
+        "x": 16.26,
+        "y": 242.3,
+        "width": 29.46,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_067",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "complete the pages",
+      "normalized_text": "complete the pages",
+      "position": {
+        "x": 162.39,
+        "y": 240.1,
+        "width": 29.29,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_068",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "or group aCtlVltles.",
+      "normalized_text": "or group aCtlVltles.",
+      "position": {
+        "x": 16.26,
+        "y": 246.87,
+        "width": 27.77,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_069",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "collaboratively.",
+      "normalized_text": "collaboratively.",
+      "position": {
+        "x": 162.39,
+        "y": 248.57,
+        "width": 22.01,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_070",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "independently or",
+      "normalized_text": "independently or",
+      "position": {
+        "x": 162.56,
+        "y": 244.34,
+        "width": 25.57,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_071",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "4",
+      "normalized_text": "4",
+      "position": {
+        "x": 11.68,
+        "y": 263.47,
+        "width": 2.2,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_072",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp.",
+      "position": {
+        "x": 125.47,
+        "y": 263.47,
+        "width": 66.89,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": []
+}

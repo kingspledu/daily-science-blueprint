@@ -1,0 +1,496 @@
+{
+  "page_id": "PAGE_168",
+  "page_number": 168,
+  "printed_page": "166",
+  "unit_id": "UNIT_006",
+  "big_idea_number": 6,
+  "week_number": 2,
+  "day_number": 2,
+  "section_id": "SEC_BI6_W2_D2",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 6 Week 2 Day 2 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_168.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.131
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Weekly Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 40.98,
+        "y": 23.87,
+        "width": 38.27,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day 1 Why does a ball 90 far",
+      "normalized_text": "Day 1 Why does a ball 90 far",
+      "position": {
+        "x": 19.98,
+        "y": 28.62,
+        "width": 110.06,
+        "height": 10.16,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "그•",
+      "normalized_text": "그•",
+      "position": {
+        "x": 30.48,
+        "y": 39.79,
+        "width": 5.08,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "when I kick it hard?",
+      "normalized_text": "when I kick it hard?",
+      "position": {
+        "x": 40.47,
+        "y": 39.11,
+        "width": 79.08,
+        "height": 5.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "lfyou hit a ball with a lot offorce, it will 90 far.",
+      "normalized_text": "lfyou hit a ball with a lot offorce, it will 90 far.",
+      "position": {
+        "x": 15.75,
+        "y": 57.23,
+        "width": 127.17,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK",
+      "normalized_text": "WEEK",
+      "position": {
+        "x": 172.38,
+        "y": 60.11,
+        "width": 15.24,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "lfyou hit it with a little force, it will not 90 as far.",
+      "normalized_text": "lfyou hit it with a little force, it will not 90 as far.",
+      "position": {
+        "x": 15.75,
+        "y": 64.85,
+        "width": 132.42,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. The player hits the ball with a little force. The ball",
+      "normalized_text": "1. The player hits the ball with a little force. The ball",
+      "position": {
+        "x": 24.55,
+        "y": 80.94,
+        "width": 133.09,
+        "height": 6.27,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "goes 3 squares. Draw the ball where it lands.",
+      "normalized_text": "goes 3 squares. Draw the ball where it lands.",
+      "position": {
+        "x": 30.31,
+        "y": 88.05,
+        "width": 114.3,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. The player hits the ball with a lot of force. The ball",
+      "normalized_text": "2. The player hits the ball with a lot of force. The ball",
+      "position": {
+        "x": 24.55,
+        "y": 140.88,
+        "width": 135.29,
+        "height": 6.27,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "goes 6 squares. Draw the ball where it lands.",
+      "normalized_text": "goes 6 squares. Draw the ball where it lands.",
+      "position": {
+        "x": 30.48,
+        "y": 147.99,
+        "width": 114.13,
+        "height": 5.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. Read each sentence. Circle yes or no.",
+      "normalized_text": "3. Read each sentence. Circle yes or no.",
+      "position": {
+        "x": 24.55,
+        "y": 205.22,
+        "width": 101.43,
+        "height": 5.76,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A ball will move 0시y if you hit",
+      "normalized_text": "A ball will move 0시y if you hit",
+      "position": {
+        "x": 34.71,
+        "y": 217.75,
+        "width": 84.67,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "it with a big force.",
+      "normalized_text": "it with a big force.",
+      "position": {
+        "x": 35.05,
+        "y": 226.22,
+        "width": 50.29,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "yes",
+      "normalized_text": "yes",
+      "position": {
+        "x": 135.8,
+        "y": 227.91,
+        "width": 9.31,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A small force will make a ball",
+      "normalized_text": "A small force will make a ball",
+      "position": {
+        "x": 34.71,
+        "y": 239.26,
+        "width": 81.11,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "90 farther than a big force.",
+      "normalized_text": "90 farther than a big force.",
+      "position": {
+        "x": 35.05,
+        "y": 247.72,
+        "width": 75.35,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "yes",
+      "normalized_text": "yes",
+      "position": {
+        "x": 135.8,
+        "y": 249.58,
+        "width": 9.48,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "no",
+      "normalized_text": "no",
+      "position": {
+        "x": 155.78,
+        "y": 249.58,
+        "width": 6.77,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "166 Big ldea 6 • Week 2",
+      "normalized_text": "166 Big Idea 6 • Week 2",
+      "position": {
+        "x": 15.58,
+        "y": 262.45,
+        "width": 42.67,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•",
+      "normalized_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•",
+      "position": {
+        "x": 129.54,
+        "y": 262.45,
+        "width": 66.72,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_168_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 160.69,
+      "y_mm": 1.86,
+      "width_mm": 46.74,
+      "height_mm": 271.93,
+      "coverage_ratio": 0.22
+    },
+    {
+      "region_id": "IMG_168_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 15.07,
+      "y_mm": 23.37,
+      "width_mm": 127.67,
+      "height_mm": 24.21,
+      "coverage_ratio": 0.053
+    },
+    {
+      "region_id": "IMG_168_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 15.75,
+      "y_mm": 57.23,
+      "width_mm": 132.42,
+      "height_mm": 14.56,
+      "coverage_ratio": 0.033
+    },
+    {
+      "region_id": "IMG_168_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 34.04,
+      "y_mm": 97.02,
+      "width_mm": 147.66,
+      "height_mm": 38.61,
+      "coverage_ratio": 0.099
+    },
+    {
+      "region_id": "IMG_168_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 34.2,
+      "y_mm": 157.98,
+      "width_mm": 146.64,
+      "height_mm": 38.78,
+      "coverage_ratio": 0.098
+    }
+  ]
+}

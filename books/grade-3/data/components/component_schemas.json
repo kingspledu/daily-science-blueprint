@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.0.0",
+  "components": {
+    "CMP_DAY_BADGE": {
+      "required_slots": [
+        "day_label"
+      ],
+      "is_fixed_structure": true
+    },
+    "CMP_WEEKLY_QUESTION_BANNER": {
+      "required_slots": [
+        "eyebrow",
+        "weekly_question"
+      ],
+      "is_fixed_structure": true
+    },
+    "CMP_BIG_IDEA_LIGHTBULB": {
+      "required_slots": [
+        "big_idea_number",
+        "week_number"
+      ],
+      "is_fixed_structure": true
+    },
+    "CMP_VOCABULARY_SIDEBAR": {
+      "required_slots": [
+        "vocabulary_items"
+      ],
+      "is_fixed_structure": true
+    },
+    "CMP_SCIENCE_INTRO": {
+      "required_slots": [
+        "science_intro"
+      ],
+      "is_fixed_structure": true
+    },
+    "CMP_LINE_ART_DIAGRAM": {
+      "required_slots": [
+        "illustration_prompt",
+        "labels"
+      ],
+      "is_fixed_structure": true
+    },
+    "CMP_MULTIPLE_CHOICE_BUBBLE": {
+      "required_slots": [
+        "prompt",
+        "options"
+      ],
+      "is_fixed_structure": true
+    },
+    "CMP_BOOLEAN_CHECK": {
+      "required_slots": [
+        "statements"
+      ],
+      "is_fixed_structure": true
+    },
+    "CMP_WORD_BANK_CLOZE": {
+      "required_slots": [
+        "word_bank",
+        "cloze_sentences"
+      ],
+      "is_fixed_structure": true
+    },
+    "CMP_WORD_SHAPE_BOX": {
+      "required_slots": [
+        "sentence_stem",
+        "target_word"
+      ],
+      "is_fixed_structure": true
+    },
+    "CMP_HANDS_ON_LAB": {
+      "required_slots": [
+        "materials",
+        "steps"
+      ],
+      "is_fixed_structure": true
+    },
+    "CMP_DISCOVERY_TALK_BOX": {
+      "required_slots": [
+        "discovery_prompt",
+        "talk_prompt"
+      ],
+      "is_fixed_structure": true
+    },
+    "CMP_TEACHER_LESSON_TABLE": {
+      "required_slots": [
+        "day_scripts"
+      ],
+      "is_fixed_structure": true
+    },
+    "CMP_RUNNING_FOOTER": {
+      "required_slots": [
+        "page_number"
+      ],
+      "is_fixed_structure": true
+    }
+  }
+}

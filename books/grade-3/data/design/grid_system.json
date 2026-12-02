@@ -1,0 +1,39 @@
+{
+  "page_size_mm": {
+    "width": 209.9,
+    "height": 297.04
+  },
+  "margins_mm": {
+    "top": 13.0,
+    "bottom": 14.0,
+    "left": 14.0,
+    "right": 12.0
+  },
+  "student_grid": {
+    "columns": 2,
+    "main_column_mm": {
+      "x": 14.0,
+      "width": 134.0,
+      "ratio": "72%"
+    },
+    "divider_x_mm": 152.0,
+    "sidebar_column_mm": {
+      "x": 156.0,
+      "width": 44.0,
+      "ratio": "23%"
+    }
+  },
+  "teacher_grid": {
+    "columns": 2,
+    "left_rail_mm": {
+      "x": 0.0,
+      "width": 52.0,
+      "ratio": "25%"
+    },
+    "right_script_mm": {
+      "x": 58.0,
+      "width": 138.0,
+      "ratio": "75%"
+    }
+  }
+}

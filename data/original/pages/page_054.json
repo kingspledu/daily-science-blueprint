@@ -1,0 +1,636 @@
+{
+  "page_id": "PAGE_054",
+  "page_number": 54,
+  "printed_page": "52",
+  "unit_id": "UNIT_002",
+  "big_idea_number": 2,
+  "week_number": 3,
+  "day_number": 2,
+  "section_id": "SEC_BI2_W3_D2",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 2 Week 3 Day 2 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_054.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.11
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "94`LY SCieo",
+      "normalized_text": "94`LY Science",
+      "position": {
+        "x": 169.16,
+        "y": 10.84,
+        "width": 22.52,
+        "height": 5.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "BiS",
+      "normalized_text": "BiS",
+      "position": {
+        "x": 170.52,
+        "y": 22.01,
+        "width": 20.83,
+        "height": 11.01,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Day weekly Question",
+      "normalized_text": "Day weekly Question",
+      "position": {
+        "x": 19.81,
+        "y": 28.45,
+        "width": 59.27,
+        "height": 7.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "2 Can a whale live in a lake?",
+      "normalized_text": "2 Can a whale live in a lake?",
+      "position": {
+        "x": 24.04,
+        "y": 36.57,
+        "width": 120.73,
+        "height": 5.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea",
+      "normalized_text": "Idea",
+      "position": {
+        "x": 171.36,
+        "y": 33.53,
+        "width": 13.55,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A whale is the biggest animal in the ocean.",
+      "normalized_text": "A whale is the biggest animal in the ocean.",
+      "position": {
+        "x": 15.07,
+        "y": 57.4,
+        "width": 116.5,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 3",
+      "normalized_text": "WEEK 3",
+      "position": {
+        "x": 171.87,
+        "y": 61.13,
+        "width": 19.98,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Many whales eat krill. Krill are very small animals.",
+      "normalized_text": "Many whales eat krill. Krill are very small animals.",
+      "position": {
+        "x": 15.41,
+        "y": 65.19,
+        "width": 132.75,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "They look like shrimp. Krill live in the ocean.",
+      "normalized_text": "They look like shrimp. Krill live in the ocean.",
+      "position": {
+        "x": 15.07,
+        "y": 72.98,
+        "width": 117.85,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "Vocabula『y",
+      "normalized_text": "Vocabula『y",
+      "position": {
+        "x": 162.9,
+        "y": 81.61,
+        "width": 25.91,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. What is the whale eating? Write the word.",
+      "normalized_text": "1. What is the whale eating? Write the word.",
+      "position": {
+        "x": 24.21,
+        "y": 90.08,
+        "width": 112.94,
+        "height": 5.76,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "krill",
+      "normalized_text": "krill",
+      "position": {
+        "x": 162.9,
+        "y": 89.91,
+        "width": 7.11,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "a very small",
+      "normalized_text": "a very small",
+      "position": {
+        "x": 163.06,
+        "y": 95.5,
+        "width": 22.18,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "animal that looks",
+      "normalized_text": "animal that looks",
+      "position": {
+        "x": 163.06,
+        "y": 101.09,
+        "width": 32.17,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "like a shrimp",
+      "normalized_text": "like a shrimp",
+      "position": {
+        "x": 163.06,
+        "y": 106.84,
+        "width": 23.71,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Whales eat",
+      "normalized_text": "Whales eat",
+      "position": {
+        "x": 34.04,
+        "y": 182.19,
+        "width": 31.5,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Read each sentence. Circle yes or no.",
+      "normalized_text": "2. Read each sentence. Circle yes or no.",
+      "position": {
+        "x": 24.55,
+        "y": 198.28,
+        "width": 100.75,
+        "height": 5.76,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Krill are bigger than whales.",
+      "normalized_text": "Krill are bigger than whales.",
+      "position": {
+        "x": 34.71,
+        "y": 211.49,
+        "width": 77.55,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "yes",
+      "normalized_text": "yes",
+      "position": {
+        "x": 146.81,
+        "y": 213.35,
+        "width": 9.31,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Whales eat krill.",
+      "normalized_text": "Whales eat krill.",
+      "position": {
+        "x": 34.04,
+        "y": 223.17,
+        "width": 44.2,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "yes",
+      "normalized_text": "yes",
+      "position": {
+        "x": 146.81,
+        "y": 225.03,
+        "width": 9.31,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Whales and krill both live in water.",
+      "normalized_text": "Whales and krill both live in water.",
+      "position": {
+        "x": 34.04,
+        "y": 234.85,
+        "width": 96.01,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "yes",
+      "normalized_text": "yes",
+      "position": {
+        "x": 146.81,
+        "y": 236.72,
+        "width": 9.31,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "no",
+      "normalized_text": "no",
+      "position": {
+        "x": 166.28,
+        "y": 236.72,
+        "width": 6.6,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Krill are a kind of plant.",
+      "normalized_text": "Krill are a kind of plant.",
+      "position": {
+        "x": 34.71,
+        "y": 246.54,
+        "width": 64.35,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "yes",
+      "normalized_text": "yes",
+      "position": {
+        "x": 146.81,
+        "y": 248.4,
+        "width": 9.31,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "52 Big ldea 2 • Week 3",
+      "normalized_text": "52 Big Idea 2 • Week 3",
+      "position": {
+        "x": 14.9,
+        "y": 263.13,
+        "width": 39.62,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp.",
+      "position": {
+        "x": 128.69,
+        "y": 263.47,
+        "width": 66.89,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_054_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 156.8,
+      "y_mm": 1.86,
+      "width_mm": 50.63,
+      "height_mm": 271.93,
+      "coverage_ratio": 0.238
+    },
+    {
+      "region_id": "IMG_054_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 14.9,
+      "y_mm": 24.04,
+      "width_mm": 133.43,
+      "height_mm": 24.55,
+      "coverage_ratio": 0.057
+    },
+    {
+      "region_id": "IMG_054_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 14.9,
+      "y_mm": 57.4,
+      "width_mm": 133.26,
+      "height_mm": 22.18,
+      "coverage_ratio": 0.051
+    },
+    {
+      "region_id": "IMG_054_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 23.71,
+      "y_mm": 102.95,
+      "width_mm": 127.84,
+      "height_mm": 78.4,
+      "coverage_ratio": 0.173
+    },
+    {
+      "region_id": "IMG_054_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 34.04,
+      "y_mm": 172.03,
+      "width_mm": 76.71,
+      "height_mm": 15.24,
+      "coverage_ratio": 0.02
+    }
+  ]
+}

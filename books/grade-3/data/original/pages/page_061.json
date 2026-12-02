@@ -1,0 +1,645 @@
+{
+  "page_id": "PAGE_061",
+  "page_number": 61,
+  "printed_page": "59",
+  "unit_id": "UNIT_003",
+  "big_idea_number": 3,
+  "week_number": 3,
+  "day_number": 1,
+  "section_id": "SEC_BI3_W3_D1",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 3 Week 3 Day 1 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_061.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.103
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCieo",
+      "normalized_text": "Science",
+      "position": {
+        "x": 182.48,
+        "y": 23.19,
+        "width": 10.66,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "WeekIy Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 39.95,
+        "y": 35.71,
+        "width": 37.75,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day How dO scientists know",
+      "normalized_text": "Day How do scientists know",
+      "position": {
+        "x": 18.28,
+        "y": 41.13,
+        "width": 114.09,
+        "height": 7.45,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "how old a fossil is?",
+      "normalized_text": "how old a fossil is?",
+      "position": {
+        "x": 39.78,
+        "y": 50.44,
+        "width": 73.8,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 3",
+      "normalized_text": "Idea 3",
+      "position": {
+        "x": 172.66,
+        "y": 45.7,
+        "width": 19.47,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "DO you know how old Earth is? N0b0dy knows for sure,",
+      "normalized_text": "DO you know how old Earth is? N0b0dy knows for sure,",
+      "position": {
+        "x": 22.51,
+        "y": 66.18,
+        "width": 127.8,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "because no one was around then. Scientists believe life on",
+      "normalized_text": "because no one was around then. Scientists believe life on",
+      "position": {
+        "x": 13.88,
+        "y": 72.61,
+        "width": 135.42,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 3",
+      "normalized_text": "WEEK 3",
+      "position": {
+        "x": 173.0,
+        "y": 73.46,
+        "width": 20.31,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Earth began over 4 billion years d90. The fossil record has",
+      "normalized_text": "Earth began over 4 billion years d90. The fossil record has",
+      "position": {
+        "x": 14.05,
+        "y": 78.87,
+        "width": 135.93,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "helped scientists reach this conclusion. By studying fossils in",
+      "normalized_text": "helped scientists reach this conclusion. By studying fossils in",
+      "position": {
+        "x": 13.88,
+        "y": 85.3,
+        "width": 139.14,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "different layers Of rock, scientists can understand what Earth",
+      "normalized_text": "different layers Of rock, scientists can understand what Earth",
+      "position": {
+        "x": 13.71,
+        "y": 91.57,
+        "width": 139.99,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "was like long ago.",
+      "normalized_text": "was like long ago.",
+      "position": {
+        "x": 13.54,
+        "y": 98.0,
+        "width": 41.47,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "vocabulary_header",
+      "content_type": "heading",
+      "original_text": "Vocabulary",
+      "normalized_text": "Vocabulary",
+      "position": {
+        "x": 164.87,
+        "y": 93.94,
+        "width": 26.07,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_HEAD",
+      "slot_id": "slot_vocab_header",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "fossil record",
+      "normalized_text": "fossil record",
+      "position": {
+        "x": 164.87,
+        "y": 102.06,
+        "width": 24.38,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "layers of rock",
+      "normalized_text": "layers of rock",
+      "position": {
+        "x": 165.04,
+        "y": 107.65,
+        "width": 23.02,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Use the diagram t0 help you answer the questions below.",
+      "normalized_text": "Use the diagram t0 help you answer the questions below.",
+      "position": {
+        "x": 20.14,
+        "y": 111.03,
+        "width": 128.14,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "containing fossils",
+      "normalized_text": "containing fossils",
+      "position": {
+        "x": 165.04,
+        "y": 113.57,
+        "width": 29.28,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "that help tell the",
+      "normalized_text": "that help tell the",
+      "position": {
+        "x": 165.04,
+        "y": 118.99,
+        "width": 28.44,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "story of life on",
+      "normalized_text": "story of life on",
+      "position": {
+        "x": 165.04,
+        "y": 124.74,
+        "width": 24.71,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "Earth",
+      "normalized_text": "Earth",
+      "position": {
+        "x": 165.21,
+        "y": 130.33,
+        "width": 8.97,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Are the oldest fossils in the top layer, middle layer,",
+      "normalized_text": "1. Are the oldest fossils in the top layer, middle layer,",
+      "position": {
+        "x": 26.24,
+        "y": 183.64,
+        "width": 124.76,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "or bottom layer? Explain why that is.",
+      "normalized_text": "or bottom layer? Explain why that is.",
+      "position": {
+        "x": 32.67,
+        "y": 190.75,
+        "width": 85.48,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. If scientists found a fossil in the middle layer that was 2 million",
+      "normalized_text": "2. If scientists found a fossil in the middle layer that was 2 million",
+      "position": {
+        "x": 25.9,
+        "y": 214.44,
+        "width": 152.69,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "years 01d, would they think Earth was more or less than 2 million",
+      "normalized_text": "years 01d, would they think Earth was more or less than 2 million",
+      "position": {
+        "x": 32.33,
+        "y": 221.55,
+        "width": 150.99,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "years old? Why?",
+      "normalized_text": "years old? Why?",
+      "position": {
+        "x": 32.33,
+        "y": 228.66,
+        "width": 38.43,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. Why are scientists interested in the fossil record?",
+      "normalized_text": "3. Why are scientists interested in the fossil record?",
+      "position": {
+        "x": 25.73,
+        "y": 251.68,
+        "width": 121.37,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "position": {
+        "x": 13.2,
+        "y": 275.38,
+        "width": 67.2,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "59",
+      "normalized_text": "59",
+      "position": {
+        "x": 189.93,
+        "y": 275.54,
+        "width": 4.23,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_061_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 158.44,
+      "y_mm": 16.25,
+      "width_mm": 42.15,
+      "height_mm": 118.14,
+      "coverage_ratio": 0.08
+    },
+    {
+      "region_id": "IMG_061_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 13.54,
+      "y_mm": 35.54,
+      "width_mm": 126.28,
+      "height_mm": 24.88,
+      "coverage_ratio": 0.05
+    },
+    {
+      "region_id": "IMG_061_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 13.54,
+      "y_mm": 66.18,
+      "width_mm": 140.16,
+      "height_mm": 37.41,
+      "coverage_ratio": 0.084
+    },
+    {
+      "region_id": "IMG_061_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 164.7,
+      "y_mm": 102.06,
+      "width_mm": 29.62,
+      "height_mm": 31.65,
+      "coverage_ratio": 0.015
+    },
+    {
+      "region_id": "IMG_061_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 35.89,
+      "y_mm": 118.82,
+      "width_mm": 108.5,
+      "height_mm": 58.9,
+      "coverage_ratio": 0.103
+    },
+    {
+      "region_id": "IMG_061_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 32.16,
+      "y_mm": 214.28,
+      "width_mm": 151.16,
+      "height_mm": 19.97,
+      "coverage_ratio": 0.048
+    }
+  ]
+}

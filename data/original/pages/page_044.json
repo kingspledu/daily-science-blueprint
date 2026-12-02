@@ -1,0 +1,556 @@
+{
+  "page_id": "PAGE_044",
+  "page_number": 44,
+  "printed_page": "42",
+  "unit_id": "UNIT_002",
+  "big_idea_number": 2,
+  "week_number": 1,
+  "day_number": 4,
+  "section_id": "SEC_BI2_W1_D4",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 2 Week 1 Day 4 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_044.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.104
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day weekly Q“”t嵂0\"",
+      "normalized_text": "Day weekly Q“”t嵂0\"",
+      "position": {
+        "x": 21.17,
+        "y": 29.63,
+        "width": 59.43,
+        "height": 8.3,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "딘4 Where do animals sleep?",
+      "normalized_text": "딘4 Where do animals sleep?",
+      "position": {
+        "x": 17.27,
+        "y": 37.59,
+        "width": 123.27,
+        "height": 8.47,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "An ocean is a big body 0f salty water. Many",
+      "normalized_text": "An ocean is a big body of salty water. Many",
+      "position": {
+        "x": 16.76,
+        "y": 59.43,
+        "width": 121.92,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 1",
+      "normalized_text": "WEEK 1",
+      "position": {
+        "x": 173.73,
+        "y": 61.63,
+        "width": 19.3,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "ocean animals live near plants or rocks under",
+      "normalized_text": "ocean animals live near plants or rocks under",
+      "position": {
+        "x": 16.93,
+        "y": 67.05,
+        "width": 125.64,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "the water. Some animals live near the top Of",
+      "normalized_text": "the water. Some animals live near the top Of",
+      "position": {
+        "x": 16.76,
+        "y": 74.84,
+        "width": 122.76,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "the water.",
+      "normalized_text": "the water.",
+      "position": {
+        "x": 16.76,
+        "y": 83.48,
+        "width": 27.26,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "vocabulary_header",
+      "content_type": "heading",
+      "original_text": "VocabuIary",
+      "normalized_text": "Vocabulary",
+      "position": {
+        "x": 163.57,
+        "y": 82.8,
+        "width": 25.91,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_HEAD",
+      "slot_id": "slot_vocab_header",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "ocean",
+      "normalized_text": "ocean",
+      "position": {
+        "x": 163.74,
+        "y": 92.28,
+        "width": 11.51,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "a large body of",
+      "normalized_text": "a large body of",
+      "position": {
+        "x": 163.91,
+        "y": 96.68,
+        "width": 26.25,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Find the ocean animals. Circle them.",
+      "normalized_text": "1. Find the ocean animals. Circle them.",
+      "position": {
+        "x": 26.25,
+        "y": 99.9,
+        "width": 97.87,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "salt water that",
+      "normalized_text": "salt water that",
+      "position": {
+        "x": 163.91,
+        "y": 102.44,
+        "width": 24.55,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "COVers most Of",
+      "normalized_text": "COVers most Of",
+      "position": {
+        "x": 163.91,
+        "y": 108.03,
+        "width": 25.57,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "Earth",
+      "normalized_text": "Earth",
+      "position": {
+        "x": 164.08,
+        "y": 113.79,
+        "width": 8.81,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Read each sentence. Circle yes or no.",
+      "normalized_text": "2. Read each sentence. Circle yes or no.",
+      "position": {
+        "x": 26.92,
+        "y": 211.49,
+        "width": 101.09,
+        "height": 5.76,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A whale lives in the ocean.",
+      "normalized_text": "A whale lives in the ocean.",
+      "position": {
+        "x": 36.91,
+        "y": 224.86,
+        "width": 74.67,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "yes",
+      "normalized_text": "yes",
+      "position": {
+        "x": 127.67,
+        "y": 226.39,
+        "width": 9.31,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A camel lives in the ocean.",
+      "normalized_text": "A camel lives in the ocean.",
+      "position": {
+        "x": 37.08,
+        "y": 236.55,
+        "width": 74.84,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "yes",
+      "normalized_text": "yes",
+      "position": {
+        "x": 127.67,
+        "y": 238.07,
+        "width": 9.48,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "An OCtOPUS lives in the ocean.",
+      "normalized_text": "An OCtOPUS lives in the ocean.",
+      "position": {
+        "x": 37.08,
+        "y": 248.23,
+        "width": 81.79,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "yes",
+      "normalized_text": "yes",
+      "position": {
+        "x": 127.84,
+        "y": 249.75,
+        "width": 9.31,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "42",
+      "normalized_text": "42",
+      "position": {
+        "x": 17.95,
+        "y": 264.99,
+        "width": 4.4,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Big ldea 2 • Week 1",
+      "normalized_text": "Big Idea 2 • Week 1",
+      "position": {
+        "x": 27.43,
+        "y": 264.82,
+        "width": 30.14,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 5011 • @ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 5011 • @ Evan-Moor Corp.",
+      "position": {
+        "x": 131.91,
+        "y": 264.32,
+        "width": 66.89,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_044_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 159.68,
+      "y_mm": 1.86,
+      "width_mm": 47.75,
+      "height_mm": 271.93,
+      "coverage_ratio": 0.225
+    },
+    {
+      "region_id": "IMG_044_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 16.43,
+      "y_mm": 25.74,
+      "width_mm": 128.18,
+      "height_mm": 24.21,
+      "coverage_ratio": 0.054
+    },
+    {
+      "region_id": "IMG_044_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 16.76,
+      "y_mm": 59.43,
+      "width_mm": 125.81,
+      "height_mm": 28.95,
+      "coverage_ratio": 0.063
+    },
+    {
+      "region_id": "IMG_044_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 26.92,
+      "y_mm": 108.37,
+      "width_mm": 127.67,
+      "height_mm": 42.84,
+      "coverage_ratio": 0.095
+    },
+    {
+      "region_id": "IMG_044_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 27.09,
+      "y_mm": 155.44,
+      "width_mm": 128.01,
+      "height_mm": 41.15,
+      "coverage_ratio": 0.091
+    }
+  ]
+}

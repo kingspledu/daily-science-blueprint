@@ -1,0 +1,605 @@
+{
+  "page_id": "PAGE_105",
+  "page_number": 105,
+  "printed_page": "103",
+  "unit_id": "UNIT_005",
+  "big_idea_number": 5,
+  "week_number": 2,
+  "day_number": 2,
+  "section_id": "SEC_BI5_W2_D2",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 5 Week 2 Day 2 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_105.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.11
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCieo",
+      "normalized_text": "Science",
+      "position": {
+        "x": 178.58,
+        "y": 22.17,
+        "width": 10.83,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Weekly Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 39.27,
+        "y": 34.7,
+        "width": 37.58,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day Why does a straw look",
+      "normalized_text": "Day Why does a straw look",
+      "position": {
+        "x": 17.6,
+        "y": 40.28,
+        "width": 110.37,
+        "height": 8.63,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 5",
+      "normalized_text": "Idea 5",
+      "position": {
+        "x": 168.77,
+        "y": 44.85,
+        "width": 19.64,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "2 bent in a glass Of water?",
+      "normalized_text": "2 bent in a glass Of water?",
+      "position": {
+        "x": 22.01,
+        "y": 47.22,
+        "width": 113.75,
+        "height": 9.48,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Have you ever noticed that when you look through",
+      "normalized_text": "Have you ever noticed that when you look through",
+      "position": {
+        "x": 22.01,
+        "y": 65.5,
+        "width": 116.63,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "a window on a rainy day, it's hard to see clearly through",
+      "normalized_text": "a window on a rainy day, it's hard to see clearly through",
+      "position": {
+        "x": 13.03,
+        "y": 71.76,
+        "width": 128.14,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK",
+      "normalized_text": "WEEK",
+      "position": {
+        "x": 169.27,
+        "y": 72.44,
+        "width": 15.57,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "the raindrops on the glass? That's because even though",
+      "normalized_text": "the raindrops on the glass? That's because even though",
+      "position": {
+        "x": 12.7,
+        "y": 78.03,
+        "width": 129.83,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "water is transparent, it refracts light and blurs",
+      "normalized_text": "water is transparent, it refracts light and blurs",
+      "position": {
+        "x": 12.7,
+        "y": 84.46,
+        "width": 105.29,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "what you see. A similar thing happens when you",
+      "normalized_text": "what you see. A similar thing happens when you",
+      "position": {
+        "x": 12.7,
+        "y": 90.89,
+        "width": 111.55,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "」니%弓亐",
+      "normalized_text": "」니%弓亐",
+      "position": {
+        "x": 146.42,
+        "y": 91.74,
+        "width": 16.59,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "lOOk at a straw in a glass Of water. Light rays",
+      "normalized_text": "lOOk at a straw in a glass Of water. Light rays",
+      "position": {
+        "x": 13.03,
+        "y": 97.15,
+        "width": 101.23,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "traveling through the water refract and trick",
+      "normalized_text": "traveling through the water refract and trick",
+      "position": {
+        "x": 12.7,
+        "y": 103.58,
+        "width": 101.56,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "your eye intO thinking the straw lOOkS bent.",
+      "normalized_text": "your eye into thinking the straw lOOkS bent.",
+      "position": {
+        "x": 12.7,
+        "y": 110.01,
+        "width": 100.21,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. L00k at the diagram. C010r the straw above the water blue.",
+      "normalized_text": "A. L00k at the diagram. C010r the straw above the water blue.",
+      "position": {
+        "x": 18.96,
+        "y": 122.88,
+        "width": 139.14,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Color the straw below the water green. Use yellow tO trace",
+      "normalized_text": "Color the straw below the water green. Use yellow to trace",
+      "position": {
+        "x": 25.73,
+        "y": 129.31,
+        "width": 132.03,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "the ray of light that is refracted.",
+      "normalized_text": "the ray of light that is refracted.",
+      "position": {
+        "x": 25.39,
+        "y": 135.57,
+        "width": 71.26,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "B. LOOk at the diagram again. Write true or false.",
+      "normalized_text": "B. LOOk at the diagram again. Write true or false.",
+      "position": {
+        "x": 19.47,
+        "y": 208.52,
+        "width": 110.03,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. The water is bending the straw.",
+      "normalized_text": "1. The water is bending the straw.",
+      "position": {
+        "x": 25.39,
+        "y": 219.69,
+        "width": 80.07,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. The eye can see only the part of the straw",
+      "normalized_text": "2. The eye can see only the part of the straw",
+      "position": {
+        "x": 25.22,
+        "y": 231.71,
+        "width": 105.46,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "that is above water.",
+      "normalized_text": "that is above water.",
+      "position": {
+        "x": 31.48,
+        "y": 239.49,
+        "width": 45.7,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. lfthe glass was empty, the straw would not",
+      "normalized_text": "3. lfthe glass was empty, the straw would not",
+      "position": {
+        "x": 25.05,
+        "y": 251.51,
+        "width": 108.17,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "look bent.",
+      "normalized_text": "look bent.",
+      "position": {
+        "x": 31.65,
+        "y": 259.3,
+        "width": 23.53,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "position": {
+        "x": 12.36,
+        "y": 274.7,
+        "width": 67.37,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "103",
+      "normalized_text": "103",
+      "position": {
+        "x": 187.22,
+        "y": 274.7,
+        "width": 6.26,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_105_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 154.04,
+      "y_mm": 14.22,
+      "width_mm": 52.98,
+      "height_mm": 67.53,
+      "coverage_ratio": 0.057
+    },
+    {
+      "region_id": "IMG_105_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 12.7,
+      "y_mm": 34.7,
+      "width_mm": 128.48,
+      "height_mm": 24.88,
+      "coverage_ratio": 0.051
+    },
+    {
+      "region_id": "IMG_105_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 12.7,
+      "y_mm": 65.5,
+      "width_mm": 157.76,
+      "height_mm": 49.93,
+      "coverage_ratio": 0.126
+    },
+    {
+      "region_id": "IMG_105_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 18.96,
+      "y_mm": 122.88,
+      "width_mm": 139.14,
+      "height_mm": 17.94,
+      "coverage_ratio": 0.04
+    },
+    {
+      "region_id": "IMG_105_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 60.43,
+      "y_mm": 147.76,
+      "width_mm": 64.49,
+      "height_mm": 47.39,
+      "coverage_ratio": 0.049
+    },
+    {
+      "region_id": "IMG_105_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 34.02,
+      "y_mm": 158.42,
+      "width_mm": 21.16,
+      "height_mm": 39.94,
+      "coverage_ratio": 0.014
+    }
+  ]
+}

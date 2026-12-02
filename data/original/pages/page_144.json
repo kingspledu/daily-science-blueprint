@@ -1,0 +1,507 @@
+{
+  "page_id": "PAGE_144",
+  "page_number": 144,
+  "printed_page": "142",
+  "unit_id": "UNIT_005",
+  "big_idea_number": 5,
+  "week_number": 3,
+  "day_number": 2,
+  "section_id": "SEC_BI5_W3_D2",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 5 Week 3 Day 2 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_144.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.123
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "1",
+      "normalized_text": "1",
+      "position": {
+        "x": 1.35,
+        "y": 1.86,
+        "width": 2.2,
+        "height": 8.13,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "WeekIy Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 38.61,
+        "y": 24.72,
+        "width": 38.27,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day",
+      "normalized_text": "Day",
+      "position": {
+        "x": 17.61,
+        "y": 29.8,
+        "width": 12.87,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Why do balloons",
+      "normalized_text": "Why do balloons",
+      "position": {
+        "x": 38.1,
+        "y": 31.83,
+        "width": 66.04,
+        "height": 7.79,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "float in the air?",
+      "normalized_text": "float in the air?",
+      "position": {
+        "x": 38.1,
+        "y": 39.79,
+        "width": 61.81,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A gas has no shape. lt takes the shape",
+      "normalized_text": "A gas has no shape. It takes the shape",
+      "position": {
+        "x": 12.87,
+        "y": 58.59,
+        "width": 106.85,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 3",
+      "normalized_text": "WEEK 3",
+      "position": {
+        "x": 169.84,
+        "y": 61.13,
+        "width": 19.98,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "of the container it is in. When you blow",
+      "normalized_text": "of the container it is in. When you blow",
+      "position": {
+        "x": 13.21,
+        "y": 66.38,
+        "width": 108.71,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "up a balloon, you are filling it with ain",
+      "normalized_text": "up a balloon, you are filling it with ain",
+      "position": {
+        "x": 13.38,
+        "y": 74.16,
+        "width": 103.12,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "The air forms the shape of the balloon.",
+      "normalized_text": "The air forms the shape of the balloon.",
+      "position": {
+        "x": 12.87,
+        "y": 81.78,
+        "width": 108.03,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Match each object on the left to the",
+      "normalized_text": "1. Match each object on the left to the",
+      "position": {
+        "x": 22.18,
+        "y": 99.05,
+        "width": 97.7,
+        "height": 5.76,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "picture that shows it filled with air.",
+      "normalized_text": "picture that shows it filled with air.",
+      "position": {
+        "x": 28.11,
+        "y": 106.0,
+        "width": 86.87,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Complete the sentences.",
+      "normalized_text": "2. Complete the sentences.",
+      "position": {
+        "x": 22.18,
+        "y": 211.15,
+        "width": 65.36,
+        "height": 5.76,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Write the words from the box.",
+      "normalized_text": "Write the words from the box.",
+      "position": {
+        "x": 27.77,
+        "y": 217.92,
+        "width": 77.21,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "fills",
+      "normalized_text": "fills",
+      "position": {
+        "x": 123.44,
+        "y": 215.38,
+        "width": 10.16,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "alr",
+      "normalized_text": "alr",
+      "position": {
+        "x": 146.81,
+        "y": 217.07,
+        "width": 7.45,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Andi's bike has a flat tire. lt needs",
+      "normalized_text": "Andi's bike has a flat tire. It needs",
+      "position": {
+        "x": 32.17,
+        "y": 234.34,
+        "width": 94.66,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Andi",
+      "normalized_text": "Andi",
+      "position": {
+        "x": 32.17,
+        "y": 249.41,
+        "width": 13.04,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "the tire with air.",
+      "normalized_text": "the tire with air.",
+      "position": {
+        "x": 89.91,
+        "y": 249.25,
+        "width": 43.01,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "142",
+      "normalized_text": "142",
+      "position": {
+        "x": 13.04,
+        "y": 263.3,
+        "width": 6.43,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Big ldea 5 • Week 3",
+      "normalized_text": "Big Idea 5 • Week 3",
+      "position": {
+        "x": 25.4,
+        "y": 263.3,
+        "width": 30.31,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 5011 • @ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 5011 • @ Evan-Moor Corp.",
+      "position": {
+        "x": 126.83,
+        "y": 263.64,
+        "width": 66.89,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_144_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 159.68,
+      "y_mm": 1.86,
+      "width_mm": 47.75,
+      "height_mm": 271.93,
+      "coverage_ratio": 0.225
+    },
+    {
+      "region_id": "IMG_144_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 12.87,
+      "y_mm": 24.21,
+      "width_mm": 113.45,
+      "height_mm": 24.21,
+      "coverage_ratio": 0.047
+    },
+    {
+      "region_id": "IMG_144_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 12.87,
+      "y_mm": 58.59,
+      "width_mm": 109.05,
+      "height_mm": 29.8,
+      "coverage_ratio": 0.056
+    },
+    {
+      "region_id": "IMG_144_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 126.32,
+      "y_mm": 73.15,
+      "width_mm": 66.38,
+      "height_mm": 40.13,
+      "coverage_ratio": 0.046
+    }
+  ]
+}

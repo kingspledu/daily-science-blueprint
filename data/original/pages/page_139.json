@@ -1,0 +1,487 @@
+{
+  "page_id": "PAGE_139",
+  "page_number": 139,
+  "printed_page": "137",
+  "unit_id": "UNIT_005",
+  "big_idea_number": 5,
+  "week_number": 2,
+  "day_number": 3,
+  "section_id": "SEC_BI5_W2_D3",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 5 Week 2 Day 3 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_139.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.083
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "9쬬LY SCieoe",
+      "normalized_text": "9쬬LY Science",
+      "position": {
+        "x": 174.41,
+        "y": 11.18,
+        "width": 24.72,
+        "height": 5.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "student_name_line",
+      "content_type": "form_label",
+      "original_text": "Name",
+      "normalized_text": "Name",
+      "position": {
+        "x": 17.44,
+        "y": 17.78,
+        "width": 9.14,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_name_line",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "Big",
+      "normalized_text": "Big",
+      "position": {
+        "x": 175.6,
+        "y": 22.18,
+        "width": 21.0,
+        "height": 11.18,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Day weekly Question",
+      "normalized_text": "Day weekly Question",
+      "position": {
+        "x": 21.84,
+        "y": 27.94,
+        "width": 59.1,
+        "height": 7.79,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "3 ! Why does water splash?",
+      "normalized_text": "3 ! Why does water splash?",
+      "position": {
+        "x": 26.25,
+        "y": 35.9,
+        "width": 111.42,
+        "height": 8.13,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 5",
+      "normalized_text": "Idea 5",
+      "position": {
+        "x": 176.61,
+        "y": 33.7,
+        "width": 19.3,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "When a liquid spills, it spreads out. lt flows",
+      "normalized_text": "When a liquid spills, it spreads out. It flows",
+      "position": {
+        "x": 16.93,
+        "y": 57.74,
+        "width": 119.04,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "W國&蟹 2",
+      "normalized_text": "W國&蟹 2",
+      "position": {
+        "x": 176.95,
+        "y": 61.3,
+        "width": 19.98,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "in different directions. lt does not stop until",
+      "normalized_text": "in different directions. It does not stop until",
+      "position": {
+        "x": 17.44,
+        "y": 65.53,
+        "width": 120.73,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "it hits something.",
+      "normalized_text": "it hits something.",
+      "position": {
+        "x": 17.44,
+        "y": 73.32,
+        "width": 47.58,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. MOP up as much water as you can!",
+      "normalized_text": "1. MOP up as much water as you can!",
+      "position": {
+        "x": 26.08,
+        "y": 90.59,
+        "width": 93.64,
+        "height": 5.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Draw a line from the mop to the pail.",
+      "normalized_text": "Draw a line from the mop to the pail.",
+      "position": {
+        "x": 32.0,
+        "y": 97.53,
+        "width": 93.81,
+        "height": 6.27,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Read each sentence. Circle yes or no.",
+      "normalized_text": "2. Read each sentence. Circle yes or no.",
+      "position": {
+        "x": 25.74,
+        "y": 209.45,
+        "width": 101.26,
+        "height": 5.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A liquid spreads out when it spills.",
+      "normalized_text": "A liquid spreads out when it spills.",
+      "position": {
+        "x": 31.83,
+        "y": 222.83,
+        "width": 96.18,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "yes",
+      "normalized_text": "yes",
+      "position": {
+        "x": 169.67,
+        "y": 224.86,
+        "width": 9.31,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A liquid flows in 0시y one direction.",
+      "normalized_text": "A liquid flows in 0시y one direction.",
+      "position": {
+        "x": 31.83,
+        "y": 234.34,
+        "width": 99.23,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "yes",
+      "normalized_text": "yes",
+      "position": {
+        "x": 169.67,
+        "y": 236.55,
+        "width": 9.31,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A liquid stops moving when it hits something. yes",
+      "normalized_text": "A liquid stops moving when it hits something. yes",
+      "position": {
+        "x": 31.83,
+        "y": 246.2,
+        "width": 146.64,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 5011 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 5011 • Daily Science",
+      "position": {
+        "x": 16.59,
+        "y": 263.47,
+        "width": 67.05,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Big ldea 5 • Week 2",
+      "normalized_text": "Big Idea 5 • Week 2",
+      "position": {
+        "x": 155.45,
+        "y": 263.47,
+        "width": 30.31,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "137",
+      "normalized_text": "137",
+      "position": {
+        "x": 191.0,
+        "y": 263.3,
+        "width": 6.43,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_139_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 167.13,
+      "y_mm": 11.01,
+      "width_mm": 37.08,
+      "height_mm": 56.55,
+      "coverage_ratio": 0.036
+    },
+    {
+      "region_id": "IMG_139_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 17.1,
+      "y_mm": 20.49,
+      "width_mm": 134.28,
+      "height_mm": 28.11,
+      "coverage_ratio": 0.065
+    },
+    {
+      "region_id": "IMG_139_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 16.93,
+      "y_mm": 57.74,
+      "width_mm": 121.24,
+      "height_mm": 22.18,
+      "coverage_ratio": 0.047
+    },
+    {
+      "region_id": "IMG_139_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 32.68,
+      "y_mm": 106.51,
+      "width_mm": 130.55,
+      "height_mm": 91.44,
+      "coverage_ratio": 0.206
+    }
+  ]
+}

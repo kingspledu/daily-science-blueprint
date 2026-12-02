@@ -1,0 +1,137 @@
+{
+  "project_id": "REPRO_DS_G3_001",
+  "target_book_id": "BOOK_003",
+  "grade_level": 3,
+  "new_theme": "Renewable Energy & Weather Systems",
+  "notes": "Demonstrates 100% fixed edition geometry & slot preservation with completely original science content.",
+  "units": [
+    {
+      "unit_id": "UNIT_001",
+      "big_idea_number": 1,
+      "big_idea_statement": "Moving air and sunlight carry energy that people can capture to do work.",
+      "pages": [
+        {
+          "page_id": "PAGE_010",
+          "layout_id": "TPL_STUDENT_DAY_1_4",
+          "day_label": "Day 3",
+          "week_number": 2,
+          "big_idea_number": 1,
+          "slots": {
+            "eyebrow": "Weekly Question",
+            "weekly_question": "How do wind turbines make electricity?",
+            "vocabulary_items": [
+              {
+                "term": "generator",
+                "definition": "a machine that changes motion into electricity"
+              }
+            ],
+            "science_intro": "Wind is moving air, and moving air has energy. When wind pushes against the long curved blades of a turbine, the blades spin a metal shaft inside the tower.\nThe spinning shaft turns a **generator** made of magnets and wire coils. As the magnets spin past the coils, an electric current flows out through cables to power homes and schools.",
+            "illustration_caption": "Cutaway B&W diagram of wind turbine nacelle: blades, shaft, generator, power cable",
+            "activities": [
+              {
+                "label": "A.",
+                "prompt": "Write two parts inside a wind turbine that help produce electricity.",
+                "type": "write_lines",
+                "items": [
+                  "1. ______________________________________________",
+                  "2. ______________________________________________"
+                ]
+              },
+              {
+                "label": "B.",
+                "prompt": "Write true or false.",
+                "type": "boolean",
+                "items": [
+                  "1. Moving air carries energy that can spin turbine blades. ________",
+                  "2. A generator turns electricity back into wind. ________",
+                  "3. Wind turbines use magnets and wire coils inside the tower. ________"
+                ]
+              },
+              {
+                "label": "C.",
+                "prompt": "Explain why engineers build wind farms on open plains or hilltops.",
+                "type": "write_lines",
+                "items": [
+                  "________________________________________________________"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "page_id": "PAGE_012",
+          "layout_id": "TPL_STUDENT_DAY_5",
+          "day_label": "Day 5",
+          "week_number": 2,
+          "big_idea_number": 1,
+          "slots": {
+            "eyebrow": "Weekly Question",
+            "weekly_question": "How do wind turbines make electricity?",
+            "vocabulary_items": [],
+            "visual_review_prompt": "A. Label the energy path: Wind → Blades → Generator → Homes.",
+            "visual_choices": [
+              "Wind",
+              "Curved Blades",
+              "Generator",
+              "Power Lines"
+            ],
+            "boolean_prompt": "B. Write true or false.",
+            "boolean_items": [
+              {
+                "statement": "Wind energy is a renewable resource.",
+                "mode": "true / false"
+              },
+              {
+                "statement": "A turbine makes electricity even when the air is completely still.",
+                "mode": "true / false"
+              },
+              {
+                "statement": "Curved blades catch more moving air than flat sticks.",
+                "mode": "true / false"
+              }
+            ],
+            "word_bank": [
+              "renewable",
+              "turbine",
+              "generator",
+              "current"
+            ],
+            "cloze_sentences": [
+              "Wind is a ______________ energy source because it will not run out.",
+              "Moving air spins the blades of a tall ______________.",
+              "Inside the tower, a ______________ turns motion into electricity.",
+              "An electric ______________ travels through wires to buildings."
+            ]
+          }
+        },
+        {
+          "page_id": "PAGE_026",
+          "layout_id": "TPL_HANDS_ON_ACTIVITY",
+          "day_label": "Unit Review",
+          "week_number": 5,
+          "big_idea_number": 1,
+          "slots": {
+            "eyebrow": "Hands-on Activity",
+            "weekly_question": "Build a Paper Pinwheel Turbine!",
+            "intro": "Test how blade angle changes how fast moving air spins a rotor.",
+            "materials": [
+              "square paper (15 × 15 cm)",
+              "scissors",
+              "pushpin",
+              "pencil with eraser",
+              "small fan"
+            ],
+            "steps": [
+              "Cut diagonally from each corner halfway toward the center.",
+              "Fold every other corner point to the center and secure with the pushpin.",
+              "Press the pushpin into the pencil eraser so the pinwheel spins freely.",
+              "Hold the pinwheel in front of a gentle fan and count spins for 10 seconds."
+            ],
+            "discovery_prompt": "Record your spin count at two distances from the fan (20 cm vs. 50 cm).",
+            "talk_prompt": "Discuss with your partner how real engineers choose the best height for wind turbines."
+          }
+        }
+      ]
+    }
+  ]
+}

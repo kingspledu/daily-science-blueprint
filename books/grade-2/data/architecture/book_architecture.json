@@ -1,0 +1,73 @@
+{
+  "book_id": "BOOK_002",
+  "title": "Daily Science, Grade 2",
+  "edition_type": "student",
+  "total_pages": 146,
+  "unit_count": 6,
+  "pages_per_unit": 24,
+  "units": [
+    {
+      "unit_id": "UNIT_000",
+      "title": "Front Matter & Cover",
+      "start_page": 1,
+      "end_page": 2,
+      "page_count": 2
+    },
+    {
+      "unit_id": "UNIT_001",
+      "title": "Big Idea 1: All living things have different life cycles.",
+      "start_page": 3,
+      "end_page": 26,
+      "page_count": 24
+    },
+    {
+      "unit_id": "UNIT_002",
+      "title": "Big Idea 2: Plants and animals look a lot like their parents.",
+      "start_page": 27,
+      "end_page": 50,
+      "page_count": 24
+    },
+    {
+      "unit_id": "UNIT_003",
+      "title": "Big Idea 3: Earth contains rock, water, and air. People use all of these things.",
+      "start_page": 51,
+      "end_page": 74,
+      "page_count": 24
+    },
+    {
+      "unit_id": "UNIT_004",
+      "title": "Big Idea 4: The sun, moon, and stars all have predictable patterns of movement.",
+      "start_page": 75,
+      "end_page": 98,
+      "page_count": 24
+    },
+    {
+      "unit_id": "UNIT_005",
+      "title": "Big Idea 5: Sounds are made by vibrating objects. Sounds can travel through solids, liquids, and gases.",
+      "start_page": 99,
+      "end_page": 122,
+      "page_count": 24
+    },
+    {
+      "unit_id": "UNIT_006",
+      "title": "Big Idea 6: Magnets make some things move without touching them. They also attract or repel other magnets.",
+      "start_page": 123,
+      "end_page": 146,
+      "page_count": 24
+    }
+  ],
+  "layout_distribution": {
+    "TPL_COVER": 1,
+    "TPL_FRONT_MATTER": 1,
+    "TPL_STUDENT_DAY_1_4": 96,
+    "TPL_STUDENT_DAY_5": 24,
+    "TPL_UNIT_REVIEW_ASSESSMENT": 18,
+    "TPL_HANDS_ON_ACTIVITY": 6
+  },
+  "fixed_principles": [
+    "6 Big Ideas × 5 Weeks (4 Inquiry Weeks + 1 Unit Review Week)",
+    "Asymmetric 72% Main Canvas / 23% Right Sidebar on all student pages",
+    "Monochrome reproducible black-and-white interior for photocopying",
+    "Day 5 has zero new vocabulary and always ends with Word Bank cloze"
+  ]
+}

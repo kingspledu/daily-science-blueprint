@@ -1,0 +1,758 @@
+{
+  "page_id": "PAGE_003",
+  "page_number": 3,
+  "printed_page": "Front",
+  "unit_id": "UNIT_000",
+  "big_idea_number": null,
+  "week_number": null,
+  "day_number": null,
+  "section_id": "SEC_FRONT_MATTER",
+  "page_type": "front_matter",
+  "pedagogical_purpose": "Title, copyright, contents table, and teacher orientation guide",
+  "layout_id": "TPL_FRONT_MATTER",
+  "source_image": "assets/original_pages/page_003.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.088
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "DaiIy 口",
+      "normalized_text": "Daily 口",
+      "position": {
+        "x": 53.68,
+        "y": 38.61,
+        "width": 98.72,
+        "height": 23.03,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Science",
+      "normalized_text": "Science",
+      "position": {
+        "x": 54.52,
+        "y": 61.97,
+        "width": 106.34,
+        "height": 26.41,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Editorial Development: Penny Atcheson",
+      "normalized_text": "Editorial Development: Penny Atcheson",
+      "position": {
+        "x": 10.33,
+        "y": 210.3,
+        "width": 49.28,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "EMC 5011",
+      "normalized_text": "EMC 5011",
+      "position": {
+        "x": 89.07,
+        "y": 211.49,
+        "width": 10.5,
+        "height": 1.86,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Photocopying the pages in this bOOk",
+      "normalized_text": "Photocopying the pages in this bOOk",
+      "position": {
+        "x": 122.09,
+        "y": 211.49,
+        "width": 63.5,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "James Spears",
+      "normalized_text": "James Spears",
+      "position": {
+        "x": 39.45,
+        "y": 213.86,
+        "width": 17.44,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Andrea Weiss",
+      "normalized_text": "Andrea Weiss",
+      "position": {
+        "x": 39.45,
+        "y": 217.41,
+        "width": 17.1,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "6Evan-Moor",
+      "normalized_text": "6Evan-Moor",
+      "position": {
+        "x": 68.41,
+        "y": 215.72,
+        "width": 36.91,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "is permitted for",
+      "normalized_text": "is permitted for",
+      "position": {
+        "x": 117.68,
+        "y": 216.4,
+        "width": 26.08,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Copy Editing:",
+      "normalized_text": "Copy Editing:",
+      "position": {
+        "x": 21.84,
+        "y": 220.97,
+        "width": 16.26,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Roseann Erwin",
+      "normalized_text": "Roseann Erwin",
+      "position": {
+        "x": 39.62,
+        "y": 220.8,
+        "width": 18.63,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Cathy Harber",
+      "normalized_text": "Cathy Harber",
+      "position": {
+        "x": 39.62,
+        "y": 224.35,
+        "width": 16.26,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "EDUCATIONAL PUBLISHERS",
+      "normalized_text": "EDUCATIONAL PUBLISHERS",
+      "position": {
+        "x": 71.63,
+        "y": 221.81,
+        "width": 31.33,
+        "height": 1.52,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "He/ping Chi/dren Leam since 1979",
+      "normalized_text": "He/ping Chi/dren Leam since 1979",
+      "position": {
+        "x": 73.66,
+        "y": 224.52,
+        "width": 26.75,
+        "height": 1.86,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Making photocopies for additional classes",
+      "normalized_text": "Making photocopies for additional classes",
+      "position": {
+        "x": 117.18,
+        "y": 220.8,
+        "width": 73.15,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Art Direction: Cheryl Puckett",
+      "normalized_text": "Art Direction: Cheryl Puckett",
+      "position": {
+        "x": 21.84,
+        "y": 227.91,
+        "width": 35.9,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "or schools is prohibited.",
+      "normalized_text": "or schools is prohibited.",
+      "position": {
+        "x": 133.09,
+        "y": 225.37,
+        "width": 41.15,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Design/Production: Susan Lovell",
+      "normalized_text": "Design/Production: Susan Lovell",
+      "position": {
+        "x": 14.56,
+        "y": 235.02,
+        "width": 40.81,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "lllustration: Ruth Linstromberg",
+      "normalized_text": "lllustration: Ruth Linstromberg",
+      "position": {
+        "x": 24.38,
+        "y": 231.47,
+        "width": 38.78,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "For information about 0ther Evan-Moor products, call 1•800-777-4362,",
+      "normalized_text": "For information about 0ther Evan-Moor products, call 1•800-777-4362,",
+      "position": {
+        "x": 113.62,
+        "y": 232.14,
+        "width": 80.43,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "fax 1-800-777•4332, or visit our Web site, www.evan-moor.com/",
+      "normalized_text": "fax 1-800-777•4332, or visit our Web site, www.evan-moor.com/",
+      "position": {
+        "x": 114.47,
+        "y": 236.55,
+        "width": 78.74,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "John 0. Williams",
+      "normalized_text": "John 0. Williams",
+      "position": {
+        "x": 39.45,
+        "y": 242.13,
+        "width": 21.34,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "01ivia 0. Trinidad",
+      "normalized_text": "01ivia 0. Trinidad",
+      "position": {
+        "x": 39.62,
+        "y": 238.58,
+        "width": 20.83,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Congratulations on your",
+      "normalized_text": "Congratulations on your",
+      "position": {
+        "x": 71.12,
+        "y": 241.96,
+        "width": 34.04,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Entire contents ㉢ 2009 EVAN-MOOR CORP.",
+      "normalized_text": "Entire contents ㉢ 2009 EVAN-MOOR CORP.",
+      "position": {
+        "x": 127.17,
+        "y": 240.61,
+        "width": 53.51,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "purchase Of some of the",
+      "normalized_text": "purchase Of some of the",
+      "position": {
+        "x": 71.12,
+        "y": 245.86,
+        "width": 34.04,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "18 Lower Ragsdale Drive, Monterey, CA 93940-5746. Printed in USA.",
+      "normalized_text": "18 Lower Ragsdale Drive, Monterey, CA 93940-5746. Printed in USA.",
+      "position": {
+        "x": 112.94,
+        "y": 244.84,
+        "width": 81.79,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "finest teaching materials",
+      "normalized_text": "finest teaching materials",
+      "position": {
+        "x": 70.27,
+        "y": 249.75,
+        "width": 35.39,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "in the world.",
+      "normalized_text": "in the world.",
+      "position": {
+        "x": 79.25,
+        "y": 253.65,
+        "width": 17.61,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Correlated",
+      "normalized_text": "Correlated",
+      "position": {
+        "x": 111.76,
+        "y": 252.12,
+        "width": 28.62,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "ViSit teaching-standards.com tO view a",
+      "normalized_text": "ViSit teaching-standards.com to view a",
+      "position": {
+        "x": 143.76,
+        "y": 250.26,
+        "width": 49.28,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "correlation Of this bOOk's activities tO your",
+      "normalized_text": "correlation Of this bOOk's activities to your",
+      "position": {
+        "x": 143.93,
+        "y": 253.82,
+        "width": 53.85,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "to State Standards",
+      "normalized_text": "to State Standards",
+      "position": {
+        "x": 111.25,
+        "y": 256.7,
+        "width": 28.96,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "state's standards. ThiS iS a free service.",
+      "normalized_text": "state's standards. ThiS iS a free service.",
+      "position": {
+        "x": 143.93,
+        "y": 257.37,
+        "width": 50.29,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "CPSIA: Bang Printing, 6080 Triangle Drive, City of Commerce, CA USA. 90040 [5/20111",
+      "normalized_text": "CPSIA: Bang Printing, 6080 Triangle Drive, City of Commerce, CA USA. 90040 [5/20111",
+      "position": {
+        "x": 108.54,
+        "y": 263.13,
+        "width": 91.1,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_003_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 46.9,
+      "y_mm": 38.78,
+      "width_mm": 113.96,
+      "height_mm": 49.61,
+      "coverage_ratio": 0.098
+    },
+    {
+      "region_id": "IMG_003_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 67.56,
+      "y_mm": 208.1,
+      "width_mm": 132.42,
+      "height_mm": 58.08,
+      "coverage_ratio": 0.133
+    },
+    {
+      "region_id": "IMG_003_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 10.33,
+      "y_mm": 210.3,
+      "width_mm": 52.83,
+      "height_mm": 34.37,
+      "coverage_ratio": 0.031
+    }
+  ]
+}

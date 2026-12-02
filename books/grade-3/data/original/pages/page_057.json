@@ -1,0 +1,685 @@
+{
+  "page_id": "PAGE_057",
+  "page_number": 57,
+  "printed_page": "55",
+  "unit_id": "UNIT_003",
+  "big_idea_number": 3,
+  "week_number": 2,
+  "day_number": 2,
+  "section_id": "SEC_BI3_W2_D2",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 3 Week 2 Day 2 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_057.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.13
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "9구`Y SCieo",
+      "normalized_text": "9구`Y Science",
+      "position": {
+        "x": 165.89,
+        "y": 21.83,
+        "width": 22.85,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Weekly Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 38.59,
+        "y": 34.7,
+        "width": 37.75,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day Where is the best place",
+      "normalized_text": "Day Where is the best place",
+      "position": {
+        "x": 17.1,
+        "y": 40.28,
+        "width": 112.91,
+        "height": 9.14,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 3",
+      "normalized_text": "Idea 3",
+      "position": {
+        "x": 168.26,
+        "y": 44.34,
+        "width": 19.47,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "to look for fossils?",
+      "normalized_text": "to look for fossils?",
+      "position": {
+        "x": 38.09,
+        "y": 49.59,
+        "width": 72.45,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Fossils are on every continent. They are actually easy tO",
+      "normalized_text": "Fossils are on every continent. They are actually easy to",
+      "position": {
+        "x": 21.5,
+        "y": 65.33,
+        "width": 127.8,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "find because most of the rock we see is sedimentary rock.",
+      "normalized_text": "find because most of the rock we see is sedimentary rock.",
+      "position": {
+        "x": 12.36,
+        "y": 71.76,
+        "width": 133.05,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK",
+      "normalized_text": "WEEK",
+      "position": {
+        "x": 168.77,
+        "y": 72.1,
+        "width": 15.57,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "We find fossils when we dig up the rock or when the rock",
+      "normalized_text": "We find fossils when we dig up the rock or when the rock",
+      "position": {
+        "x": 12.19,
+        "y": 78.03,
+        "width": 132.88,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "erodes and reveals buried layers.",
+      "normalized_text": "erodes and reveals buried layers.",
+      "position": {
+        "x": 12.36,
+        "y": 84.46,
+        "width": 77.19,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Scientists wh0 study fossils are called paleontologists.",
+      "normalized_text": "Scientists wh0 study fossils are called paleontologists.",
+      "position": {
+        "x": 21.16,
+        "y": 90.72,
+        "width": 126.96,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "vocabulary_header",
+      "content_type": "heading",
+      "original_text": "VocabuIary",
+      "normalized_text": "Vocabulary",
+      "position": {
+        "x": 159.79,
+        "y": 92.41,
+        "width": 26.24,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_HEAD",
+      "slot_id": "slot_vocab_header",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "When paleontologists find a fossil that they want t0 study,",
+      "normalized_text": "When paleontologists find a fossil that they want t0 study,",
+      "position": {
+        "x": 12.19,
+        "y": 97.15,
+        "width": 134.4,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "they use special tOOls tO remove the layers Of sedimentary",
+      "normalized_text": "they use special tOOls to remove the layers Of sedimentary",
+      "position": {
+        "x": 12.19,
+        "y": 103.58,
+        "width": 135.08,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "erodes",
+      "normalized_text": "erodes",
+      "position": {
+        "x": 159.96,
+        "y": 100.88,
+        "width": 13.54,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "rock from around the fossil. The paleontologists must be",
+      "normalized_text": "rock from around the fossil. The paleontologists must be",
+      "position": {
+        "x": 12.53,
+        "y": 109.85,
+        "width": 131.53,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "wears away",
+      "normalized_text": "wears away",
+      "position": {
+        "x": 159.96,
+        "y": 107.65,
+        "width": 20.14,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "careful because fossils can be damaged easily.",
+      "normalized_text": "careful because fossils can be damaged easily.",
+      "position": {
+        "x": 12.53,
+        "y": 116.28,
+        "width": 108.0,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "paleontologist",
+      "normalized_text": "paleontologist",
+      "position": {
+        "x": 159.96,
+        "y": 117.29,
+        "width": 28.78,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "a scientist WhO",
+      "normalized_text": "a scientist WhO",
+      "position": {
+        "x": 159.96,
+        "y": 123.05,
+        "width": 25.39,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "studies fossils",
+      "normalized_text": "studies fossils",
+      "position": {
+        "x": 159.96,
+        "y": 128.63,
+        "width": 23.7,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. Circle the fossil in each picture. Write whether the",
+      "normalized_text": "A. Circle the fossil in each picture. Write whether the",
+      "position": {
+        "x": 18.79,
+        "y": 129.14,
+        "width": 117.98,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "picture shows eroding or digging to tell how the",
+      "normalized_text": "picture shows eroding or digging to tell how the",
+      "position": {
+        "x": 25.39,
+        "y": 135.57,
+        "width": 109.18,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "fOSSil was revealed.",
+      "normalized_text": "fOSSil was revealed.",
+      "position": {
+        "x": 25.05,
+        "y": 142.0,
+        "width": 43.16,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "B. Write true or false.",
+      "normalized_text": "B. Write true or false.",
+      "position": {
+        "x": 19.3,
+        "y": 224.77,
+        "width": 48.24,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Fossils can be damaged easily.",
+      "normalized_text": "1. Fossils can be damaged easily.",
+      "position": {
+        "x": 25.05,
+        "y": 237.12,
+        "width": 78.54,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Fossils are found in 0시y some parts 0f the world.",
+      "normalized_text": "2. Fossils are found in 0시y some parts of the world.",
+      "position": {
+        "x": 24.88,
+        "y": 249.31,
+        "width": 122.05,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. A paleontologist mainly studies how rocks erode.",
+      "normalized_text": "3. A paleontologist mainly studies how rocks erode.",
+      "position": {
+        "x": 24.88,
+        "y": 261.33,
+        "width": 122.55,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "position": {
+        "x": 12.19,
+        "y": 274.36,
+        "width": 67.54,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "55",
+      "normalized_text": "55",
+      "position": {
+        "x": 189.08,
+        "y": 274.36,
+        "width": 4.23,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_057_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 153.36,
+      "y_mm": 13.03,
+      "width_mm": 53.66,
+      "height_mm": 118.82,
+      "coverage_ratio": 0.102
+    },
+    {
+      "region_id": "IMG_057_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 12.19,
+      "y_mm": 34.53,
+      "width_mm": 125.94,
+      "height_mm": 24.71,
+      "coverage_ratio": 0.05
+    },
+    {
+      "region_id": "IMG_057_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 12.19,
+      "y_mm": 65.33,
+      "width_mm": 137.11,
+      "height_mm": 56.53,
+      "coverage_ratio": 0.124
+    },
+    {
+      "region_id": "IMG_057_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 18.62,
+      "y_mm": 129.14,
+      "width_mm": 118.15,
+      "height_mm": 16.93,
+      "coverage_ratio": 0.032
+    },
+    {
+      "region_id": "IMG_057_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 25.9,
+      "y_mm": 149.28,
+      "width_mm": 65.51,
+      "height_mm": 54.33,
+      "coverage_ratio": 0.057
+    },
+    {
+      "region_id": "IMG_057_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 103.43,
+      "y_mm": 149.45,
+      "width_mm": 61.11,
+      "height_mm": 53.48,
+      "coverage_ratio": 0.052
+    }
+  ]
+}

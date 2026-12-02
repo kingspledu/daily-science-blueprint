@@ -1,0 +1,78 @@
+{
+  "interior_palette": [
+    {
+      "name": "Primary Ink",
+      "token": "--ds-ink-primary",
+      "hex": "#1A1A1A",
+      "usage": "Main body text, activity prompts, line art"
+    },
+    {
+      "name": "Secondary Ink",
+      "token": "--ds-ink-secondary",
+      "hex": "#4A4A4A",
+      "usage": "Eyebrows, page footers, secondary labels"
+    },
+    {
+      "name": "Badge Gray",
+      "token": "--ds-gray-badge",
+      "hex": "#C8C8C8",
+      "usage": "Circular Day 1-5 & Unit Review badges"
+    },
+    {
+      "name": "Sidebar Tint",
+      "token": "--ds-gray-sidebar",
+      "hex": "#E6E6E6",
+      "usage": "Big Idea lightbulb panel & Teacher Plan rail"
+    },
+    {
+      "name": "Rule & Border Gray",
+      "token": "--ds-gray-border",
+      "hex": "#9E9E9E",
+      "usage": "Weekly Question rounded frame & dotted dividers"
+    },
+    {
+      "name": "Reproducible White",
+      "token": "--ds-paper",
+      "hex": "#FFFFFF",
+      "usage": "Page background & line-art fill"
+    }
+  ],
+  "cover_palette": [
+    {
+      "name": "Edition Purple",
+      "token": "--ds-cover-accent",
+      "hex": "#9C1F8B",
+      "usage": "Cover banner & series identity"
+    },
+    {
+      "name": "Monday Green",
+      "token": "--ds-day-m",
+      "hex": "#76B82A",
+      "usage": "M tile on cover"
+    },
+    {
+      "name": "Tuesday Orange",
+      "token": "--ds-day-t1",
+      "hex": "#E84E0F",
+      "usage": "T tile on cover"
+    },
+    {
+      "name": "Wednesday Purple",
+      "token": "--ds-day-w",
+      "hex": "#7D3B8E",
+      "usage": "W tile on cover"
+    },
+    {
+      "name": "Thursday Teal",
+      "token": "--ds-day-t2",
+      "hex": "#008B9A",
+      "usage": "T tile on cover"
+    },
+    {
+      "name": "Friday Amber",
+      "token": "--ds-day-f",
+      "hex": "#F6A800",
+      "usage": "F tile on cover"
+    }
+  ]
+}

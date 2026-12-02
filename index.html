@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TEXTBOOK BLUEPRINT — Evan-Moor Daily Science Series (Grades 1–3)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="templates/styles/edition.css" />
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Left Navigation Sidebar (All 13 Sections from Spec 8-1) -->
+    <aside class="sidebar">
+      <div class="brand-box">
+        <div class="brand-eyebrow">AI SERIES EDITION SYSTEM</div>
+        <div class="brand-title">TEXTBOOK BLUEPRINT</div>
+        <div class="brand-sub" id="activeBookSub">Daily Science Series · 3 Books (488 pp.)</div>
+      </div>
+
+      <div class="book-switcher" id="bookSwitcher">
+        <div class="book-switcher-label">SELECT GRADE / EDITION</div>
+        <div class="book-pill-list" id="bookPillList"></div>
+      </div>
+
+      <nav class="nav-list" id="navList">
+        <button class="nav-item active" data-section="overview"><span class="nav-num">01</span> Overview</button>
+        <button class="nav-item" data-section="original"><span class="nav-num">02</span> Original Textbook</button>
+        <button class="nav-item" data-section="json"><span class="nav-num">03</span> JSON Reference</button>
+        <button class="nav-item" data-section="architecture"><span class="nav-num">04</span> Book Architecture</button>
+        <button class="nav-item" data-section="blueprint"><span class="nav-num">05</span> Page Blueprint</button>
+        <button class="nav-item" data-section="design"><span class="nav-num">06</span> Design System</button>
+        <button class="nav-item" data-section="components"><span class="nav-num">07</span> Component Library</button>
+        <button class="nav-item" data-section="learning"><span class="nav-num">08</span> Learning Structure</button>
+        <button class="nav-item" data-section="rules"><span class="nav-num">09</span> Content Rules</button>
+        <button class="nav-item" data-section="ai-instructions"><span class="nav-num">10</span> AI Instructions</button>
+        <button class="nav-item" data-section="preview"><span class="nav-num">11</span> Live Preview</button>
+        <button class="nav-item" data-section="validation"><span class="nav-num">12</span> Validation</button>
+        <button class="nav-item" data-section="export"><span class="nav-num">13</span> Export</button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="status-dot-row">
+          <span class="dot-green"></span>
+          <span id="sidebarPageStatus">488 / 488 Series Pages</span>
+        </div>
+        <div class="sidebar-meta">Schema v2.0.0 · 3 Books · 0 Errors</div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <main class="main-area">
+      <header class="topbar">
+        <div>
+          <h1 id="viewTitle">01. Overview</h1>
+          <p id="viewSubtitle">Evan-Moor Daily Science reverse-engineering blueprint &amp; AI edition reproduction reference</p>
+        </div>
+        <div class="topbar-actions">
+          <span class="badge-chip" id="topbarStats">Loading database...</span>
+          <button class="btn btn-primary btn-sm" id="quickPreviewBtn">Open Live Preview</button>
+        </div>
+      </header>
+
+      <div id="viewContainer" class="view-container">
+        <div class="loading-box">Loading 488-page Daily Science Blueprint database...</div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Engine Modules -->
+  <script src="engine/json-loader.js"></script>
+  <script src="engine/renderer.js"></script>
+  <script src="engine/validator.js"></script>
+  <script src="engine/preview.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

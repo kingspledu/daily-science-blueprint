@@ -1,0 +1,727 @@
+{
+  "page_id": "PAGE_037",
+  "page_number": 37,
+  "printed_page": "35",
+  "unit_id": "UNIT_002",
+  "big_idea_number": 2,
+  "week_number": 3,
+  "day_number": 1,
+  "section_id": "SEC_BI2_W3_D1",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 2 Week 3 Day 1 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_037.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.1
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "9쬬`Y SCieoe",
+      "normalized_text": "9쬬`Y Science",
+      "position": {
+        "x": 169.78,
+        "y": 24.88,
+        "width": 25.22,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Weekly Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 39.61,
+        "y": 36.9,
+        "width": 37.75,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "1",
+      "normalized_text": "1",
+      "position": {
+        "x": 13.88,
+        "y": 40.79,
+        "width": 2.03,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day Why do dandelions turn",
+      "normalized_text": "Day Why do dandelions turn",
+      "position": {
+        "x": 17.94,
+        "y": 42.31,
+        "width": 115.95,
+        "height": 9.14,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea",
+      "normalized_text": "Idea",
+      "position": {
+        "x": 171.98,
+        "y": 47.39,
+        "width": 13.88,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "2 white and fluffy?",
+      "normalized_text": "2 white and fluffy?",
+      "position": {
+        "x": 28.1,
+        "y": 51.79,
+        "width": 78.71,
+        "height": 8.12,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "ln spring, yellow-headed dandelions seem t0 POP up",
+      "normalized_text": "ln spring, yellow-headed dandelions seem t0 POP up",
+      "position": {
+        "x": 22.17,
+        "y": 67.53,
+        "width": 122.39,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "everywhere—along roadsides, in the cracks of sidewalks,",
+      "normalized_text": "everywhere—along roadsides, in the cracks of sidewalks,",
+      "position": {
+        "x": 13.03,
+        "y": 73.79,
+        "width": 132.37,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "and on grassy lawns. Where do the dandelions come from?",
+      "normalized_text": "and on grassy lawns. Where do the dandelions come from?",
+      "position": {
+        "x": 13.03,
+        "y": 80.23,
+        "width": 137.79,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 3",
+      "normalized_text": "WEEK 3",
+      "position": {
+        "x": 172.49,
+        "y": 75.15,
+        "width": 20.31,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "We know that new plants 9℃w from seeds, but how did",
+      "normalized_text": "We know that new plants grow from seeds, but how did",
+      "position": {
+        "x": 12.86,
+        "y": 86.49,
+        "width": 129.83,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "the dandelion seeds get to all these different places?",
+      "normalized_text": "the dandelion seeds get to all these different places?",
+      "position": {
+        "x": 12.7,
+        "y": 92.92,
+        "width": 123.91,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "VocabuIa『y",
+      "normalized_text": "VocabuIa『y",
+      "position": {
+        "x": 164.2,
+        "y": 95.63,
+        "width": 26.24,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "If you have ever blown on a dandelion after the flower",
+      "normalized_text": "If you have ever blown on a dandelion after the flower",
+      "position": {
+        "x": 21.84,
+        "y": 99.18,
+        "width": 125.09,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "distribute",
+      "normalized_text": "distribute",
+      "position": {
+        "x": 164.37,
+        "y": 103.75,
+        "width": 19.3,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "has turned white and fluffy, you can guess how the wind",
+      "normalized_text": "has turned white and fluffy, you can guess how the wind",
+      "position": {
+        "x": 13.03,
+        "y": 105.61,
+        "width": 130.17,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "tO scatter",
+      "normalized_text": "to scatter",
+      "position": {
+        "x": 164.37,
+        "y": 110.01,
+        "width": 16.76,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "helps dandelions distribute their seeds.",
+      "normalized_text": "helps dandelions distribute their seeds.",
+      "position": {
+        "x": 13.03,
+        "y": 111.88,
+        "width": 93.27,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. L00k at the dandelion flowers below. Where do you think",
+      "normalized_text": "A. L00k at the dandelion flowers below. Where do you think",
+      "position": {
+        "x": 19.13,
+        "y": 124.91,
+        "width": 134.57,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "the seeds are? Circle and label them.",
+      "normalized_text": "the seeds are? Circle and label them.",
+      "position": {
+        "x": 25.39,
+        "y": 131.34,
+        "width": 82.61,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Nt-no",
+      "normalized_text": "Nt-no",
+      "position": {
+        "x": 46.38,
+        "y": 140.82,
+        "width": 8.13,
+        "height": 2.03,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "열d',(뉘毒`교",
+      "normalized_text": "열d',(뉘毒`교",
+      "position": {
+        "x": 42.15,
+        "y": 152.67,
+        "width": 18.79,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "(777?, •h고`듬천습",
+      "normalized_text": "(777?, •h고`듬천습",
+      "position": {
+        "x": 43.33,
+        "y": 149.96,
+        "width": 19.3,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "B. Use the words in the box tO complete the sentences.",
+      "normalized_text": "B. Use the words in the box to complete the sentences.",
+      "position": {
+        "x": 19.3,
+        "y": 206.49,
+        "width": 124.08,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "distribute flower seed",
+      "normalized_text": "distribute flower seed",
+      "position": {
+        "x": 49.94,
+        "y": 219.35,
+        "width": 71.77,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. A",
+      "normalized_text": "1. A",
+      "position": {
+        "x": 24.88,
+        "y": 237.63,
+        "width": 9.82,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "9[OW intO a new plant.",
+      "normalized_text": "grow into a new plant.",
+      "position": {
+        "x": 101.23,
+        "y": 238.14,
+        "width": 52.14,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Dandelions use the wind tO",
+      "normalized_text": "2. Dandelions use the wind to",
+      "position": {
+        "x": 24.54,
+        "y": 249.48,
+        "width": 71.26,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "their seeds.",
+      "normalized_text": "their seeds.",
+      "position": {
+        "x": 152.18,
+        "y": 250.33,
+        "width": 26.75,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. A dandelion",
+      "normalized_text": "3. A dandelion",
+      "position": {
+        "x": 24.54,
+        "y": 261.5,
+        "width": 35.04,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "produces seeds.",
+      "normalized_text": "produces seeds.",
+      "position": {
+        "x": 116.8,
+        "y": 262.17,
+        "width": 37.75,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "position": {
+        "x": 11.68,
+        "y": 276.73,
+        "width": 67.54,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "35",
+      "normalized_text": "35",
+      "position": {
+        "x": 188.74,
+        "y": 277.41,
+        "width": 4.23,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_037_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 157.76,
+      "y_mm": 17.94,
+      "width_mm": 42.32,
+      "height_mm": 94.95,
+      "coverage_ratio": 0.064
+    },
+    {
+      "region_id": "IMG_037_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 13.03,
+      "y_mm": 36.9,
+      "width_mm": 130.0,
+      "height_mm": 25.05,
+      "coverage_ratio": 0.052
+    },
+    {
+      "region_id": "IMG_037_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 12.7,
+      "y_mm": 67.53,
+      "width_mm": 138.13,
+      "height_mm": 49.93,
+      "coverage_ratio": 0.111
+    },
+    {
+      "region_id": "IMG_037_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 25.39,
+      "y_mm": 140.82,
+      "width_mm": 114.77,
+      "height_mm": 56.7,
+      "coverage_ratio": 0.104
+    }
+  ]
+}

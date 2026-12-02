@@ -1,0 +1,467 @@
+{
+  "page_id": "PAGE_141",
+  "page_number": 141,
+  "printed_page": "139",
+  "unit_id": "UNIT_006",
+  "big_idea_number": 6,
+  "week_number": 4,
+  "day_number": 4,
+  "section_id": "SEC_BI6_W4_D4",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 6 Week 4 Day 4 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_141.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.108
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Day weekly Question",
+      "normalized_text": "Day weekly Question",
+      "position": {
+        "x": 17.77,
+        "y": 42.14,
+        "width": 59.25,
+        "height": 8.12,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "4 How does a com paSS work?",
+      "normalized_text": "4 How does a com paSS work?",
+      "position": {
+        "x": 22.01,
+        "y": 50.1,
+        "width": 124.25,
+        "height": 7.95,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 6",
+      "normalized_text": "Idea 6",
+      "position": {
+        "x": 168.43,
+        "y": 46.71,
+        "width": 19.47,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Did you know that some animals can find directions",
+      "normalized_text": "Did you know that some animals can find directions",
+      "position": {
+        "x": 22.01,
+        "y": 70.58,
+        "width": 124.08,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 4",
+      "normalized_text": "WEEK 4",
+      "position": {
+        "x": 169.1,
+        "y": 74.3,
+        "width": 20.31,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "by using Earth's magnetic field? Many birds, such as",
+      "normalized_text": "by using Earth's magnetic field? Many birds, such as",
+      "position": {
+        "x": 13.2,
+        "y": 77.69,
+        "width": 127.97,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "geese, travel south in the fall and north in the spring.",
+      "normalized_text": "geese, travel south in the fall and north in the spring.",
+      "position": {
+        "x": 13.2,
+        "y": 84.8,
+        "width": 130.51,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "They have special body parts that sense Earth's",
+      "normalized_text": "They have special body parts that sense Earth's",
+      "position": {
+        "x": 13.03,
+        "y": 91.9,
+        "width": 117.48,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "magnetic field. They know which way t0 90, almost",
+      "normalized_text": "magnetic field. They know which way t0 90, almost",
+      "position": {
+        "x": 13.37,
+        "y": 99.01,
+        "width": 125.43,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "as if they were using a compass!",
+      "normalized_text": "as if they were using a compass!",
+      "position": {
+        "x": 13.37,
+        "y": 106.29,
+        "width": 79.22,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. Look at the picture below. Which way is north? Draw an",
+      "normalized_text": "A. Look at the picture below. Which way is north? Draw an",
+      "position": {
+        "x": 19.64,
+        "y": 119.32,
+        "width": 130.34,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "arrow tO show the direction and label it north.",
+      "normalized_text": "arrow to show the direction and label it north.",
+      "position": {
+        "x": 26.24,
+        "y": 125.59,
+        "width": 102.75,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "B. Read each sentence. Write true or false.",
+      "normalized_text": "B. Read each sentence. Write true or false.",
+      "position": {
+        "x": 20.48,
+        "y": 202.94,
+        "width": 95.47,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Some animals can sense Earth's magnetic field.",
+      "normalized_text": "1. Some animals can sense Earth's magnetic field.",
+      "position": {
+        "x": 26.58,
+        "y": 215.63,
+        "width": 123.4,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Birds use Earth's magnetic field to help them",
+      "normalized_text": "2. Birds use Earth's magnetic field to help them",
+      "position": {
+        "x": 26.41,
+        "y": 229.17,
+        "width": 117.98,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "fly through the air.",
+      "normalized_text": "fly through the air.",
+      "position": {
+        "x": 32.5,
+        "y": 236.62,
+        "width": 45.37,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. Without Earth's magnetic field, birds might not",
+      "normalized_text": "3. Without Earth's magnetic field, birds might not",
+      "position": {
+        "x": 26.58,
+        "y": 249.82,
+        "width": 122.89,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "know where to fly during the fall.",
+      "normalized_text": "know where to fly during the fall.",
+      "position": {
+        "x": 32.84,
+        "y": 256.93,
+        "width": 81.76,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "@ Evan-Moor Corp. • EMC 6872 • Daily Science",
+      "normalized_text": "@ Evan-Moor Corp. • EMC 6872 • Daily Science",
+      "position": {
+        "x": 13.88,
+        "y": 277.58,
+        "width": 67.2,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "139",
+      "normalized_text": "139",
+      "position": {
+        "x": 188.06,
+        "y": 276.73,
+        "width": 6.43,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_141_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 153.36,
+      "y_mm": 11.34,
+      "width_mm": 53.49,
+      "height_mm": 72.27,
+      "coverage_ratio": 0.062
+    },
+    {
+      "region_id": "IMG_141_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 12.86,
+      "y_mm": 37.57,
+      "width_mm": 136.27,
+      "height_mm": 24.54,
+      "coverage_ratio": 0.054
+    },
+    {
+      "region_id": "IMG_141_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 13.03,
+      "y_mm": 70.58,
+      "width_mm": 133.05,
+      "height_mm": 41.47,
+      "coverage_ratio": 0.088
+    },
+    {
+      "region_id": "IMG_141_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 100.55,
+      "y_mm": 161.98,
+      "width_mm": 43.84,
+      "height_mm": 20.48,
+      "coverage_ratio": 0.014
+    }
+  ]
+}

@@ -1,0 +1,716 @@
+{
+  "page_id": "PAGE_009",
+  "page_number": 9,
+  "printed_page": "7",
+  "unit_id": "UNIT_001",
+  "big_idea_number": 1,
+  "week_number": 2,
+  "day_number": 2,
+  "section_id": "SEC_BI1_W2_D2",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 1 Week 2 Day 2 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_009.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.096
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "9鬱`IY SGieo",
+      "normalized_text": "9鬱`IY SGieo",
+      "position": {
+        "x": 169.61,
+        "y": 24.54,
+        "width": 22.68,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "WeekIy Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 42.66,
+        "y": 36.56,
+        "width": 37.58,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day How do dolphins sleep",
+      "normalized_text": "Day How do dolphins sleep",
+      "position": {
+        "x": 21.5,
+        "y": 41.81,
+        "width": 108.84,
+        "height": 9.82,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 1",
+      "normalized_text": "Idea 1",
+      "position": {
+        "x": 171.64,
+        "y": 47.05,
+        "width": 18.62,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "without drowning?",
+      "normalized_text": "without drowning?",
+      "position": {
+        "x": 41.98,
+        "y": 51.28,
+        "width": 76.17,
+        "height": 8.29,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "MOSt animals that breathe air live on land. But because",
+      "normalized_text": "MOSt animals that breathe air live on land. But because",
+      "position": {
+        "x": 25.39,
+        "y": 67.02,
+        "width": 126.11,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "dolphins live in water, they have special adaptations that",
+      "normalized_text": "dolphins live in water, they have special adaptations that",
+      "position": {
+        "x": 16.59,
+        "y": 73.12,
+        "width": 129.83,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK",
+      "normalized_text": "WEEK",
+      "position": {
+        "x": 171.98,
+        "y": 74.64,
+        "width": 15.4,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "land mammals do not have. A dolphin breathes through",
+      "normalized_text": "land mammals do not have. A dolphin breathes through",
+      "position": {
+        "x": 16.76,
+        "y": 79.55,
+        "width": 128.65,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "a blowhole on top of its head. When a dolphin swims to",
+      "normalized_text": "a blowhole on top of its head. When a dolphin swims to",
+      "position": {
+        "x": 16.42,
+        "y": 85.81,
+        "width": 130.34,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "the surface, it uses strong muscles tO open its blowhole",
+      "normalized_text": "the surface, it uses strong muscles to open its blowhole",
+      "position": {
+        "x": 16.25,
+        "y": 92.24,
+        "width": 128.31,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "tO breathe. As it dives underwater, the blowhole closes.",
+      "normalized_text": "to breathe. As it dives underwater, the blowhole closes.",
+      "position": {
+        "x": 16.08,
+        "y": 98.51,
+        "width": 127.97,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "vocabulary_header",
+      "content_type": "heading",
+      "original_text": "VocabuIary",
+      "normalized_text": "Vocabulary",
+      "position": {
+        "x": 162.84,
+        "y": 94.95,
+        "width": 25.9,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_HEAD",
+      "slot_id": "slot_vocab_header",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "D01phins also have a tail and two flippers. They swim",
+      "normalized_text": "D01phins also have a tail and two flippers. They swim",
+      "position": {
+        "x": 25.05,
+        "y": 104.94,
+        "width": 118.66,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "blowhole",
+      "normalized_text": "blowhole",
+      "position": {
+        "x": 163.18,
+        "y": 103.24,
+        "width": 17.94,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "an opening on the",
+      "normalized_text": "an opening on the",
+      "position": {
+        "x": 163.01,
+        "y": 109.17,
+        "width": 31.15,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "through the water by moving their tails and steering with",
+      "normalized_text": "through the water by moving their tails and steering with",
+      "position": {
+        "x": 16.08,
+        "y": 111.2,
+        "width": 127.8,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "top ofthe head",
+      "normalized_text": "top ofthe head",
+      "position": {
+        "x": 163.01,
+        "y": 114.58,
+        "width": 26.75,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "their flippers.",
+      "normalized_text": "their flippers.",
+      "position": {
+        "x": 15.91,
+        "y": 117.46,
+        "width": 29.79,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "through which a",
+      "normalized_text": "through which a",
+      "position": {
+        "x": 163.01,
+        "y": 120.17,
+        "width": 27.25,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "dolphin breathes",
+      "normalized_text": "dolphin breathes",
+      "position": {
+        "x": 163.01,
+        "y": 125.76,
+        "width": 28.78,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. Explain how these adaptations help a dolphin live in water.",
+      "normalized_text": "A. Explain how these adaptations help a dolphin live in water.",
+      "position": {
+        "x": 22.34,
+        "y": 130.49,
+        "width": 136.27,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. blowhole",
+      "normalized_text": "1. blowhole",
+      "position": {
+        "x": 28.78,
+        "y": 142.34,
+        "width": 27.59,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. tail",
+      "normalized_text": "2. tail",
+      "position": {
+        "x": 28.44,
+        "y": 154.02,
+        "width": 12.86,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. flippers",
+      "normalized_text": "3. flippers",
+      "position": {
+        "x": 28.44,
+        "y": 165.53,
+        "width": 23.53,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "B. Study the dolphin diagram below. Use the words in the box",
+      "normalized_text": "B. Study the dolphin diagram below. Use the words in the box",
+      "position": {
+        "x": 22.51,
+        "y": 180.59,
+        "width": 138.13,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "to label each part of the dolphin.",
+      "normalized_text": "to label each part of the dolphin.",
+      "position": {
+        "x": 27.93,
+        "y": 187.03,
+        "width": 73.3,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "blowhole",
+      "normalized_text": "blowhole",
+      "position": {
+        "x": 167.41,
+        "y": 195.49,
+        "width": 23.53,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "tail",
+      "normalized_text": "tail",
+      "position": {
+        "x": 175.2,
+        "y": 207.0,
+        "width": 7.79,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "flippers",
+      "normalized_text": "flippers",
+      "position": {
+        "x": 169.27,
+        "y": 218.0,
+        "width": 19.81,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "@ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "normalized_text": "@ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "position": {
+        "x": 13.71,
+        "y": 276.22,
+        "width": 67.2,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "7",
+      "normalized_text": "7",
+      "position": {
+        "x": 192.63,
+        "y": 277.24,
+        "width": 1.86,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_009_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 22.34,
+      "y_mm": 18.79,
+      "width_mm": 184.85,
+      "height_mm": 117.8,
+      "coverage_ratio": 0.349
+    },
+    {
+      "region_id": "IMG_009_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 16.59,
+      "y_mm": 36.22,
+      "width_mm": 121.54,
+      "height_mm": 25.22,
+      "coverage_ratio": 0.049
+    },
+    {
+      "region_id": "IMG_009_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 15.91,
+      "y_mm": 67.02,
+      "width_mm": 135.59,
+      "height_mm": 56.02,
+      "coverage_ratio": 0.122
+    },
+    {
+      "region_id": "IMG_009_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 163.01,
+      "y_mm": 103.08,
+      "width_mm": 31.15,
+      "height_mm": 27.25,
+      "coverage_ratio": 0.014
+    },
+    {
+      "region_id": "IMG_009_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 27.59,
+      "y_mm": 199.38,
+      "width_mm": 167.75,
+      "height_mm": 69.9,
+      "coverage_ratio": 0.188
+    }
+  ]
+}

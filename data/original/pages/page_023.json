@@ -1,0 +1,403 @@
+{
+  "page_id": "PAGE_023",
+  "page_number": 23,
+  "printed_page": "21",
+  "unit_id": "UNIT_001",
+  "big_idea_number": 1,
+  "week_number": 3,
+  "day_number": 1,
+  "section_id": "SEC_BI1_W3_D1",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 1 Week 3 Day 1 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_023.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.081
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCieo",
+      "normalized_text": "Science",
+      "position": {
+        "x": 186.6,
+        "y": 11.51,
+        "width": 10.67,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "student_name_line",
+      "content_type": "form_label",
+      "original_text": "Name",
+      "normalized_text": "Name",
+      "position": {
+        "x": 17.78,
+        "y": 18.96,
+        "width": 9.14,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_name_line",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "BiS",
+      "normalized_text": "BiS",
+      "position": {
+        "x": 175.93,
+        "y": 22.69,
+        "width": 20.83,
+        "height": 11.18,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Day Weekly Question",
+      "normalized_text": "Day Weekly Question",
+      "position": {
+        "x": 22.35,
+        "y": 28.62,
+        "width": 59.1,
+        "height": 7.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "1 DO plants have mouths?",
+      "normalized_text": "1 DO plants have mouths?",
+      "position": {
+        "x": 26.92,
+        "y": 36.24,
+        "width": 111.25,
+        "height": 7.79,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 1",
+      "normalized_text": "Idea 1",
+      "position": {
+        "x": 176.78,
+        "y": 34.03,
+        "width": 18.8,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "PIants make their own food. They need air,",
+      "normalized_text": "PIants make their own food. They need air,",
+      "position": {
+        "x": 18.12,
+        "y": 57.91,
+        "width": 117.85,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 3",
+      "normalized_text": "WEEK 3",
+      "position": {
+        "x": 177.29,
+        "y": 61.8,
+        "width": 19.98,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "light, and water to make food.",
+      "normalized_text": "light, and water to make food.",
+      "position": {
+        "x": 18.12,
+        "y": 65.7,
+        "width": 82.97,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Draw lines from the plant tO the things it needs tO make food.",
+      "normalized_text": "1. Draw lines from the plant to the things it needs to make food.",
+      "position": {
+        "x": 26.75,
+        "y": 82.97,
+        "width": 163.74,
+        "height": 5.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "6",
+      "normalized_text": "6",
+      "position": {
+        "x": 167.3,
+        "y": 187.61,
+        "width": 3.56,
+        "height": 7.11,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Complete the sentence. Write the word.",
+      "normalized_text": "2. Complete the sentence. Write the word.",
+      "position": {
+        "x": 26.58,
+        "y": 225.54,
+        "width": 108.54,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A plant uses air, light, and water tO make",
+      "normalized_text": "A plant uses air, light, and water to make",
+      "position": {
+        "x": 36.58,
+        "y": 243.15,
+        "width": 115.14,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 5011 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 5011 • Daily Science",
+      "position": {
+        "x": 17.61,
+        "y": 263.81,
+        "width": 66.89,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Big ldea • Week 3 21",
+      "normalized_text": "Big Idea • Week 3 21",
+      "position": {
+        "x": 158.83,
+        "y": 263.81,
+        "width": 38.95,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_023_08",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 163.06,
+      "y_mm": 10.67,
+      "width_mm": 43.52,
+      "height_mm": 58.76,
+      "coverage_ratio": 0.044
+    },
+    {
+      "region_id": "IMG_023_07",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 17.44,
+      "y_mm": 21.17,
+      "width_mm": 126.15,
+      "height_mm": 27.6,
+      "coverage_ratio": 0.06
+    },
+    {
+      "region_id": "IMG_023_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 17.95,
+      "y_mm": 57.91,
+      "width_mm": 118.02,
+      "height_mm": 14.56,
+      "coverage_ratio": 0.03
+    },
+    {
+      "region_id": "IMG_023_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 153.24,
+      "y_mm": 96.18,
+      "width_mm": 34.04,
+      "height_mm": 34.2,
+      "coverage_ratio": 0.02
+    },
+    {
+      "region_id": "IMG_023_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 77.38,
+      "y_mm": 111.58,
+      "width_mm": 66.04,
+      "height_mm": 84.49,
+      "coverage_ratio": 0.096
+    },
+    {
+      "region_id": "IMG_023_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 37.93,
+      "y_mm": 135.97,
+      "width_mm": 31.16,
+      "height_mm": 25.4,
+      "coverage_ratio": 0.014
+    },
+    {
+      "region_id": "IMG_023_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 35.9,
+      "y_mm": 171.86,
+      "width_mm": 35.22,
+      "height_mm": 36.74,
+      "coverage_ratio": 0.022
+    },
+    {
+      "region_id": "IMG_023_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 36.58,
+      "y_mm": 233.16,
+      "width_mm": 152.91,
+      "height_mm": 16.76,
+      "coverage_ratio": 0.044
+    }
+  ]
+}

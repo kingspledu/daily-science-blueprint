@@ -1,0 +1,10 @@
+{
+  "grade_level": 2,
+  "intro_sentence_count": "3–5",
+  "intro_word_range": [
+    35,
+    65
+  ],
+  "max_words_per_sentence": 15,
+  "tone": "Direct, concrete, inquiry-driven, present tense for scientific facts"
+}

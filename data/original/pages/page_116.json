@@ -1,0 +1,605 @@
+{
+  "page_id": "PAGE_116",
+  "page_number": 116,
+  "printed_page": "114",
+  "unit_id": "UNIT_004",
+  "big_idea_number": 4,
+  "week_number": 3,
+  "day_number": 4,
+  "section_id": "SEC_BI4_W3_D4",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 4 Week 3 Day 4 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_116.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.12
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCieo",
+      "normalized_text": "Science",
+      "position": {
+        "x": 182.54,
+        "y": 9.99,
+        "width": 10.67,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "BiS",
+      "normalized_text": "BiS",
+      "position": {
+        "x": 171.87,
+        "y": 21.0,
+        "width": 21.0,
+        "height": 11.18,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "WeekIy Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 42.16,
+        "y": 23.54,
+        "width": 38.1,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day) Why are there a IOt 0f",
+      "normalized_text": "Day) Why are there a IOt of",
+      "position": {
+        "x": 21.17,
+        "y": 27.43,
+        "width": 108.54,
+        "height": 13.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 4",
+      "normalized_text": "Idea 4",
+      "position": {
+        "x": 172.89,
+        "y": 32.68,
+        "width": 19.47,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "flowers in the spring?",
+      "normalized_text": "flowers in the spring?",
+      "position": {
+        "x": 41.66,
+        "y": 37.93,
+        "width": 86.7,
+        "height": 7.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "There are many kinds of flowers in spring. Some",
+      "normalized_text": "There are many kinds of flowers in spring. Some",
+      "position": {
+        "x": 16.43,
+        "y": 56.55,
+        "width": 131.23,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 3",
+      "normalized_text": "WEEK 3",
+      "position": {
+        "x": 173.56,
+        "y": 60.28,
+        "width": 19.98,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "are big. Some have a lot of colors. Some flowers",
+      "normalized_text": "are big. Some have a lot of colors. Some flowers",
+      "position": {
+        "x": 16.76,
+        "y": 64.34,
+        "width": 131.4,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "smell sweet. But they need the same things.",
+      "normalized_text": "smell sweet. But they need the same things.",
+      "position": {
+        "x": 16.59,
+        "y": 72.13,
+        "width": 127.67,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "They need warmth, light, and water. That is why",
+      "normalized_text": "They need warmth, light, and water. That is why",
+      "position": {
+        "x": 16.43,
+        "y": 79.92,
+        "width": 129.88,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "they all bloom in the spring!",
+      "normalized_text": "they all bloom in the spring!",
+      "position": {
+        "x": 16.43,
+        "y": 87.71,
+        "width": 76.2,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Read the name of each flower.",
+      "normalized_text": "1. Read the name of each flower.",
+      "position": {
+        "x": 25.57,
+        "y": 101.59,
+        "width": 82.97,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Then color the pictures.",
+      "normalized_text": "Then color the pictures.",
+      "position": {
+        "x": 31.33,
+        "y": 108.71,
+        "width": 60.28,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "『矗 /하",
+      "normalized_text": "『矗 /하",
+      "position": {
+        "x": 34.88,
+        "y": 159.33,
+        "width": 24.04,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "daffodil",
+      "normalized_text": "daffodil",
+      "position": {
+        "x": 151.04,
+        "y": 169.66,
+        "width": 21.5,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "rose",
+      "normalized_text": "rose",
+      "position": {
+        "x": 41.82,
+        "y": 171.53,
+        "width": 11.85,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Read each sentence. Circle yes or no.",
+      "normalized_text": "2. Read each sentence. Circle yes or no.",
+      "position": {
+        "x": 25.74,
+        "y": 189.98,
+        "width": 101.09,
+        "height": 5.76,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "FIowers need light and water to 9[ow.",
+      "normalized_text": "FIowers need light and water to 9[ow.",
+      "position": {
+        "x": 36.24,
+        "y": 204.37,
+        "width": 106.34,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "yes",
+      "normalized_text": "yes",
+      "position": {
+        "x": 159.85,
+        "y": 206.07,
+        "width": 9.14,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "AII flowers smell bad.",
+      "normalized_text": "All flowers smell bad.",
+      "position": {
+        "x": 35.73,
+        "y": 219.28,
+        "width": 59.77,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "yes",
+      "normalized_text": "yes",
+      "position": {
+        "x": 159.85,
+        "y": 220.97,
+        "width": 9.14,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "There are many kinds of flowers.",
+      "normalized_text": "There are many kinds of flowers.",
+      "position": {
+        "x": 35.73,
+        "y": 234.18,
+        "width": 90.93,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "yes",
+      "normalized_text": "yes",
+      "position": {
+        "x": 159.85,
+        "y": 235.87,
+        "width": 9.14,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "114 Big ldea 4 • Week 3",
+      "normalized_text": "114 Big Idea 4 • Week 3",
+      "position": {
+        "x": 16.93,
+        "y": 262.28,
+        "width": 42.16,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•",
+      "normalized_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•",
+      "position": {
+        "x": 130.72,
+        "y": 262.45,
+        "width": 66.55,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_116_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 130.72,
+      "y_mm": 1.86,
+      "width_mm": 76.71,
+      "height_mm": 271.93,
+      "coverage_ratio": 0.361
+    },
+    {
+      "region_id": "IMG_116_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 16.26,
+      "y_mm": 19.81,
+      "width_mm": 120.73,
+      "height_mm": 27.77,
+      "coverage_ratio": 0.058
+    },
+    {
+      "region_id": "IMG_116_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 16.43,
+      "y_mm": 56.55,
+      "width_mm": 131.74,
+      "height_mm": 37.76,
+      "coverage_ratio": 0.086
+    },
+    {
+      "region_id": "IMG_116_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 33.02,
+      "y_mm": 121.57,
+      "width_mm": 28.11,
+      "height_mm": 44.19,
+      "coverage_ratio": 0.021
+    },
+    {
+      "region_id": "IMG_116_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 88.22,
+      "y_mm": 121.57,
+      "width_mm": 27.6,
+      "height_mm": 44.19,
+      "coverage_ratio": 0.021
+    },
+    {
+      "region_id": "IMG_116_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 140.04,
+      "y_mm": 121.57,
+      "width_mm": 44.03,
+      "height_mm": 44.53,
+      "coverage_ratio": 0.034
+    }
+  ]
+}

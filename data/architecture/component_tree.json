@@ -1,0 +1,66 @@
+{
+  "root": "Book",
+  "children": [
+    {
+      "node": "BigIdeaUnit (×6)",
+      "children": [
+        {
+          "node": "InquiryWeek (Weeks 1–4)",
+          "children": [
+            {
+              "node": "Day 1–4 Lesson Page",
+              "components": [
+                "CMP_DAY_BADGE",
+                "CMP_WEEKLY_QUESTION_BANNER",
+                "CMP_BIG_IDEA_LIGHTBULB",
+                "CMP_VOCABULARY_SIDEBAR",
+                "CMP_SCIENCE_INTRO",
+                "CMP_LINE_ART_DIAGRAM",
+                "CMP_MULTIPLE_CHOICE_BUBBLE",
+                "CMP_RUNNING_FOOTER"
+              ]
+            },
+            {
+              "node": "Day 5 Weekly Review",
+              "components": [
+                "CMP_DAY_BADGE",
+                "CMP_WEEKLY_QUESTION_BANNER",
+                "CMP_BIG_IDEA_LIGHTBULB",
+                "CMP_BOOLEAN_CHECK",
+                "CMP_WORD_BANK_CLOZE",
+                "CMP_RUNNING_FOOTER"
+              ]
+            }
+          ]
+        },
+        {
+          "node": "UnitReviewWeek (Week 5)",
+          "children": [
+            {
+              "node": "Comprehension / Vocabulary / Visual Literacy",
+              "components": [
+                "CMP_DAY_BADGE",
+                "CMP_WEEKLY_QUESTION_BANNER",
+                "CMP_BIG_IDEA_LIGHTBULB",
+                "CMP_MULTIPLE_CHOICE_BUBBLE",
+                "CMP_LINE_ART_DIAGRAM",
+                "CMP_RUNNING_FOOTER"
+              ]
+            },
+            {
+              "node": "Hands-on Activity",
+              "components": [
+                "CMP_DAY_BADGE",
+                "CMP_WEEKLY_QUESTION_BANNER",
+                "CMP_BIG_IDEA_LIGHTBULB",
+                "CMP_HANDS_ON_LAB",
+                "CMP_DISCOVERY_TALK_BOX",
+                "CMP_RUNNING_FOOTER"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

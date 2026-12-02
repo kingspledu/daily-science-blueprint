@@ -1,0 +1,645 @@
+{
+  "page_id": "PAGE_176",
+  "page_number": 176,
+  "printed_page": "174",
+  "unit_id": "UNIT_006",
+  "big_idea_number": 6,
+  "week_number": 3,
+  "day_number": 4,
+  "section_id": "SEC_BI6_W3_D4",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 6 Week 3 Day 4 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_176.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.119
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCieo",
+      "normalized_text": "Science",
+      "position": {
+        "x": 180.17,
+        "y": 9.99,
+        "width": 10.84,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "WeekIy Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 39.79,
+        "y": 25.06,
+        "width": 38.27,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "BiS",
+      "normalized_text": "BiS",
+      "position": {
+        "x": 169.67,
+        "y": 21.17,
+        "width": 21.0,
+        "height": 11.01,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day Why dO cars have",
+      "normalized_text": "Day Why do cars have",
+      "position": {
+        "x": 18.8,
+        "y": 29.46,
+        "width": 90.08,
+        "height": 9.82,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 6",
+      "normalized_text": "Idea 6",
+      "position": {
+        "x": 170.68,
+        "y": 32.68,
+        "width": 19.47,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "steering wheels?",
+      "normalized_text": "steering wheels?",
+      "position": {
+        "x": 39.62,
+        "y": 39.11,
+        "width": 65.87,
+        "height": 7.79,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A steering wheel changes the path of a car.",
+      "normalized_text": "A steering wheel changes the path of a car.",
+      "position": {
+        "x": 14.39,
+        "y": 59.94,
+        "width": 120.56,
+        "height": 7.11,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 3",
+      "normalized_text": "WEEK 3",
+      "position": {
+        "x": 171.7,
+        "y": 60.28,
+        "width": 19.98,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "When you turn the steering wheel, you use force.",
+      "normalized_text": "When you turn the steering wheel, you use force.",
+      "position": {
+        "x": 14.39,
+        "y": 67.56,
+        "width": 136.82,
+        "height": 7.28,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "The steering wheel sends that force tO the car's",
+      "normalized_text": "The steering wheel sends that force to the car's",
+      "position": {
+        "x": 14.39,
+        "y": 75.52,
+        "width": 132.75,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "wheels. The wheels move. The car's path changes!",
+      "normalized_text": "wheels. The wheels move. The car's path changes!",
+      "position": {
+        "x": 14.56,
+        "y": 83.14,
+        "width": 140.71,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Look at the picture. Help the car get to the lake.",
+      "normalized_text": "Look at the picture. Help the car get to the lake.",
+      "position": {
+        "x": 23.54,
+        "y": 97.02,
+        "width": 123.27,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Circle the words tO complete the directions.",
+      "normalized_text": "Circle the words to complete the directions.",
+      "position": {
+        "x": 23.37,
+        "y": 104.47,
+        "width": 112.1,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Then color the picture.",
+      "normalized_text": "Then color the picture.",
+      "position": {
+        "x": 23.2,
+        "y": 111.75,
+        "width": 57.91,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. To 90 into the tunnel,",
+      "normalized_text": "1. To 90 into the tunnel,",
+      "position": {
+        "x": 30.99,
+        "y": 128.52,
+        "width": 66.89,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "the wheel.",
+      "normalized_text": "the wheel.",
+      "position": {
+        "x": 121.58,
+        "y": 128.01,
+        "width": 29.12,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "turn",
+      "normalized_text": "turn",
+      "position": {
+        "x": 167.3,
+        "y": 124.28,
+        "width": 11.35,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "don't turn",
+      "normalized_text": "don't turn",
+      "position": {
+        "x": 167.64,
+        "y": 132.41,
+        "width": 27.77,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "turn",
+      "normalized_text": "turn",
+      "position": {
+        "x": 167.47,
+        "y": 149.68,
+        "width": 11.35,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. To get to the lake,",
+      "normalized_text": "2. To get to the lake,",
+      "position": {
+        "x": 30.82,
+        "y": 153.92,
+        "width": 57.74,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "the wheel.",
+      "normalized_text": "the wheel.",
+      "position": {
+        "x": 112.27,
+        "y": 153.58,
+        "width": 29.12,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "don't turn",
+      "normalized_text": "don't turn",
+      "position": {
+        "x": 167.81,
+        "y": 157.98,
+        "width": 27.77,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "turn",
+      "normalized_text": "turn",
+      "position": {
+        "x": 167.64,
+        "y": 175.25,
+        "width": 11.35,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. TO 90 around the lake,",
+      "normalized_text": "3. TO 90 around the lake,",
+      "position": {
+        "x": 30.99,
+        "y": 179.31,
+        "width": 69.93,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "the wheel.",
+      "normalized_text": "the wheel.",
+      "position": {
+        "x": 124.63,
+        "y": 178.98,
+        "width": 29.29,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "don't turn",
+      "normalized_text": "don't turn",
+      "position": {
+        "x": 167.98,
+        "y": 183.38,
+        "width": 27.77,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "174 Big ldea 6 • Week 3",
+      "normalized_text": "174 Big Idea 6 • Week 3",
+      "position": {
+        "x": 16.26,
+        "y": 263.3,
+        "width": 41.99,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 5011 • @ Evan-Moor Corp•",
+      "normalized_text": "Daily Science • EMC 5011 • @ Evan-Moor Corp•",
+      "position": {
+        "x": 130.05,
+        "y": 262.45,
+        "width": 66.72,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_176_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 155.95,
+      "y_mm": 1.86,
+      "width_mm": 51.48,
+      "height_mm": 271.93,
+      "coverage_ratio": 0.242
+    },
+    {
+      "region_id": "IMG_176_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 14.05,
+      "y_mm": 24.38,
+      "width_mm": 113.62,
+      "height_mm": 24.21,
+      "coverage_ratio": 0.048
+    },
+    {
+      "region_id": "IMG_176_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 14.39,
+      "y_mm": 59.94,
+      "width_mm": 140.88,
+      "height_mm": 29.8,
+      "coverage_ratio": 0.073
+    },
+    {
+      "region_id": "IMG_176_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 23.2,
+      "y_mm": 97.02,
+      "width_mm": 123.78,
+      "height_mm": 20.83,
+      "coverage_ratio": 0.045
+    },
+    {
+      "region_id": "IMG_176_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 42.67,
+      "y_mm": 192.69,
+      "width_mm": 40.81,
+      "height_mm": 22.18,
+      "coverage_ratio": 0.016
+    },
+    {
+      "region_id": "IMG_176_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 34.54,
+      "y_mm": 193.2,
+      "width_mm": 135.97,
+      "height_mm": 63.84,
+      "coverage_ratio": 0.15
+    }
+  ]
+}

@@ -1,0 +1,750 @@
+{
+  "book_id": "BOOK_003",
+  "unit_id": "UNIT_004",
+  "title": "Big Idea 4: Air is a gas that surrounds us, takes up space, and creates weather.",
+  "start_page": 75,
+  "end_page": 98,
+  "page_count": 24,
+  "vocabulary_blocks": [
+    {
+      "page_id": "PAGE_075",
+      "week": 1,
+      "day": 1,
+      "text": "Vocabula『y"
+    },
+    {
+      "page_id": "PAGE_075",
+      "week": 1,
+      "day": 1,
+      "text": "atmosphere"
+    },
+    {
+      "page_id": "PAGE_075",
+      "week": 1,
+      "day": 1,
+      "text": "the layers of gas"
+    },
+    {
+      "page_id": "PAGE_075",
+      "week": 1,
+      "day": 1,
+      "text": "that surround"
+    },
+    {
+      "page_id": "PAGE_075",
+      "week": 1,
+      "day": 1,
+      "text": "Earth"
+    },
+    {
+      "page_id": "PAGE_075",
+      "week": 1,
+      "day": 1,
+      "text": "oxygen"
+    },
+    {
+      "page_id": "PAGE_075",
+      "week": 1,
+      "day": 1,
+      "text": "a gas in the"
+    },
+    {
+      "page_id": "PAGE_075",
+      "week": 1,
+      "day": 1,
+      "text": "atmosphere that"
+    },
+    {
+      "page_id": "PAGE_075",
+      "week": 1,
+      "day": 1,
+      "text": "we breathe"
+    },
+    {
+      "page_id": "PAGE_076",
+      "week": 1,
+      "day": 2,
+      "text": "Vocabula『y"
+    },
+    {
+      "page_id": "PAGE_076",
+      "week": 1,
+      "day": 2,
+      "text": "altitude"
+    },
+    {
+      "page_id": "PAGE_076",
+      "week": 1,
+      "day": 2,
+      "text": "the distance above"
+    },
+    {
+      "page_id": "PAGE_076",
+      "week": 1,
+      "day": 2,
+      "text": "or below sea level"
+    },
+    {
+      "page_id": "PAGE_076",
+      "week": 1,
+      "day": 2,
+      "text": "Sea"
+    },
+    {
+      "page_id": "PAGE_076",
+      "week": 1,
+      "day": 2,
+      "text": "where land and"
+    },
+    {
+      "page_id": "PAGE_076",
+      "week": 1,
+      "day": 2,
+      "text": "sea"
+    },
+    {
+      "page_id": "PAGE_080",
+      "week": 2,
+      "day": 1,
+      "text": "carbon dioxide"
+    },
+    {
+      "page_id": "PAGE_080",
+      "week": 2,
+      "day": 1,
+      "text": "a gas in SOda that"
+    },
+    {
+      "page_id": "PAGE_080",
+      "week": 2,
+      "day": 1,
+      "text": "makes it fizzy"
+    },
+    {
+      "page_id": "PAGE_080",
+      "week": 2,
+      "day": 1,
+      "text": "dissolved"
+    },
+    {
+      "page_id": "PAGE_080",
+      "week": 2,
+      "day": 1,
+      "text": "mixed completely"
+    },
+    {
+      "page_id": "PAGE_080",
+      "week": 2,
+      "day": 1,
+      "text": "into something"
+    },
+    {
+      "page_id": "PAGE_081",
+      "week": 2,
+      "day": 2,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_081",
+      "week": 2,
+      "day": 2,
+      "text": "pressure"
+    },
+    {
+      "page_id": "PAGE_081",
+      "week": 2,
+      "day": 2,
+      "text": "the force, “ push,"
+    },
+    {
+      "page_id": "PAGE_081",
+      "week": 2,
+      "day": 2,
+      "text": "Of air"
+    },
+    {
+      "page_id": "PAGE_081",
+      "week": 2,
+      "day": 2,
+      "text": "pressure"
+    },
+    {
+      "page_id": "PAGE_081",
+      "week": 2,
+      "day": 2,
+      "text": "alr"
+    },
+    {
+      "page_id": "PAGE_081",
+      "week": 2,
+      "day": 2,
+      "text": "pressure"
+    },
+    {
+      "page_id": "PAGE_082",
+      "week": 2,
+      "day": 3,
+      "text": "same alr"
+    },
+    {
+      "page_id": "PAGE_082",
+      "week": 2,
+      "day": 3,
+      "text": "pressure"
+    },
+    {
+      "page_id": "PAGE_083",
+      "week": 2,
+      "day": 4,
+      "text": "\"ean"
+    },
+    {
+      "page_id": "PAGE_085",
+      "week": 3,
+      "day": 1,
+      "text": "meteorologist"
+    },
+    {
+      "page_id": "PAGE_085",
+      "week": 3,
+      "day": 1,
+      "text": "a person WhO"
+    },
+    {
+      "page_id": "PAGE_085",
+      "week": 3,
+      "day": 1,
+      "text": "studies wind and"
+    },
+    {
+      "page_id": "PAGE_085",
+      "week": 3,
+      "day": 1,
+      "text": "weather"
+    },
+    {
+      "page_id": "PAGE_085",
+      "week": 3,
+      "day": 1,
+      "text": "pressure system"
+    },
+    {
+      "page_id": "PAGE_085",
+      "week": 3,
+      "day": 1,
+      "text": "regions Of air With"
+    },
+    {
+      "page_id": "PAGE_085",
+      "week": 3,
+      "day": 1,
+      "text": "more high or low"
+    },
+    {
+      "page_id": "PAGE_085",
+      "week": 3,
+      "day": 1,
+      "text": "air pressure than"
+    },
+    {
+      "page_id": "PAGE_085",
+      "week": 3,
+      "day": 1,
+      "text": "normal"
+    },
+    {
+      "page_id": "PAGE_086",
+      "week": 3,
+      "day": 2,
+      "text": "Vocabula『y"
+    },
+    {
+      "page_id": "PAGE_086",
+      "week": 3,
+      "day": 2,
+      "text": "circulate"
+    },
+    {
+      "page_id": "PAGE_086",
+      "week": 3,
+      "day": 2,
+      "text": "to move in a circle"
+    },
+    {
+      "page_id": "PAGE_087",
+      "week": 3,
+      "day": 3,
+      "text": "anemometer"
+    },
+    {
+      "page_id": "PAGE_087",
+      "week": 3,
+      "day": 3,
+      "text": "a tO이 that"
+    },
+    {
+      "page_id": "PAGE_087",
+      "week": 3,
+      "day": 3,
+      "text": "measures Wind"
+    },
+    {
+      "page_id": "PAGE_087",
+      "week": 3,
+      "day": 3,
+      "text": "speed"
+    },
+    {
+      "page_id": "PAGE_087",
+      "week": 3,
+      "day": 3,
+      "text": "Wind"
+    },
+    {
+      "page_id": "PAGE_087",
+      "week": 3,
+      "day": 3,
+      "text": "a tOOl that shows"
+    },
+    {
+      "page_id": "PAGE_087",
+      "week": 3,
+      "day": 3,
+      "text": "the direction"
+    },
+    {
+      "page_id": "PAGE_087",
+      "week": 3,
+      "day": 3,
+      "text": "that the wind"
+    },
+    {
+      "page_id": "PAGE_089",
+      "week": 3,
+      "day": 5,
+      "text": "warm alr"
+    },
+    {
+      "page_id": "PAGE_089",
+      "week": 3,
+      "day": 5,
+      "text": "COOI air"
+    },
+    {
+      "page_id": "PAGE_090",
+      "week": 4,
+      "day": 1,
+      "text": "adaptations"
+    },
+    {
+      "page_id": "PAGE_090",
+      "week": 4,
+      "day": 1,
+      "text": "changes to an"
+    },
+    {
+      "page_id": "PAGE_090",
+      "week": 4,
+      "day": 1,
+      "text": "animal's body"
+    },
+    {
+      "page_id": "PAGE_090",
+      "week": 4,
+      "day": 1,
+      "text": "that help it"
+    },
+    {
+      "page_id": "PAGE_090",
+      "week": 4,
+      "day": 1,
+      "text": "SurVlVe"
+    },
+    {
+      "page_id": "PAGE_091",
+      "week": 4,
+      "day": 2,
+      "text": "drag"
+    },
+    {
+      "page_id": "PAGE_091",
+      "week": 4,
+      "day": 2,
+      "text": "the force of air"
+    },
+    {
+      "page_id": "PAGE_091",
+      "week": 4,
+      "day": 2,
+      "text": "pushing against"
+    },
+    {
+      "page_id": "PAGE_091",
+      "week": 4,
+      "day": 2,
+      "text": "a flying animal"
+    },
+    {
+      "page_id": "PAGE_091",
+      "week": 4,
+      "day": 2,
+      "text": "or Object"
+    },
+    {
+      "page_id": "PAGE_091",
+      "week": 4,
+      "day": 2,
+      "text": "lift"
+    },
+    {
+      "page_id": "PAGE_091",
+      "week": 4,
+      "day": 2,
+      "text": "air pressure under"
+    },
+    {
+      "page_id": "PAGE_091",
+      "week": 4,
+      "day": 2,
+      "text": "a flying animal or"
+    },
+    {
+      "page_id": "PAGE_091",
+      "week": 4,
+      "day": 2,
+      "text": "0bject that lifts"
+    },
+    {
+      "page_id": "PAGE_091",
+      "week": 4,
+      "day": 2,
+      "text": "it higher"
+    },
+    {
+      "page_id": "PAGE_091",
+      "week": 4,
+      "day": 2,
+      "text": "thrust"
+    },
+    {
+      "page_id": "PAGE_091",
+      "week": 4,
+      "day": 2,
+      "text": "forward movement"
+    },
+    {
+      "page_id": "PAGE_091",
+      "week": 4,
+      "day": 2,
+      "text": "by a flying animal"
+    },
+    {
+      "page_id": "PAGE_091",
+      "week": 4,
+      "day": 2,
+      "text": "or Object"
+    },
+    {
+      "page_id": "PAGE_092",
+      "week": 4,
+      "day": 3,
+      "text": "thermal current"
+    },
+    {
+      "page_id": "PAGE_092",
+      "week": 4,
+      "day": 3,
+      "text": "a COlUmn Of warm,"
+    },
+    {
+      "page_id": "PAGE_092",
+      "week": 4,
+      "day": 3,
+      "text": "rlSlng alr"
+    },
+    {
+      "page_id": "PAGE_094",
+      "week": 4,
+      "day": 5,
+      "text": "false"
+    },
+    {
+      "page_id": "PAGE_094",
+      "week": 4,
+      "day": 5,
+      "text": "false"
+    },
+    {
+      "page_id": "PAGE_094",
+      "week": 4,
+      "day": 5,
+      "text": "false"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE_075",
+      "page_number": 75,
+      "printed_page": "73",
+      "week_number": 1,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 39,
+      "full_text": "Science Weekly Question Day Why can't you breathe in outer space? Idea 4 Air is all around us. Although we cannot see air, we can feel it and breathe it. The air sur℃unding Earth called WEEK 1 the atmosphere. The atmosphere is made mostly of two gases, nitrogen and oxygen. Earth's gravity pulls on the gases and keeps the atmosphere close to Earth's surface. This is a 900d thing, since we need oxygen in order to live. Vocabula『y atmosphere the layers of gas that surround Earth oxygen 0 a gas in the atmosphere that we breathe 50 A. Read each question. Fill in the bubble next to the correct answer. 1. Which of these is the atmosphere made of? ㉦ solids ㉢ liquids ㉭ gases ㉧ minerals 2. Which of these is true about oxygen? ㉦ We can see it. ㉢ We can breathe it. ㉭ We can hold it. ㉧ We can hear it. B. Name tWO signs that tell you air is around you. 1. 2. ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 73"
+    },
+    {
+      "page_id": "PAGE_076",
+      "page_number": 76,
+      "printed_page": "74",
+      "week_number": 1,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 34,
+      "full_text": "9쬬`Y Science Weekly Question BiS Day Why can't you breathe in outer space? Idea 4 Earth's atmosphere is made up of many layers. Because Of gravity's pull, most Of the air in the atmosphere is in the WEEK 1 bottom layer. When scientists talk about how high the atmosphere goes, they use the word altitude. They start measuring the altitude at sea level, which is the place where the land and sea are at the same level. It has an Vocabula『y altitude of 0 feet. There is plenty oxygen and other altitude the distance above gases at sea level. or below sea level A. Use the diagram below to answer the questions. Sea where land and sea 1. Where is sea level: 시 비 orC? 2. Where is the altitude the highest: 시 B, or C? 3. ls the house at high a low altitude? B. Write true or false. 1. The atmosphere has many layers Of gas. 2. MOSt Of the air in the atmosphere is at sea level. 3. Altitude describes how cold the atmosphere is. 74 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_077",
+      "page_number": 77,
+      "printed_page": "75",
+      "week_number": 1,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 37,
+      "full_text": "Science Weekly Question BiS Day Why can't you breathe Idea 4 2 in outer space? When scientists talk about the atmosphere, they use the word altitude to describe how high above sea level WEEK 1 the layers 90. As the altitude increases, the atmosphere contains less gas. This means there is less oxygen to breathe. That is why it is harder t0 breathe at the top of a high mountain than it is to breathe at sea level. The chart below shows the altitude Of some cities in the United States. Use it to answer the questions. City Altitude Denver, Colorado 5,280 feet FIagstaff, Arizona 6,910 feet New York, New York 768 feet Spokane, Washington 2,376 feet 1. Which city is closest to sea level? 2. Which city has the highest altitude? 3. WouId it be harder to breathe in Denver or in Flagstaff? 4. ls there more gas in the atmosphere in New York or in Spokane? ØTaIk Denver is near mountains and New York is next to the Atlantic Ocean. Think about where you live. DO you think your town has a high or a low altitude? Why? Discuss it with a partner. ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 75"
+    },
+    {
+      "page_id": "PAGE_078",
+      "page_number": 78,
+      "printed_page": "76",
+      "week_number": 1,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 33,
+      "full_text": "Weekly Question Day Why can't you breathe in outer space? At about 62 miles—or over 300,000 feet above sea level—the atmosphere disappears. This is where outer WEEK 1 space begins. Earth's gravity is t00 weak to pull on anything, SO all the gases, including oxygen, are gone. That's why you can't breathe in outer space. Luckily, scientists have solved that problem. Astronauts whO visit space have special suits. These suits have oxygen inside Of them. Wearing one Of these suits is like being in your own atmospherel. A. The diagram below shows an astronaut's suit. Draw a line to match each feature Of the spacesuit to how you think it helps the astronaut. prevents the sun's rays from helmet • hurting the astronaut's eyes protects the astronaut from oxygen tank • temperature changes in space thick suit • allows astronauts to move and work RNmaterial • bendable holds air that astronauts at JOints can breathe B. Explain in your own words why we can't breathe in outer space. 76 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_079",
+      "page_number": 79,
+      "printed_page": "77",
+      "week_number": 1,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 26,
+      "full_text": "Weekly Question Day Why can't you breathe 5 in outer space? A. Use the words in the box to complete the sentences. WEEK 1 atmosphere altitude oxygen sea level 1. The gas we breathe is called 2. At there is more gas in the atmosphere. 3. The includes the air we breathe. 4. As the goes up, the amount Of gas in the atmosphere goes down. B. Write true or false. 1. There is a lOt Of oxygen in outer space. 2. Earth's atmosphere has only one layer. 3. It is harder to breathe in the mountains than at the beach. 4. Gravity keeps the air closest to Earth's surface at sea level. C. Miami, FIorida, is right next to the AtIantic Ocean. SaIt Lake City, Utah, is in the mountains. HOW do you think the atmosphere in Miami compares to the atmosphere in Salt Lake City? Write your answer. ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 77"
+    },
+    {
+      "page_id": "PAGE_080",
+      "page_number": 80,
+      "printed_page": "78",
+      "week_number": 2,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 41,
+      "full_text": "Science DayV) Why does a can of soda sometimes Weekly Question BiS explode when you open it? Idea 4 Have you ever wondered why soda fizzy? The two most important ingredients in SOda are water and carbon WEEK dioxide. Carbon dioxide is a gas in the air. It is special because it can be dissolved, or completely mixed, into water. When carbon dioxide is mixed with water, Vocabulary some Of it dissolves and some Of it carbon dioxide stays in the form of bubbles. The gas a gas in SOda that causes that hiss you hear when you makes it fizzy open the can. The hiss is carbon dissolved dioxide escaping from the can. mixed completely into something A. Write the word or phrase that completes each sentence. 1. The bubbles in soda are caused by oxygen carbon dioxide soap 2. Carbon dioxide when it is added to water. changes COlor freezes dissolves B. Answer the questions. 1. What are the tWO most important ingredients in soda? and 2. Why does a can Of soda hiss when you open it? 78 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_081",
+      "page_number": 81,
+      "printed_page": "79",
+      "week_number": 2,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 35,
+      "full_text": "鬱•i`乶 Science Weekly Question Day Why does a can of soda sometimes Idea 4 explode when you open it? Compared to most Other kinds Of matter, the air in the atmosphere doesn't weigh AIR W國&蟹 much. Even SO, there is SO much air that it ?RESSURE pushes down on everything. We call this push air pressure. Air pressure iS the VocabuIa『y strongest at sea level. As you 90 higher in the atmosphere, the air pressure lessens. pressure \\Ne can create air pressure by forcing air into the force, “ push, things, such as soda cans or balloons. When you blow Of air up a balloon, you force air inside it. Dissolving carbon dioxide into SOda alSO creates pressure inside the can. A. Look at the diagram. Complete the labels to tell where the air pressure is highest and where it is lowest. pressure alr pressure 8. Answer each question. 1. lfyou put air into a tire, will the pressure in the tire 90 up or down? 2. IS air pressure stronger inside a Of SOda or an empty one? @ Evan-Moor Corp. • EMC 6873 • Daily Science 79"
+    },
+    {
+      "page_id": "PAGE_082",
+      "page_number": 82,
+      "printed_page": "80",
+      "week_number": 2,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 33,
+      "full_text": "Weekly Question ( Day Why does a can of soda sometimes explode when y에ㆍ open it? Opening a can of soda is like releasing the air from a full balloon. The air comes out quickly and strongly until WEEK the pressure inside the balloon is the same as the pressure outside. Air spreads out SO there are equal amounts Of air molecules everywhere. That's why a SOda sometimes explodes when you open it. Gas rushes out, and any liquid in its way is forced out, tOO. This can cause a huge spray! A. Look at the pictures. Check the box next to the phrase that completes the sentence. more alr less air same alr same alr pressure pressure pressure 442 pressure When air pressure inside the balloon goes down, 口 the balloon gets bigger Othe balloon gets smaller 8. Write true or false. 1. When you open a can Of SOda, air pressure inside the can stays the same. 2. Air molecules try to spread out evenly. ØTaIk When you leave a can Of SOda open overnight, the soda becomes \"flat.\" Why do you thinl< that happens? Discuss it with a partner. 80 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_083",
+      "page_number": 83,
+      "printed_page": "81",
+      "week_number": 2,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 23,
+      "full_text": "$Ci하. BiS Weekly Question Day Why does a can Of soda sometimes Idea 4 explode when y에ㆍ open it? We use air pressure in many different ways. The tires on a bike are full of air. This helps the bike move easily WEEK over the road. Divers use tanks full Of air to breathe underwater. Cleaning products and even some foods come in cans that have lOts Of air pressure, t00. The pressure inside makes whatever iS inside the can spray out when you press a button. \"ean A. Name two things you have seen or used that work because Of air pressure. 1. 2. B. Work with a partner to invent a machine that uses air pressure to do a jOb. Draw a picture Of it, and then describe how it works and what it does. ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science"
+    },
+    {
+      "page_id": "PAGE_084",
+      "page_number": 84,
+      "printed_page": "82",
+      "week_number": 2,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 26,
+      "full_text": "Science Weekly Question Day Why does a can of soda sometimes Idea 4 explode when you open it? A. Use the words in the box to complete each sentence. WEEK carbon dioxide dissolved air pressure 1. SOda is a mixture Of gas in liquid. 2. The bubbles inside a can of soda try to escape. 3. The pressure inside a full can Of soda is greater than the outside. 8. Write true or false. 1. Air pressure always Stays the same. 2. A full balloon has more pressure inside it than outside Of it. 3. When a tire goes flat, the air pressure inside it becomes the same as the air pressure outside. C. ls there more air pressure on top Of a mountain or at the beach? Explain your answer. 82 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_085",
+      "page_number": 85,
+      "printed_page": "83",
+      "week_number": 3,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 37,
+      "full_text": "Weekly Question Day Where does wind come from? Wind is the movement Of air. Wind blows during storms and on clear, sunny days. It can be hot 야 cold. It blows at WEEK 3 different speeds, t00. People wh0 study wind and weather are called meteorologists. They study how wind moves around the planet. Meteorologists also study pressure systems. ln high Vocabulary pressure systems, there iS more air pressure than normal, and meteorologist the wind blows clockwise. High pressure systems usually have a person WhO good weather. ln IOW pressure systems, there is less air studies wind and weather pressure than normal, and the wind blows counterclockwise. LOW pressure systems usually cause storms. pressure system Draw arrows to show the direction that the wind is blowing regions Of air With more high or low in each pressure system. Then answer the questions below. air pressure than normal western middle regon regon 1. HOW many pressure systems does the map show? 2. Which region probably has 900d weather? 3. Which way d0 you think wind in a hurricane blows, clockwise or counterclockwise? ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 83"
+    },
+    {
+      "page_id": "PAGE_086",
+      "page_number": 86,
+      "printed_page": "84",
+      "week_number": 3,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 31,
+      "full_text": "Science Weekly Question Day Where does wind come from? Idea 4 You know that the sun is an important source Of energy on Earth. During the daytime, energy from the WEEK 3 sun heats the land and the water. The land and water then heat the air above them. Warm air weighs less than COId air, SO the warm air rises. Less air means that there is less air pressure. Colder air moves in to take the place Vocabula『y of the warm air that rose and left. The air begins to circulate circulate, and thiS causes wind. to move in a circle COOI air warm alr 4 CO이 surface warm surface Write complete sentences to answer the questions. 1. HOW does the sun help create wind? 2. Why Will warm air rise above cooler air? 3. If iS less air in a certain place, iS there more or less pressure? ØTaIk \"The DoIdrums\" iS a very warm area in the ocean near the equator. Sometimes there is no wind for weeks at a time. Why do you think this is? Discuss it with a partner. 84 Daily Science • EMC 6873 • @ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_087",
+      "page_number": 87,
+      "printed_page": "85",
+      "week_number": 3,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 39,
+      "full_text": "Science Weekly Question Day Where does wind come from? Idea 4 When the wind changes speed and direction, it often brings a change in the weather. This is why meteorologists WEEK 3 use special tOOIS to measure Wind speed and direction. A wind vane is a device that points in the direction the wind is blowing from. Another device, called an anemometer (ann-ih-MOM-uh-tur), is used to measure how Vocabulary fast the wind is blowing. The faster the anemometer spins, anemometer the faster the wind is blowing. Without these tools, it would a tO이 that be difficult to measure wind. It would be difficult to measure measures Wind speed how strong a storm iS or to know the direction it iS moving in. Wind a tOOl that shows the direction that the wind Wind anemOmeter Help each student figure out which tool he or she needs to study the wind. Write anemometer or wind vane. 1. Maria wants to know which direction the wind is blowing. 2. Craig needs to measure how fast the wind is blowing. 3. Kim needs to check if the wind is blowing faster or slower than 8 miles per hour. 4. Rachel wants to know if the wind is traveling east or west. ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 85"
+    },
+    {
+      "page_id": "PAGE_088",
+      "page_number": 88,
+      "printed_page": "86",
+      "week_number": 3,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 31,
+      "full_text": "Science Weekly Question Day Where does wind come f『㉧m? Idea 4 Wind iS an important resource. We use it to create power. Sails catch wind t0 help boats move. People use WEEK 3 wind to dry their clothes outside. Windmills are used t0 pump water from the ground. T0day we even have wind farms. Wind moves giant machines, called turbines (TUR-byns), that turn to make electricity. The largest wind farm iS in Texas. It has over 400 turbines. That is enough t0 make electricity for 20,000 homes! Wind pushes against a turbine's blades, making them turn. Write true or false. 1. Wind moves a boat by pushing against its sails. 2. A windmill USeS wind to create water. 3. We can use the wind to power homes. 4. A turbine's blades need wind to turn them. ØTaIk Some people like wind power because it is clean and we will never run out of it. Other people don't like wind power because birds can can get caught in the blades and the turbines are expensive to build. HOW do you feel about wind power? Discuss it with a partner. 86 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_089",
+      "page_number": 89,
+      "printed_page": "87",
+      "week_number": 3,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 32,
+      "full_text": "Weekly Question Day Where does wind f『㉧m? Idea 4 A. Use the words in the box to complete the sentences. WEEK 3 anemometers circulates meteorologists Wind vanes pressure systems study weather and the wind. 1. 2. When air it begins to move around. 3. We use to measure wind speed. 4. shOW the direction Of the wind. 5. Low often bring storms. B. Use the words in the box to label the diagram. 4 warm alr COOI air C. Write true or false. 1. C01d air always rises. 2. Wind can help us create electricity. 3. Warm air weighs less than COld air. ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 87"
+    },
+    {
+      "page_id": "PAGE_090",
+      "page_number": 90,
+      "printed_page": "88",
+      "week_number": 4,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 34,
+      "full_text": "Science Day Weekly Question 1 How do birds fly? Idea 4 People have always been interested in how birds fly. For centuries, people have tried to build wings and SO酊 WEEK 4 through the air. But there's a 10t more t0 flying than just having a pair of wings. Birds have many special adaptations t0 help them fly. Birds have very st℃ng muscles that help them flap their Vocabulary wings. And birds' bones are hollow, so they weigh less. adaptations changes to an Birds also have feathers that catch and use air to make animal's body flying easier. ln fact, air pressure plays a key role in making that help it flight possible for birds. SurVlVe A. Complete the labels on the diagram to describe three adaptations that help birds fly. wings covered with strong hollow 8. Write true or false. 1. Adaptations help all animals fly. 2. Birds' bones weigh less than people's bones. 3. Wings are the 0시y thing needed for flight. 88 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_091",
+      "page_number": 91,
+      "printed_page": "89",
+      "week_number": 4,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 43,
+      "full_text": "$Ci하 BiS Day Weekly Question 2 How do birds fly? Idea 4 When a bird flaps its wings, it uses power to move it forward. This is called thrust. But as the bird flies, the WEEK 4 air a℃und it slows the bird down. This called drag. Drag slows down anything that flies th℃ugh the air. TO overcome drag, a bird's wing is curved. Air flows over and under it. Air moving above and over the Wing Vocabulary has lower pressure. The air below the wing has higher drag pressure. This creates a force known as lift. the force of air pushing against a flying animal Use the diagram to help you answer the questions below. or Object lift drag air pressure under a flying animal or 0bject that lifts thrust it higher thrust forward movement by a flying animal 1. Where is air pressure the lowest, or Object over or under a bird's wing? 2. Where is air pressure the greatest, under or over a bird's wing? 3. What is the forward movement Of a bird called? 4. If air causes drag on a bird, what causes drag on a fish? ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 89"
+    },
+    {
+      "page_id": "PAGE_092",
+      "page_number": 92,
+      "printed_page": "90",
+      "week_number": 4,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 31,
+      "full_text": "Science Day Weekly Question 3 How do birds fly? Idea 4 When birds are flying, they can't spend the whole time flapping their wings. They would become t00 tired! One way WEEK 4 they can rest is to ride on thermal currents. These are rising columns Of warm air. Remember that warm air weighs less than COOI air, SO it rises. ThiS gives birds an extra lift without Vocabulary any extra flapping. If you have ever seen a thermal current hawk circling in the sky, you were watching a COlUmn Of warm, rlSlng alr it ride a thermal current. A. Write true or false. 1. thermal current iS a current Of warm air. 2. Birds flap more when they ride thermal currents. 3. A hawk will gain lift when it is riding on a thermal current. 4. Using thermal currents is a 900d way for hawks to save energy. B. GIiders are like airplanes but with no engines. They can fly, but they can remain in the air 0시y for a short time. How do you think they stay in the air? Explain your answer. 90 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_093",
+      "page_number": 93,
+      "printed_page": "91",
+      "week_number": 4,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 30,
+      "full_text": "Science Day Weekly Question 4 How do birds fly? Idea 4 The size of wings can affect how a bird flies. Long wings are 900d for soaring long distances. Eagles spend WEEK 4 a lot of time in the air 100king for food, so they have long wings. Sparrows, which eagles sometimes hunt, have short wings. Short wings allow a bird to fly short distances quickly, and with bursts of speed. This is helpful for birds that want to avoid larger animals. Read the description of each bird. Then write the type Of wings it needs: long or short. What It Does Type of Wings Canada Goose migrates a great distance from Canada to southern United States Sparrow darts from perch to perch and does not migrate Albatross travels long distances, gliding on ocean winds flits from bush to bush, trying to catch insects ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science"
+    },
+    {
+      "page_id": "PAGE_094",
+      "page_number": 94,
+      "printed_page": "92",
+      "week_number": 4,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 31,
+      "full_text": "鬱•i`월 $Ci하. 4 4 Day Weekly Question 5 2 How do birds fly? Idea 4 A. Use the words in the box to complete each sentence. WEEK 4 adaptation drag thermal lift thrust current allows birds to fly higher and with less work. 2. Differences in air pressure above and below a bird's wings create 3. The force that slows down a bird is called 4. A bird uses its strong muscles to create 5. Feathers are one that helps a bird fly. B. Circle the correct answer. 1. A bird 0시y needs feathers to fly. true false 2. Flapping wings takes less energy than soaring. true false 3. Warm air is useful to migrating birds. true false C. Label the arrows to show where drag, thrust, and lift are happening. 92 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_095",
+      "page_number": 95,
+      "printed_page": "93",
+      "week_number": 5,
+      "day_number": 1,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 35,
+      "full_text": "$Ci하 U nit Comprehension eview All About Air Idea 4 Read each item. Fill in the bubble next to the WEEK 5 correct answer. 1. Which Of these is true about warm air? ㉦ It falls to the ground. ㉢ It stays at sea level. ㉭ It rises in the atmosphere. ㉧ It weighs more than cold air. 2. Which of these altitudes has the most amount Of oxygen? ㉦ sea level ㉢ 6,000 feet above sea level ㉭ 1이000 feet above sea level ㉧ outer space 3. Which of these is an example of low pressure? ㉦ a pressure system with ㉢ an unopened can Of SOda 900d weather ㉭ a hurricane ㉧ a tire filled with air 4. Air under a bird's wing gives it ㉦ thermals ㉢ drag ㉭ thrust ㉧ lift 5. Warrn and COOI air circulate to form ㉦ pressure ㉢ molecules ㉭ altitude ㉧ wind ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 93"
+    },
+    {
+      "page_id": "PAGE_096",
+      "page_number": 96,
+      "printed_page": "94",
+      "week_number": 5,
+      "day_number": 2,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 29,
+      "full_text": "Vocabulary Unit Review Either/Or Questions Write the underlined words that answer the questions below. WEEK 5 1. What does altitude describe, how high a plane is or how fast it is going? 2. Does a thermal current help birds fA.y or stay warm? 3. If something is dissolved, is it floating on a liquid or mixed into a liquid? 4. Does a meteorologist study weather or rocks? 5. WhiCh one measures Wind speed, a Wind vane or an anemometer? 6. What moves a bird forward, thrust or 7. Does circulation describe moving in a straight line or in a circle? 8. If you were at sea level, would you be in the mountains or in a valley? 9. Does lift help a plane f_!y or land? 10. ls the atmosphere in outer space or close to Earth? 11. ls the air pressure in a flat tire or 10W? 12. Are carbon dioxide and oxygen liquids or gases? 13. Which one is an example Of an adaptation, a bird's feathers or a bird's habitat? 14. Does a pressure system affect the or the 9쯔? 94 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_097",
+      "page_number": 97,
+      "printed_page": "95",
+      "week_number": 5,
+      "day_number": 3,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 15,
+      "full_text": "9•11, Science BiS Unit Visual Literacy Review How a Plane Flies Idea 4 The people who invented airplanes studied how birds fly. Even today, airplanes are still built like giant metal birds. WEEK 5 They have wings and a tail, and they use the forces of air to fly the same way that birds do. L00k at the pictures of the airplanes below. On the first airplane, label each wing and the tail. On the second airplane, label each arrow to tell whether it is showing thrust, drag, or lift. ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 95"
+    },
+    {
+      "page_id": "PAGE_098",
+      "page_number": 98,
+      "printed_page": "96",
+      "week_number": 5,
+      "day_number": 4,
+      "page_type": "unit_review_hands_on",
+      "layout_id": "TPL_HANDS_ON_ACTIVITY",
+      "text_block_count": 34,
+      "full_text": "Science BiS É Unit 1 Hands-on Activity Idea 4 Review Tornado in a BottIe Tornadoes are strong, rotating winds that form when a storm causes air to rise very quickly. You create a nmini-tornado\" WEEK 5 by using two plastic bottles. LOOk carefully t0 see the rotating motion that a tornado makes. What You Need 1. Make sure the bottles are clean, and peel off any labels. • tWO clear plastic 2. Fill one of the bottles two-thirds full with water. bottles, empty 3. Cover the mouth of the empty bottle with tape and • waterproof tape poke a hole in it. Holes of different sizes will create water 'tornadoes\" with different features. 4. Use tape to fasten the bottles together at the mouth, with the empty one on top. Use enough tape so that no water will leak out. 5. Turn the bottles over 50 that the water is on the top. 6. lmmediately swirl the bottles. What Did You Discover? 1. What happens to the water as it flows from the top bottle into the bottom bottle? 2. A tornado happens in air, and a whirlpool happens in water. How do you think they are alike? 96 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    }
+  ]
+}

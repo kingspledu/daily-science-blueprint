@@ -1,0 +1,736 @@
+{
+  "page_id": "PAGE_102",
+  "page_number": 102,
+  "printed_page": "100",
+  "unit_id": "UNIT_005",
+  "big_idea_number": 5,
+  "week_number": 1,
+  "day_number": 4,
+  "section_id": "SEC_BI5_W1_D4",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 5 Week 1 Day 4 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_102.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.132
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Weekly Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 38.59,
+        "y": 34.7,
+        "width": 37.75,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day - Why does it get h0t in a car 0” a",
+      "normalized_text": "Day - Why does it get h0t in a car 0” a",
+      "position": {
+        "x": 16.93,
+        "y": 40.45,
+        "width": 126.96,
+        "height": 8.12,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "``` sunny day when it is cold outside?",
+      "normalized_text": "``` sunny day when it is cold outside?",
+      "position": {
+        "x": 13.2,
+        "y": 49.93,
+        "width": 133.39,
+        "height": 7.11,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "NOt 0시y can the sun heat the inside Of a car on a",
+      "normalized_text": "NOt 0시y can the sun heat the inside Of a car on a",
+      "position": {
+        "x": 21.33,
+        "y": 65.33,
+        "width": 113.58,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "cold day, but it can help plants grow in cold weather.",
+      "normalized_text": "cold day, but it can help plants grow in cold weather.",
+      "position": {
+        "x": 12.36,
+        "y": 71.59,
+        "width": 122.55,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 1",
+      "normalized_text": "WEEK 1",
+      "position": {
+        "x": 168.94,
+        "y": 72.1,
+        "width": 19.81,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Many people use a greenhouse in the winter tO grow",
+      "normalized_text": "Many people use a greenhouse in the winter to grow",
+      "position": {
+        "x": 12.53,
+        "y": 78.03,
+        "width": 123.23,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "plants. A greenhouse has transparent glass or plastic",
+      "normalized_text": "plants. A greenhouse has transparent glass or plastic",
+      "position": {
+        "x": 12.53,
+        "y": 84.46,
+        "width": 122.89,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "walls that let in a lot ofsunlight. The objects inside",
+      "normalized_text": "walls that let in a lot ofsunlight. The objects inside",
+      "position": {
+        "x": 12.19,
+        "y": 90.72,
+        "width": 117.48,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "absorbthesun'senergyandbuildupheat, evenif (역 卜",
+      "normalized_text": "absorbthesun'senergyandbuildupheat, evenif (역 卜",
+      "position": {
+        "x": 12.53,
+        "y": 97.15,
+        "width": 133.05,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "the air outside is cold. PIants that need a lot of",
+      "normalized_text": "the air outside is cold. PIants that need a lot of",
+      "position": {
+        "x": 12.19,
+        "y": 103.41,
+        "width": 108.67,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "酊\\f특弓1휴수罰",
+      "normalized_text": "酊\\f특弓1휴수罰",
+      "position": {
+        "x": 137.62,
+        "y": 103.58,
+        "width": 38.93,
+        "height": 16.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "light and warmth tO grow, such as tomatoes and",
+      "normalized_text": "light and warmth to grow, such as tomatoes and",
+      "position": {
+        "x": 12.7,
+        "y": 109.85,
+        "width": 111.55,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "most flowers, are Often grown in greenhouses.",
+      "normalized_text": "most flowers, are Often grown in greenhouses.",
+      "position": {
+        "x": 12.53,
+        "y": 116.28,
+        "width": 108.0,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. Read each cause. Check the box next tO the correct effect.",
+      "normalized_text": "A. Read each cause. Check the box next to the correct effect.",
+      "position": {
+        "x": 18.62,
+        "y": 129.14,
+        "width": 137.79,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Cause:",
+      "normalized_text": "1. Cause:",
+      "position": {
+        "x": 25.39,
+        "y": 139.8,
+        "width": 22.51,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Sunlight shines on a greenhouse.",
+      "normalized_text": "Sunlight shines on a greenhouse.",
+      "position": {
+        "x": 50.95,
+        "y": 139.63,
+        "width": 77.53,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Effect:",
+      "normalized_text": "Effect:",
+      "position": {
+        "x": 31.99,
+        "y": 149.45,
+        "width": 15.57,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "口 The walls of the greenhouse block the light.",
+      "normalized_text": "口 The walls of the greenhouse block the light.",
+      "position": {
+        "x": 51.29,
+        "y": 148.44,
+        "width": 110.03,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "口 The light passes through the walls of the greenhouse.",
+      "normalized_text": "口 The light passes through the walls of the greenhouse.",
+      "position": {
+        "x": 51.29,
+        "y": 156.22,
+        "width": 133.22,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Cause:",
+      "normalized_text": "2. Cause:",
+      "position": {
+        "x": 25.22,
+        "y": 169.93,
+        "width": 22.68,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Opaque objects in a greenhouse absorb sunlight.",
+      "normalized_text": "Opaque objects in a greenhouse absorb sunlight.",
+      "position": {
+        "x": 50.95,
+        "y": 169.76,
+        "width": 116.46,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Effect:",
+      "normalized_text": "Effect:",
+      "position": {
+        "x": 31.82,
+        "y": 179.58,
+        "width": 15.57,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "口 The air in the greenhouse warms up.",
+      "normalized_text": "口 The air in the greenhouse warms up.",
+      "position": {
+        "x": 51.29,
+        "y": 178.56,
+        "width": 93.27,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "口 The air in the greenhouse cools down.",
+      "normalized_text": "口 The air in the greenhouse cools down.",
+      "position": {
+        "x": 51.29,
+        "y": 187.03,
+        "width": 97.33,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. Cause: The greenhouse is warm and brightly lit.",
+      "normalized_text": "3. Cause: The greenhouse is warm and brightly lit.",
+      "position": {
+        "x": 25.22,
+        "y": 200.57,
+        "width": 120.35,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Effect:",
+      "normalized_text": "Effect:",
+      "position": {
+        "x": 31.82,
+        "y": 210.38,
+        "width": 15.57,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "口 Tomatoes growing in the greenhouse get ripe.",
+      "normalized_text": "口 Tomatoes growing in the greenhouse get ripe.",
+      "position": {
+        "x": 51.29,
+        "y": 209.37,
+        "width": 116.63,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "口 Tomatoes growing in the greenhouse die.",
+      "normalized_text": "口 Tomatoes growing in the greenhouse die.",
+      "position": {
+        "x": 51.29,
+        "y": 218.0,
+        "width": 105.46,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "B. Some greenhouses have translucent instead Of transparent walls.",
+      "normalized_text": "B. Some greenhouses have translucent instead Of transparent walls.",
+      "position": {
+        "x": 19.47,
+        "y": 232.05,
+        "width": 150.99,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Why do you think this is? When might translucent walls be better?",
+      "normalized_text": "Why do you think this is? When might translucent walls be better?",
+      "position": {
+        "x": 25.05,
+        "y": 238.48,
+        "width": 148.45,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "100",
+      "normalized_text": "100",
+      "position": {
+        "x": 12.7,
+        "y": 274.36,
+        "width": 6.43,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 6873 • @ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 6873 • @ Evan-Moor Corp.",
+      "position": {
+        "x": 126.79,
+        "y": 274.53,
+        "width": 66.69,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_102_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 153.7,
+      "y_mm": 10.49,
+      "width_mm": 53.32,
+      "height_mm": 71.09,
+      "coverage_ratio": 0.061
+    },
+    {
+      "region_id": "IMG_102_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 12.02,
+      "y_mm": 33.34,
+      "width_mm": 138.47,
+      "height_mm": 26.07,
+      "coverage_ratio": 0.058
+    },
+    {
+      "region_id": "IMG_102_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 12.19,
+      "y_mm": 65.33,
+      "width_mm": 123.57,
+      "height_mm": 56.36,
+      "coverage_ratio": 0.112
+    },
+    {
+      "region_id": "IMG_102_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 135.59,
+      "y_mm": 85.13,
+      "width_mm": 42.49,
+      "height_mm": 38.25,
+      "coverage_ratio": 0.026
+    },
+    {
+      "region_id": "IMG_102_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 31.65,
+      "y_mm": 169.59,
+      "width_mm": 135.76,
+      "height_mm": 15.74,
+      "coverage_ratio": 0.034
+    }
+  ]
+}

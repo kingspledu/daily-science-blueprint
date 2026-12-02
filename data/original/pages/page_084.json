@@ -1,0 +1,398 @@
+{
+  "page_id": "PAGE_084",
+  "page_number": 84,
+  "printed_page": "82",
+  "unit_id": "UNIT_003",
+  "big_idea_number": 3,
+  "week_number": 3,
+  "day_number": 2,
+  "section_id": "SEC_BI3_W3_D2",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 3 Week 3 Day 2 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_084.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.111
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCieo",
+      "normalized_text": "Science",
+      "position": {
+        "x": 180.34,
+        "y": 11.18,
+        "width": 10.67,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Day 1 Weekly Question",
+      "normalized_text": "Day 1 Weekly Question",
+      "position": {
+        "x": 19.13,
+        "y": 29.29,
+        "width": 59.27,
+        "height": 8.13,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "2 Why do we need the 54ㆍn?",
+      "normalized_text": "2 Why do we need the 54ㆍn?",
+      "position": {
+        "x": 23.37,
+        "y": 37.08,
+        "width": 118.53,
+        "height": 8.13,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 3",
+      "normalized_text": "Idea 3",
+      "position": {
+        "x": 170.85,
+        "y": 33.7,
+        "width": 19.3,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "The sun gives us light and heat. We need light",
+      "normalized_text": "The sun gives us light and heat. We need light",
+      "position": {
+        "x": 14.56,
+        "y": 58.92,
+        "width": 129.37,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 3",
+      "normalized_text": "WEEK 3",
+      "position": {
+        "x": 171.53,
+        "y": 61.3,
+        "width": 19.81,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "and heat tO live.",
+      "normalized_text": "and heat to live.",
+      "position": {
+        "x": 14.9,
+        "y": 67.05,
+        "width": 44.03,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. CircIe all the things that can give us light or heat.",
+      "normalized_text": "1. Circle all the things that can give us light or heat.",
+      "position": {
+        "x": 23.37,
+        "y": 83.65,
+        "width": 131.23,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "0",
+      "normalized_text": "0",
+      "position": {
+        "x": 34.2,
+        "y": 116.66,
+        "width": 3.22,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Answer the questions. Use the words in the box.",
+      "normalized_text": "2. Answer the questions. Use the words in the box.",
+      "position": {
+        "x": 21.84,
+        "y": 171.19,
+        "width": 130.05,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "light heat",
+      "normalized_text": "light heat",
+      "position": {
+        "x": 73.32,
+        "y": 184.56,
+        "width": 39.12,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "What helps us see at night?",
+      "normalized_text": "What helps us see at night?",
+      "position": {
+        "x": 34.54,
+        "y": 206.24,
+        "width": 77.72,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "What helps us cool< our food?",
+      "normalized_text": "What helps us cool< our food?",
+      "position": {
+        "x": 34.54,
+        "y": 220.97,
+        "width": 84.5,
+        "height": 7.11,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "What do we get from fire?",
+      "normalized_text": "What do we get from fire?",
+      "position": {
+        "x": 34.71,
+        "y": 235.87,
+        "width": 73.83,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "and",
+      "normalized_text": "and",
+      "position": {
+        "x": 160.19,
+        "y": 235.53,
+        "width": 9.99,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "82 8i9 ldea 3 • Week 3",
+      "normalized_text": "82 8i9 Idea 3 • Week 3",
+      "position": {
+        "x": 15.75,
+        "y": 264.15,
+        "width": 39.62,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp.",
+      "position": {
+        "x": 129.54,
+        "y": 263.81,
+        "width": 66.72,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_084_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 160.86,
+      "y_mm": 1.86,
+      "width_mm": 46.57,
+      "height_mm": 271.93,
+      "coverage_ratio": 0.219
+    },
+    {
+      "region_id": "IMG_084_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 14.39,
+      "y_mm": 25.23,
+      "width_mm": 133.26,
+      "height_mm": 24.38,
+      "coverage_ratio": 0.056
+    },
+    {
+      "region_id": "IMG_084_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 156.12,
+      "y_mm": 130.04,
+      "width_mm": 36.24,
+      "height_mm": 27.77,
+      "coverage_ratio": 0.017
+    }
+  ]
+}

@@ -1,0 +1,690 @@
+{
+  "book_id": "BOOK_001",
+  "unit_id": "UNIT_001",
+  "title": "Big Idea 1: Living things have basic needs that help them stay alive.",
+  "start_page": 8,
+  "end_page": 37,
+  "page_count": 30,
+  "vocabulary_blocks": [
+    {
+      "page_id": "PAGE_011",
+      "week": 1,
+      "day": 1,
+      "text": "to get bigger"
+    },
+    {
+      "page_id": "PAGE_011",
+      "week": 1,
+      "day": 1,
+      "text": "4"
+    },
+    {
+      "page_id": "PAGE_012",
+      "week": 1,
+      "day": 2,
+      "text": "living"
+    },
+    {
+      "page_id": "PAGE_012",
+      "week": 1,
+      "day": 2,
+      "text": "having life"
+    },
+    {
+      "page_id": "PAGE_013",
+      "week": 1,
+      "day": 3,
+      "text": "survive"
+    },
+    {
+      "page_id": "PAGE_013",
+      "week": 1,
+      "day": 3,
+      "text": "to stay living"
+    },
+    {
+      "page_id": "PAGE_014",
+      "week": 1,
+      "day": 4,
+      "text": "nonliving"
+    },
+    {
+      "page_id": "PAGE_014",
+      "week": 1,
+      "day": 4,
+      "text": "not having life"
+    },
+    {
+      "page_id": "PAGE_017",
+      "week": 2,
+      "day": 1,
+      "text": "energy"
+    },
+    {
+      "page_id": "PAGE_017",
+      "week": 2,
+      "day": 1,
+      "text": "the power to"
+    },
+    {
+      "page_id": "PAGE_017",
+      "week": 2,
+      "day": 1,
+      "text": "do work"
+    },
+    {
+      "page_id": "PAGE_019",
+      "week": 2,
+      "day": 3,
+      "text": "field"
+    },
+    {
+      "page_id": "PAGE_019",
+      "week": 2,
+      "day": 3,
+      "text": "jungle"
+    },
+    {
+      "page_id": "PAGE_023",
+      "week": 3,
+      "day": 1,
+      "text": "6"
+    },
+    {
+      "page_id": "PAGE_024",
+      "week": 3,
+      "day": 2,
+      "text": "Vocabula『y"
+    },
+    {
+      "page_id": "PAGE_024",
+      "week": 3,
+      "day": 2,
+      "text": "leaf"
+    },
+    {
+      "page_id": "PAGE_024",
+      "week": 3,
+      "day": 2,
+      "text": "the part ofa plant"
+    },
+    {
+      "page_id": "PAGE_024",
+      "week": 3,
+      "day": 2,
+      "text": "that gets sunlight"
+    },
+    {
+      "page_id": "PAGE_024",
+      "week": 3,
+      "day": 2,
+      "text": "and makes food"
+    },
+    {
+      "page_id": "PAGE_024",
+      "week": 3,
+      "day": 2,
+      "text": "rOOtS"
+    },
+    {
+      "page_id": "PAGE_024",
+      "week": 3,
+      "day": 2,
+      "text": "the parts of a plant"
+    },
+    {
+      "page_id": "PAGE_024",
+      "week": 3,
+      "day": 2,
+      "text": "that get water"
+    },
+    {
+      "page_id": "PAGE_024",
+      "week": 3,
+      "day": 2,
+      "text": "under the ground"
+    },
+    {
+      "page_id": "PAGE_024",
+      "week": 3,
+      "day": 2,
+      "text": "stem"
+    },
+    {
+      "page_id": "PAGE_024",
+      "week": 3,
+      "day": 2,
+      "text": "the main part Of a"
+    },
+    {
+      "page_id": "PAGE_024",
+      "week": 3,
+      "day": 2,
+      "text": "plant that moves"
+    },
+    {
+      "page_id": "PAGE_024",
+      "week": 3,
+      "day": 2,
+      "text": "and stores food"
+    },
+    {
+      "page_id": "PAGE_024",
+      "week": 3,
+      "day": 2,
+      "text": "and water"
+    },
+    {
+      "page_id": "PAGE_026",
+      "week": 3,
+      "day": 4,
+      "text": "0"
+    },
+    {
+      "page_id": "PAGE_029",
+      "week": 4,
+      "day": 1,
+      "text": "0"
+    },
+    {
+      "page_id": "PAGE_030",
+      "week": 4,
+      "day": 2,
+      "text": "fresh water"
+    },
+    {
+      "page_id": "PAGE_030",
+      "week": 4,
+      "day": 2,
+      "text": "water without a lOt"
+    },
+    {
+      "page_id": "PAGE_030",
+      "week": 4,
+      "day": 2,
+      "text": "of salt; lakes and"
+    },
+    {
+      "page_id": "PAGE_030",
+      "week": 4,
+      "day": 2,
+      "text": "rivers are fresh water"
+    },
+    {
+      "page_id": "PAGE_030",
+      "week": 4,
+      "day": 2,
+      "text": "salt water"
+    },
+    {
+      "page_id": "PAGE_030",
+      "week": 4,
+      "day": 2,
+      "text": "water with a 10t of"
+    },
+    {
+      "page_id": "PAGE_030",
+      "week": 4,
+      "day": 2,
+      "text": "salt; oceans are salt"
+    },
+    {
+      "page_id": "PAGE_030",
+      "week": 4,
+      "day": 2,
+      "text": "water"
+    },
+    {
+      "page_id": "PAGE_031",
+      "week": 4,
+      "day": 3,
+      "text": "the parts ofa"
+    },
+    {
+      "page_id": "PAGE_031",
+      "week": 4,
+      "day": 3,
+      "text": "fish that help it"
+    },
+    {
+      "page_id": "PAGE_031",
+      "week": 4,
+      "day": 3,
+      "text": "breathe"
+    },
+    {
+      "page_id": "PAGE_032",
+      "week": 4,
+      "day": 4,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_032",
+      "week": 4,
+      "day": 4,
+      "text": "mouth"
+    },
+    {
+      "page_id": "PAGE_032",
+      "week": 4,
+      "day": 4,
+      "text": "the part ofa"
+    },
+    {
+      "page_id": "PAGE_032",
+      "week": 4,
+      "day": 4,
+      "text": "saltwater fish that"
+    },
+    {
+      "page_id": "PAGE_032",
+      "week": 4,
+      "day": 4,
+      "text": "gets water"
+    },
+    {
+      "page_id": "PAGE_033",
+      "week": 4,
+      "day": 5,
+      "text": "yes no"
+    },
+    {
+      "page_id": "PAGE_033",
+      "week": 4,
+      "day": 5,
+      "text": "yes no"
+    },
+    {
+      "page_id": "PAGE_034",
+      "week": 5,
+      "day": 1,
+      "text": "(0"
+    },
+    {
+      "page_id": "PAGE_035",
+      "week": 5,
+      "day": 2,
+      "text": "ocean"
+    },
+    {
+      "page_id": "PAGE_035",
+      "week": 5,
+      "day": 2,
+      "text": "roots"
+    },
+    {
+      "page_id": "PAGE_035",
+      "week": 5,
+      "day": 2,
+      "text": "energy"
+    },
+    {
+      "page_id": "PAGE_035",
+      "week": 5,
+      "day": 2,
+      "text": "nonliving"
+    },
+    {
+      "page_id": "PAGE_035",
+      "week": 5,
+      "day": 2,
+      "text": "survlve"
+    },
+    {
+      "page_id": "PAGE_036",
+      "week": 5,
+      "day": 3,
+      "text": "leaf"
+    },
+    {
+      "page_id": "PAGE_036",
+      "week": 5,
+      "day": 3,
+      "text": "roots"
+    },
+    {
+      "page_id": "PAGE_036",
+      "week": 5,
+      "day": 3,
+      "text": "stem"
+    },
+    {
+      "page_id": "PAGE_036",
+      "week": 5,
+      "day": 3,
+      "text": "mouth"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE_008",
+      "page_number": 8,
+      "printed_page": "6",
+      "week_number": 1,
+      "day_number": null,
+      "page_type": "big_idea_opener",
+      "layout_id": "TPL_BIG_IDEA_OPENER",
+      "text_block_count": 59,
+      "full_text": "Living things have basic needs that help them stay alive. Key Concept Needs of Living Things NationaI Standa『d Organisms have basiC needs. For example, animals need air, water, and fOOd; plants require air, water, nutrients, and light. n this unit, students will Teacher Background compare criteria that define living versus nonliving things. They will understand that plants WhQt iS alive versus what isn't alive may seem obvious, yet what makes something alive is a mystery to most and animals have basic needs in young children. Living things can be complex, such order to exist, whereas inanimate as Q human, or they can be made from a single cell, items, such as rocks, do not. such as an amoeba. Because cells are t00 small for the human eye to see, the idea Of such a small thing When young students discuss basic being the building block Of life is difficult for children needs and the differences between to comprehend. They might consider living things as living and nonliving things, they animals or bodies. may have some confusion about Scientists have developed criteria to compare living versus what defines living. They may not nonliving things and to study how living organisms understand that plants are living survive. This includes how different living things eat, in the same sense animals are living. By focusing on this Big breathe, drink, grow, adapt, reproduce, and die. For Idea, students will learn that: children, it's easy to understand the most basic needs Of survival. Those basic needs are air, water, and fOOd. These are needs that, if unfulfilled, would result in death. 수 living things have basic needs, For purposes Of this unit, plants are alSO taught as having while nonliving things do not; the same basic needs. The only difference is in the type Of fOOd that plants require. WhiIe this unit will not 90 into 수 specific f00d5 are a basic need for animals; detail about photosynthesis, students will get an idea Of h0W light is like a plant's food. 수 light is a nutrient, or \"food,' For specific background information on each week's for plants; and concepts, refer to the notes 0贔 pp. 8, 14, 20, and 26. 수 water is a basic need for all ⅱⅶ19 things. 6 Big Idea 1 • Week 1 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_009",
+      "page_number": 9,
+      "printed_page": "7",
+      "week_number": 1,
+      "day_number": null,
+      "page_type": "unit_overview",
+      "layout_id": "TPL_UNIT_OVERVIEW",
+      "text_block_count": 68,
+      "full_text": "Unit Overview WEEK 1: Can a 『0(k grow? WEEK 4: 00 fish drink water? Connection to the Big Idea: Students Connection to the Big Idea: Having learn that there are differences between previously learned that 이1 living things living and nonliving things. They begin need water, students now focus on fish by comparing the needs Of a rock to their living in either fresh water (lakes and rivers) own needs. They then 100k at inanimate or salt water (oceans). Students learn that objects and discuss how living things have freshwater fish take in water through their basic needs, while 1旭nlivⅲ9 things do not. gills, while saltwater fish drink through Students then discuss how rocks are not their mouths. Their gills remove the salt living but animals and plants are living from their bodies. due to their similar basic needs. Content Vocabulary: fresh water, gills, Content VocabuIa『y: grow, living, nonliving, mouth, salt water 5 UrVlVe WEEK 5: Unit Review WEEK 2: DO monkeys really You may choose to do these activities to eat bananas? review the concepts Of basic needs and Connection to the Big Idea: Students living and 1″ⅲⅵ119 things. learn that animals need to eat different things t0 survive. Students begin by p. 32: Comprehension Students circle discussing that living things eat fOOd to get pictures to answer questions about key energy. They then discuss what constitutes concepts in the unit. fOOd for some living things, and how p. 33: Vocabula『y Students answer riddles animals eat different things depending on using content vocabulary from the unit. where they live. Content VocabuIa『y: energy p. 34: Visual Lite『acy Students label the WEEK 3: DO plants have mouths? parts Of plant and a fish. p. 35: Hands-on Activity Students see how Connection to the Big Idea: Students plants drink by placing celery in glass of learn that, as living things, plants require colored water. The instructions and materials fOOd and water. Students investigate what is considered fOOd for plants, how plants get are listed on the student page. Review these energy, and how plants might eat without and gather the materials ahead Of time. mouths. They 100k at the basic structure Of plants. Then they are introduced to the concept that a plant's leaves take in sunlight to make food, the roots absorb water, and the stem moves nutrients and water. Content Vocabula『y: leaf, r00t5, stem ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 7 • Week 1 7"
+    },
+    {
+      "page_id": "PAGE_010",
+      "page_number": 10,
+      "printed_page": "8",
+      "week_number": 1,
+      "day_number": null,
+      "page_type": "weekly_teacher_plan",
+      "layout_id": "TPL_WEEKLY_TEACHER_PLAN",
+      "text_block_count": 54,
+      "full_text": "Can a 『㉧(k grow? Rocks cannot grow like plants and animals do, because rocks are not living things. TWO main characteristics distinguish living from nonliving things. One is that 1ⅳⅲ9 things grow and change. A nonliving thing does not. A pebble will never grow\" into a rock. The other characteristic Living things have is that living things have basic needs that help them stay alive. Animals basic needs that need air, water, and fOOd. Plants require nutrients and light. When these help them stay alive. needs are met, living things are able to grow and change. Day One Distribute page 9. HOld up a plant or a picture Of a plant and say: A plant is living. 50 it grows. Hold up a ball or a picture of a ball and say: A ball Vocabulary: grow is not living. It does not grow. Complete the first tWO activities on page 9 Materials: plant, ball together. For activity 3, help students brainstorm things that grow and change at home. (pets, siblings, plants, etc) Make a list on the board. Have students choose one word to COPY in the bOX and draw a picture Of it. Day TWO Distribute page 10 and read aloud the vocabulary word (living). TeII students Vocabulary: living to listen for the word living as you read the introduction aloud. When they hear the word, they should raise their hands. Next, point to the picture Of the chick. Ask: Does a chick grow? (yes) Ask: ls a chick living? (yes) Point to the picture of the hen and say: A chick grows into a hen. Read the question on page 10. Then ask: What does a puppy grow into? (a d09) Say: Draw a line from the puppy to the d09. Have students finish the activity. For activity 2, read the sentence aloud and have students write the word. Day Three Distribute page 11 and read the introduction aloud. Ask students to Vocabulary: survive imagine that the classroom is a spaceship. Ask: For us to survive, what needs to be on our spaceship? (fOOd, water, air) Complete the first two activities together. For activity 3, distribute crayons and then point out each item and ask: Does a d09 need this to survive? Day Four H01d up a stuffed animal. Ask: Does this grow? (no) Ask: Does this Vocabulary: nonliving need air, water, and food? (no) Say: That means a stuffed animal is Materials: stuffed nonliving. Distribute page 12 and read aloud the introduction, making animal, rock sure to emphasize the word nonliving. Guide students through the first tWO activities. For activity 3, help students brainstorm nonliving things in the classroom. (books, maps, desks) Make a list on the board. Have students copy four words onto their page. For activity 4, read aloud the sentence and have students write the word. Day Five Tell students they are going to review what they've learned about living and nonliving things. Distribute crayons and complete page 13 together. 8 8i9 Idea 7 • Week 1 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_011",
+      "page_number": 11,
+      "printed_page": "9",
+      "week_number": 1,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 19,
+      "full_text": "9鬱`LY Science Name Day weekly Question 1 Can a 『㉧(k grow? Idea 1 Some things grow, and some things do not. WEEK 1 1. What do you think can grow? Circle your guesses. Vocabulary to get bigger 2. Complete the sentence. Write the word. Some things 3. What grows and changes at your home? Write the word. Draw a picture of it. 4 ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 1 • Week 1 9"
+    },
+    {
+      "page_id": "PAGE_012",
+      "page_number": 12,
+      "printed_page": "10",
+      "week_number": 1,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 18,
+      "full_text": "Science Name Day Weekly Question 2 Can a 『0(k grow? Idea 1 WEEK 1 grow Vocabulary living having life 1. What does each living thing grow into? Draw lines to match. 0 2. Complete the sentence. Write the word. thing changes as it grows. 10 Big Idea 7 • Week 1 Daily Science • EMC 5011 • @ Evan-Moor Corp"
+    },
+    {
+      "page_id": "PAGE_013",
+      "page_number": 13,
+      "printed_page": "11",
+      "week_number": 1,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 23,
+      "full_text": "Day Weekly Question 3 Can a rock grow? Living things need food, water, and air. These WEEK 1 help living things survive. Food, water, and air also help living things grow and change. Vocabulary 1. Complete the sentence. Write the word. survive to stay living Living things need fOOd, water, 2. Read each sentence. Circle yes or no. A cat needs fOOd to survive. yes tree needs air to survive. yes A baby needs toys t0 survive. yes 3. Color the things a d09 needs to survive. food water ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea • Week 1 1 1"
+    },
+    {
+      "page_id": "PAGE_014",
+      "page_number": 14,
+      "printed_page": "12",
+      "week_number": 1,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 22,
+      "full_text": "Name Day Weekly Question 4 Can a 『0(k 9 row? A rock is nonliving. It does not grow WEEK 1 and change. It does not need food, water, air. 1. Put an )( on the nonliving things. Vocabulary nonliving not having life 2. How are all nonliving things alike? Fill in the bubble next to the correct answer. ㉦ They don't need food, water, or air. ㉭ They move and breathe. ㉢ They 9[ow and change. 3. List four nonliving things in your classroom. 4. Complete the sentence. Write the word. A rock is 12 Big Idea • Week 7 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_015",
+      "page_number": 15,
+      "printed_page": "13",
+      "week_number": 1,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 27,
+      "full_text": "94`疆 Science BiS Day Weekly Question 5 Can a rock grow? Idea 1 1. CoIor the picture Of a living thing. WEEK 1 Teddy Bear Big Bear 0 2. LOOk at the bears again. Circle yes or no. Teddy Bear grows. yes Big Bear is living. yes no Big Bear eats. yes no 3. Complete the sentences. Use the words in the box. living nonliving survlve A rock is A butterfly is I need air, water, and fOOd to ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 1 • Week 1 13"
+    },
+    {
+      "page_id": "PAGE_016",
+      "page_number": 16,
+      "printed_page": "14",
+      "week_number": 2,
+      "day_number": null,
+      "page_type": "weekly_teacher_plan",
+      "layout_id": "TPL_WEEKLY_TEACHER_PLAN",
+      "text_block_count": 48,
+      "full_text": "Week 2 BiS DO monkeys really Idea 1 eat bananas? There are over 250 different species Of monkeys. Most types Of monkeys eat fruit and leaves, though some monkeys eat insects, other plant Living things have parts, and even some rodents. Like every animal, the monkey's diet basic needs that depends on where it lives. Monkeys that live in a place that grows help them stay alive. bananas will eat bananas. But if a monkey doesn't live near a banana tree, it will find something else to eat. Monkeys are intelligent and willing to try new things, especially if their usual fOOd cannot be found. Day One Say: All living things need food. FOOd gives us energy. We need energy Vocabulary: energy to move, think, play, work, and stay alive. Have students make a prediction. Ask: DO you think monkeys eat bananas? Why? (Yes. Bananas give monkeys energy.) Distribute page 15 and complete it with students. Day TWO Say: People eat many kinds of food. Different foods give us energy. They Materials: pictures are 900d for us. HOld up each picture Of fOOd and have students raise their of food hands if they would eat the food in the picture. Distribute page 16 and have students complete the first item. For activity 2, make a list on the board Of students' favorite foods. Have students COPY a fOOd word and draw its picture. Day Three Say: People eat food that is grown all over the world. But animals must eat fOOd that grows where they live. Ask: DO bananas grow at the North Pole? (no) Does a cactus grow in the jungle? (no) Distribute page 17 and read the introduction aloud. Then guide students through the first activity, helping them identify where each animal lives. For activity 2, read each sentence aloud and have students answers. Day Four Explain that animals eat food that they can find easily. Say: Cows don't eat fruit because they can't climb trees. Monkeys don't eat rice because they can't grow it or pick it. Distribute page 18. After students have completed the first activity, have them discuss their favorite foods in palrs or aS a group. Day Five Tell students they are going to review what they've learned about fOOd. Have them complete page 19.60 over the answers together. 14 8i9 Idea 1 • Week 2 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_017",
+      "page_number": 17,
+      "printed_page": "15",
+      "week_number": 2,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 23,
+      "full_text": "$Ci하 Weekly Question BiS Day Do monkeys really Idea 1 eat bananas? Living things eat food to get energy. WEEK 1. Draw a line from each animal to a fOOd it eats for energy. Vocabulary energy the power to bananas do work grass • fish • worrns 2. Complete each sentence. Write the word. Monkeys eat t0 get We eat to get ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 7 • Week 2 15"
+    },
+    {
+      "page_id": "PAGE_018",
+      "page_number": 18,
+      "printed_page": "16",
+      "week_number": 2,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 17,
+      "full_text": "Science Weekly Question BiS Day DO monkeys really 1. Idea 1 eat bananas? People eat many kinds of food to get energy. WEEK 1. Circle the things people eat. 2. Draw a picture of what you eat to get energy. Then complete the sentence about it. leat to get energy. 16 8i9 Idea 7 • Week 2 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_019",
+      "page_number": 19,
+      "printed_page": "17",
+      "week_number": 2,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 28,
+      "full_text": "Science Weekly Question Do monkeys really Idea 1 eat bananas? Animals need food to get energy. They eat WEEK 2 food that grows where they live. 1. Draw lines to match the animals with where they get their food. monkey field 즈才그/ COW South Pole pengl-lln jungle 2. Read each sentence. Circle yes or no. A monkey eats fish. yes no A penguin eats bananas. yes no A COW eatS grass. yes ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 1 • Week 2 17"
+    },
+    {
+      "page_id": "PAGE_020",
+      "page_number": 20,
+      "printed_page": "18",
+      "week_number": 2,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 15,
+      "full_text": "SCiee, Name Weekly Question BiS Day Do monkeys really Idea 1 eat bananas? Animals eat fOOd that is easy to get. WEEK 2 Circle the food that is easy for each animal t0 get. ØTaIk Discuss with your partner what you like to eat every day. 18 Big Idea 1 • Week 2 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_021",
+      "page_number": 21,
+      "printed_page": "19",
+      "week_number": 2,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 23,
+      "full_text": "Weekly Question ( Day 1 Do monkeys really Idea 1 eat bananas? 1. Read each sentence. Circle yes or no. WEEK 2 Animals need food to live. yes Animals eat food that grows where they live. yes 새 animals can eat anything. yes People eat food to get energy. yes 2. Draw a picture of each thing. Something you eat Something a monkey eats 3. Read the question. Circle yes or no. DO monkeys eat bananas? yes ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 1 • Week 2 19"
+    },
+    {
+      "page_id": "PAGE_022",
+      "page_number": 22,
+      "printed_page": "20",
+      "week_number": 3,
+      "day_number": null,
+      "page_type": "weekly_teacher_plan",
+      "layout_id": "TPL_WEEKLY_TEACHER_PLAN",
+      "text_block_count": 52,
+      "full_text": "Science Week 3 BiS DO plants have mouths? Idea 1 Through the process Of photosynthesis, plants make food by taking in light through their leaves. The leaves contain a chemical called chlorophyll, which is what makes the leaves green. PIants use their roots to bring in water that is full Of nutrients from the soil. They absorb Liⅵ,19 things have sunlight and carbon dioxide through their leaves. The leaves use the basic needs that water and nutrients from the roots, along with the sunlight and carbon help them stay alive. dioxide, to make the special sugar that the plant uses for energy. AIthough students will not learn all Of these scientific terms, they will begin t0 gain an understanding of how plants make food. Day One Ask: What d0 people eat? H이d up the plant or picture of a plant. Have students make a prediction by asking: What do you think this plant Materials: a plant or picture of a plant eats? Allow volunteers to make their prediction. Distribute page 21 and read the introduction aloud. For the first activity, ask: Does a plant need light? (yes) Say: Circle the picture of the sun. Does a plant need a house? 이0) Say: Don't circle that picture. When students have finished, help them complete activity 2. Day TWO Tell students that plants need certain things to make fOOd. Say: Food for Vocabulary: leaf, roots, with special parts. I wonder what those parts are. Distribute page 22 plants is different from food for people. PIants make their own food stem and read the introduction aloud. When students have finished the first activity, distribute crayons and read the directions for the second activity. Day Three Distribute page 23 and read the introduction aloud. Point out the parts Of the plant. Say: Plants make f00d with their leaves and roots. For the first activity, read each sentence aloud and have students write the words. For the second activity, read each sentence aloud and have students circle their answers. Day FO테『 Distribute page 24. Say: The stem helps the plant grow tall. Leaves and roots connect to the stem. Then read aloud the introduction. Distribute crayons and guide students through the first activity. Then have students complete the second activity on their own. Day Five Tell students they are going to review everything they've learned about how plants get f00d and water. Help them complete page 25.60 over the answers together. 20 Big Idea 1 • Week 3 Daily Science • EMC 5011 • @ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_023",
+      "page_number": 23,
+      "printed_page": "21",
+      "week_number": 3,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 15,
+      "full_text": "Science Name BiS Day Weekly Question 1 DO plants have mouths? Idea 1 PIants make their own food. They need air, WEEK 3 light, and water to make food. 1. Draw lines from the plant to the things it needs to make food. 6 2. Complete the sentence. Write the word. A plant uses air, light, and water to make ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea • Week 3 21"
+    },
+    {
+      "page_id": "PAGE_024",
+      "page_number": 24,
+      "printed_page": "22",
+      "week_number": 3,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 29,
+      "full_text": "Science Day Weekly Question 2 DO plants have mouths? Idea 1 PIants have different parts. They have leaves, WEEK 3 roots, and stems. The parts have jObs to do. 1 They help the plant make food. Vocabula『y 1. Name the parts Of the plant. Write the words. leaf the part ofa plant that gets sunlight and makes food rOOtS the parts of a plant that get water under the ground stem the main part Of a plant that moves and stores food and water 2. Color the plant above. Color the leaves and stem green. Color the roots brown. 22 Big Idea 7 • Week 3 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_025",
+      "page_number": 25,
+      "printed_page": "23",
+      "week_number": 3,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 27,
+      "full_text": "9구`Y Science Name BiS Day Weekly Question 3 DO plants have mouths? Idea 1 Plants do not have mouths. But plants eat. WEEK 3 Plants use their leaves to make food. Plants use their roots to get water. 1. LOOk at the picture. Complete each sentence. sun alr Leaves get the and Roots get the - water 2. Read each sentence. Circle yes or no. A leaf gets water. yes no A leaf gets sun. yes no Roots get water. yes ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 7 • Week 3 23"
+    },
+    {
+      "page_id": "PAGE_026",
+      "page_number": 26,
+      "printed_page": "24",
+      "week_number": 3,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 23,
+      "full_text": "1 Science Day weekly Question 4 DO plants have mouths? Idea 1 Plants use their stems to move fOOd and water. WEEK 3 Water moves from the roots up the stem. FOOd moves from the leaves down the stem. 1. CoIor the food blocks green. Color the water drops blue. 0 Complete the sentence. Leaves make food. 6 Stems move the and the Roots get water. 2. Complete each sentence. Write the word stem. Water 90% up the Food 90% down the 24 Big Idea 7 • Week 3 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_027",
+      "page_number": 27,
+      "printed_page": "25",
+      "week_number": 3,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 14,
+      "full_text": "Name Day Weekly Question 5 DO plants have mouths? Idea 1 Circle the answers. WEEK 3 1. What do plants need to make food? 3. What part of the plant gets water? 4. What part of the plant moves the food and water? 5. DO plants have mouths? yes no @ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 7 • Week 3 25"
+    },
+    {
+      "page_id": "PAGE_028",
+      "page_number": 28,
+      "printed_page": "26",
+      "week_number": 4,
+      "day_number": null,
+      "page_type": "weekly_teacher_plan",
+      "layout_id": "TPL_WEEKLY_TEACHER_PLAN",
+      "text_block_count": 48,
+      "full_text": "Do fish drink water? A11 animals, including fish, need water to survive. Students will learn that most freshwater fish absorb water through their gills, while most saltwater fish will drink water and filter out the salt with their 9i11s. Fish use water to balance the salt content in their bodies. GeneraIIy, Living things have freshwater fish try to get rid of water because it dilutes the salt content basic needs that in their bodies. Saltwater fish conserve water to prevent salt from help them stay alive. building up t00 much. SaImon, which live in both fresh water and the ocean, absorb water while in rivers and lakes and drink water while in the ocean. Day One Say: All living things need water. And some living things live in water. What lives in the water? Brainstorm some things that live in water. (fish, frogs, plants, and SO on) Distribute crayons and page 27. Then guide students through the first activity by pointing to different things in the picture and asking: Does this need water? Have students complete the second activity. Day TWO Brainstorm different bodies Of water. (lake, river, pond, ocean, and SO 이가) Vocabulary: fresh water, Say: Fish live in all these places. I wonder how these places are salt water different from each other. Distribute page 28 and read the introduction aloud. Read aloud the sentences in the first activity and have students write the words. For the discussion activity, pair students or discuss the answers aS Class. Day Three Distribute page 29. Point out the gills on the fish in the picture. Say: All fish have gills. Fish use their gills to breathe. Then read Vocabulary: gills the introduction. Distribute crayons and guide students through the activities. Day FO테『 Say: Fish that live in fresh water get water with their gills. I wonder Vocabulary: mouth how fish that live in salt water get water. Distribute page 30. Read the introduction aloud. Then guide students through the first activity and have them complete the second activity on their own. Day Five Tell students they are going to review everything they've learned about animals needing water. Distribute crayons and have them complete page 31.60 over the answers together. 26 8i9 Idea • Week 4 Daily Science • EMC 5011 • @ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_029",
+      "page_number": 29,
+      "printed_page": "27",
+      "week_number": 4,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 15,
+      "full_text": "9쬬LY *,하. Name Day Weekly Question 1 DO fish drink water? Idea 1 All living things need water. W國&蟹 4 1. Circle the things that need water. Color the picture. 0 2. What do all these things need? Write the word. The d09 needs The fish needs The plant needs ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science 8i9 Idea 7 • Week 4 27"
+    },
+    {
+      "page_id": "PAGE_030",
+      "page_number": 30,
+      "printed_page": "28",
+      "week_number": 4,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 33,
+      "full_text": "9쬬`Y Science BiS Day Weekly Question 2 Do fish drink water? Idea 1 Some fish live in fresh water. A lake and a river WEEK 4 are fresh water. Some fish live in salt water. The ocean is salt water. Vocabulary Draw a fish in each picture. Then write the word fresh water water without a lOt to complete each sentence. of salt; lakes and rivers are fresh water salt water water with a 10t of salt; oceans are salt water ,A and a river are water. 0 An ocean iS water. ØTaIk What bodies Of water are near you? Are they fresh water or salt water? Talk about it with your partner. 28 8i9 Idea 7 • Week 4 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_031",
+      "page_number": 31,
+      "printed_page": "29",
+      "week_number": 4,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 19,
+      "full_text": "Science Day Weekly Question 3 DO fish drink water? Idea 1 All fish have gills. Fish that live in fresh water WEEK 4 use their gills to get water. 1. What does a fish use to get water? Vocabulary Write the word. Color the fish. the parts ofa fish that help it breathe 2. Complete the sentences. Write the words. A fish has The goes into the gills. ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science 8i9 Idea • Week 4 29"
+    },
+    {
+      "page_id": "PAGE_032",
+      "page_number": 32,
+      "printed_page": "30",
+      "week_number": 4,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 19,
+      "full_text": "9쬬LY Day Weekly Question 4 Do fish drink water? Idea 1 Fish that live in salt water drink with their mouths. WEEK 4 The water has lots of salt. The salt 900S out the fish's gills. VocabuIa『y 1. Write the parts of the fish. mouth the part ofa saltwater fish that gets water 2. Complete the sentences. Write the words. Water goes into the fish's The salt comes out Of the 30 8i9 Idea 1 • Week 4 Daily Science • EMC 5011 • ㉢ Evan-Moor CO꾸."
+    },
+    {
+      "page_id": "PAGE_033",
+      "page_number": 33,
+      "printed_page": "31",
+      "week_number": 4,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 27,
+      "full_text": "Science Name BiS Day Weekly Question 5 ! Do fish drink water? Idea 1 1. What do all living things need? Circle the word. WEEK 4 water mouth 2. Read each sentence. Circle yes or no. FiSh live in water. yes Fish use gills to eat. yes A river has salt water. yes The ocean has salt water. yes 3. Draw the mouth and gills. Then color the fish. 4. Read each question. Circle yes or no. Do fish in fresh water drink with their mouths? yes no DO fish in salt water drink with their mouths? yes no ㉢ Evan-Moor Corp. • EMC 501 1 • Daily Science Big Idea 1 • Week 4 31"
+    },
+    {
+      "page_id": "PAGE_034",
+      "page_number": 34,
+      "printed_page": "32",
+      "week_number": 5,
+      "day_number": 1,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 17,
+      "full_text": "9교Y Science Name Unit Comprehension Review Needs of Living Things Read each question. Circle the answer. WEEK 5 1. Which of these is living? 6 2. What does a monkey eat? 3. What plant part makes food? 4 4. Which of these will grow? (0 32 Big Idea 1 • Week 5 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_035",
+      "page_number": 35,
+      "printed_page": "33",
+      "week_number": 5,
+      "day_number": 2,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 35,
+      "full_text": "SCiet* Name BiS Unit Vocabulary Review Find a Word Idea 1 Read each riddle. Circle the correct word. WEEK 5 1. I am very big. lake ocean I am full of salty water. 2. We are part of a plant. leaves roots We help the plant make food. 3. part ofa fish. rlver I help the fish get water. 4. I help you do work. stem energy You get me from food. 5. I am not like you. living nonliving I describe a rock. 6. When I do this, I change. grow survlve I get bigger and taller. @ Evan-Moor Corp. • EMC 5011 • Daily Science 8i9 Idea 7 • Week 5 33"
+    },
+    {
+      "page_id": "PAGE_036",
+      "page_number": 36,
+      "printed_page": "34",
+      "week_number": 5,
+      "day_number": 3,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 15,
+      "full_text": "Science Unit Visual Literacy Review Picture This! Idea 1 1. Use the words to write the parts of the plant. WEEK 5 leaf roots stem 2. Use the words t0 write the parts of the fish. mouth 34 Big Idea 7 • Week 5 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_037",
+      "page_number": 37,
+      "printed_page": "35",
+      "week_number": 5,
+      "day_number": 4,
+      "page_type": "unit_review_hands_on",
+      "layout_id": "TPL_HANDS_ON_ACTIVITY",
+      "text_block_count": 29,
+      "full_text": "Science Unit Hands-on Activity Review Watch a Plant Drink! Idea 1 You can see how a plant drinks water. Try this test. WEEK 5 What You Need 1. Stir red food coloring into the water. • celery stalk with leaves 2. Have an adult help you cut the bottom off the celery stalk. • red food coloring • glass Of water 3. Put the celery in the colored water. • safety scissors Leave it alone for a whole day. ㆍ crayons 4. Check to see what happened! What Did You Discover? Color the celery to show what happened. ØTaIk Tell your partner what happened to the celery. ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 7 • Week 5 35"
+    }
+  ]
+}

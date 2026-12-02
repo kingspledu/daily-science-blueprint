@@ -1,0 +1,634 @@
+{
+  "page_id": "PAGE_126",
+  "page_number": 126,
+  "printed_page": "124",
+  "unit_id": "UNIT_006",
+  "big_idea_number": 6,
+  "week_number": 1,
+  "day_number": 4,
+  "section_id": "SEC_BI6_W1_D4",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 6 Week 1 Day 4 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_126.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.127
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "9쬬`Y SCieo",
+      "normalized_text": "9쬬`Y Science",
+      "position": {
+        "x": 165.55,
+        "y": 23.02,
+        "width": 23.02,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "WeekIy Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 38.59,
+        "y": 36.22,
+        "width": 37.75,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day Why does a magnet stick",
+      "normalized_text": "Day Why does a magnet stick",
+      "position": {
+        "x": 16.93,
+        "y": 42.48,
+        "width": 109.52,
+        "height": 8.46,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 6",
+      "normalized_text": "Idea 6",
+      "position": {
+        "x": 167.92,
+        "y": 45.7,
+        "width": 19.64,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "tO a refrigerator?",
+      "normalized_text": "to a refrigerator?",
+      "position": {
+        "x": 38.09,
+        "y": 51.96,
+        "width": 61.62,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "MOSt magnets will attract a metal Object even if",
+      "normalized_text": "MOSt magnets will attract a metal Object even if",
+      "position": {
+        "x": 20.99,
+        "y": 70.07,
+        "width": 118.15,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 1",
+      "normalized_text": "WEEK 1",
+      "position": {
+        "x": 168.43,
+        "y": 73.29,
+        "width": 19.81,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "something thin is between the object and the magnet.",
+      "normalized_text": "something thin is between the object and the magnet.",
+      "position": {
+        "x": 12.02,
+        "y": 77.18,
+        "width": 135.42,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "You can hang a picture or your report card on the",
+      "normalized_text": "You can hang a picture or your report card on the",
+      "position": {
+        "x": 11.85,
+        "y": 84.29,
+        "width": 123.23,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "refrigerator and the magnet will hold it in place. But",
+      "normalized_text": "refrigerator and the magnet will hold it in place. But",
+      "position": {
+        "x": 12.36,
+        "y": 91.4,
+        "width": 127.97,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "a refrigerator magnet won't hOld up your favorite bOOk",
+      "normalized_text": "a refrigerator magnet won't hOld up your favorite bOOk",
+      "position": {
+        "x": 12.19,
+        "y": 98.34,
+        "width": 135.59,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "or toy. The magnet isn't strong enough",
+      "normalized_text": "or toy. The magnet isn't strong enough",
+      "position": {
+        "x": 12.19,
+        "y": 105.44,
+        "width": 96.49,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. CircIe the things that a refrigerator magnet could hold up.",
+      "normalized_text": "A. Circle the things that a refrigerator magnet could hold up.",
+      "position": {
+        "x": 18.45,
+        "y": 118.65,
+        "width": 136.1,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "0",
+      "normalized_text": "0",
+      "position": {
+        "x": 27.93,
+        "y": 132.53,
+        "width": 2.2,
+        "height": 2.03,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "BOOR",
+      "normalized_text": "BOOR",
+      "position": {
+        "x": 76.34,
+        "y": 148.77,
+        "width": 13.03,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "口口",
+      "normalized_text": "口口",
+      "position": {
+        "x": 53.66,
+        "y": 176.87,
+        "width": 22.17,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "0",
+      "normalized_text": "0",
+      "position": {
+        "x": 122.22,
+        "y": 172.3,
+        "width": 3.05,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "0",
+      "normalized_text": "0",
+      "position": {
+        "x": 78.04,
+        "y": 190.07,
+        "width": 3.55,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "脚1.5H0년",
+      "normalized_text": "脚1.5H0년",
+      "position": {
+        "x": 103.43,
+        "y": 192.95,
+        "width": 12.19,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "B. Read each sentence. Write true or false.",
+      "normalized_text": "B. Read each sentence. Write true or false.",
+      "position": {
+        "x": 19.13,
+        "y": 208.18,
+        "width": 95.64,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. A magnet can stick tO a metal Object 0시y",
+      "normalized_text": "1. A magnet can stick to a metal Object 0시y",
+      "position": {
+        "x": 25.05,
+        "y": 221.21,
+        "width": 110.54,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "when there is nothing in between.",
+      "normalized_text": "when there is nothing in between.",
+      "position": {
+        "x": 31.15,
+        "y": 228.32,
+        "width": 85.31,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. A refrigerator magnet can hold up anything.",
+      "normalized_text": "2. A refrigerator magnet can hold up anything.",
+      "position": {
+        "x": 24.88,
+        "y": 241.69,
+        "width": 116.8,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. A refrigerator magnet will hold up your",
+      "normalized_text": "3. A refrigerator magnet will hold up your",
+      "position": {
+        "x": 24.88,
+        "y": 255.07,
+        "width": 104.27,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "painting if it is on thin paper.",
+      "normalized_text": "painting if it is on thin paper.",
+      "position": {
+        "x": 31.32,
+        "y": 262.17,
+        "width": 71.6,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "124",
+      "normalized_text": "124",
+      "position": {
+        "x": 12.19,
+        "y": 275.38,
+        "width": 6.77,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 6872 • ㉢ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 6872 • ㉢ Evan-Moor Corp.",
+      "position": {
+        "x": 126.28,
+        "y": 275.54,
+        "width": 66.86,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_126_07",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 153.02,
+      "y_mm": 10.32,
+      "width_mm": 53.66,
+      "height_mm": 72.27,
+      "coverage_ratio": 0.062
+    },
+    {
+      "region_id": "IMG_126_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 11.85,
+      "y_mm": 36.05,
+      "width_mm": 124.08,
+      "height_mm": 24.54,
+      "coverage_ratio": 0.049
+    },
+    {
+      "region_id": "IMG_126_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 11.85,
+      "y_mm": 70.07,
+      "width_mm": 135.93,
+      "height_mm": 41.3,
+      "coverage_ratio": 0.09
+    },
+    {
+      "region_id": "IMG_126_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 26.24,
+      "y_mm": 128.29,
+      "width_mm": 32.33,
+      "height_mm": 41.81,
+      "coverage_ratio": 0.022
+    },
+    {
+      "region_id": "IMG_126_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 69.23,
+      "y_mm": 129.48,
+      "width_mm": 32.67,
+      "height_mm": 36.05,
+      "coverage_ratio": 0.019
+    },
+    {
+      "region_id": "IMG_126_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 98.18,
+      "y_mm": 169.59,
+      "width_mm": 35.72,
+      "height_mm": 29.79,
+      "coverage_ratio": 0.017
+    },
+    {
+      "region_id": "IMG_126_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 45.53,
+      "y_mm": 174.67,
+      "width_mm": 44.35,
+      "height_mm": 20.99,
+      "coverage_ratio": 0.015
+    }
+  ]
+}

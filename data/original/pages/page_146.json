@@ -1,0 +1,536 @@
+{
+  "page_id": "PAGE_146",
+  "page_number": 146,
+  "printed_page": "144",
+  "unit_id": "UNIT_005",
+  "big_idea_number": 5,
+  "week_number": 3,
+  "day_number": 4,
+  "section_id": "SEC_BI5_W3_D4",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 5 Week 3 Day 4 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_146.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.138
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "student_name_line",
+      "content_type": "form_label",
+      "original_text": "Name",
+      "normalized_text": "Name",
+      "position": {
+        "x": 14.22,
+        "y": 17.1,
+        "width": 9.14,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_name_line",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Weekly Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 39.62,
+        "y": 24.04,
+        "width": 38.27,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "4",
+      "normalized_text": "4",
+      "position": {
+        "x": 14.39,
+        "y": 29.63,
+        "width": 1.19,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day Why do balloons",
+      "normalized_text": "Day Why do balloons",
+      "position": {
+        "x": 18.63,
+        "y": 29.46,
+        "width": 86.7,
+        "height": 9.48,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "float in the air?",
+      "normalized_text": "float in the air?",
+      "position": {
+        "x": 39.12,
+        "y": 39.28,
+        "width": 61.97,
+        "height": 5.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Not all gases have the same mass. One kind of",
+      "normalized_text": "Not all gases have the same mass. One kind of",
+      "position": {
+        "x": 14.56,
+        "y": 57.74,
+        "width": 130.72,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "(파르D",
+      "normalized_text": "(파르D",
+      "position": {
+        "x": 166.96,
+        "y": 57.74,
+        "width": 28.45,
+        "height": 8.8,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "gas is called helium. lt has less mass than air.",
+      "normalized_text": "gas is called helium. It has less mass than air.",
+      "position": {
+        "x": 14.39,
+        "y": 65.7,
+        "width": 124.97,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Some balloons have helium in them. They are",
+      "normalized_text": "Some balloons have helium in them. They are",
+      "position": {
+        "x": 14.39,
+        "y": 73.49,
+        "width": 126.66,
+        "height": 6.27,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "lighter than air. These balloons will float away",
+      "normalized_text": "lighter than air. These balloons will float away",
+      "position": {
+        "x": 14.56,
+        "y": 81.11,
+        "width": 125.81,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "if you don't hold 예 to theml.",
+      "normalized_text": "if you don't hold 예 to theml.",
+      "position": {
+        "x": 14.56,
+        "y": 89.06,
+        "width": 79.42,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Circle the balloons that have helium in them. Color the picture.",
+      "normalized_text": "1. Circle the balloons that have helium in them. Color the picture.",
+      "position": {
+        "x": 23.37,
+        "y": 102.44,
+        "width": 166.11,
+        "height": 5.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Complete each sentence.",
+      "normalized_text": "2. Complete each sentence.",
+      "position": {
+        "x": 23.71,
+        "y": 184.39,
+        "width": 70.27,
+        "height": 6.27,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "gas",
+      "normalized_text": "gas",
+      "position": {
+        "x": 113.79,
+        "y": 188.97,
+        "width": 9.99,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "mass",
+      "normalized_text": "mass",
+      "position": {
+        "x": 137.5,
+        "y": 188.8,
+        "width": 14.39,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Use the words in the box.",
+      "normalized_text": "Use the words in the box.",
+      "position": {
+        "x": 29.8,
+        "y": 191.51,
+        "width": 64.85,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Helium iS a",
+      "normalized_text": "Helium iS a",
+      "position": {
+        "x": 34.2,
+        "y": 209.96,
+        "width": 30.48,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Air iS a",
+      "normalized_text": "Air iS a",
+      "position": {
+        "x": 96.69,
+        "y": 209.96,
+        "width": 18.63,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "t00.",
+      "normalized_text": "t00.",
+      "position": {
+        "x": 147.66,
+        "y": 210.64,
+        "width": 11.01,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Helium and air both have",
+      "normalized_text": "Helium and air both have",
+      "position": {
+        "x": 34.37,
+        "y": 228.76,
+        "width": 70.78,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "But helium has less than air does.",
+      "normalized_text": "But helium has less than air does.",
+      "position": {
+        "x": 34.37,
+        "y": 246.71,
+        "width": 129.54,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "144 Big ldea 5 • Week 3",
+      "normalized_text": "144 Big Idea 5 • Week 3",
+      "position": {
+        "x": 15.07,
+        "y": 262.96,
+        "width": 42.16,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•",
+      "normalized_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•",
+      "position": {
+        "x": 128.86,
+        "y": 262.96,
+        "width": 66.89,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_146_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 155.78,
+      "y_mm": 1.86,
+      "width_mm": 51.65,
+      "height_mm": 271.93,
+      "coverage_ratio": 0.243
+    },
+    {
+      "region_id": "IMG_146_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 13.89,
+      "y_mm": 24.04,
+      "width_mm": 113.62,
+      "height_mm": 24.38,
+      "coverage_ratio": 0.048
+    },
+    {
+      "region_id": "IMG_146_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 14.39,
+      "y_mm": 57.74,
+      "width_mm": 130.89,
+      "height_mm": 38.1,
+      "coverage_ratio": 0.086
+    },
+    {
+      "region_id": "IMG_146_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 32.85,
+      "y_mm": 112.6,
+      "width_mm": 153.07,
+      "height_mm": 58.42,
+      "coverage_ratio": 0.155
+    },
+    {
+      "region_id": "IMG_146_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 34.2,
+      "y_mm": 205.9,
+      "width_mm": 124.46,
+      "height_mm": 15.24,
+      "coverage_ratio": 0.033
+    }
+  ]
+}

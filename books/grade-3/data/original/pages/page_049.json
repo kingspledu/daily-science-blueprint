@@ -1,0 +1,465 @@
+{
+  "page_id": "PAGE_049",
+  "page_number": 49,
+  "printed_page": "47",
+  "unit_id": "UNIT_002",
+  "big_idea_number": 2,
+  "week_number": 5,
+  "day_number": 3,
+  "section_id": "SEC_BI2_W5_VISUAL_LITERACY",
+  "page_type": "unit_review_assessment",
+  "pedagogical_purpose": "Big Idea 2 Week 5 Unit Review — Visual Literacy",
+  "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+  "source_image": "assets/original_pages/page_049.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.127
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "9쬬LY SCieo",
+      "normalized_text": "9쬬LY Science",
+      "position": {
+        "x": 166.57,
+        "y": 21.16,
+        "width": 22.85,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "BiS",
+      "normalized_text": "BiS",
+      "position": {
+        "x": 167.92,
+        "y": 32.33,
+        "width": 21.16,
+        "height": 11.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Unit Visual Literacy",
+      "normalized_text": "Unit Visual Literacy",
+      "position": {
+        "x": 18.45,
+        "y": 38.42,
+        "width": 54.51,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 2",
+      "normalized_text": "Idea 2",
+      "position": {
+        "x": 168.77,
+        "y": 43.84,
+        "width": 19.64,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Review Burrs and Fur",
+      "normalized_text": "Review Burrs and Fur",
+      "position": {
+        "x": 13.71,
+        "y": 45.53,
+        "width": 78.37,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Some plants make seeds that have little hooks.",
+      "normalized_text": "Some plants make seeds that have little hooks.",
+      "position": {
+        "x": 22.01,
+        "y": 66.18,
+        "width": 108.5,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "These hooks can attach t0 animals passing by. Barley",
+      "normalized_text": "These hooks can attach t0 animals passing by. Barley",
+      "position": {
+        "x": 13.03,
+        "y": 72.61,
+        "width": 123.4,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "W矍矍` 5",
+      "normalized_text": "W矍矍` 5",
+      "position": {
+        "x": 169.44,
+        "y": 71.43,
+        "width": 20.14,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "is a type Of grass that distributes its seeds this way.",
+      "normalized_text": "is a type Of grass that distributes its seeds this way.",
+      "position": {
+        "x": 13.37,
+        "y": 78.87,
+        "width": 117.98,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Look at each picture below. Then write the letter of",
+      "normalized_text": "Look at each picture below. Then write the letter of",
+      "position": {
+        "x": 19.81,
+        "y": 91.9,
+        "width": 114.77,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "the caption that matches that picture.",
+      "normalized_text": "the caption that matches that picture.",
+      "position": {
+        "x": 19.3,
+        "y": 98.34,
+        "width": 84.64,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "How BarIey Distributes lts Seeds",
+      "normalized_text": "How BarIey Distributes lts Seeds",
+      "position": {
+        "x": 70.93,
+        "y": 108.83,
+        "width": 65.68,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "0",
+      "normalized_text": "0",
+      "position": {
+        "x": 173.17,
+        "y": 209.54,
+        "width": 4.4,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "a. The d09 scratches and sheds the seeds.",
+      "normalized_text": "a. The d09 scratches and sheds the seeds.",
+      "position": {
+        "x": 35.21,
+        "y": 232.05,
+        "width": 100.04,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "b. The d09 rubs against the grass.",
+      "normalized_text": "b. The d09 rubs against the grass.",
+      "position": {
+        "x": 34.87,
+        "y": 241.36,
+        "width": 80.41,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "c. Seeds land on the ground and later 9℃w into new plants.",
+      "normalized_text": "c. Seeds land on the ground and later grow into new plants.",
+      "position": {
+        "x": 35.38,
+        "y": 250.5,
+        "width": 141.34,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "d. Barley seeds attach themselves to the dog's fur.",
+      "normalized_text": "d. Barley seeds attach themselves to the dog's fur.",
+      "position": {
+        "x": 34.7,
+        "y": 259.8,
+        "width": 118.15,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "position": {
+        "x": 13.2,
+        "y": 274.02,
+        "width": 67.37,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "47",
+      "normalized_text": "47",
+      "position": {
+        "x": 190.09,
+        "y": 273.68,
+        "width": 4.23,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_049_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 154.04,
+      "y_mm": 12.19,
+      "width_mm": 52.98,
+      "height_mm": 68.55,
+      "coverage_ratio": 0.058
+    },
+    {
+      "region_id": "IMG_049_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 12.86,
+      "y_mm": 34.19,
+      "width_mm": 114.94,
+      "height_mm": 24.54,
+      "coverage_ratio": 0.045
+    },
+    {
+      "region_id": "IMG_049_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 13.03,
+      "y_mm": 66.18,
+      "width_mm": 123.4,
+      "height_mm": 18.28,
+      "coverage_ratio": 0.036
+    },
+    {
+      "region_id": "IMG_049_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 107.32,
+      "y_mm": 115.43,
+      "width_mm": 85.31,
+      "height_mm": 40.96,
+      "coverage_ratio": 0.056
+    },
+    {
+      "region_id": "IMG_049_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 18.11,
+      "y_mm": 117.63,
+      "width_mm": 83.62,
+      "height_mm": 38.76,
+      "coverage_ratio": 0.052
+    },
+    {
+      "region_id": "IMG_049_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 17.6,
+      "y_mm": 176.02,
+      "width_mm": 174.18,
+      "height_mm": 39.94,
+      "coverage_ratio": 0.112
+    }
+  ]
+}

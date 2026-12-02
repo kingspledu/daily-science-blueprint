@@ -1,0 +1,756 @@
+{
+  "book_id": "BOOK_002",
+  "unit_id": "UNIT_002",
+  "title": "Big Idea 2: Plants and animals look a lot like their parents.",
+  "start_page": 27,
+  "end_page": 50,
+  "page_count": 24,
+  "vocabulary_blocks": [
+    {
+      "page_id": "PAGE_027",
+      "week": 1,
+      "day": 1,
+      "text": "mammals"
+    },
+    {
+      "page_id": "PAGE_027",
+      "week": 1,
+      "day": 1,
+      "text": "warmblooded"
+    },
+    {
+      "page_id": "PAGE_027",
+      "week": 1,
+      "day": 1,
+      "text": "animals with"
+    },
+    {
+      "page_id": "PAGE_027",
+      "week": 1,
+      "day": 1,
+      "text": "a backbone and"
+    },
+    {
+      "page_id": "PAGE_027",
+      "week": 1,
+      "day": 1,
+      "text": "hair fur"
+    },
+    {
+      "page_id": "PAGE_027",
+      "week": 1,
+      "day": 1,
+      "text": "related"
+    },
+    {
+      "page_id": "PAGE_027",
+      "week": 1,
+      "day": 1,
+      "text": "in the same"
+    },
+    {
+      "page_id": "PAGE_027",
+      "week": 1,
+      "day": 1,
+      "text": "family"
+    },
+    {
+      "page_id": "PAGE_028",
+      "week": 1,
+      "day": 2,
+      "text": "pack"
+    },
+    {
+      "page_id": "PAGE_028",
+      "week": 1,
+      "day": 2,
+      "text": "a group Of certain"
+    },
+    {
+      "page_id": "PAGE_028",
+      "week": 1,
+      "day": 2,
+      "text": "animals that live"
+    },
+    {
+      "page_id": "PAGE_028",
+      "week": 1,
+      "day": 2,
+      "text": "together"
+    },
+    {
+      "page_id": "PAGE_028",
+      "week": 1,
+      "day": 2,
+      "text": "traits"
+    },
+    {
+      "page_id": "PAGE_028",
+      "week": 1,
+      "day": 2,
+      "text": "features Of"
+    },
+    {
+      "page_id": "PAGE_028",
+      "week": 1,
+      "day": 2,
+      "text": "something"
+    },
+    {
+      "page_id": "PAGE_029",
+      "week": 1,
+      "day": 3,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_029",
+      "week": 1,
+      "day": 3,
+      "text": "kits"
+    },
+    {
+      "page_id": "PAGE_029",
+      "week": 1,
+      "day": 3,
+      "text": "baby foxes"
+    },
+    {
+      "page_id": "PAGE_029",
+      "week": 1,
+      "day": 3,
+      "text": "pups"
+    },
+    {
+      "page_id": "PAGE_029",
+      "week": 1,
+      "day": 3,
+      "text": "baby wolves"
+    },
+    {
+      "page_id": "PAGE_030",
+      "week": 1,
+      "day": 4,
+      "text": "fox"
+    },
+    {
+      "page_id": "PAGE_030",
+      "week": 1,
+      "day": 4,
+      "text": "fox"
+    },
+    {
+      "page_id": "PAGE_030",
+      "week": 1,
+      "day": 4,
+      "text": "fox"
+    },
+    {
+      "page_id": "PAGE_030",
+      "week": 1,
+      "day": 4,
+      "text": "fox"
+    },
+    {
+      "page_id": "PAGE_033",
+      "week": 2,
+      "day": 2,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_033",
+      "week": 2,
+      "day": 2,
+      "text": "citrus"
+    },
+    {
+      "page_id": "PAGE_033",
+      "week": 2,
+      "day": 2,
+      "text": "fruits with thick"
+    },
+    {
+      "page_id": "PAGE_033",
+      "week": 2,
+      "day": 2,
+      "text": "rinds that are"
+    },
+    {
+      "page_id": "PAGE_033",
+      "week": 2,
+      "day": 2,
+      "text": "sweet or SOur"
+    },
+    {
+      "page_id": "PAGE_033",
+      "week": 2,
+      "day": 2,
+      "text": "citrus"
+    },
+    {
+      "page_id": "PAGE_033",
+      "week": 2,
+      "day": 2,
+      "text": "trait"
+    },
+    {
+      "page_id": "PAGE_034",
+      "week": 2,
+      "day": 3,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_034",
+      "week": 2,
+      "day": 3,
+      "text": "variety"
+    },
+    {
+      "page_id": "PAGE_034",
+      "week": 2,
+      "day": 3,
+      "text": "a kind “ type"
+    },
+    {
+      "page_id": "PAGE_034",
+      "week": 2,
+      "day": 3,
+      "text": "of something"
+    },
+    {
+      "page_id": "PAGE_035",
+      "week": 2,
+      "day": 4,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_035",
+      "week": 2,
+      "day": 4,
+      "text": "speaes"
+    },
+    {
+      "page_id": "PAGE_035",
+      "week": 2,
+      "day": 4,
+      "text": "a group of living"
+    },
+    {
+      "page_id": "PAGE_035",
+      "week": 2,
+      "day": 4,
+      "text": "things that have"
+    },
+    {
+      "page_id": "PAGE_035",
+      "week": 2,
+      "day": 4,
+      "text": "many traits in"
+    },
+    {
+      "page_id": "PAGE_035",
+      "week": 2,
+      "day": 4,
+      "text": "common"
+    },
+    {
+      "page_id": "PAGE_035",
+      "week": 2,
+      "day": 4,
+      "text": "varieties"
+    },
+    {
+      "page_id": "PAGE_035",
+      "week": 2,
+      "day": 4,
+      "text": "specles"
+    },
+    {
+      "page_id": "PAGE_037",
+      "week": 3,
+      "day": 1,
+      "text": "offspring"
+    },
+    {
+      "page_id": "PAGE_037",
+      "week": 3,
+      "day": 1,
+      "text": "animals or plants"
+    },
+    {
+      "page_id": "PAGE_037",
+      "week": 3,
+      "day": 1,
+      "text": "that come from"
+    },
+    {
+      "page_id": "PAGE_037",
+      "week": 3,
+      "day": 1,
+      "text": "parents"
+    },
+    {
+      "page_id": "PAGE_037",
+      "week": 3,
+      "day": 1,
+      "text": "resemble"
+    },
+    {
+      "page_id": "PAGE_037",
+      "week": 3,
+      "day": 1,
+      "text": "to look very much,"
+    },
+    {
+      "page_id": "PAGE_037",
+      "week": 3,
+      "day": 1,
+      "text": "but not exactly,"
+    },
+    {
+      "page_id": "PAGE_037",
+      "week": 3,
+      "day": 1,
+      "text": "like something else"
+    },
+    {
+      "page_id": "PAGE_037",
+      "week": 3,
+      "day": 1,
+      "text": "pointy ears"
+    },
+    {
+      "page_id": "PAGE_039",
+      "week": 3,
+      "day": 3,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_039",
+      "week": 3,
+      "day": 3,
+      "text": "behave"
+    },
+    {
+      "page_id": "PAGE_039",
+      "week": 3,
+      "day": 3,
+      "text": "to act a certain"
+    },
+    {
+      "page_id": "PAGE_039",
+      "week": 3,
+      "day": 3,
+      "text": "way"
+    },
+    {
+      "page_id": "PAGE_042",
+      "week": 4,
+      "day": 1,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_042",
+      "week": 4,
+      "day": 1,
+      "text": "farmed"
+    },
+    {
+      "page_id": "PAGE_042",
+      "week": 4,
+      "day": 1,
+      "text": "grown on a farm"
+    },
+    {
+      "page_id": "PAGE_043",
+      "week": 4,
+      "day": 2,
+      "text": "sour, large,"
+    },
+    {
+      "page_id": "PAGE_044",
+      "week": 4,
+      "day": 3,
+      "text": "Vocabula『y"
+    },
+    {
+      "page_id": "PAGE_044",
+      "week": 4,
+      "day": 3,
+      "text": "crops"
+    },
+    {
+      "page_id": "PAGE_044",
+      "week": 4,
+      "day": 3,
+      "text": "foods “ plants"
+    },
+    {
+      "page_id": "PAGE_044",
+      "week": 4,
+      "day": 3,
+      "text": "that are planted"
+    },
+    {
+      "page_id": "PAGE_044",
+      "week": 4,
+      "day": 3,
+      "text": "and used"
+    },
+    {
+      "page_id": "PAGE_045",
+      "week": 4,
+      "day": 4,
+      "text": "Vocabu/a『y"
+    },
+    {
+      "page_id": "PAGE_045",
+      "week": 4,
+      "day": 4,
+      "text": "seedless"
+    },
+    {
+      "page_id": "PAGE_045",
+      "week": 4,
+      "day": 4,
+      "text": "without seeds"
+    },
+    {
+      "page_id": "PAGE_048",
+      "week": 5,
+      "day": 2,
+      "text": "crops"
+    },
+    {
+      "page_id": "PAGE_048",
+      "week": 5,
+      "day": 2,
+      "text": "trait"
+    },
+    {
+      "page_id": "PAGE_048",
+      "week": 5,
+      "day": 2,
+      "text": "varieties"
+    },
+    {
+      "page_id": "PAGE_048",
+      "week": 5,
+      "day": 2,
+      "text": "resemble"
+    },
+    {
+      "page_id": "PAGE_048",
+      "week": 5,
+      "day": 2,
+      "text": "specles"
+    },
+    {
+      "page_id": "PAGE_048",
+      "week": 5,
+      "day": 2,
+      "text": "offspring"
+    },
+    {
+      "page_id": "PAGE_048",
+      "week": 5,
+      "day": 2,
+      "text": "behave"
+    },
+    {
+      "page_id": "PAGE_048",
+      "week": 5,
+      "day": 2,
+      "text": "pups"
+    },
+    {
+      "page_id": "PAGE_049",
+      "week": 5,
+      "day": 3,
+      "text": "kit"
+    },
+    {
+      "page_id": "PAGE_050",
+      "week": 5,
+      "day": 4,
+      "text": "口。r圊"
+    },
+    {
+      "page_id": "PAGE_050",
+      "week": 5,
+      "day": 4,
+      "text": "口。r團"
+    },
+    {
+      "page_id": "PAGE_050",
+      "week": 5,
+      "day": 4,
+      "text": "口。r예"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE_027",
+      "page_number": 27,
+      "printed_page": "25",
+      "week_number": 1,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 41,
+      "full_text": "SCiet, Weekly Question 41 Day What's the difference 1 Idea between a fox and a wolf? A fox and a wolf are both mammals. WEEK 1 They look a little bit alike. They both have furry coats, bushy tails, and long noses. They both have claws and sharp teeth. But these tWO animals are not related. Vocabulary mammals wolf fox warmblooded A. Read each question. Write yes or no. animals with a backbone and 1. DO mammals have hair? hair fur 2. Do mammals lay eggs? related in the same 3. DO mammals have a backbone? family 8. Read each question. Circle the correct answer. 1. What do wolves and foxes have in common? furry coats sharp teeth claws all of these 2. Which pair Of words name two things that are related? fox, wolf brother, sister teacher, student #09, cat ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 25"
+    },
+    {
+      "page_id": "PAGE_028",
+      "page_number": 28,
+      "printed_page": "26",
+      "week_number": 1,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 39,
+      "full_text": "SCiet, Weekly Question BiS Day What's the difference 2 between a fox and a wolf? Idea 2 Wolves have certain traits. For example, wolves WEEK 1 grow very large. An adult wolf can weigh 140 pounds and be over 3 feet tall. Wolves live in packs, or groups, of 6 to 10 wolves. Foxes have different traits. They don't grow very Vocabulary pack large. A fox can 0시y weigh up to 30 pounds. It grows a group Of certain to be about 1 foot tall. Foxes live by themselves. animals that live together A. L00k at the chart below. Fill in the missing traits. traits features Of something WoIf Fox Weight 140 pounds Height 1 foot tall B. Complete each sentence. Write wolf or fox. 1. A lives alone. can weigh 140 pounds. 2. A pack can have 8 animals in it. 4. An adult is about 1 foot tall. 26 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_029",
+      "page_number": 29,
+      "printed_page": "27",
+      "week_number": 1,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 39,
+      "full_text": "Science Weekly Question Day What's the difference Idea between a fox and a wolf? Wolves have babies called pups. Foxes have babies called kits. A pup can be gray, brown, white, or black. W矍國蟹 1 A kit can be red, silver, gray, or white. Pups look like little wolves. Kits look like little foxes. The babies look a lot like their parents. VocabuIa『y kits baby foxes A. LOOk at the pictures. Complete each sentence. pups Then color the pictures. baby wolves pup kit 1. A baby wolf is called a 2. A baby fox is called a 8. Read each question. Circle the correct answer. 1. Which color can a kit NOT be? red brown white gray 2. Which color can a pup NOT be? white gray black red ØTaIk What are names for other baby animals? Name as many as you can. @ Evan-Moor Corp. • EMC 6872 • Daily Science 27"
+    },
+    {
+      "page_id": "PAGE_030",
+      "page_number": 30,
+      "printed_page": "28",
+      "week_number": 1,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 30,
+      "full_text": "Science Weekly Question Day What's the difference Idea 2 between a fox and a wolf? Baby wolves act like wolves. Baby foxes act like WEEK 1 foxes. Every wolf and every fox will always be like other wolves and foxes. But a wolf and a fox will always be different from one another. Being different gives them each a better chance of living in the wild. They don't have to fight each other for food or places to sleep. A. Think about what you have learned about wolves and foxes. Use what you know to choose the animal that each sentence tells about. Circle your answer. 1. I liketo live with other animals like me. wolf fox wolf fox 2. I can fit inside small spaces. 3. I like to hunt big animals. wolf fox 4. I am shy around other animals. wolf fox B. Write one way a wolf and a fox are different. Then tell how these different traits help each animal survive. 28 Daily Science • EMC 6872 • @ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_031",
+      "page_number": 31,
+      "printed_page": "29",
+      "week_number": 1,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 28,
+      "full_text": "Science Weekly Question BiS Day What's the difference between a fox and a wolf? Idea A. Complete each sentence. Use the words in the box. kit traits pup related 1. The Of an animal describe how it lOOks and acts. 2. A baby fox is called a 3. Wolves and foxes are not 4. A is a baby wolf. B. Draw lines to match the traits to the animal they 90 with. Some traits might 90 with bOth animals. • weighs 30 pounds wolf • lives in a pack iS a mammal • grows 3 feet tall fOX • has kits • has pups • has a long nose and furry tail ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 29"
+    },
+    {
+      "page_id": "PAGE_032",
+      "page_number": 32,
+      "printed_page": "30",
+      "week_number": 2,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 27,
+      "full_text": ",øOY $Ci하. Weekly Question BiS Day Why can't an apple tree Idea grow oranges? Apples and oranges have SOme common traits. WEEK Both are fruits that grow on trees. BOth can be sweet or a little sour. BOth have seeds. But apples and oranges have many different traits. Apples are red, green, or yellow. But oranges are always orange. AISO, apples can grow in cold weather, while oranges need warm weather to grow. A. Fill in this chart. Write yes or no if the fruit has the trait. Apple Orange Grows on trees Comes in many COIors Grows in cold weather Has seeds B. TeII one more way that apples and oranges are alike and one more way that they are different. Alike: Different: 30 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_033",
+      "page_number": 33,
+      "printed_page": "31",
+      "week_number": 2,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 44,
+      "full_text": "Science Weekly Question Day Why can't an apple tree Idea 2 grow oranges? Oranges are part of the citrus family. They are WEEK related to limes, lemons, and grapefruits. Fruit from an orange tree can mix with fruit from a grapefruit tree. neW fruit iS a cross between an orange and a grapefruit. It is called an orangelo! VocabuIa『y citrus Orange Grapefruit Orange10 fruits with thick rinds that are orange Skin yellow skin yellow skin sweet or SOur easy to hard to easy to pull apart pull apart pull apart sweet sour sweet A. LOOk at the chart. Answer the questions. 1. What iS one trait an orangelo shares with an orange? 2. What is one trait an orangelo shares with a grapefruit? B. Complete the sentences. Use the words in the box. citrus 1. An orange iS a fruit. trait 2. One Of oranges is thick skin. 3. Fruits from different trees can mi)(. ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science"
+    },
+    {
+      "page_id": "PAGE_034",
+      "page_number": 34,
+      "printed_page": "32",
+      "week_number": 2,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 29,
+      "full_text": "Science Weekly Question Day Why can't an apple tree Idea 2 grow oranges? While oranges, lemons, and Other citrus fruits are WEEK closely related, they are still different kinds of fruit. 새 apples, however, are the same kind of fruit. Apples have 0시y slightly different traits from one another. The different kinds of apples are called varieties. VocabuIa『y variety a kind “ type Look at the different varieties of apples. Read about of something each one. C010r the apples. Then answer the questions. Granny Smith: green, sour, 900d for baking red, very juicy, sweet, crisp GoIden Delicious: yellow, very sweet, bruises easily 1. Which variety is red and crispy? 2. Which variety would be 900d to make pie? 3. Which variety makes 900d juice? 4. Which variety might be bad for carrying in your backpack? 32 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_035",
+      "page_number": 35,
+      "printed_page": "33",
+      "week_number": 2,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 35,
+      "full_text": "Science Weekly Question Day Why can't an apple tree grow oranges? Idea Just as a WOlf and a fOX are not related, an orange WEEK 2 tree and an apple tree are not related. The tWO fruits are different species. This means that fruit from an orange tree cannot 얡OW on an apple tree. VocabuIa『y A. Complete the sentences. Circle the correct answer. speaes a group of living 1. Oranges and apples are different things that have many traits in citrus varieties common specles 2. Different species do NOT have many of the same traits fruits animals 8. Look at the pictures. Use the words from the box to fill in the blanks. varieties specles 1. These are different of apples. 2. These are different offruit. ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 33"
+    },
+    {
+      "page_id": "PAGE_036",
+      "page_number": 36,
+      "printed_page": "34",
+      "week_number": 2,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 26,
+      "full_text": "Science Weekly Question BiS Day Why can't an apple tree grow oranges? Idea A. Complete each sentence. Use the words in the box. WEEK citrus specles varieties 1. A red apple and a green apple are the same 2. Lemons and limes are fruits. 3. Fruit from a tree cannot 9 row on an apple tree. 4. Sweet and sour apples are different of apples. B. Write one trait that an apple and an orange share. Then, for each fruit, write one trait that is NOT shared. Oranges Apples Both 34 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_037",
+      "page_number": 37,
+      "printed_page": "35",
+      "week_number": 3,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 35,
+      "full_text": "9쬬LY Science Weekly Question BiS Day How can a spotted cat Idea 2 1 have striped kittens? When an animal has offspring, or babies, they are WEEK 3 always the same kind of animal as the parent. A d09 has puppies and a cat has kittens. MOSt young animals resemble their parents. They look like the animal they will grow up to be. Vocabulary offspring A. LOOk at the picture. Circle the kitten that most animals or plants that come from resembles its mother. parents resemble to look very much, but not exactly, like something else B. L00k at the picture again. ln what ways do all of the kittens resemble their mother? Circle your answers. same COlor four legs pointy ears same SlZe C. Read each question. Write the answer. 1. What are baby cats called? 2. What are baby dogs called? 3. What is any baby animal called? ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 35"
+    },
+    {
+      "page_id": "PAGE_038",
+      "page_number": 38,
+      "printed_page": "36",
+      "week_number": 3,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 21,
+      "full_text": "Weekly Question Day How can a spotted cat 2 have striped kittens? Offspring receive some traits f℃m their father and WEEK 3 some from their mother. So, offspring look a little like each parent. But different kittens with the same parents may not look like each other. That's because each kitten gets different traits from each parent. LOOk at the picture. Then read each sentence. Write yes or no. 1. BOth cats have spots on their fur. 2. The cats have hair that is the same length. 3. One cat is larger than the other. 4. One cat has a fluffy tail. ØTaIk lmagine that the cats in the picture above came from the same parents. What do you think the parents look like? Tell your partner. 36 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_039",
+      "page_number": 39,
+      "printed_page": "37",
+      "week_number": 3,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 29,
+      "full_text": "Science Weekly Question Day How can a spotted cat 3 have striped kittens? Idea 2 Offspring are not always exactly like their parents. WEEK 3 They might grow to be bigger or smaller than their parents. They may run faster or jump higher. Offspring may behave differently, t00. For example, they may be more brave or more quiet than their parents. VocabuIa『y behave A. Complete the sentence. Write the missing word. to act a certain way An animal may look and differently than its parents. B. Look at the kittens. Then read the traits in the box. Under each kitten, write the traits that tell how the kitten is behaving. playful friendly shy calm scared silly ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 37"
+    },
+    {
+      "page_id": "PAGE_040",
+      "page_number": 40,
+      "printed_page": "38",
+      "week_number": 3,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 25,
+      "full_text": "Science Weekly Question Day , How can a spotted cat 4 have striped kittens? Idea When parents give traits to their offspring, the traits WEEK 3 may mix in different ways. lmagine a mother cat with fluffy striped fur and a father cat with short spotted fur. Their babies could have fluffy striped fur, fluffy spotted fur, short striped fur, or short spotted fur! A. LOOk at the pictures. Then answer the questions. 1. Which trait did the kitten get from its mother? Circle it. long fur short tail stripes short fur long tail spots 2. Which traits did the kitten get from its father? Circle them. long fur short tail stripes short fur long tail spots 8. Draw another kitten that could come from the mother and father above. 38 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_041",
+      "page_number": 41,
+      "printed_page": "39",
+      "week_number": 3,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 28,
+      "full_text": "9쬬IY Science Weekly Question BiS Day How can a spotted cat 5 have striped kittens? Idea A. Complete the paragraph. Use the words in the box. WEEK 3 behave resemble traits Brothers and sisters their parents and each other. They share many Of the same . But they may differently than their parents. B. Draw lines from the kitten to the traits it received from each parent. Mother's Traits Father's Traits short fur • long fur long, skinny face • • round, flat face short tail • long tail stripes • spots ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 39"
+    },
+    {
+      "page_id": "PAGE_042",
+      "page_number": 42,
+      "printed_page": "40",
+      "week_number": 4,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 31,
+      "full_text": "Science Weekly Question DaYD Why don't all grapes 1 have seeds? Idea All fruit that we eat tOday once started out as wild WEEK 4 fruit. Wild grapes had different traits than grapes 9℃wn on farms today. Most wild grapes were smaller than farmed grapes. Wild grapes had more seeds. They were more sour, t00. VocabuIa『y farmed A. Complete the sentence. Write the word. grown on a farm Wild grapes and grapes have different traits. B. Fill in the chart. Use the words in the box. sweet SOUr small many few Wild grapes Farmed grapes Number of seeds Size of grapes Taste 40 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_043",
+      "page_number": 43,
+      "printed_page": "41",
+      "week_number": 4,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 29,
+      "full_text": "$Ci하 Weekly Question Day Why don't all grapes 2 have seeds? Idea When farmers started planting grapes, they took WEEK 4 seeds from the biggest and sweetest wild grapes. Some Of the new grapes that grew were small or sour, but others were big and sweet. Some Of the grapes even had fewer seeds. People liked those grapes. So farmers planted those big, sweet grapes again and again. A. Read each question. Fill in the bubble next to the correct answer. 1. Why do you think farmers wanted to plant big, sweet grapes? ㉦ They wanted to learn how to grow grapes. ㉭ They liked t0 eat bigger, sweeter grapes. 2. Why do you think farmers chose grapes with fewer seeds? ㉦ The grapes with fewer seeds were easier to eat. ㉭ The seeds made people sick. B. Look at the grapes. Circle the ones you think farmers would want to grow again. SOUr, small, sweet, large, sour, large, full of seeds few seeds full of seeds ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science"
+    },
+    {
+      "page_id": "PAGE_044",
+      "page_number": 44,
+      "printed_page": "42",
+      "week_number": 4,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 30,
+      "full_text": "9•``乶 Science Weekly Question Day Why don't all grapes 3 have seeds? Idea 2 By planting the seeds from the best grapes from WEEK 4 each over and over again, farmers created new crops. These new grapes didn't have any of the traits of wild grapes. Farmers 한OW Other crops besides grapes. Corn, Vocabula『y crops wheat, and bananas are a few Of the crops that are foods “ plants grown farms. that are planted and used A. Complete the sentences. Use the words in the box. crops grapes 1. Farmers kept the that grew big and sweet. 2. Farmers 9 row new SO that people have many kinds of food to eat. B. LOOk at the pictures below. Which ones are crops? Circle them. C. Name one more crop that farmers grow. 42 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_045",
+      "page_number": 45,
+      "printed_page": "43",
+      "week_number": 4,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 27,
+      "full_text": "Science Weekly Question BiS Day Why don't all grapes 4 have seeds? Idea 2 Farmers grow crops of different grapes for different WEEK 4 reasons. They grow grapes that are big and juicy for grape juice. They grow grapes that keep well to make raisins. Farmers can even grow grapes that are seedless, because people like not having to spit out the seeds! Vocabu/a『y seedless without seeds A. Write the traits that each kind of grape might need to make jelly or raisins. Choose from the box below. seedless easy to dry lots of sugar strong skin Grapes for jelly: Grapes for raisins: B. Pretend you are a farmer growing a new fruit crop. What traits would you want your fruit to have? Name the fruit and describe its traits. Then draw a picture Of your fruit. Fruit: Traits I would choo뚀: @ Evan-Moor Corp. • EMC 6872 • Daily Science 43"
+    },
+    {
+      "page_id": "PAGE_046",
+      "page_number": 46,
+      "printed_page": "44",
+      "week_number": 4,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 24,
+      "full_text": "9쬬`Y Weekly Question Day Why don't all grapes 5 have seeds? Idea 2 A. Complete each sentence. Circle your answer. WEEK 4 1. common 다OP use iS books corn chickens 2. OnIy grapes can be seedless. sweet wild farmed 3. Being sour or sweet iS an example Of a trait farm crop 8. L00k at the pictures of grapes below. Write tWO traits each grape has. 44 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_047",
+      "page_number": 47,
+      "printed_page": "45",
+      "week_number": 5,
+      "day_number": 1,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 33,
+      "full_text": "Science BiS Unit Comprehension Revie PIants and AnimaIs Idea 2 Read each question. Fill in the bubble next to the WEEK 5 correct answer. 1. What is true about a fox and a wolf? ㉦ They are alike in every way. ㉭ They have different traits. ㉢ They play together. 2. Why can't oranges grow on an apple tree? ㉦ Apples and oranges are different species. ㉭ There are t00 many varieties Of oranges. ㉢ Oranges are t00 sweet. 3. Why don't kittens look exactly like their parents? ㉦ because kittens want to lOOk different from other cats ㉭ because offspring never resemble their parents ㉢ because kittens get a mix Of traits from each parent 4. Where do offspring get their traits? ㉦ 0시y from their mother ㉭ mostly from their father ㉢ from both parents 5. A farmer wants to grow grapes that people will buy for eating. Which trait might he choo뚀 for his crop? ㉦ grapes that are dry ㉭ grapes that are seedless ㉢ grapes that taste sour ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 45"
+    },
+    {
+      "page_id": "PAGE_048",
+      "page_number": 48,
+      "printed_page": "46",
+      "week_number": 5,
+      "day_number": 2,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 38,
+      "full_text": "9•11, Science Unit Vocabulary Review Crossword PuzzIe Idea 2 Use the words in the box and the clues below to solve the puzzle. WEEK 5 2 3 crops trait 4 5 6 varieties resemble specles offspring 7 behave pups 8 DOWN ACROSS 1. plants that are farmed 3. Kits 9 rown-up foxes. 2. to act a certain way 4. baby wolves 5. All citrus fruits are the 7. Apples come in different same 8. young animals or plants 6. Fur color is an example Of 46 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_049",
+      "page_number": 49,
+      "printed_page": "47",
+      "week_number": 5,
+      "day_number": 3,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 23,
+      "full_text": "鬱•i`乶 Science BiS Unit Visual Literacy Idea 2 Review Parents and Offspring Draw a line to match each parent with its offspring. Use the words in the box to write the name Of the offspring. WEEK 5 kitten apples grapes pups oranges kit Parent Offspring cat apple tree 2/4. wolf 9 orange fox grapevlne ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 47"
+    },
+    {
+      "page_id": "PAGE_050",
+      "page_number": 50,
+      "printed_page": "48",
+      "week_number": 5,
+      "day_number": 4,
+      "page_type": "unit_review_hands_on",
+      "layout_id": "TPL_HANDS_ON_ACTIVITY",
+      "text_block_count": 38,
+      "full_text": "Science Unit Hands-on Activity Revie lnvent a Pet Idea 2 You know that two different species can't make offspring together. But what if they could? lmagine that you could WEEK 5 invent a new pet. What animals would you choose for its parents? What would your new pet look like? What You Need 1. Pick tWO animals to be the ' parents\" Of your new pet. Write 3 traits for each animal. • a 6-sided die 2. RoII the die. Match the number the die My Pet's Name: to the chart for animal A. Circle that trait. ROll again and circle another trait. Repeat the process for animal B. 3. The traits you circled are the traits for your new pet. Copy them into the bottom chart and then draw a picture Of your new pet in the box. Don't forget to name it! AnimaI A's Traits Animal B's Traits 口。r圊 1 口。r圊 1. 口。r團 2 口。r團 2. 口。r예 3 口。r예 3. My New Pet's Traits 48 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    }
+  ]
+}

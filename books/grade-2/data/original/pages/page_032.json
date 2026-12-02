@@ -1,0 +1,607 @@
+{
+  "page_id": "PAGE_032",
+  "page_number": 32,
+  "printed_page": "30",
+  "unit_id": "UNIT_002",
+  "big_idea_number": 2,
+  "week_number": 2,
+  "day_number": 1,
+  "section_id": "SEC_BI2_W2_D1",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 2 Week 2 Day 1 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_032.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.156
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": ",øOY $Ci하.",
+      "normalized_text": ",øOY $Ci하.",
+      "position": {
+        "x": 168.94,
+        "y": 23.02,
+        "width": 24.88,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "WeekIy Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 38.93,
+        "y": 36.22,
+        "width": 37.92,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "BiS",
+      "normalized_text": "BiS",
+      "position": {
+        "x": 170.46,
+        "y": 34.19,
+        "width": 20.99,
+        "height": 11.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day Why can't an apple tree",
+      "normalized_text": "Day Why can't an apple tree",
+      "position": {
+        "x": 17.44,
+        "y": 42.65,
+        "width": 115.61,
+        "height": 8.46,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea",
+      "normalized_text": "Idea",
+      "position": {
+        "x": 171.31,
+        "y": 45.7,
+        "width": 13.88,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "grow oranges?",
+      "normalized_text": "grow oranges?",
+      "position": {
+        "x": 38.59,
+        "y": 51.45,
+        "width": 58.23,
+        "height": 7.79,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Apples and oranges have SOme common traits.",
+      "normalized_text": "Apples and oranges have SOme common traits.",
+      "position": {
+        "x": 21.16,
+        "y": 70.07,
+        "width": 116.97,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK",
+      "normalized_text": "WEEK",
+      "position": {
+        "x": 171.98,
+        "y": 73.29,
+        "width": 15.57,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Both are fruits that grow on trees. BOth can be sweet",
+      "normalized_text": "Both are fruits that grow on trees. BOth can be sweet",
+      "position": {
+        "x": 13.03,
+        "y": 77.01,
+        "width": 130.68,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "or a little sour. BOth have seeds.",
+      "normalized_text": "or a little sour. BOth have seeds.",
+      "position": {
+        "x": 12.86,
+        "y": 84.12,
+        "width": 78.71,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "But apples and oranges have many different traits.",
+      "normalized_text": "But apples and oranges have many different traits.",
+      "position": {
+        "x": 21.84,
+        "y": 91.06,
+        "width": 124.25,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Apples are red, green, or yellow. But oranges are always",
+      "normalized_text": "Apples are red, green, or yellow. But oranges are always",
+      "position": {
+        "x": 12.7,
+        "y": 98.17,
+        "width": 139.14,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "orange. AISO, apples can 9℃w in cold weather, while",
+      "normalized_text": "orange. AISO, apples can grow in cold weather, while",
+      "position": {
+        "x": 12.86,
+        "y": 105.28,
+        "width": 130.0,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "oranges need warm weather tO 9[OW.",
+      "normalized_text": "oranges need warm weather to grow.",
+      "position": {
+        "x": 12.86,
+        "y": 112.55,
+        "width": 92.42,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. Fill in this chart. Write yes or no if the fruit has the trait.",
+      "normalized_text": "A. Fill in this chart. Write yes or no if the fruit has the trait.",
+      "position": {
+        "x": 19.13,
+        "y": 125.59,
+        "width": 127.12,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Apple",
+      "normalized_text": "Apple",
+      "position": {
+        "x": 86.84,
+        "y": 142.17,
+        "width": 13.88,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Orange",
+      "normalized_text": "Orange",
+      "position": {
+        "x": 125.09,
+        "y": 142.34,
+        "width": 17.27,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Grows on trees",
+      "normalized_text": "Grows on trees",
+      "position": {
+        "x": 28.1,
+        "y": 158.76,
+        "width": 35.21,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Comes in many COIors",
+      "normalized_text": "Comes in many COIors",
+      "position": {
+        "x": 28.1,
+        "y": 173.32,
+        "width": 50.44,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Grows in cold weather",
+      "normalized_text": "Grows in cold weather",
+      "position": {
+        "x": 28.1,
+        "y": 188.21,
+        "width": 52.14,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Has seeds",
+      "normalized_text": "Has seeds",
+      "position": {
+        "x": 28.27,
+        "y": 203.1,
+        "width": 22.85,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "B. TeII one more way that apples and oranges are alike",
+      "normalized_text": "B. TeII one more way that apples and oranges are alike",
+      "position": {
+        "x": 20.14,
+        "y": 223.25,
+        "width": 122.05,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "and one more way that they are different.",
+      "normalized_text": "and one more way that they are different.",
+      "position": {
+        "x": 26.07,
+        "y": 229.68,
+        "width": 93.27,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Alike:",
+      "normalized_text": "Alike:",
+      "position": {
+        "x": 32.16,
+        "y": 242.71,
+        "width": 13.54,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Different:",
+      "normalized_text": "Different:",
+      "position": {
+        "x": 32.5,
+        "y": 256.25,
+        "width": 23.87,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "30",
+      "normalized_text": "30",
+      "position": {
+        "x": 13.03,
+        "y": 275.88,
+        "width": 4.4,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 6872 • ㉢ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 6872 • ㉢ Evan-Moor Corp.",
+      "position": {
+        "x": 127.29,
+        "y": 275.88,
+        "width": 66.69,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_032_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 157.09,
+      "y_mm": 10.66,
+      "width_mm": 49.94,
+      "height_mm": 71.93,
+      "coverage_ratio": 0.058
+    },
+    {
+      "region_id": "IMG_032_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 12.36,
+      "y_mm": 36.56,
+      "width_mm": 129.33,
+      "height_mm": 24.37,
+      "coverage_ratio": 0.051
+    },
+    {
+      "region_id": "IMG_032_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 12.7,
+      "y_mm": 70.07,
+      "width_mm": 139.14,
+      "height_mm": 48.41,
+      "coverage_ratio": 0.108
+    },
+    {
+      "region_id": "IMG_032_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 25.73,
+      "y_mm": 134.9,
+      "width_mm": 134.74,
+      "height_mm": 78.03,
+      "coverage_ratio": 0.169
+    }
+  ]
+}

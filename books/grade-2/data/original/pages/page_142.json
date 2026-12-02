@@ -1,0 +1,467 @@
+{
+  "page_id": "PAGE_142",
+  "page_number": 142,
+  "printed_page": "140",
+  "unit_id": "UNIT_006",
+  "big_idea_number": 6,
+  "week_number": 4,
+  "day_number": 5,
+  "section_id": "SEC_BI6_W4_D5",
+  "page_type": "student_weekly_review",
+  "pedagogical_purpose": "Big Idea 6 Week 4 Day 5 cumulative weekly review and word-bank cloze",
+  "layout_id": "TPL_STUDENT_DAY_5",
+  "source_image": "assets/original_pages/page_142.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.095
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Day Weekly Question",
+      "normalized_text": "Day Weekly Question",
+      "position": {
+        "x": 17.44,
+        "y": 41.64,
+        "width": 59.42,
+        "height": 7.79,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "5 How does a compass work?",
+      "normalized_text": "5 How does a compass work?",
+      "position": {
+        "x": 21.67,
+        "y": 49.76,
+        "width": 124.59,
+        "height": 8.12,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. Complete the sentences. Use the words in the box.",
+      "normalized_text": "A. Complete the sentences. Use the words in the box.",
+      "position": {
+        "x": 18.62,
+        "y": 70.07,
+        "width": 120.69,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 4",
+      "normalized_text": "WEEK 4",
+      "position": {
+        "x": 171.64,
+        "y": 74.81,
+        "width": 20.48,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "compass core directions",
+      "normalized_text": "compass core directions",
+      "position": {
+        "x": 35.21,
+        "y": 82.6,
+        "width": 76.85,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. North, south, east, and west are the four",
+      "normalized_text": "1. North, south, east, and west are the four",
+      "position": {
+        "x": 25.39,
+        "y": 102.06,
+        "width": 109.01,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "maln",
+      "normalized_text": "maln",
+      "position": {
+        "x": 31.65,
+        "y": 116.28,
+        "width": 11.51,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. A",
+      "normalized_text": "2. A",
+      "position": {
+        "x": 24.71,
+        "y": 131.34,
+        "width": 10.5,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "is a tOOl that shows you",
+      "normalized_text": "is a tOOl that shows you",
+      "position": {
+        "x": 91.92,
+        "y": 131.51,
+        "width": 57.72,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "which way you are facing.",
+      "normalized_text": "which way you are facing.",
+      "position": {
+        "x": 31.15,
+        "y": 138.11,
+        "width": 63.48,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. The",
+      "normalized_text": "3. The",
+      "position": {
+        "x": 24.71,
+        "y": 154.36,
+        "width": 15.74,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "is the part of a compass",
+      "normalized_text": "is the part of a compass",
+      "position": {
+        "x": 97.5,
+        "y": 154.87,
+        "width": 59.42,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "that is a magnet.",
+      "normalized_text": "that is a magnet.",
+      "position": {
+        "x": 30.98,
+        "y": 161.47,
+        "width": 41.47,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "4. The part of Earth that is a magnet is its",
+      "normalized_text": "4. The part of Earth that is a magnet is its",
+      "position": {
+        "x": 24.38,
+        "y": 177.72,
+        "width": 103.77,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "B. Draw a compass in the box. LabeI",
+      "normalized_text": "B. Draw a compass in the box. LabeI",
+      "position": {
+        "x": 18.62,
+        "y": 196.5,
+        "width": 81.25,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "the needle and the dial. Write",
+      "normalized_text": "the needle and the dial. Write",
+      "position": {
+        "x": 24.21,
+        "y": 202.77,
+        "width": 67.71,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "N, 5, 돈, and W on the dial to show",
+      "normalized_text": "N, 5, 돈, and W on the dial to show",
+      "position": {
+        "x": 24.54,
+        "y": 209.2,
+        "width": 76.85,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "the four directions.",
+      "normalized_text": "the four directions.",
+      "position": {
+        "x": 24.04,
+        "y": 215.46,
+        "width": 42.66,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "140",
+      "normalized_text": "140",
+      "position": {
+        "x": 11.34,
+        "y": 276.05,
+        "width": 6.43,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 6872 • @ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 6872 • @ Evan-Moor Corp.",
+      "position": {
+        "x": 125.26,
+        "y": 276.9,
+        "width": 66.86,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_142_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 157.26,
+      "y_mm": 11.17,
+      "width_mm": 49.77,
+      "height_mm": 73.12,
+      "coverage_ratio": 0.058
+    },
+    {
+      "region_id": "IMG_142_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 12.53,
+      "y_mm": 36.73,
+      "width_mm": 139.31,
+      "height_mm": 25.05,
+      "coverage_ratio": 0.056
+    },
+    {
+      "region_id": "IMG_142_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 18.62,
+      "y_mm": 196.5,
+      "width_mm": 82.78,
+      "height_mm": 23.19,
+      "coverage_ratio": 0.031
+    },
+    {
+      "region_id": "IMG_142_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 111.55,
+      "y_mm": 196.67,
+      "width_mm": 81.42,
+      "height_mm": 73.46,
+      "coverage_ratio": 0.096
+    }
+  ]
+}

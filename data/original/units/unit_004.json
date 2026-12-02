@@ -1,0 +1,924 @@
+{
+  "book_id": "BOOK_001",
+  "unit_id": "UNIT_004",
+  "title": "Big Idea 4: Different seasons have different weather.",
+  "start_page": 98,
+  "end_page": 127,
+  "page_count": 30,
+  "vocabulary_blocks": [
+    {
+      "page_id": "PAGE_101",
+      "week": 1,
+      "day": 1,
+      "text": "season"
+    },
+    {
+      "page_id": "PAGE_101",
+      "week": 1,
+      "day": 1,
+      "text": "a time Of year"
+    },
+    {
+      "page_id": "PAGE_101",
+      "week": 1,
+      "day": 1,
+      "text": "with its own"
+    },
+    {
+      "page_id": "PAGE_101",
+      "week": 1,
+      "day": 1,
+      "text": "weather"
+    },
+    {
+      "page_id": "PAGE_101",
+      "week": 1,
+      "day": 1,
+      "text": "summer"
+    },
+    {
+      "page_id": "PAGE_101",
+      "week": 1,
+      "day": 1,
+      "text": "the season with"
+    },
+    {
+      "page_id": "PAGE_101",
+      "week": 1,
+      "day": 1,
+      "text": "the warmest"
+    },
+    {
+      "page_id": "PAGE_101",
+      "week": 1,
+      "day": 1,
+      "text": "weather"
+    },
+    {
+      "page_id": "PAGE_101",
+      "week": 1,
+      "day": 1,
+      "text": "'수고`춓넣•턯?쬬3|曇:"
+    },
+    {
+      "page_id": "PAGE_102",
+      "week": 1,
+      "day": 2,
+      "text": "ax•s"
+    },
+    {
+      "page_id": "PAGE_102",
+      "week": 1,
+      "day": 2,
+      "text": "an imaginary line"
+    },
+    {
+      "page_id": "PAGE_102",
+      "week": 1,
+      "day": 2,
+      "text": "that runs from"
+    },
+    {
+      "page_id": "PAGE_102",
+      "week": 1,
+      "day": 2,
+      "text": "Earth's north pole"
+    },
+    {
+      "page_id": "PAGE_102",
+      "week": 1,
+      "day": 2,
+      "text": "to its south pole"
+    },
+    {
+      "page_id": "PAGE_103",
+      "week": 1,
+      "day": 3,
+      "text": "Vocabula『y"
+    },
+    {
+      "page_id": "PAGE_103",
+      "week": 1,
+      "day": 3,
+      "text": "orbit"
+    },
+    {
+      "page_id": "PAGE_103",
+      "week": 1,
+      "day": 3,
+      "text": "to in a"
+    },
+    {
+      "page_id": "PAGE_103",
+      "week": 1,
+      "day": 3,
+      "text": "circle around"
+    },
+    {
+      "page_id": "PAGE_103",
+      "week": 1,
+      "day": 3,
+      "text": "something. Earth"
+    },
+    {
+      "page_id": "PAGE_103",
+      "week": 1,
+      "day": 3,
+      "text": "orbits the sun."
+    },
+    {
+      "page_id": "PAGE_104",
+      "week": 1,
+      "day": 4,
+      "text": "sunshine."
+    },
+    {
+      "page_id": "PAGE_105",
+      "week": 1,
+      "day": 5,
+      "text": "ax•s"
+    },
+    {
+      "page_id": "PAGE_105",
+      "week": 1,
+      "day": 5,
+      "text": "Earth"
+    },
+    {
+      "page_id": "PAGE_105",
+      "week": 1,
+      "day": 5,
+      "text": "sun"
+    },
+    {
+      "page_id": "PAGE_107",
+      "week": 2,
+      "day": 1,
+      "text": "winter"
+    },
+    {
+      "page_id": "PAGE_107",
+      "week": 2,
+      "day": 1,
+      "text": "the coldest"
+    },
+    {
+      "page_id": "PAGE_107",
+      "week": 2,
+      "day": 1,
+      "text": "season, between"
+    },
+    {
+      "page_id": "PAGE_107",
+      "week": 2,
+      "day": 1,
+      "text": "fall and spring"
+    },
+    {
+      "page_id": "PAGE_108",
+      "week": 2,
+      "day": 2,
+      "text": "temperature"
+    },
+    {
+      "page_id": "PAGE_108",
+      "week": 2,
+      "day": 2,
+      "text": "how hot “ cold"
+    },
+    {
+      "page_id": "PAGE_108",
+      "week": 2,
+      "day": 2,
+      "text": "something is"
+    },
+    {
+      "page_id": "PAGE_109",
+      "week": 2,
+      "day": 3,
+      "text": "thermometer"
+    },
+    {
+      "page_id": "PAGE_109",
+      "week": 2,
+      "day": 3,
+      "text": "a tO이 to measure"
+    },
+    {
+      "page_id": "PAGE_109",
+      "week": 2,
+      "day": 3,
+      "text": "temperature"
+    },
+    {
+      "page_id": "PAGE_109",
+      "week": 2,
+      "day": 3,
+      "text": "80"
+    },
+    {
+      "page_id": "PAGE_109",
+      "week": 2,
+      "day": 3,
+      "text": "70"
+    },
+    {
+      "page_id": "PAGE_109",
+      "week": 2,
+      "day": 3,
+      "text": "degrees"
+    },
+    {
+      "page_id": "PAGE_110",
+      "week": 2,
+      "day": 4,
+      "text": "icicles"
+    },
+    {
+      "page_id": "PAGE_110",
+      "week": 2,
+      "day": 4,
+      "text": "long, thin pieces"
+    },
+    {
+      "page_id": "PAGE_110",
+      "week": 2,
+      "day": 4,
+      "text": "Of ice made from"
+    },
+    {
+      "page_id": "PAGE_110",
+      "week": 2,
+      "day": 4,
+      "text": "dripping water that"
+    },
+    {
+      "page_id": "PAGE_110",
+      "week": 2,
+      "day": 4,
+      "text": "has frozen"
+    },
+    {
+      "page_id": "PAGE_110",
+      "week": 2,
+      "day": 4,
+      "text": "SnOW"
+    },
+    {
+      "page_id": "PAGE_110",
+      "week": 2,
+      "day": 4,
+      "text": "tiny frozen drops"
+    },
+    {
+      "page_id": "PAGE_110",
+      "week": 2,
+      "day": 4,
+      "text": "of water that stick"
+    },
+    {
+      "page_id": "PAGE_110",
+      "week": 2,
+      "day": 4,
+      "text": "together"
+    },
+    {
+      "page_id": "PAGE_110",
+      "week": 2,
+      "day": 4,
+      "text": "snowflakes"
+    },
+    {
+      "page_id": "PAGE_110",
+      "week": 2,
+      "day": 4,
+      "text": "tiny frozen drops"
+    },
+    {
+      "page_id": "PAGE_110",
+      "week": 2,
+      "day": 4,
+      "text": "of water"
+    },
+    {
+      "page_id": "PAGE_111",
+      "week": 2,
+      "day": 5,
+      "text": "the sun."
+    },
+    {
+      "page_id": "PAGE_113",
+      "week": 3,
+      "day": 1,
+      "text": "sprmg"
+    },
+    {
+      "page_id": "PAGE_113",
+      "week": 3,
+      "day": 1,
+      "text": "the season"
+    },
+    {
+      "page_id": "PAGE_113",
+      "week": 3,
+      "day": 1,
+      "text": "between winter"
+    },
+    {
+      "page_id": "PAGE_113",
+      "week": 3,
+      "day": 1,
+      "text": "and summer,"
+    },
+    {
+      "page_id": "PAGE_113",
+      "week": 3,
+      "day": 1,
+      "text": "when the weather"
+    },
+    {
+      "page_id": "PAGE_113",
+      "week": 3,
+      "day": 1,
+      "text": "becomes warmer"
+    },
+    {
+      "page_id": "PAGE_113",
+      "week": 3,
+      "day": 1,
+      "text": "winter"
+    },
+    {
+      "page_id": "PAGE_113",
+      "week": 3,
+      "day": 1,
+      "text": "spnng"
+    },
+    {
+      "page_id": "PAGE_114",
+      "week": 3,
+      "day": 2,
+      "text": "bloom"
+    },
+    {
+      "page_id": "PAGE_114",
+      "week": 3,
+      "day": 2,
+      "text": "to grow and open"
+    },
+    {
+      "page_id": "PAGE_114",
+      "week": 3,
+      "day": 2,
+      "text": "flowers"
+    },
+    {
+      "page_id": "PAGE_114",
+      "week": 3,
+      "day": 2,
+      "text": "the parts of"
+    },
+    {
+      "page_id": "PAGE_114",
+      "week": 3,
+      "day": 2,
+      "text": "plants that make"
+    },
+    {
+      "page_id": "PAGE_114",
+      "week": 3,
+      "day": 2,
+      "text": "seeds and fruit"
+    },
+    {
+      "page_id": "PAGE_115",
+      "week": 3,
+      "day": 3,
+      "text": "water drops that"
+    },
+    {
+      "page_id": "PAGE_115",
+      "week": 3,
+      "day": 3,
+      "text": "fall from clouds"
+    },
+    {
+      "page_id": "PAGE_115",
+      "week": 3,
+      "day": 3,
+      "text": "7"
+    },
+    {
+      "page_id": "PAGE_116",
+      "week": 3,
+      "day": 4,
+      "text": "yes"
+    },
+    {
+      "page_id": "PAGE_116",
+      "week": 3,
+      "day": 4,
+      "text": "yes"
+    },
+    {
+      "page_id": "PAGE_116",
+      "week": 3,
+      "day": 4,
+      "text": "yes"
+    },
+    {
+      "page_id": "PAGE_117",
+      "week": 3,
+      "day": 5,
+      "text": "yes"
+    },
+    {
+      "page_id": "PAGE_117",
+      "week": 3,
+      "day": 5,
+      "text": "no"
+    },
+    {
+      "page_id": "PAGE_117",
+      "week": 3,
+      "day": 5,
+      "text": "yes"
+    },
+    {
+      "page_id": "PAGE_117",
+      "week": 3,
+      "day": 5,
+      "text": "no"
+    },
+    {
+      "page_id": "PAGE_117",
+      "week": 3,
+      "day": 5,
+      "text": "yes"
+    },
+    {
+      "page_id": "PAGE_119",
+      "week": 4,
+      "day": 1,
+      "text": "autumn or fall"
+    },
+    {
+      "page_id": "PAGE_119",
+      "week": 4,
+      "day": 1,
+      "text": "the season"
+    },
+    {
+      "page_id": "PAGE_119",
+      "week": 4,
+      "day": 1,
+      "text": "between summer"
+    },
+    {
+      "page_id": "PAGE_119",
+      "week": 4,
+      "day": 1,
+      "text": "and winter, when"
+    },
+    {
+      "page_id": "PAGE_119",
+      "week": 4,
+      "day": 1,
+      "text": "there is less"
+    },
+    {
+      "page_id": "PAGE_119",
+      "week": 4,
+      "day": 1,
+      "text": "daylight and the"
+    },
+    {
+      "page_id": "PAGE_119",
+      "week": 4,
+      "day": 1,
+      "text": "weather COOIS"
+    },
+    {
+      "page_id": "PAGE_120",
+      "week": 4,
+      "day": 2,
+      "text": "summer"
+    },
+    {
+      "page_id": "PAGE_120",
+      "week": 4,
+      "day": 2,
+      "text": "Effect"
+    },
+    {
+      "page_id": "PAGE_121",
+      "week": 4,
+      "day": 3,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_121",
+      "week": 4,
+      "day": 3,
+      "text": "Wind"
+    },
+    {
+      "page_id": "PAGE_121",
+      "week": 4,
+      "day": 3,
+      "text": "air that is moving"
+    },
+    {
+      "page_id": "PAGE_121",
+      "week": 4,
+      "day": 3,
+      "text": "breeze"
+    },
+    {
+      "page_id": "PAGE_121",
+      "week": 4,
+      "day": 3,
+      "text": "a light wind"
+    },
+    {
+      "page_id": "PAGE_121",
+      "week": 4,
+      "day": 3,
+      "text": "gust"
+    },
+    {
+      "page_id": "PAGE_121",
+      "week": 4,
+      "day": 3,
+      "text": "a strong wind"
+    },
+    {
+      "page_id": "PAGE_122",
+      "week": 4,
+      "day": 4,
+      "text": "0"
+    },
+    {
+      "page_id": "PAGE_122",
+      "week": 4,
+      "day": 4,
+      "text": "O"
+    },
+    {
+      "page_id": "PAGE_122",
+      "week": 4,
+      "day": 4,
+      "text": "O"
+    },
+    {
+      "page_id": "PAGE_125",
+      "week": 5,
+      "day": 2,
+      "text": "gust"
+    },
+    {
+      "page_id": "PAGE_125",
+      "week": 5,
+      "day": 2,
+      "text": "raln"
+    },
+    {
+      "page_id": "PAGE_125",
+      "week": 5,
+      "day": 2,
+      "text": "spnng"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE_098",
+      "page_number": 98,
+      "printed_page": "96",
+      "week_number": 1,
+      "day_number": null,
+      "page_type": "big_idea_opener",
+      "layout_id": "TPL_BIG_IDEA_OPENER",
+      "text_block_count": 44,
+      "full_text": "Different seasons have BiS different weather. 1 Key Concepts Seasons and Weather National Standard Weather changes from day to day and over the seasons. each season has itS own LTeache『 Background ) special weather. Students will learn in this unit what the ln this unit, students will learn that seasonal weather is seasons are, What causes them, caused by Earth's tilt and orbit around the sun. Because and how the weather changes from Earth is tilted on its axis, different parts of Earth receive one season to the next. Students will study the following concepts: different amounts Of sun, which has the biggest impact on weather. From spring to summer, the northern 수 Earth's tilt on its axis and how hemisphere tilts toward the sun. The days are 1011ger the tilt affects weather; and temperatures are warmer. From fall to winter, the 수 seasonal temperatures, including northern hemisphere tilts away from the sun. Days how to read a thermometer; shorten and temperatures COOI. This cycle repeats, creating the seasons. 수 seasonal weather changes and the weather associated with each Life on Earth responds to the seasonal changes. PIants season; and begin growing in the spring, grow the most during 수 seasonal plant changes, including the summer, and prepare for winter during the fall. why flowers bloom in spring and For specific background information on each week's trees |0뚀 their leaves in fall. concepts, refer to the notes on pp• 98, 104, 110, and 116. 96 8i9 Idea 4 • Week 1 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_099",
+      "page_number": 99,
+      "printed_page": "97",
+      "week_number": 1,
+      "day_number": null,
+      "page_type": "unit_overview",
+      "layout_id": "TPL_UNIT_OVERVIEW",
+      "text_block_count": 76,
+      "full_text": "Unit Overview 『十 WEEK 1: Why is it h0t in the WEEK 4: Why do some trees lose summer? their leaves in the fall? connection to the Big Idea: Students Connection to the Big Idea: Students learn that Earth rotates on a tilted axis learn that the basic characteristics Of fall as it revolves around the sun, and that are cooler temperatures and shorter days. sunlight hits parts Of Earth more directly at different times Of the year. Students They also learn that fall is often windy, and they learn how wind is formed. learn that direct sunlight makes the FinaIIy, students learn that trees don't weather hotter and days longer, which need their leaves during the fall because causes summer. there is less sunlight for leaves to make food. Content VocabuIa『y: axis, orbit, season, summer Content Vocabula『y: autumn, breeze, fall, gust, wind WEEK 2: Why does it snow in the winte『? WEEK 5: Unit Review Connection to the Big Idea: Students You may choose to do these activities to learn the basic properties of winter, and review concepts about the seasons and that winter is caused by Earth's tilt away weather. 1 from the sun. They learn that the temperature is colder during winter, and multiple-choice questions about key 122: Comp『ehension Students answer that temperature is measured using a concepts in the unit. thermometer. FinaIIy, they discover that snow and ice occur When the temperature p. 123: VocabuIa『y Students answer riddles drops below 32 degrees, as it often does in using content vocabulary words from the many places during winter. unit. Content VocabuIa『y: icicles, 91이v,, p. 124: Visual Literacy Students correctly snowflakes, temperature, order the different seasons and draw pictures thermometer, winter showing a tree during each season. WEEK 3: Why are there a IOt Of p. 125: Hands-on Activity Students build flowers in the sp『ing? an anemometer (Wind gauge) to measure Connection to the Big Idea: Students how fast the wind is blowing. Review the instructions and materials on the student learn that spring brings warmer weather, page ahead Of time for details on how to longer days, and rain. AS a result, plants conduct the activity. grow, flowers b100m, and the flowers 4 produce seeds. Content Vocabula『y: bloom, flowers, rain, SPnng ㉧ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 4 • Week 1 97"
+    },
+    {
+      "page_id": "PAGE_100",
+      "page_number": 100,
+      "printed_page": "98",
+      "week_number": 1,
+      "day_number": null,
+      "page_type": "weekly_teacher_plan",
+      "layout_id": "TPL_WEEKLY_TEACHER_PLAN",
+      "text_block_count": 54,
+      "full_text": "9傘`LY Science Week 1 BiS Why is it h0t in Idea 4 the summer? Using simple explanations and demonstrations, students will see that Earth tilts on its axis as it rotates. Because of this tilt, sunlight directly hits different parts Of Earth as it orbits the sun. The more direct the Different seasons have different sunlight, the warmer the temperature. This creates summer heat and weather. longer days. ln the northern hemisphere, summer lasts from June through August. ln the southern hemisphere, summer lasts from December through February. Day One Write the name Of each season 이가 the board. Recite the names with vocabulary: season, students. Then distribute page 99 and read the introduction aloud. Have summer students complete the first activity. Then ask students what they like to do during the summer. (swim, eat ice cream, play outside, and 50 0하 POint out the first picture for activity 2 and ask: DO some people do this during the summer? (yes) Circle it. Have students complete the activity independently. Day TWO Distribute page 100 and read the introduction aloud. Show students the globe and point out where the glObe is connected to the stand. Say: This is like Vocabulary: axis Earth's axis. Slowly spin the globe. Ask: ls Earth straight or tilted? Then Materials: globe point out the picture for activity 1 and have students find Earth's axis on it. Distribute crayons and have students complete the first activity. For the second activity, read aloud each sentence and prompt students to circle their answers. Day Three Distribute page 101 and read the introduction aloud. Say: As Earth moves Vocabulary: orbit around the sun, the seasons change. Use the glObe to demonstrate Materials: globe Earth's orbit by having a student pretend to be the sun while you move the glObe around him or her. Read the instructions for the first activity aloud and have students complete it. For the second activity, read aloud each sentence and have students fill in their answers. Day Four Distribute page 102 and read the introduction aloud. POint out the cause and effect chart on the page. Say: An effect is something that happens. A cause is why it happens. Demonstrate a simple cause and effect for students, such as flipping a light switch and making the lights turn on and off. Then lead students through the activities. Day Five Tell students they will review everything they've learned about summer. Have students complete page 103. Then 90 over the answers together. 98 Big Idea 4 • Week 7 Daily Science • EMC 5011 • @ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_101",
+      "page_number": 101,
+      "printed_page": "99",
+      "week_number": 1,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 33,
+      "full_text": "9•11, Name Weekly Question Day ~ Why is it hot in Idea 4 the summer? There are four seasons during the year. Summer WEEK 1 is the season between spring and fall. It is hot during the summer. The days are long. Plants grow during the summer. Many people like to Vocabulary be outside. season a time Of year with its own 1. Complete the sentences. Write the words. weather summer Each year has four the season with the warmest weather The days in are Plants grow the most during 2. Circle what people do in the summer. 0 0 '수고`춓넣•턯?쬬3|曇: ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 4 • Week 7 99"
+    },
+    {
+      "page_id": "PAGE_102",
+      "page_number": 102,
+      "printed_page": "100",
+      "week_number": 1,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 30,
+      "full_text": "Weekly Question Day Why is it hot in Idea 4 the summer? `7 lmagine a line that runs th℃ugh the middle WEEK 1 Earth, from top to bottom. The line is tilted. This is Earth's axis. It is not a real line. ltjust helps us understand how Earth spins. Vocabulary ax•s 1. LOOk at the picture. Write the word. an imaginary line Then color Earth. that runs from Earth's north pole to its south pole 0 2. Read each sentence. Circle yes or no. Earth's axis is a real line. yes no Earth's axis ends in the middle of the planet. yes Earth's axis is tilted. yes 100 Big Idea 4 • Week 7 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_103",
+      "page_number": 103,
+      "printed_page": "101",
+      "week_number": 1,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 30,
+      "full_text": "9魯`9 Science Name Weekly Question BiS (Day Why is it hot in Idea 4 the summer? Earth orbits, moves around, the sun. As it does, WEEK 1 the part of Earth that is tilted toward the sun gets more sunshine. That iS When it iS summer. Vocabula『y 1. Trace Earth's orbit. Circle the house orbit where it iS summer. to in a circle around spnng something. Earth orbits the sun. fall 2. Complete the sentences. Write the words. Earth around the sun. Earth gets a lOt Of sun in the summer because its - s tilted toward the sun. @ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 4 • Week 7 101"
+    },
+    {
+      "page_id": "PAGE_104",
+      "page_number": 104,
+      "printed_page": "102",
+      "week_number": 1,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 31,
+      "full_text": "9”`IY Science Weekly Question Day) Why is it hOt in Idea 4 the summer? extra sunshine we get in summer makes WEEK 1 the weather hot. It makes the days longer, t00. 1. Lool< at the chart. Read each cause. Circle the effect. Cause Effect Earth is tilted toward We get sunshine. the sun in summer. alotof alittle We get a lot of sunshine sunshine makes during summer. the weather cool hot We get a lot of light The light makes the days during summer. short long 2. Complete the sentences. Write the words. We get more light and heat in ThiS iS because we get more ln summer. 102 8i9 Idea 4 • Week Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_105",
+      "page_number": 105,
+      "printed_page": "103",
+      "week_number": 1,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 34,
+      "full_text": "9구w Science Weekly Question BiS Day Why is it hot in Idea 4 the summer? 1. Complete each sentence. Fill in the bubble WEEK 1 next to the correct word. Earth's runs from the top to the bottom. @tilt ㉭ axiS ㉢ summer The season with the warmest weather is ㉦fall ㉭ spring ㉧ summer As Earth moves around the sun, we get ㉦ axis ㉭ seasons Otilt Earth the sun once every year. ㉦ orbits ㉭ visits ㉢ passes 2. LOOk at the picture. Write the words from the box. ax•s Earth sun ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 4 • Week 1 103"
+    },
+    {
+      "page_id": "PAGE_106",
+      "page_number": 106,
+      "printed_page": "104",
+      "week_number": 2,
+      "day_number": null,
+      "page_type": "weekly_teacher_plan",
+      "layout_id": "TPL_WEEKLY_TEACHER_PLAN",
+      "text_block_count": 56,
+      "full_text": "Science Week 2 BiS Why does it snow in Idea 4 the winter? Just QS our part Of Earth receives more sunlight in the summer because it tilts toward the sun, we receive less sunlight in the winter because we tilt away from the sun. Less sunlight means shorter days and colder Different seasons temperatures. When temperatures fall below 32 degrees Fahrenheit, have different we have the chance for snow. Many parts Of the country get snow every weather. year, while some parts, usually those farther south, rarely get snow. COId temperatures also bring hail, freezing rain, and sleet. Day One Distribute page 105. Read the introduction aloud. Discuss with students Vocabulary: winter what the weather is like during winter where you live. For the first activity, read the sentences aloud and have students write winterto complete each one. For the second activity, read the sentences aloud and have students circle their answers. For the discussion activity, read the question aloud and divide students into pairs, or complete the activity as a group• Day TWO Distribute page 106 and read the introduction aloud. Then shOW students Vocabulary: how Earth is tilted away from the sun during winter by having a v이unteer temperature represent the sun while you move the glObe around him or her. Have Materials: glObe students complete the first activity. For the second activity, read the question and discuss what each picture shows. Have students circle their answers. Day Three Distribute page 107 and read the introduction aloud. Show students the thermometer and demonstrate how to read it. Have students complete Vocabulary: thermometer the first activity. Distribute crayons and assist them with the second Materials: thermometer activity if needed. You may want to complete the third activity as a group. Day Four Distribute page 108 and read the introduction aloud. Tell students that Vocabulary: icicles, 32 degrees is the temperature at which rain turns into snow because it is 5 nOW, snowflakes the temperature when water freezes. Guide students through the first activity by pointing to each picture and reading its label. For the second activity, read the sentence aloud and have students write their answer. For the third activity, read each sentence and have students circle their answers. Day Five Tell students they will review everything they've learned about winter, temperature, and thermometers. Have students complete page 109. Then 90 over the answers together. 104 Big Idea 4 • Week 2 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_107",
+      "page_number": 107,
+      "printed_page": "105",
+      "week_number": 2,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 33,
+      "full_text": "$Ci하 Name Weekly Question BiS ( Day ! Why does it snow in Idea 4 the winter? Winter is the coldest season. The days are shorter. WEEK 2 Many plants do not 9[0Ⅵ./. ln some places, it snows. 1. Complete each sentence. Write the word. Vocabulary winter Some places have a very cold the coldest season, between fall and spring PIants do not 9[ow during 2. Read the sentences. DO these things happen where you live during winter? Circle yes or no. People swim outside. yes People wear coats and hats. yes Days are shorter and colder. yes Flowers start to 한OW. yes ØTaIk HOW do you know when winter iS coming? Tell your partner. ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 4 • Week 2 105"
+    },
+    {
+      "page_id": "PAGE_108",
+      "page_number": 108,
+      "printed_page": "106",
+      "week_number": 2,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 25,
+      "full_text": "Science Weekly Question BiS Day Why does it snow in the winter? Idea 4 Our part of Earth is tilted away from the WEEK 2 sun during winter. We get less sunlight. The temperature goes down. Vocabulary 1. Where is it winter? Put an )( in the correct box. temperature Then complete the sentence. how hot “ cold something is Less sunlight means a lower 2. DO you think the temperature in each place iS warm or COld? your answer. warm COld warm COld warm COld 106 Big Idea 4 • Week 2 Daily Science • EMC 5011 • @ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_109",
+      "page_number": 109,
+      "printed_page": "107",
+      "week_number": 2,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 39,
+      "full_text": "sejeo Name Weekly Question BiS Day Why does it snow in Idea 4 the winter? We use a thermometer to tell us how hOt 90 WEEK 2 or cold something is. A thermometer 0 measures temperature in degrees. During 70 winter, the temperature in some places 50 Vocabulary goes below 32 degrees. That's cold 320- 나0 thermometer enough to freeze water! a tO이 to measure temperature 1. Write the word. measures temperature. 2. Write the number. Color up to it on the thermometer. When the temperature is degrees, water freezes. 3. Read each thermometer. Write the temperature. 90 70 80 70 degrees degrees degrees ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 4 • Week 2 107"
+    },
+    {
+      "page_id": "PAGE_110",
+      "page_number": 110,
+      "printed_page": "108",
+      "week_number": 2,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 44,
+      "full_text": "Science Weekly Question BiS Day , Why does it snow in Idea 4 the winter? ln places where the temperature goes below WEEK 32 degrees, snow may fall. Snow is made of tiny frozen drops of water. They are called snowflakes. lcicles may alSO form in the winter. Vocabulary icicles 1. Match the pictures on the left to the big picture• long, thin pieces Of ice made from dripping water that has frozen icicles SnOW tiny frozen drops of water that stick 0 together 口口 snowflakes snowflakes tiny frozen drops of water 2. Complete the sentence. Write the word. It may n the winter. 3. Read each sentence. Circle yes or no. Snow iS made from icicles. yes no Snow can form When it iS colder than 32 degrees. yes Snowflakes and icicles are made from frozen water. yes no 108 Big Idea 4 • Week 2 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_111",
+      "page_number": 111,
+      "printed_page": "109",
+      "week_number": 2,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 33,
+      "full_text": "Science Name Big Weekly Question 4 Day ) Why does it snow in Idea 4 the winter? 1. Complete each sentence. Circle the correct answer. W矍&蟹 2 The coldest season of the year is fall winter sumrner The is how hOt or cold something is. winter temperature weather is a tO이 that measures temperature. snowflake thermometer ruler ln winter, our part Of Earth is tilted the sun. avvay from toward around 2. LOOk at each thermometer. Does it show above or below freezing? Write the word. freezing freezing @ Evan-Moor Corp. • EMC 5011 • Daily Science 8i9 Idea 4 • Week 2 109"
+    },
+    {
+      "page_id": "PAGE_112",
+      "page_number": 112,
+      "printed_page": "110",
+      "week_number": 3,
+      "day_number": null,
+      "page_type": "weekly_teacher_plan",
+      "layout_id": "TPL_WEEKLY_TEACHER_PLAN",
+      "text_block_count": 54,
+      "full_text": "9쬬bY Science Week 3 Why are there a lot of Idea 4 flowers in the spring? AS winter turns to spring, flowering plants grow and bloom. They do this because the weather is warm and wet, and there is more sunlight during the day. Plants need these conditions for healthy growth. Different seasons have different Flowers are aISO necessary for making seeds, and they need the time weather. during spring and summer for the seeds to begin growing new plants. Day One Distribute page 111 and read the introduction aloud. lJse the glObe to review with students how Earth is tilted and how the seasons are affected Vocabulary: spring by how much sun different parts of Earth receive. Then have students Materials: globe complete the first tWO activities. For the third activity, read each question and the answer choices aloud. Then have students circle their answers. Day TWO they think Of when they hear the word spring. (flowers, rainy days, warmer Distribute page 112 and read the introduction aloud. Ask students what Vocabulary: bloom, weather, baby animals, and SO on) Distribute crayons and have students flowers complete the first activity. Read the completed sentences as a class. For discussion activity, have WOrk in pairs or discuss aS a Class. (plants wouldn't grow•, they would freeze) Day Three dry air. Spring has warmer, wet air. When they mix, it makes rain. Guide Distribute page 113 and read the introduction aloud. Say: Winter has cold, Vocabulary: rain students through the first activity by reading the first sentence and then asking: Which picture does this sentence describe? (the last one) Say: Draw a line to it. Repeat with the other tWO sentences. For the second activity, read the poem aloud and have students complete it independently. Then distribute crayons and have students draw their pictures. Day FO테『 Distribute page 114 and read the introduction aloud. Point out the pictures and read the names of the flowers on the page. If you brought in real (optional) Materials: flowers flowers, allow students to examine them. Say: Flowers help plants grow• They make seeds that grow into new plants. Distribute crayons and have students complete the first activity. For the second activity, read each sentence aloud and have students circle their answers. Day Five Tell students they will review everything they've learned about spring and plants. Have them complete page 115. GO over the answers together. 110 Big Idea 4 • Week 3 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_113",
+      "page_number": 113,
+      "printed_page": "111",
+      "week_number": 3,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 31,
+      "full_text": "9傘`w Science Weekly Question BiS Day Why are there a IOt Of Idea 4 flowers in the spring? Spring iS the season between winter and summer. WEEK 3 The temperature gets warmen The days get longer. 1. Trace Earth's orbit. Circle the house Vocabulary where it is spring. sprmg the season between winter and summer, when the weather becomes warmer winter summer 2. Complete the sentence. Write the word. the weather gets warmer. 3. Read each question. Circle the answer. What season comes after spring? summer winter What season has longer days? winter spnng @ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 4 • Week 3 111"
+    },
+    {
+      "page_id": "PAGE_114",
+      "page_number": 114,
+      "printed_page": "112",
+      "week_number": 3,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 28,
+      "full_text": "Science Name BiS Weekly Question Day Why are there a 10t of Idea 4 flowers in the spring? PIants need heat and light to grow. When WEEK 3 spring comes, plants get more heat and light. FIowers begin to bloom. Vocabulary Color the picture below. bloom Then complete the sentences. to grow and open flowers the parts of plants that make seeds and fruit ln spring, many plants grow The flowers start to ØTaIk What d0 you think would happen to plants if spring was cold like winter? TeII your partner. 112 8i9 Idea 4 • Week 3 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_115",
+      "page_number": 115,
+      "printed_page": "113",
+      "week_number": 3,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 31,
+      "full_text": "9구`Y Science Name Weekly Question Why are there a lot of Idea 4 flowers in the spring? Some places get a 10t of rain in spring. Warm, WEEK 3 wet air mixes with cold air. The tWO kinds Of air make rain clouds. The rain helps plants grow. Vocabulary 1. Read each sentence. Draw a line to the matching picture. water drops that fall from clouds The rain helps plants grow. Warm air and COld air make rain clouds. Plants make new flowers in spring. 2. Complete the poem. Draw a picture Of yourself in the rain. The sun iS gone. The - has begun• l'm getting wet, But l'm having fun! 7 @ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 4 • Week 3 113"
+    },
+    {
+      "page_id": "PAGE_116",
+      "page_number": 116,
+      "printed_page": "114",
+      "week_number": 3,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 26,
+      "full_text": "Science BiS Weekly Question Day) Why are there a IOt of Idea 4 flowers in the spring? There are many kinds of flowers in spring. Some WEEK 3 are big. Some have a lot of colors. Some flowers smell sweet. But they need the same things. They need warmth, light, and water. That is why they all bloom in the spring! 1. Read the name of each flower. Then color the pictures. 『矗 /하 daffodil rose 2. Read each sentence. Circle yes or no. FIowers need light and water to 9[ow. yes All flowers smell bad. yes There are many kinds of flowers. yes 114 Big Idea 4 • Week 3 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_117",
+      "page_number": 117,
+      "printed_page": "115",
+      "week_number": 3,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 24,
+      "full_text": "9쬬LY Science Weekly Question Day 1 Why are there a lot of Idea 4 flowers in the spring? 1. Read the sentences. Do these things happen WEEK 3 in the spring? Circle yes or no. iS a lOt Of rain in some places. yes no The days are shorter and colder. yes no Plants grow and make flowers. yes 2. Complete the sentence. Write the word. The season after winter iS 3. LOOk at the pictures. What happens first? Write 1 under it. What happens next? Write 2 under it. What happens last? Write 3 under it. @ Evan-Moor Corp. • EMC 5011 • Daily Science 8i9 Idea 4 • Week 3 115"
+    },
+    {
+      "page_id": "PAGE_118",
+      "page_number": 118,
+      "printed_page": "116",
+      "week_number": 4,
+      "day_number": null,
+      "page_type": "weekly_teacher_plan",
+      "layout_id": "TPL_WEEKLY_TEACHER_PLAN",
+      "text_block_count": 55,
+      "full_text": "9쬬`Y Science Week 4 BiS Why do some trees lose Idea 4 their leaves in the fall? ln the fall, or autumn, many living things begin preparations for winter. This often means collecting and reserving fOOd for the winter. It 이50 means saving energy by becoming dormant, or being less active. Different seasons ln regions where the climate is varied, the leaves of deciduous trees have different begin to turn colors and fall off. This is because as the nights grow weather. longer and the weather becomes colder drier, leaves use more energy than they produce. Trees drop their leaves to conserve energy and water for the winter. Day One Distribute page 117. Show students the phOtOS and read the introduction Vocabulary: autumn, fall aloud. Discuss what fall is like in your area. Distribute red, orange, yellow, Materials: photos of and brown crayons and have students complete the first activity. Then read the directions for activity 2 aloud and have students complete it trees in the fall independently. Day TWO Distribute page 118 and read the introduction aloud. lJse the glObe to Materials: globe review Earth's tilt and orbit around the sun. For the first activity, remind students that fall comes after summer and before winter. POint out the direction Of Earth's orbit. Say: Earth is moving this way. 50 where is Earth after summer? Have students circle their answer. For the second activity, read the first cause and then each effect. Ask students to match the effect with the cause. Then read the second cause and the remaining effect. Ask students if the cause and effect match. Day Three Distribute page 119 and read the introduction aloud. Have students stand Vocabulary: breeze, and pretend a light breeze is blowing on them. Then have them pretend a gust, wind strong gust is blowing. Discuss the difference. Then distribute crayons and volunteers t0 explain their thinking. Then read the poem for activity 2 and have students complete the first activity. When students have finished, ask have students write the correct words in the blanks. Day Four Distribute page 120. Read the introduction and the sentences for activity 1, prompting students to circle their answers. Then distribute crayons and have students complete the second activity. Tell students they will review everything they've learned about trees in the Day Five fall. Guide them through the activities 이1 page 121.60 over the answers together. 116 Big Idea 4 • Week 4 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_119",
+      "page_number": 119,
+      "printed_page": "117",
+      "week_number": 4,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 29,
+      "full_text": "9수`LY Science Name BiS Weekly Question Day Why do some trees lose Idea 4 their leaves in the fall? Fall is the season after summer and before winter. WEEK 4 Another name for fall is autumn. The weather gets colder. The days get shorter. Leaves on some trees turn red, orange, yellow, and brown. Then Vocabulary the leaves fall off. autumn or fall the season between summer 1. Color the leaves. Then complete the sentence. and winter, when there is less daylight and the 0 weather COOIS ln the leaves turn many colors. 2. Which of these happens in the fall? Circle the picture. ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science 8i9 Idea 4 • Week 4 117"
+    },
+    {
+      "page_id": "PAGE_120",
+      "page_number": 120,
+      "printed_page": "118",
+      "week_number": 4,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 26,
+      "full_text": "9구W Science Weekly Question Day Why do some trees lose Idea 4 their leaves in the fall? ln the fall, Earth begins to tilt away from the sun. WEEK 4 Less sunlight means the days start growing shorter. The weather begins to cool. Winter is coming. Plants must get ready. 1. Circle the house where it is fall. winter 듬• summer 2. Read each cause. Draw a line to its effect. Cause Effect Earth gets less We have four sunlight in the fall. seasons. Earth orbits the sun. Days are cooler and shorter. 118 Big Idea 4 • Week 4 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_121",
+      "page_number": 121,
+      "printed_page": "119",
+      "week_number": 4,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 33,
+      "full_text": "9구`9 BiS Weekly Question Day Why do some trees lose Idea 4 their leaves in the fall? ln the fall, the warm and wet air of summer is WEEK 4 replaced by co이 and dry air. When warm and cool air mix, they make wind. The wind helps blow leaves off the trees. A gust is a big wind. VocabuIa『y A breeze is a small wind. Wind air that is moving 1. LOOI< at the picture. Which way is the wind breeze blowing? Draw an arrow. Color the picture. a light wind gust 0 a strong wind 於拿%霦들 2. Complete the poem. Use the words in the box. breeze gust Alittle iS nice and SOft. But a strong blows your hat right 0仟! ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 4 • Week 4 119"
+    },
+    {
+      "page_id": "PAGE_122",
+      "page_number": 122,
+      "printed_page": "120",
+      "week_number": 4,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 27,
+      "full_text": "Weekly Question Day Why d0 some trees lose their leaves in the fall? Trees use their leaves to get energy from the sun. WEEK 4 But in the fall, there is less sunlight because the days are shorter. The cold, dry air makes leaves dry up and fall off. 0 1. Complete the sentences. Circle the correct words. There is sunlight in the fall. O O more less Air that is makes leaves fall off trees. cold and dry warm and wet 2. Draw a tree in the fall. Show the wind blowing the leaves. Color the leaves different colors. 120 Big Idea 4 • Week 4 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_123",
+      "page_number": 123,
+      "printed_page": "121",
+      "week_number": 4,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 31,
+      "full_text": "Science Name Weekly Question Day Why do some trees lose Idea 4 their leaves in the fall? 1. Read each question. Fill in the bubble next WEEK 4 to the correct word. What season comes right after summer? ㉦ spring ㉭ winter ㉢ autumn What is the name for a small wind? ㉭ breeze ㉦ gust ㉢ fall What do you get when CO이 and warm air mix? ㉦ leaves ㉭ sunlight ㉧ wind 2. Read each sentence. Put a check mark in front of the sentences that tell why trees lose their leaves in the fall. The weather gets cooler. Animals eat all the leaves. The wind blows leaves off trees. People take the leaves because they are pretty. There is less sunlight for leaves. ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 4 • Week 4 121"
+    },
+    {
+      "page_id": "PAGE_124",
+      "page_number": 124,
+      "printed_page": "122",
+      "week_number": 5,
+      "day_number": 1,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 32,
+      "full_text": "Science BiS Unit (0 mprehension Idea 4 Review Seasons and Weather Read each question. Fill in the bubble next t0 WEEK 5 the correct answer. 1. Which season is the hottest? ㉦ winter ㉭ spring ㉢ summer ㉧ fall 2. Which season is the coldest? ㉦ winter ㉭ spring ㉢ sumrner ㉧fall 3. When do trees drop their leaves? ㉦ winter ㉭ spring ㉢ summer ㉧fall 4. Which season has the most new flowers? ㉦ winter ㉭ spring ㉢ summer ㉧ fall 122 8i9 Idea 4 • Week 5 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_125",
+      "page_number": 125,
+      "printed_page": "123",
+      "week_number": 5,
+      "day_number": 2,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 38,
+      "full_text": "9수`IY Science Name BiS Unit Vocabulary Review Word RiddIes Idea 4 Read each riddle. Circle the correct answer. WEEK 5 1. I am a season that brings warm weather, rain, and flowers. sprmg breeze bloom fall 2. I am a to이 that helps you know how hot it is. summer thermometer flower gust 3. I am the coldest season, and sometimes I bring 뚀ow. Wind winter temperature raln 4. I am the line that runs from Earth's top to bottom. iCiCle season aXlS orbit 5. I am the season that happens when Earth tilts toward the sun. winter sunnmer autumn spnng ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 4 • Week 5 123"
+    },
+    {
+      "page_id": "PAGE_126",
+      "page_number": 126,
+      "printed_page": "124",
+      "week_number": 5,
+      "day_number": 3,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 14,
+      "full_text": "Unit Visual Literacy Review The Changing Seasons LOOk at the chart. Write the name Of each season WEEK 5 in the correct order. Then draw how a tree looks during that season. winter spring summer fall winter 124 8i9 Idea 4 • Week 5 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_127",
+      "page_number": 127,
+      "printed_page": "125",
+      "week_number": 5,
+      "day_number": 4,
+      "page_type": "unit_review_hands_on",
+      "layout_id": "TPL_HANDS_ON_ACTIVITY",
+      "text_block_count": 31,
+      "full_text": "Science Name BiS Unit Hands-on Activity Review Measure the Wind! Idea 4 You cannot see the wind. But you can see it move things. Make a wind gauge• See if the wind is moving WEEK 5 fast, SIOW, or not at 궤. What You Need 1. Tape the bottom of each cup to the • unsharpened pencil ends of the straw. Make the cups face • 2 small paper cups in different directions. • drinking straw • pin and tape 2. Ask an adult to poke the pin through the middle of the straw and into the pencil eraser. Make sure the straw will turn. 3. Hold your wind gauge outside. Check at different times Of day. ls it spinning fast, slow, or not at 궤? What Did You Discover? What makes the wind gauge spin? What does it mean if the wind gauge is still? What does it mean if the wind gauge spins fast? ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 4 • Week 5 125"
+    }
+  ]
+}

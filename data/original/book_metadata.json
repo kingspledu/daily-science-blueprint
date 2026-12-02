@@ -1,0 +1,38 @@
+{
+  "book_id": "BOOK_001",
+  "book_title": "Daily Science, Grade 1",
+  "subtitle": "Teacher's Edition · Evan-Moor EMC 5011 · 196 pp.",
+  "series": "Evan-Moor Daily Science",
+  "publisher": "Evan-Moor Educational Publishers",
+  "emc_code": "EMC 5011",
+  "edition": "Teacher's Edition (Reproducible)",
+  "grade_level": 1,
+  "source_file": "Daily Science Grade 1 - Evan Moor 오후 11.28.44.pdf",
+  "total_pages": 196,
+  "unit_count": 6,
+  "weeks_per_unit": 5,
+  "total_weeks": 30,
+  "page_dimensions_mm": {
+    "width": 209.8,
+    "height": 275.66
+  },
+  "is_scanned_pdf": true,
+  "ocr_engine": "Windows.Media.Ocr",
+  "total_text_blocks": 7216,
+  "total_extracted_chars": 176276,
+  "ocr_corrected_blocks": 1132,
+  "layout_distribution": {
+    "TPL_COVER": 1,
+    "TPL_FRONT_MATTER": 8,
+    "TPL_BIG_IDEA_OPENER": 6,
+    "TPL_UNIT_OVERVIEW": 6,
+    "TPL_WEEKLY_TEACHER_PLAN": 24,
+    "TPL_STUDENT_DAY_1_4": 96,
+    "TPL_STUDENT_DAY_5": 24,
+    "TPL_UNIT_REVIEW_ASSESSMENT": 18,
+    "TPL_HANDS_ON_ACTIVITY": 6,
+    "TPL_ANSWER_KEY": 7
+  },
+  "schema_version": "2.0.0",
+  "extracted_at": "2026-12-02T14:02:59"
+}

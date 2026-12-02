@@ -1,0 +1,55 @@
+{
+  "series_title": "Evan-Moor Daily Science Series (Grades 1–3)",
+  "updated_at": "2026-12-02",
+  "total_series_pages": 488,
+  "books": [
+    {
+      "id": "grade-1",
+      "book_id": "BOOK_001",
+      "short_label": "Grade 1 (TE)",
+      "title": "Daily Science, Grade 1",
+      "subtitle": "Teacher's Edition · Evan-Moor EMC 5011 · 196 pp.",
+      "edition": "Teacher's Edition (Reproducible)",
+      "emc_code": "EMC 5011",
+      "grade_level": 1,
+      "cefr": "Pre-A1 / G1",
+      "total_pages": 196,
+      "unit_count": 6,
+      "accent_color": "#6A1B78",
+      "base_path": "",
+      "default_page": 14
+    },
+    {
+      "id": "grade-2",
+      "book_id": "BOOK_002",
+      "short_label": "Grade 2 (SPB)",
+      "title": "Daily Science, Grade 2",
+      "subtitle": "Student Practice Book · Evan-Moor EMC 6872 · 146 pp.",
+      "edition": "Student Practice Book",
+      "emc_code": "EMC 6872",
+      "grade_level": 2,
+      "cefr": "A1 / G2",
+      "total_pages": 146,
+      "unit_count": 6,
+      "accent_color": "#9C1F8B",
+      "base_path": "books/grade-2/",
+      "default_page": 8
+    },
+    {
+      "id": "grade-3",
+      "book_id": "BOOK_003",
+      "short_label": "Grade 3 (SPB)",
+      "title": "Daily Science, Grade 3",
+      "subtitle": "Student Practice Book · Evan-Moor EMC 6873 · 146 pp.",
+      "edition": "Student Practice Book",
+      "emc_code": "EMC 6873",
+      "grade_level": 3,
+      "cefr": "A1–A2 / G3",
+      "total_pages": 146,
+      "unit_count": 6,
+      "accent_color": "#7A2E8E",
+      "base_path": "books/grade-3/",
+      "default_page": 10
+    }
+  ]
+}

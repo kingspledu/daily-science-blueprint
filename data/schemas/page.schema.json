@@ -1,0 +1,88 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://daily-science-blueprint.local/schemas/page.schema.json",
+  "title": "Single Page Blueprint Schema (Daily Science)",
+  "type": "object",
+  "required": [
+    "page_id",
+    "page_number",
+    "unit_id",
+    "page_type",
+    "layout_id",
+    "dimensions",
+    "reading_order",
+    "text_blocks",
+    "image_regions"
+  ],
+  "properties": {
+    "page_id": { "type": "string", "pattern": "^PAGE_[0-9]{3}$" },
+    "page_number": { "type": "integer", "minimum": 1 },
+    "printed_page": { "type": ["string", "integer", "null"] },
+    "unit_id": { "type": "string" },
+    "big_idea_number": { "type": ["integer", "null"] },
+    "week_number": { "type": ["integer", "null"] },
+    "day_number": { "type": ["integer", "null"] },
+    "section_id": { "type": ["string", "null"] },
+    "page_type": { "type": "string" },
+    "pedagogical_purpose": { "type": "string" },
+    "layout_id": { "type": "string" },
+    "source_image": { "type": "string" },
+    "dimensions": {
+      "type": "object",
+      "required": ["width_mm", "height_mm"],
+      "properties": {
+        "width_mm": { "type": "number" },
+        "height_mm": { "type": "number" },
+        "width_pt": { "type": "number" },
+        "height_pt": { "type": "number" }
+      }
+    },
+    "reading_order": { "type": "array", "items": { "type": "string" } },
+    "text_blocks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["block_id", "component_type", "content_type", "original_text", "normalized_text", "position", "style_id"],
+        "properties": {
+          "block_id": { "type": "string" },
+          "component_type": { "type": "string" },
+          "content_type": { "type": "string" },
+          "original_text": { "type": "string" },
+          "normalized_text": { "type": "string" },
+          "position": {
+            "type": "object",
+            "required": ["x", "y", "width", "height", "unit"],
+            "properties": {
+              "x": { "type": "number" },
+              "y": { "type": "number" },
+              "width": { "type": "number" },
+              "height": { "type": "number" },
+              "unit": { "type": "string" }
+            }
+          },
+          "style_id": { "type": "string" },
+          "slot_id": { "type": ["string", "null"] },
+          "is_fixed": { "type": "boolean" },
+          "ocr_corrected": { "type": "boolean" },
+          "confidence": { "type": "number" }
+        }
+      }
+    },
+    "image_regions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["region_id", "type", "x_mm", "y_mm", "width_mm", "height_mm"],
+        "properties": {
+          "region_id": { "type": "string" },
+          "type": { "type": "string" },
+          "x_mm": { "type": "number" },
+          "y_mm": { "type": "number" },
+          "width_mm": { "type": "number" },
+          "height_mm": { "type": "number" },
+          "coverage_ratio": { "type": "number" }
+        }
+      }
+    }
+  }
+}

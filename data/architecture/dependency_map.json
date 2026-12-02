@@ -1,0 +1,24 @@
+{
+  "dependencies": [
+    {
+      "from": "Big Idea Statement",
+      "to": "Weeks 1–4 Weekly Questions",
+      "rule": "All 4 Weekly Questions unpack sub-concepts of the Big Idea"
+    },
+    {
+      "from": "Days 1–4 Vocabulary Sidebar",
+      "to": "Day 1–4 Science Intro",
+      "rule": "Every sidebar term MUST appear bolded in that day's reading passage"
+    },
+    {
+      "from": "Days 1–4 Vocabulary Set",
+      "to": "Day 5 Word Bank Cloze",
+      "rule": "Day 5 Word Bank strictly recycles the current week's vocabulary terms"
+    },
+    {
+      "from": "Weeks 1–4 Concepts",
+      "to": "Week 5 Unit Review (4 pages)",
+      "rule": "Comprehension, Vocabulary, Visual Literacy, and Hands-on Activity synthesize all 4 weeks"
+    }
+  ]
+}

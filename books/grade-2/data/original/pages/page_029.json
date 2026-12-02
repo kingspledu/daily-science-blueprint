@@ -1,0 +1,874 @@
+{
+  "page_id": "PAGE_029",
+  "page_number": 29,
+  "printed_page": "27",
+  "unit_id": "UNIT_002",
+  "big_idea_number": 2,
+  "week_number": 1,
+  "day_number": 3,
+  "section_id": "SEC_BI2_W1_D3",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 2 Week 1 Day 3 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_029.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.11
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037",
+    "BLOCK_038",
+    "BLOCK_039"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCieo",
+      "normalized_text": "Science",
+      "position": {
+        "x": 183.15,
+        "y": 25.05,
+        "width": 10.83,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Weekly Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 41.13,
+        "y": 36.56,
+        "width": 37.75,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day What's the difference",
+      "normalized_text": "Day What's the difference",
+      "position": {
+        "x": 19.64,
+        "y": 42.14,
+        "width": 106.13,
+        "height": 8.29,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea",
+      "normalized_text": "Idea",
+      "position": {
+        "x": 173.17,
+        "y": 47.56,
+        "width": 13.71,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "between a fox and a wolf?",
+      "normalized_text": "between a fox and a wolf?",
+      "position": {
+        "x": 40.63,
+        "y": 51.62,
+        "width": 104.27,
+        "height": 7.11,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Wolves have babies called pups. Foxes have babies",
+      "normalized_text": "Wolves have babies called pups. Foxes have babies",
+      "position": {
+        "x": 23.02,
+        "y": 69.73,
+        "width": 127.46,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "called kits. A pup can be gray, brown, white, or black.",
+      "normalized_text": "called kits. A pup can be gray, brown, white, or black.",
+      "position": {
+        "x": 14.39,
+        "y": 76.67,
+        "width": 132.2,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "W矍國蟹 1",
+      "normalized_text": "W矍國蟹 1",
+      "position": {
+        "x": 173.51,
+        "y": 75.15,
+        "width": 19.47,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A kit can be red, silver, gray, or white. Pups look like little",
+      "normalized_text": "A kit can be red, silver, gray, or white. Pups look like little",
+      "position": {
+        "x": 14.05,
+        "y": 83.78,
+        "width": 139.82,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "wolves. Kits look like little foxes. The babies look a lot",
+      "normalized_text": "wolves. Kits look like little foxes. The babies look a lot",
+      "position": {
+        "x": 14.05,
+        "y": 90.89,
+        "width": 132.54,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "like their parents.",
+      "normalized_text": "like their parents.",
+      "position": {
+        "x": 14.39,
+        "y": 97.83,
+        "width": 41.98,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "VocabuIa『y",
+      "normalized_text": "VocabuIa『y",
+      "position": {
+        "x": 165.04,
+        "y": 95.63,
+        "width": 26.07,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "kits",
+      "normalized_text": "kits",
+      "position": {
+        "x": 165.21,
+        "y": 103.75,
+        "width": 6.94,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "baby foxes",
+      "normalized_text": "baby foxes",
+      "position": {
+        "x": 165.21,
+        "y": 109.51,
+        "width": 18.79,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. LOOk at the pictures.",
+      "normalized_text": "A. LOOk at the pictures.",
+      "position": {
+        "x": 21.67,
+        "y": 111.54,
+        "width": 52.31,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Complete each sentence.",
+      "normalized_text": "Complete each sentence.",
+      "position": {
+        "x": 28.1,
+        "y": 117.97,
+        "width": 56.2,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "pups",
+      "normalized_text": "pups",
+      "position": {
+        "x": 165.04,
+        "y": 121.35,
+        "width": 9.48,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Then color the pictures.",
+      "normalized_text": "Then color the pictures.",
+      "position": {
+        "x": 27.93,
+        "y": 124.23,
+        "width": 52.81,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "baby wolves",
+      "normalized_text": "baby wolves",
+      "position": {
+        "x": 165.04,
+        "y": 125.92,
+        "width": 21.16,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "pup",
+      "normalized_text": "pup",
+      "position": {
+        "x": 95.64,
+        "y": 138.45,
+        "width": 8.46,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "kit",
+      "normalized_text": "kit",
+      "position": {
+        "x": 133.39,
+        "y": 137.6,
+        "width": 5.08,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. A baby wolf is called a",
+      "normalized_text": "1. A baby wolf is called a",
+      "position": {
+        "x": 26.41,
+        "y": 149.28,
+        "width": 61.62,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. A baby fox is called a",
+      "normalized_text": "2. A baby fox is called a",
+      "position": {
+        "x": 26.07,
+        "y": 162.82,
+        "width": 59.08,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "8. Read each question. Circle the correct answer.",
+      "normalized_text": "8. Read each question. Circle the correct answer.",
+      "position": {
+        "x": 19.64,
+        "y": 179.24,
+        "width": 109.69,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Which color can a kit NOT be?",
+      "normalized_text": "1. Which color can a kit NOT be?",
+      "position": {
+        "x": 25.73,
+        "y": 192.27,
+        "width": 82.44,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "red",
+      "normalized_text": "red",
+      "position": {
+        "x": 36.22,
+        "y": 203.61,
+        "width": 7.96,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "brown",
+      "normalized_text": "brown",
+      "position": {
+        "x": 61.95,
+        "y": 203.95,
+        "width": 15.74,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "white",
+      "normalized_text": "white",
+      "position": {
+        "x": 94.96,
+        "y": 204.46,
+        "width": 13.88,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "gray",
+      "normalized_text": "gray",
+      "position": {
+        "x": 126.11,
+        "y": 206.15,
+        "width": 11.0,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Which color can a pup NOT be?",
+      "normalized_text": "2. Which color can a pup NOT be?",
+      "position": {
+        "x": 25.22,
+        "y": 219.18,
+        "width": 86.84,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "white",
+      "normalized_text": "white",
+      "position": {
+        "x": 63.99,
+        "y": 230.86,
+        "width": 13.88,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "gray",
+      "normalized_text": "gray",
+      "position": {
+        "x": 35.72,
+        "y": 232.05,
+        "width": 11.0,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "black",
+      "normalized_text": "black",
+      "position": {
+        "x": 95.3,
+        "y": 231.2,
+        "width": 13.03,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "red",
+      "normalized_text": "red",
+      "position": {
+        "x": 125.6,
+        "y": 231.71,
+        "width": 8.13,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "ØTaIk",
+      "normalized_text": "ØTaIk",
+      "position": {
+        "x": 17.1,
+        "y": 243.22,
+        "width": 19.64,
+        "height": 7.28,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "What are names for other baby animals?",
+      "normalized_text": "What are names for other baby animals?",
+      "position": {
+        "x": 25.39,
+        "y": 253.03,
+        "width": 100.04,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Name as many as you can.",
+      "normalized_text": "Name as many as you can.",
+      "position": {
+        "x": 25.73,
+        "y": 260.31,
+        "width": 65.34,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_038",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "@ Evan-Moor Corp. • EMC 6872 • Daily Science",
+      "normalized_text": "@ Evan-Moor Corp. • EMC 6872 • Daily Science",
+      "position": {
+        "x": 11.85,
+        "y": 276.39,
+        "width": 67.2,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_039",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "27",
+      "normalized_text": "27",
+      "position": {
+        "x": 188.57,
+        "y": 277.91,
+        "width": 4.23,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_029_07",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 158.27,
+      "y_mm": 12.02,
+      "width_mm": 48.92,
+      "height_mm": 117.97,
+      "coverage_ratio": 0.093
+    },
+    {
+      "region_id": "IMG_029_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 14.56,
+      "y_mm": 36.22,
+      "width_mm": 136.6,
+      "height_mm": 25.9,
+      "coverage_ratio": 0.057
+    },
+    {
+      "region_id": "IMG_029_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 14.05,
+      "y_mm": 69.73,
+      "width_mm": 139.82,
+      "height_mm": 34.02,
+      "coverage_ratio": 0.076
+    },
+    {
+      "region_id": "IMG_029_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 88.53,
+      "y_mm": 103.58,
+      "width_mm": 31.15,
+      "height_mm": 38.93,
+      "coverage_ratio": 0.019
+    },
+    {
+      "region_id": "IMG_029_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 125.43,
+      "y_mm": 107.81,
+      "width_mm": 28.1,
+      "height_mm": 33.68,
+      "coverage_ratio": 0.015
+    },
+    {
+      "region_id": "IMG_029_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 21.67,
+      "y_mm": 111.54,
+      "width_mm": 62.8,
+      "height_mm": 18.45,
+      "coverage_ratio": 0.019
+    },
+    {
+      "region_id": "IMG_029_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 16.76,
+      "y_mm": 242.71,
+      "width_mm": 115.11,
+      "height_mm": 27.08,
+      "coverage_ratio": 0.05
+    }
+  ]
+}

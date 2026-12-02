@@ -1,0 +1,738 @@
+{
+  "book_id": "BOOK_003",
+  "unit_id": "UNIT_005",
+  "title": "Big Idea 5: Light moves in a straight line until it hits an object. Light can be absorbed, refracted, or reflected.",
+  "start_page": 99,
+  "end_page": 122,
+  "page_count": 24,
+  "vocabulary_blocks": [
+    {
+      "page_id": "PAGE_099",
+      "week": 1,
+      "day": 1,
+      "text": "radiate"
+    },
+    {
+      "page_id": "PAGE_099",
+      "week": 1,
+      "day": 1,
+      "text": "to spread out in"
+    },
+    {
+      "page_id": "PAGE_099",
+      "week": 1,
+      "day": 1,
+      "text": "all directions"
+    },
+    {
+      "page_id": "PAGE_099",
+      "week": 1,
+      "day": 1,
+      "text": "ray"
+    },
+    {
+      "page_id": "PAGE_099",
+      "week": 1,
+      "day": 1,
+      "text": "a thin beam"
+    },
+    {
+      "page_id": "PAGE_099",
+      "week": 1,
+      "day": 1,
+      "text": "of light"
+    },
+    {
+      "page_id": "PAGE_099",
+      "week": 1,
+      "day": 1,
+      "text": "that"
+    },
+    {
+      "page_id": "PAGE_100",
+      "week": 1,
+      "day": 2,
+      "text": "absorb"
+    },
+    {
+      "page_id": "PAGE_100",
+      "week": 1,
+      "day": 2,
+      "text": "to soak up or take"
+    },
+    {
+      "page_id": "PAGE_100",
+      "week": 1,
+      "day": 2,
+      "text": "in completely"
+    },
+    {
+      "page_id": "PAGE_100",
+      "week": 1,
+      "day": 2,
+      "text": "opaque"
+    },
+    {
+      "page_id": "PAGE_100",
+      "week": 1,
+      "day": 2,
+      "text": "something that"
+    },
+    {
+      "page_id": "PAGE_100",
+      "week": 1,
+      "day": 2,
+      "text": "does not allow"
+    },
+    {
+      "page_id": "PAGE_100",
+      "week": 1,
+      "day": 2,
+      "text": "light to pass"
+    },
+    {
+      "page_id": "PAGE_100",
+      "week": 1,
+      "day": 2,
+      "text": "through it"
+    },
+    {
+      "page_id": "PAGE_100",
+      "week": 1,
+      "day": 2,
+      "text": "transparent"
+    },
+    {
+      "page_id": "PAGE_100",
+      "week": 1,
+      "day": 2,
+      "text": "something that"
+    },
+    {
+      "page_id": "PAGE_100",
+      "week": 1,
+      "day": 2,
+      "text": "allows light t0"
+    },
+    {
+      "page_id": "PAGE_100",
+      "week": 1,
+      "day": 2,
+      "text": "pass through it"
+    },
+    {
+      "page_id": "PAGE_101",
+      "week": 1,
+      "day": 3,
+      "text": "translucent"
+    },
+    {
+      "page_id": "PAGE_101",
+      "week": 1,
+      "day": 3,
+      "text": "something that"
+    },
+    {
+      "page_id": "PAGE_101",
+      "week": 1,
+      "day": 3,
+      "text": "allows only some"
+    },
+    {
+      "page_id": "PAGE_101",
+      "week": 1,
+      "day": 3,
+      "text": "light t0 pass"
+    },
+    {
+      "page_id": "PAGE_101",
+      "week": 1,
+      "day": 3,
+      "text": "through it"
+    },
+    {
+      "page_id": "PAGE_103",
+      "week": 1,
+      "day": 5,
+      "text": "objects."
+    },
+    {
+      "page_id": "PAGE_103",
+      "week": 1,
+      "day": 5,
+      "text": "objects."
+    },
+    {
+      "page_id": "PAGE_103",
+      "week": 1,
+      "day": 5,
+      "text": "objects."
+    },
+    {
+      "page_id": "PAGE_104",
+      "week": 2,
+      "day": 1,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_104",
+      "week": 2,
+      "day": 1,
+      "text": "refract"
+    },
+    {
+      "page_id": "PAGE_104",
+      "week": 2,
+      "day": 1,
+      "text": "to bend"
+    },
+    {
+      "page_id": "PAGE_106",
+      "week": 2,
+      "day": 3,
+      "text": "lens"
+    },
+    {
+      "page_id": "PAGE_106",
+      "week": 2,
+      "day": 3,
+      "text": "a curved piece"
+    },
+    {
+      "page_id": "PAGE_106",
+      "week": 2,
+      "day": 3,
+      "text": "of clear glass"
+    },
+    {
+      "page_id": "PAGE_106",
+      "week": 2,
+      "day": 3,
+      "text": "or plastic that"
+    },
+    {
+      "page_id": "PAGE_106",
+      "week": 2,
+      "day": 3,
+      "text": "makes an Object"
+    },
+    {
+      "page_id": "PAGE_106",
+      "week": 2,
+      "day": 3,
+      "text": "100k bigger or"
+    },
+    {
+      "page_id": "PAGE_106",
+      "week": 2,
+      "day": 3,
+      "text": "in focus"
+    },
+    {
+      "page_id": "PAGE_106",
+      "week": 2,
+      "day": 3,
+      "text": "focus"
+    },
+    {
+      "page_id": "PAGE_106",
+      "week": 2,
+      "day": 3,
+      "text": "to make an"
+    },
+    {
+      "page_id": "PAGE_106",
+      "week": 2,
+      "day": 3,
+      "text": "image clearer by"
+    },
+    {
+      "page_id": "PAGE_106",
+      "week": 2,
+      "day": 3,
+      "text": "making spread-"
+    },
+    {
+      "page_id": "PAGE_106",
+      "week": 2,
+      "day": 3,
+      "text": "out light rays"
+    },
+    {
+      "page_id": "PAGE_106",
+      "week": 2,
+      "day": 3,
+      "text": "come together"
+    },
+    {
+      "page_id": "PAGE_106",
+      "week": 2,
+      "day": 3,
+      "text": "at a point"
+    },
+    {
+      "page_id": "PAGE_107",
+      "week": 2,
+      "day": 4,
+      "text": "distort"
+    },
+    {
+      "page_id": "PAGE_107",
+      "week": 2,
+      "day": 4,
+      "text": "to change how"
+    },
+    {
+      "page_id": "PAGE_107",
+      "week": 2,
+      "day": 4,
+      "text": "something"
+    },
+    {
+      "page_id": "PAGE_107",
+      "week": 2,
+      "day": 4,
+      "text": "appears, making"
+    },
+    {
+      "page_id": "PAGE_107",
+      "week": 2,
+      "day": 4,
+      "text": "it lOOk unclear"
+    },
+    {
+      "page_id": "PAGE_107",
+      "week": 2,
+      "day": 4,
+      "text": "or different"
+    },
+    {
+      "page_id": "PAGE_108",
+      "week": 2,
+      "day": 5,
+      "text": "focus"
+    },
+    {
+      "page_id": "PAGE_108",
+      "week": 2,
+      "day": 5,
+      "text": "distorts"
+    },
+    {
+      "page_id": "PAGE_108",
+      "week": 2,
+      "day": 5,
+      "text": "lens"
+    },
+    {
+      "page_id": "PAGE_109",
+      "week": 3,
+      "day": 1,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_109",
+      "week": 3,
+      "day": 1,
+      "text": "film"
+    },
+    {
+      "page_id": "PAGE_109",
+      "week": 3,
+      "day": 1,
+      "text": "a thin strip Of"
+    },
+    {
+      "page_id": "PAGE_109",
+      "week": 3,
+      "day": 1,
+      "text": "coated material"
+    },
+    {
+      "page_id": "PAGE_109",
+      "week": 3,
+      "day": 1,
+      "text": "with images on it"
+    },
+    {
+      "page_id": "PAGE_109",
+      "week": 3,
+      "day": 1,
+      "text": "projector"
+    },
+    {
+      "page_id": "PAGE_109",
+      "week": 3,
+      "day": 1,
+      "text": "a machine that"
+    },
+    {
+      "page_id": "PAGE_109",
+      "week": 3,
+      "day": 1,
+      "text": "passes light"
+    },
+    {
+      "page_id": "PAGE_109",
+      "week": 3,
+      "day": 1,
+      "text": "through film and"
+    },
+    {
+      "page_id": "PAGE_109",
+      "week": 3,
+      "day": 1,
+      "text": "a lens to propct"
+    },
+    {
+      "page_id": "PAGE_109",
+      "week": 3,
+      "day": 1,
+      "text": "images ontO"
+    },
+    {
+      "page_id": "PAGE_109",
+      "week": 3,
+      "day": 1,
+      "text": "a screen"
+    },
+    {
+      "page_id": "PAGE_114",
+      "week": 4,
+      "day": 1,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_114",
+      "week": 4,
+      "day": 1,
+      "text": "reflect"
+    },
+    {
+      "page_id": "PAGE_114",
+      "week": 4,
+      "day": 1,
+      "text": "to shine back"
+    },
+    {
+      "page_id": "PAGE_115",
+      "week": 4,
+      "day": 2,
+      "text": "reflection"
+    },
+    {
+      "page_id": "PAGE_115",
+      "week": 4,
+      "day": 2,
+      "text": "the image you see"
+    },
+    {
+      "page_id": "PAGE_115",
+      "week": 4,
+      "day": 2,
+      "text": "in a mirror or Other"
+    },
+    {
+      "page_id": "PAGE_115",
+      "week": 4,
+      "day": 2,
+      "text": "shiny surface"
+    },
+    {
+      "page_id": "PAGE_116",
+      "week": 4,
+      "day": 3,
+      "text": "polish"
+    },
+    {
+      "page_id": "PAGE_116",
+      "week": 4,
+      "day": 3,
+      "text": "to make something"
+    },
+    {
+      "page_id": "PAGE_116",
+      "week": 4,
+      "day": 3,
+      "text": "smooth and shiny"
+    },
+    {
+      "page_id": "PAGE_116",
+      "week": 4,
+      "day": 3,
+      "text": "by rubbing it"
+    },
+    {
+      "page_id": "PAGE_120",
+      "week": 5,
+      "day": 2,
+      "text": "5"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE_099",
+      "page_number": 99,
+      "printed_page": "97",
+      "week_number": 1,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 33,
+      "full_text": "Science Weekly Question BiS Day Why does it get hot in a car 0” a Idea 5 sunny day when it is cold outside? When we think of sunshine, we think of bright, warm days. The sun supplies Earth with a lot of energy. We see WEEK 1 that energy as light and feel it as heat. Sunlight radiates out from the sun in all directions in the form Of rays. These rays, like forms of light, travel in straight lines. Vocabulary radiate to spread out in all directions ray a thin beam of light A. Write true or false. 1. Sunlight travels in straight lines. 2. Light and heat are two forms Of energy. 3. Light radiates from only one side of the sun. B. Use the words in the box to complete the paragraph. radiate ray energy sunlight Light and heat are forms of that from the sun. Every of that hits Earth helps keep our planet alive. ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 97"
+    },
+    {
+      "page_id": "PAGE_100",
+      "page_number": 100,
+      "printed_page": "98",
+      "week_number": 1,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 38,
+      "full_text": "Weekly Question BiS Day Why does it get h0t in a car on a Idea 5 sunny day when it is cold outside? When a ray of sunlight hits a transparent object, such as a window, it passes th℃ugh the object. If a ray hits WEEK 1 an opaque 0bJect, such as a wall, the object absorbs the sun's energy. A car's windows are transparent, but the things inside, such as the seats and dashboard, are opaque. They Vocabulary absorb the sun's energy. Heat builds up in the car. absorb A. LOOk at each object below. Write whether it is to soak up or take transparent or opaque. in completely 1. opaque something that does not allow light to pass through it 2. transparent something that 3. allows light t0 pass through it B. Number the steps below in the correct order to show how a car getS hOt inside. The temperature inside the car goes up. Things inside the car absorb the light and heat. Sunlight shines on the car. The light passes through the windshield. 98 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_101",
+      "page_number": 101,
+      "printed_page": "99",
+      "week_number": 1,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 34,
+      "full_text": "$Ci하. Weekly Question Day . Why does it get hot in a car on a Idea 5 sunny day when it is cold outside? If an object lets through some but not all light, is the Object transparent opaque? Actually, it's translucent. WEEK 1 Tinted windows, sunglasses, and lampshades are some examples Of translucent objects. We use translucent objects t0 partially block or scatter light that is t00 bright. Vocabulary A. Circle the picture in each pair that shows something translucent translucent. something that allows only some 1. light t0 pass -0 0 through it 0 0 2. 3. 걸길7: B. Answer the questions. 1. On a hot day, would you rather be riding in a bus with tinted windows or clear windows? Explain. 2. Would you rather have sunglasses with translucent lenses or opaque lenses? Explain. ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 99"
+    },
+    {
+      "page_id": "PAGE_102",
+      "page_number": 102,
+      "printed_page": "100",
+      "week_number": 1,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 33,
+      "full_text": "Weekly Question Day - Why does it get h0t in a car 0” a ``` sunny day when it is cold outside? NOt 0시y can the sun heat the inside Of a car on a cold day, but it can help plants grow in cold weather. WEEK 1 Many people use a greenhouse in the winter to grow plants. A greenhouse has transparent glass or plastic walls that let in a lot ofsunlight. The objects inside absorbthesun'senergyandbuildupheat, evenif (역 卜 the air outside is cold. PIants that need a lot of 酊\\f특弓1휴수罰 light and warmth to grow, such as tomatoes and most flowers, are Often grown in greenhouses. A. Read each cause. Check the box next to the correct effect. 1. Cause: Sunlight shines on a greenhouse. Effect: 口 The walls of the greenhouse block the light. 口 The light passes through the walls of the greenhouse. 2. Cause: Opaque objects in a greenhouse absorb sunlight. Effect: 口 The air in the greenhouse warms up. 口 The air in the greenhouse cools down. 3. Cause: The greenhouse is warm and brightly lit. Effect: 口 Tomatoes growing in the greenhouse get ripe. 口 Tomatoes growing in the greenhouse die. B. Some greenhouses have translucent instead Of transparent walls. Why do you think this is? When might translucent walls be better? 100 Daily Science • EMC 6873 • @ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_103",
+      "page_number": 103,
+      "printed_page": "101",
+      "week_number": 1,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 22,
+      "full_text": "Science Weekly Question Day Why does it get hot in a car on a sunny day when it is cold outside? Idea 5 A. Write whether each Object is opaque, translucent, or transparent. WEEK 1 B. Use the words in the box to complete the sentences. absorb opaque ray translucent transparent 1. Light passes completely through objects. 2. Light does not pass through objects. 3. A car's dashboard will light. 4. Some light will pass through objects. 5. Light travels in a straight line called a C. Check the box next to the car that will be hotter on a sunny day. ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 101"
+    },
+    {
+      "page_id": "PAGE_104",
+      "page_number": 104,
+      "printed_page": "102",
+      "week_number": 2,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 35,
+      "full_text": "9쬬W Science Weekly Question BiS Day Why does a straw 100k bent in a glass Of water? Idea 5 Our eyes worl< by gathering light. If you can see an object, that means light rays are traveling from that Object WEEK toward your eyes. But sometimes light passes through something else that refracts the rays, or bends them, before they reach your eyes. For example, light can't pass f℃m air through water in a straight line. When light hits VocabuIa『y water, it gets refracted. refract to bend A. The diagram below shows how light refracts. Study it and then answer the questions. 1. Which ray is being refracted, A or B? 2. Which ray does not change its path? Why? B. Fill in the bubble next to each correct answer. 1. The word refract means to ㉦ pass through ㉢ block ㉭ bend ㉧ bounce back 2. Our eyes help us see by light. ㉦ producing ㉢ gathering ㉭ separating ㉧ shutting out 102 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_105",
+      "page_number": 105,
+      "printed_page": "103",
+      "week_number": 2,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 26,
+      "full_text": "Science Weekly Question Day Why does a straw look Idea 5 2 bent in a glass Of water? Have you ever noticed that when you look through a window on a rainy day, it's hard to see clearly through WEEK the raindrops on the glass? That's because even though water is transparent, it refracts light and blurs what you see. A similar thing happens when you 」니%弓亐 lOOk at a straw in a glass Of water. Light rays traveling through the water refract and trick your eye into thinking the straw lOOkS bent. A. L00k at the diagram. C010r the straw above the water blue. Color the straw below the water green. Use yellow to trace the ray of light that is refracted. B. LOOk at the diagram again. Write true or false. 1. The water is bending the straw. 2. The eye can see only the part of the straw that is above water. 3. lfthe glass was empty, the straw would not look bent. ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 103"
+    },
+    {
+      "page_id": "PAGE_106",
+      "page_number": 106,
+      "printed_page": "104",
+      "week_number": 2,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 44,
+      "full_text": "9鬱`IY Science Weekly Question BiS Day Why does a straw 100k Idea 5 3 / bent in a glass Of water? Water isn't the 0시y thing that will refract light. GIass will, too. Glass that is thick or curved will cause light to WEEK bend more than a thin, flat sheet of glass will. That's how eyeglasses work. The curve of the lenses refracts the light that passes through them and helps focus the rays onto the correct spot on the eyes SO they can see a clear picture. Vocabulary lens -수수 a curved piece of clear glass or plastic that makes an Object 100k bigger or in focus A. Complete the paragraph. Use words from the passage• focus to make an Eyeglasses work by refracting light through image clearer by making spread- curved . This focuses the out light rays come together light as it reaches the person's at a point B. Fill in the bubble next to the correct answer. 1. Which of these would refract light the LEAST? ㉦ a glass ofwater ㉭ awindow ㉢ a block of ice 2. Why do you think some people's eyeglasses have thicker lenses than others? ㉦ Thicker lenses look better on those people. ㉭ Some people have bigger eyes than others. ㉢ Some people have worse eyesight than others. 104 Daily Science • EMC 6873 • @ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_107",
+      "page_number": 107,
+      "printed_page": "105",
+      "week_number": 2,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 32,
+      "full_text": "9구`Y Weekly Q”훼tio” Day Why does a straw 100k Idea 5 4 bent in a glass Of water? Sometimes refracted light distorts, 아 gets in the way Of, what we are trying to see. But other times refraction WEEK comes in handy! It makes eyeglasses possible, and it gives us tOOlS such as microscopes and telescopes. lenses in microscopes make tiny objects appear large enough for Vocabulary our eyes to see. The lenses in telescopes give LIS a closer look at objects that are far away. distort to change how something appears, making it lOOk unclear or different mlffOSCOpe telescope A. Name four tOOls that use lenses to help us see things better. 1. 3. 2. 4. 8. Accidentally glancing at the sun can bother your eyes for a few minutes. But looking at the sun through a telescope will cause permanent damage. Why do you think that is? ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 105"
+    },
+    {
+      "page_id": "PAGE_108",
+      "page_number": 108,
+      "printed_page": "106",
+      "week_number": 2,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 28,
+      "full_text": "Science Weekly Question Day Why does a straw 100k Idea 5 5% bent in a glass Of water? A. Circle the word that completes each sentence. WEEK 2 1. lfa ray of light is refracted, it is straight bent 2. Glass will refract the most light if it is curved flat 3. A telescope makes objects look closer smaller B. Draw light rays in the picture below to show how eyeglasses work. 0 C. Use the words in the box to complete the sentences. 1. A microscope has a special focus that makes objects look larger. distorts 2. When you 100k at an object through a glass of water, lens the water how the object looks. 3. A lens helps light rays on your eye. 106 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_109",
+      "page_number": 109,
+      "printed_page": "107",
+      "week_number": 3,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 34,
+      "full_text": "BiS Weekly Question Day HOW does a movie Idea 5 pro恥(t㉧『 work? If you have ever been to a movie theater, you saw a movie projected onto a huge screen by a special machine WEEK 3 called a projector. This machine shines light through film that is passing through the machine quickly. The machine uses a lens to change the tiny pictures on the film into VocabuIa『y giant images that fill the screen. film A. The diagram below shows a very simple projector. a thin strip Of Label the lens, film, and light bulb. coated material with images on it projector a machine that passes light through film and a lens to propct images ontO a screen B. Write true or false. 1. Movie projectors make big images smaller. 2. A movie projector has a lens and a light bulb. 3. Light shines through the film before reaching the lens. 4. The lens Of a projector has tiny pictures on it. ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 107"
+    },
+    {
+      "page_id": "PAGE_110",
+      "page_number": 110,
+      "printed_page": "108",
+      "week_number": 3,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 24,
+      "full_text": "후구`Y $Ci하 Weekly Question Day How does a movie Idea 5 projector work? The light bulb inside a projector is very bright. ln fact, it shines brighter than most bulbs found in your house. WEEK 3 Because the light is so bright, the bulb gets very hot. However, the light from a projector gets less bright as it travels to the screen. With other lights 0마 the image is hard to see. That's why movies are shown in the dark. light film A. What types of energy does the light bulb in a movie pr이ector produce? 1. 2. B. Answer each question. 1. Why do you suppose movie theaters don't have windows? 2. lfthe film stopped moving in a projector, it would melt. Why do you think this happens? 108 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_111",
+      "page_number": 111,
+      "printed_page": "109",
+      "week_number": 3,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 20,
+      "full_text": "Science Weekly Question Day How does a movie Idea 5 projector work? As film moves th℃ugh a projector, light passes from the bulb through the film and then th℃ugh a lens. The lens WEEK 3 refracts the light, making the image 예 the film much, much biggen The lens can also be adjusted, or moved. This changes how the light is refracted and focuses the image SO that it lOOks clearer to us on the screen. A. Circle the diagram that correctly shows how a projector lens refracts light. 8. Name something with a lens that you have to focus in order to use. C. Many classrooms have an overhead projector, which passes light through a transparency and shows it on a screen or wall. Explain how you think an overhead projector is like a movie projector. @ Evan-Moor Corp. • EMC 6873 • Daily Science 109"
+    },
+    {
+      "page_id": "PAGE_112",
+      "page_number": 112,
+      "printed_page": "110",
+      "week_number": 3,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 22,
+      "full_text": "Science Weekly Question Day How does a movie `격準 2 projector work? Idea 5 Movie film is a long, translucent strip Of tiny pictures, each called a frame. As film moves th℃ugh a projector, the WEEK 3 frames pass in front ofthe light one at a time, flashing their picture briefly on the screen. But the film moves SO fast that our eyes can't see the separate frames. The pictures blend together SO that we think we are seeing moving objects. A. Based on how a movie proJector works, write whether each thing below is transparent, translucent, or opaque. 1. movie film 2. movie screen 3. projector lens 8. Number the frames to show the order in which they would appear on a strip of film. 110 Daily Science • EMC 6873 • @ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_113",
+      "page_number": 113,
+      "printed_page": "111",
+      "week_number": 3,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 24,
+      "full_text": "Science BiS Weekly Question Day How does a movie Idea 5 pro恥(t㉧『 work? A. Use the words in the box to complete the sentences. WEEK 3 focus projector film 1. A iS used to ShOW a movie on a big screen. 2. As the passes in front of the light, pictures are projected onto the screen. 3. lfthe picture on the screen 100ks unclear, you might need to the lens. B. Draw a line to show the path of light as it passes through the projector and onto the screen. C. Scientists are working on new kinds of light bulbs that are bright but not hot. DO you think these bulbs use more or less energy than a movie projector bulb? Explain your answer. ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science"
+    },
+    {
+      "page_id": "PAGE_114",
+      "page_number": 114,
+      "printed_page": "112",
+      "week_number": 4,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 29,
+      "full_text": "$Ci하 Day Weekly Question Idea 5 1 How do mi『『㉧『S work? You know that opaque objects absorb light rather than letting the light pass through them. But what if an object is WEEK 4 shiny, like a mirror or a piece of metal? Then the light ray will reflect, or bounce Off the object, and travel in a new direction. VocabuIa『y A. Check the box next to the picture that shows a light ray being reflected. reflect to shine back 그니4디.세 B. Use the words in the box to complete the sentences. You will need to use one word twice. absorbed direction reflected 1. Lightis by opaque objects, but it is by mirrors. 2. When light is the light ray will travel in a new C. Why do you think a crinkled sheet of aluminum foil does not reflect light as well as a smooth sheet? ExpIain. 112 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_115",
+      "page_number": 115,
+      "printed_page": "113",
+      "week_number": 4,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 29,
+      "full_text": "Science Day Weekly Question Idea 5 2 How do mirrors work? A mirror is a piece Of glass with metal on one side Of it. The glass is transparent, but the metal is not. SO when WEEK 4 light passes through the glass and hits the metal, the light reflects back t0 you. Your eyes gather that light. You see your reflection in the mirror! Vocabulary reflection the image you see in a mirror or Other shiny surface A. Write true or false. 1. The metal part of a mirror reflects light. 2. Glass absorbs all kinds of light. 3. You can see your reflection in a mirror when you stand behind the mirror. 4. A piece of glass with red paint on one Side could be used as a mirror. 5. Your eyes can see light that is reflected. B. Have you ever seen your reflection in something other than a mirror? Write two things besides mirrors that can ShOW a reflection. 2. ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 113"
+    },
+    {
+      "page_id": "PAGE_116",
+      "page_number": 116,
+      "printed_page": "114",
+      "week_number": 4,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 40,
+      "full_text": "Science Day weekly Question Idea 5 3 How do mirrors work? Sometimes we see our reflection in windows or Other glass objects, even though glass is transparent. HOW is this WEEK 4 possible? WeIl, nothing is completely transparent. Most glass reflects some light back t0 you. Water, ice, metal, and even certain kinds of plastic also reflect light. What Vocabulary do these things have in common? They are all very smooth. You can make many things reflect light if you polish them. polish to make something A. Which thing in each pair reflects more light? smooth and shiny by rubbing it Check the box next to it. 1. 口 a frozen pond 3. 口 an empty po이 口 a grassy field 口 a po이 full of swimmers 2. 口 a brick wall 4. 口 a wooden spoon 口 a marble floor 口 a silver spoon 8. Use the words in the box to complete the sentences. You will need to use one word twice. polish transparent reflection 1. lfyou something enough, you can Often see your it. 2. N0thing is completely That is why you can sometimes see a in a window. 114 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_117",
+      "page_number": 117,
+      "printed_page": "115",
+      "week_number": 4,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 23,
+      "full_text": "Day Weekly Question BiS Idea 5 4 How do mirrors work? Have you ever looked at yourself in a fun-house mirror at a carnival? These mlrrors are designed to stretch out WEEK 4 your reflection in funny ways. They can make you 100k very tall and thin or very short and wide. How d0 they do this? They are curved like a lens. Just as a lens refracts the light that passes through it, a curved mirror reflects light rays in different directions, changing how you 100k. A. LOOk at the curved mirrors below. Then answer each question. 1. Would mirror A make you 100k smaller, bigger, or your actual size? 2. Would mirror B make you 100k smaller, bigger, or your actual size? 8. If you look at your reflection in a metal spoon, the image is distorted. Why do you think that is? ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 115"
+    },
+    {
+      "page_id": "PAGE_118",
+      "page_number": 118,
+      "printed_page": "116",
+      "week_number": 4,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 21,
+      "full_text": "Science BiS Day weekly Question Idea 5 5 How do mirrors work 7 A. Use the words in the box to complete the paragraph. WEEK 4 polish reflect reflection The image you see ln a mirror iS a However, mirrors aren't the 0시y things that light. For example, if you a stone until it is very smooth, it will often reflect light. B. Draw a picture Of yourself standing in front of the mirror. Then draw the reflection you see. C. Name three things, other than a mirror, that reflect light. 1. 2. 3. 116 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_119",
+      "page_number": 119,
+      "printed_page": "117",
+      "week_number": 5,
+      "day_number": 1,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 41,
+      "full_text": "후•i`乶 Science Comprehension Unit Idea 5 Reviev How Light Behaves Read each item. Fill in the bubble next to the correct answer. WEEK 5 1. Light would be completely absorbed by ㉦ an opaque hat ㉢ a transparent jar ㉭ a translucent curtain ㉧ a polished mirror 2. Light rays that refract will ㉦ stop moving ㉢ move along a different path ㉭ move along the same path ㉧ move backward 3. What does a movie projector need to work? ㉦ a light Oa lens ㉭ some film ㉧ all ofthese 4. Which of these will NOT reflect light? ㉦ a small mirror ㉢ a shiny table ㉭ a rough stone ㉧ a clean window 5. Which part Of a car is transparent? ㉦ the windshield ㉧ the dashboard ㉭ the door ㉧ the tires 6. Lenses light rays. ㉦ absorb ㉢ create ㉭ block ㉧ refract ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 117"
+    },
+    {
+      "page_id": "PAGE_120",
+      "page_number": 120,
+      "printed_page": "118",
+      "week_number": 5,
+      "day_number": 2,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 46,
+      "full_text": "Science BiS Unit Vocabulary Idea 5 Review Crossword Puzzle Fill in the boxes with the correct vocabulary words. WEEK 5 2 3 absorb 4 focus 5 lens 6 opaque 7 projector radiate ray reflect refract transparent 8 ACROSS DOWN 1. a device that shines images on 2. Something that allows a big screen light to pass through it is 3.A light travels in a straight line. 3. to bend light 4. Some objects will completely 5. the part of a telescope soak up, or light. that focuses light 6. to travel in all directions 6. to bounce Off a surface 7. Something that doesn't allow light t0 pass through it is 8. to make clearer 118 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_121",
+      "page_number": 121,
+      "printed_page": "119",
+      "week_number": 5,
+      "day_number": 3,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 18,
+      "full_text": "9•119 Science 흐 Unit Visual Literacy Review Sunny Scene Idea 5 Study the picture below. How many different ways is light affecting or being affected by objects in the picture? WEEK 5 Answer the questions below to describe what you see. 1. Which objects are reflecting light? Name at least two. 2. Which objects are absorbing light? Name at least two. 3. Which objects show light being refracted? Name two. 4. What is the woman dOing t0 protect herself from the sun's rays? Name at least tWO things. ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 119"
+    },
+    {
+      "page_id": "PAGE_122",
+      "page_number": 122,
+      "printed_page": "120",
+      "week_number": 5,
+      "day_number": 4,
+      "page_type": "unit_review_hands_on",
+      "layout_id": "TPL_HANDS_ON_ACTIVITY",
+      "text_block_count": 33,
+      "full_text": "Science Unit Hands-on Activity Idea 5 Review Liquid Lens You can use water's ability to refract light to make your own liquid magnifying glass! W爨&蟹 5 What Y이ㆍ Need 1. Fill the plastic bag two-thirds full with water. • sealable plastic bag 2. Seal the bag, leaving it open at the corner just • tape enough t0 squeeze 궤 the air out of the top. • water Then seal the bag the rest of the way. 3. FoId over the sealed top ofthe bag 50 that the • small objects (to water is tightly contained. Tape the top down. study through the magnifying bag) This will keep the bag from leaking water. 4. Test your \"magnifying glass\" by placing it over the words on this page. Then test it with other objects. What Did You Discover? 1. Describe what you saw through the bag. How did the objects look? 2. How do you think the bag works? What role does refraction play? 3. What do you think would happen if you added food coloring to the water? How might it change what you see through the bag? 120 Daily Science • EMC 6873 • @ Evan-Moor Corp."
+    }
+  ]
+}

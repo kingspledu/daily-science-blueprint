@@ -1,0 +1,385 @@
+{
+  "page_id": "PAGE_056",
+  "page_number": 56,
+  "printed_page": "54",
+  "unit_id": "UNIT_002",
+  "big_idea_number": 2,
+  "week_number": 3,
+  "day_number": 4,
+  "section_id": "SEC_BI2_W3_D4",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 2 Week 3 Day 4 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_056.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.13
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCieo",
+      "normalized_text": "Science",
+      "position": {
+        "x": 182.37,
+        "y": 10.84,
+        "width": 10.84,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day Week1y Question",
+      "normalized_text": "Day Week1y Question",
+      "position": {
+        "x": 21.17,
+        "y": 29.12,
+        "width": 59.1,
+        "height": 8.13,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "4 7 Can a whale live in a lake?",
+      "normalized_text": "4 7 Can a whale live in a lake?",
+      "position": {
+        "x": 25.06,
+        "y": 37.25,
+        "width": 121.07,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea",
+      "normalized_text": "Idea",
+      "position": {
+        "x": 172.72,
+        "y": 33.53,
+        "width": 13.72,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A whale cannot live in a lake. A lake is too small.",
+      "normalized_text": "A whale cannot live in a lake. A lake is too small.",
+      "position": {
+        "x": 16.43,
+        "y": 57.91,
+        "width": 134.11,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "전화二D",
+      "normalized_text": "전화二D",
+      "position": {
+        "x": 169.33,
+        "y": 58.25,
+        "width": 28.28,
+        "height": 8.97,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A lake does not have the right food for a whale.",
+      "normalized_text": "A lake does not have the right food for a whale.",
+      "position": {
+        "x": 16.43,
+        "y": 65.7,
+        "width": 132.42,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A whale lives in the ocean.",
+      "normalized_text": "A whale lives in the ocean.",
+      "position": {
+        "x": 16.43,
+        "y": 73.66,
+        "width": 74.0,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Tell what each picture shows. Write lake or ocean.",
+      "normalized_text": "Tell what each picture shows. Write lake or ocean.",
+      "position": {
+        "x": 22.86,
+        "y": 90.76,
+        "width": 128.01,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Then draw a whale in the place where it lives.",
+      "normalized_text": "Then draw a whale in the place where it lives.",
+      "position": {
+        "x": 22.86,
+        "y": 97.7,
+        "width": 115.48,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "ØTaIk",
+      "normalized_text": "ØTaIk",
+      "position": {
+        "x": 24.38,
+        "y": 228.93,
+        "width": 19.98,
+        "height": 7.28,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "HOW is a lake different from an ocean? HOW are they",
+      "normalized_text": "HOW is a lake different from an ocean? HOW are they",
+      "position": {
+        "x": 32.0,
+        "y": 238.41,
+        "width": 133.6,
+        "height": 5.76,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "the same? Talk about it with a partner.",
+      "normalized_text": "the same? Talk about it with a partner.",
+      "position": {
+        "x": 31.5,
+        "y": 245.69,
+        "width": 97.2,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "54 Big ldea 2 • Week 3",
+      "normalized_text": "54 Big Idea 2 • Week 3",
+      "position": {
+        "x": 17.1,
+        "y": 263.47,
+        "width": 39.45,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp.",
+      "position": {
+        "x": 130.89,
+        "y": 263.64,
+        "width": 66.72,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_056_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 158.15,
+      "y_mm": 1.86,
+      "width_mm": 49.28,
+      "height_mm": 271.93,
+      "coverage_ratio": 0.232
+    },
+    {
+      "region_id": "IMG_056_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 16.26,
+      "y_mm": 24.38,
+      "width_mm": 133.09,
+      "height_mm": 24.38,
+      "coverage_ratio": 0.056
+    },
+    {
+      "region_id": "IMG_056_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 16.43,
+      "y_mm": 57.91,
+      "width_mm": 134.11,
+      "height_mm": 21.0,
+      "coverage_ratio": 0.049
+    },
+    {
+      "region_id": "IMG_056_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 26.42,
+      "y_mm": 107.69,
+      "width_mm": 168.31,
+      "height_mm": 55.03,
+      "coverage_ratio": 0.16
+    },
+    {
+      "region_id": "IMG_056_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 26.92,
+      "y_mm": 165.94,
+      "width_mm": 166.62,
+      "height_mm": 54.69,
+      "coverage_ratio": 0.158
+    },
+    {
+      "region_id": "IMG_056_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 24.04,
+      "y_mm": 228.59,
+      "width_mm": 146.47,
+      "height_mm": 26.58,
+      "coverage_ratio": 0.067
+    }
+  ]
+}

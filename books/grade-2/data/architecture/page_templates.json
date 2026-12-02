@@ -1,0 +1,126 @@
+{
+  "book_id": "BOOK_002",
+  "templates": [
+    {
+      "layout_id": "TPL_COVER",
+      "label": "Book Cover",
+      "count": 1,
+      "regions": [
+        "purple_header",
+        "title_logo",
+        "grade_badge",
+        "mtwtf_day_tiles"
+      ]
+    },
+    {
+      "layout_id": "TPL_FRONT_MATTER",
+      "label": "Front / Back Matter",
+      "count": 1,
+      "regions": [
+        "title_block",
+        "copyright_box",
+        "contents_or_letter"
+      ]
+    },
+    {
+      "layout_id": "TPL_BIG_IDEA_OPENER",
+      "label": "Big Idea Unit Opener (TE)",
+      "count": 0,
+      "regions": [
+        "lightbulb_badge",
+        "big_idea_statement",
+        "key_concept",
+        "national_standard",
+        "unit_overview",
+        "teacher_background"
+      ]
+    },
+    {
+      "layout_id": "TPL_UNIT_OVERVIEW",
+      "label": "Unit 5-Week Overview (TE)",
+      "count": 0,
+      "regions": [
+        "unit_summary",
+        "five_week_pacing_table"
+      ]
+    },
+    {
+      "layout_id": "TPL_WEEKLY_TEACHER_PLAN",
+      "label": "Weekly Teacher Lesson Plan (TE)",
+      "count": 0,
+      "regions": [
+        "left_rail_meta",
+        "week_question_header",
+        "background_essay",
+        "day_1_5_scripts"
+      ]
+    },
+    {
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "label": "Student Daily Lesson (Days 1–4)",
+      "count": 96,
+      "regions": [
+        "name_line",
+        "day_badge",
+        "weekly_question_banner",
+        "lightbulb_sidebar",
+        "vocabulary_sidebar",
+        "science_intro",
+        "activities_canvas",
+        "running_footer"
+      ]
+    },
+    {
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "label": "Student Weekly Review (Day 5)",
+      "count": 24,
+      "regions": [
+        "name_line",
+        "day5_badge",
+        "weekly_question_banner",
+        "lightbulb_sidebar",
+        "visual_review",
+        "boolean_check",
+        "word_bank_cloze",
+        "running_footer"
+      ]
+    },
+    {
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "label": "Week 5 Unit Review (Comp/Vocab/Visual)",
+      "count": 18,
+      "regions": [
+        "name_line",
+        "unit_review_badge",
+        "topic_banner",
+        "lightbulb_week5",
+        "assessment_items",
+        "running_footer"
+      ]
+    },
+    {
+      "layout_id": "TPL_HANDS_ON_ACTIVITY",
+      "label": "Week 5 Hands-on Activity",
+      "count": 6,
+      "regions": [
+        "name_line",
+        "unit_review_badge",
+        "hands_on_banner",
+        "lightbulb_week5",
+        "materials_column",
+        "steps_column",
+        "discovery_talk_box",
+        "running_footer"
+      ]
+    },
+    {
+      "layout_id": "TPL_ANSWER_KEY",
+      "label": "Teacher Answer Key (TE)",
+      "count": 0,
+      "regions": [
+        "multi_column_answer_grid",
+        "running_footer"
+      ]
+    }
+  ]
+}

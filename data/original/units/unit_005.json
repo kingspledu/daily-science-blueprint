@@ -1,0 +1,840 @@
+{
+  "book_id": "BOOK_001",
+  "unit_id": "UNIT_005",
+  "title": "Big Idea 5: Objects can be solid, liquid, or gas.",
+  "start_page": 128,
+  "end_page": 157,
+  "page_count": 30,
+  "vocabulary_blocks": [
+    {
+      "page_id": "PAGE_131",
+      "week": 1,
+      "day": 1,
+      "text": "matter"
+    },
+    {
+      "page_id": "PAGE_131",
+      "week": 1,
+      "day": 1,
+      "text": "everything"
+    },
+    {
+      "page_id": "PAGE_131",
+      "week": 1,
+      "day": 1,
+      "text": "that takes"
+    },
+    {
+      "page_id": "PAGE_131",
+      "week": 1,
+      "day": 1,
+      "text": "up space"
+    },
+    {
+      "page_id": "PAGE_131",
+      "week": 1,
+      "day": 1,
+      "text": "solid"
+    },
+    {
+      "page_id": "PAGE_131",
+      "week": 1,
+      "day": 1,
+      "text": "matter that"
+    },
+    {
+      "page_id": "PAGE_131",
+      "week": 1,
+      "day": 1,
+      "text": "keeps its shape"
+    },
+    {
+      "page_id": "PAGE_131",
+      "week": 1,
+      "day": 1,
+      "text": "and Size"
+    },
+    {
+      "page_id": "PAGE_132",
+      "week": 1,
+      "day": 2,
+      "text": "mass"
+    },
+    {
+      "page_id": "PAGE_132",
+      "week": 1,
+      "day": 2,
+      "text": "the amount"
+    },
+    {
+      "page_id": "PAGE_132",
+      "week": 1,
+      "day": 2,
+      "text": "of matter"
+    },
+    {
+      "page_id": "PAGE_132",
+      "week": 1,
+      "day": 2,
+      "text": "something has"
+    },
+    {
+      "page_id": "PAGE_132",
+      "week": 1,
+      "day": 2,
+      "text": "shape"
+    },
+    {
+      "page_id": "PAGE_132",
+      "week": 1,
+      "day": 2,
+      "text": "the form or"
+    },
+    {
+      "page_id": "PAGE_132",
+      "week": 1,
+      "day": 2,
+      "text": "outline Of an"
+    },
+    {
+      "page_id": "PAGE_132",
+      "week": 1,
+      "day": 2,
+      "text": "Object"
+    },
+    {
+      "page_id": "PAGE_132",
+      "week": 1,
+      "day": 2,
+      "text": "0"
+    },
+    {
+      "page_id": "PAGE_133",
+      "week": 1,
+      "day": 3,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_133",
+      "week": 1,
+      "day": 3,
+      "text": "mi)(ture"
+    },
+    {
+      "page_id": "PAGE_133",
+      "week": 1,
+      "day": 3,
+      "text": "solids mixed"
+    },
+    {
+      "page_id": "PAGE_133",
+      "week": 1,
+      "day": 3,
+      "text": "together"
+    },
+    {
+      "page_id": "PAGE_133",
+      "week": 1,
+      "day": 3,
+      "text": "4口"
+    },
+    {
+      "page_id": "PAGE_137",
+      "week": 2,
+      "day": 1,
+      "text": "flows"
+    },
+    {
+      "page_id": "PAGE_137",
+      "week": 2,
+      "day": 1,
+      "text": "moves or spreads"
+    },
+    {
+      "page_id": "PAGE_137",
+      "week": 2,
+      "day": 1,
+      "text": "liquid"
+    },
+    {
+      "page_id": "PAGE_137",
+      "week": 2,
+      "day": 1,
+      "text": "matter that"
+    },
+    {
+      "page_id": "PAGE_137",
+      "week": 2,
+      "day": 1,
+      "text": "flows and takes"
+    },
+    {
+      "page_id": "PAGE_137",
+      "week": 2,
+      "day": 1,
+      "text": "the shape of its"
+    },
+    {
+      "page_id": "PAGE_137",
+      "week": 2,
+      "day": 1,
+      "text": "container"
+    },
+    {
+      "page_id": "PAGE_138",
+      "week": 2,
+      "day": 2,
+      "text": "Vocabula『y"
+    },
+    {
+      "page_id": "PAGE_138",
+      "week": 2,
+      "day": 2,
+      "text": "mass"
+    },
+    {
+      "page_id": "PAGE_138",
+      "week": 2,
+      "day": 2,
+      "text": "the amount of"
+    },
+    {
+      "page_id": "PAGE_138",
+      "week": 2,
+      "day": 2,
+      "text": "matter something"
+    },
+    {
+      "page_id": "PAGE_138",
+      "week": 2,
+      "day": 2,
+      "text": "has"
+    },
+    {
+      "page_id": "PAGE_139",
+      "week": 2,
+      "day": 3,
+      "text": "yes"
+    },
+    {
+      "page_id": "PAGE_139",
+      "week": 2,
+      "day": 3,
+      "text": "yes"
+    },
+    {
+      "page_id": "PAGE_140",
+      "week": 2,
+      "day": 4,
+      "text": "Vocabula『y"
+    },
+    {
+      "page_id": "PAGE_140",
+      "week": 2,
+      "day": 4,
+      "text": "splash"
+    },
+    {
+      "page_id": "PAGE_140",
+      "week": 2,
+      "day": 4,
+      "text": "to spread apart"
+    },
+    {
+      "page_id": "PAGE_140",
+      "week": 2,
+      "day": 4,
+      "text": "suddenly"
+    },
+    {
+      "page_id": "PAGE_140",
+      "week": 2,
+      "day": 4,
+      "text": "splash"
+    },
+    {
+      "page_id": "PAGE_140",
+      "week": 2,
+      "day": 4,
+      "text": "drip"
+    },
+    {
+      "page_id": "PAGE_140",
+      "week": 2,
+      "day": 4,
+      "text": "spray"
+    },
+    {
+      "page_id": "PAGE_143",
+      "week": 3,
+      "day": 1,
+      "text": "gas"
+    },
+    {
+      "page_id": "PAGE_143",
+      "week": 3,
+      "day": 1,
+      "text": "matter that has"
+    },
+    {
+      "page_id": "PAGE_143",
+      "week": 3,
+      "day": 1,
+      "text": "little mass and"
+    },
+    {
+      "page_id": "PAGE_143",
+      "week": 3,
+      "day": 1,
+      "text": "takes the shape"
+    },
+    {
+      "page_id": "PAGE_143",
+      "week": 3,
+      "day": 1,
+      "text": "Of itS container"
+    },
+    {
+      "page_id": "PAGE_143",
+      "week": 3,
+      "day": 1,
+      "text": "gas"
+    },
+    {
+      "page_id": "PAGE_143",
+      "week": 3,
+      "day": 1,
+      "text": "matter"
+    },
+    {
+      "page_id": "PAGE_143",
+      "week": 3,
+      "day": 1,
+      "text": "balloons"
+    },
+    {
+      "page_id": "PAGE_145",
+      "week": 3,
+      "day": 3,
+      "text": "mass"
+    },
+    {
+      "page_id": "PAGE_145",
+      "week": 3,
+      "day": 3,
+      "text": "the amount of"
+    },
+    {
+      "page_id": "PAGE_145",
+      "week": 3,
+      "day": 3,
+      "text": "matter something"
+    },
+    {
+      "page_id": "PAGE_145",
+      "week": 3,
+      "day": 3,
+      "text": "has"
+    },
+    {
+      "page_id": "PAGE_145",
+      "week": 3,
+      "day": 3,
+      "text": "7"
+    },
+    {
+      "page_id": "PAGE_145",
+      "week": 3,
+      "day": 3,
+      "text": "alr penmes"
+    },
+    {
+      "page_id": "PAGE_147",
+      "week": 3,
+      "day": 5,
+      "text": "no"
+    },
+    {
+      "page_id": "PAGE_147",
+      "week": 3,
+      "day": 5,
+      "text": "no"
+    },
+    {
+      "page_id": "PAGE_149",
+      "week": 4,
+      "day": 1,
+      "text": "ICe"
+    },
+    {
+      "page_id": "PAGE_149",
+      "week": 4,
+      "day": 1,
+      "text": "frozen water"
+    },
+    {
+      "page_id": "PAGE_149",
+      "week": 4,
+      "day": 1,
+      "text": "solid"
+    },
+    {
+      "page_id": "PAGE_149",
+      "week": 4,
+      "day": 1,
+      "text": "matter that keeps"
+    },
+    {
+      "page_id": "PAGE_149",
+      "week": 4,
+      "day": 1,
+      "text": "its shape and size"
+    },
+    {
+      "page_id": "PAGE_150",
+      "week": 4,
+      "day": 2,
+      "text": "liquid"
+    },
+    {
+      "page_id": "PAGE_150",
+      "week": 4,
+      "day": 2,
+      "text": "matter that flows"
+    },
+    {
+      "page_id": "PAGE_150",
+      "week": 4,
+      "day": 2,
+      "text": "and takes the shape"
+    },
+    {
+      "page_id": "PAGE_150",
+      "week": 4,
+      "day": 2,
+      "text": "Of itS container"
+    },
+    {
+      "page_id": "PAGE_150",
+      "week": 4,
+      "day": 2,
+      "text": "melts"
+    },
+    {
+      "page_id": "PAGE_150",
+      "week": 4,
+      "day": 2,
+      "text": "changes from a"
+    },
+    {
+      "page_id": "PAGE_150",
+      "week": 4,
+      "day": 2,
+      "text": "solid t0 a liquid"
+    },
+    {
+      "page_id": "PAGE_150",
+      "week": 4,
+      "day": 2,
+      "text": "by heating"
+    },
+    {
+      "page_id": "PAGE_151",
+      "week": 4,
+      "day": 3,
+      "text": "Vocabula『y"
+    },
+    {
+      "page_id": "PAGE_151",
+      "week": 4,
+      "day": 3,
+      "text": "heat"
+    },
+    {
+      "page_id": "PAGE_151",
+      "week": 4,
+      "day": 3,
+      "text": "a form of energy"
+    },
+    {
+      "page_id": "PAGE_151",
+      "week": 4,
+      "day": 3,
+      "text": "we can feel"
+    },
+    {
+      "page_id": "PAGE_152",
+      "week": 4,
+      "day": 4,
+      "text": "steam"
+    },
+    {
+      "page_id": "PAGE_152",
+      "week": 4,
+      "day": 4,
+      "text": "the gas form"
+    },
+    {
+      "page_id": "PAGE_152",
+      "week": 4,
+      "day": 4,
+      "text": "of water"
+    },
+    {
+      "page_id": "PAGE_152",
+      "week": 4,
+      "day": 4,
+      "text": "no"
+    },
+    {
+      "page_id": "PAGE_156",
+      "week": 5,
+      "day": 3,
+      "text": "liquid"
+    },
+    {
+      "page_id": "PAGE_156",
+      "week": 5,
+      "day": 3,
+      "text": "gas"
+    },
+    {
+      "page_id": "PAGE_156",
+      "week": 5,
+      "day": 3,
+      "text": "gas"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE_128",
+      "page_number": 128,
+      "printed_page": "126",
+      "week_number": 1,
+      "day_number": null,
+      "page_type": "big_idea_opener",
+      "layout_id": "TPL_BIG_IDEA_OPENER",
+      "text_block_count": 45,
+      "full_text": "Objects can be solid, liquid, or gas. Key Concepts Solids, Liquids, and Gases NationaI Standa『d (삐 Objects have many observable properties, including 1 size, weight, shape, color, temperature, and the ability to react with other substances. (b) Materials exist in different states solids, liquids, and gases. irst-grade students realize Teacher Background that the world we live in is filled with \"stuff.\" ln this Everything everywhere is made up Of solids, liquids, unit, they will learn the basics gases, or a combination of these things. Some of these behind what stuff is made Of. This things are easily identifiable. SoIids, for example, can be Big Idea will introduce students to measured, weighed, and described. Liquids and gases three forms Of matter and their also have physical properties, but it is more difficult to basic properties, including: describe them. 수 the properties 하 a solid; A11 matter has mass, which refers to the amount Of 수 the properties 하 a liquid; space it takes up. This is different from weight, which refers to the pull Of gravity. On Earth, the measurement 수 the properties Of a gas; and for mass and weight are the same, but they would be 수 how temperature affects different on the 1皿00n or on Jupiter or in space. A matter. person's mass would never change, but his or her weight would change dramatically. SO that students are not confused, it is best to use the term mass and avoid weight altogether during this unit. For specific background information on each week's concepts, refer to the notes 0” pp• 128, 134, 140, and 146. 126 Big Idea 5 • Week 1 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_129",
+      "page_number": 129,
+      "printed_page": "127",
+      "week_number": 1,
+      "day_number": null,
+      "page_type": "unit_overview",
+      "layout_id": "TPL_UNIT_OVERVIEW",
+      "text_block_count": 68,
+      "full_text": "Unit Overview WEEK 1: Why can't we walk WEEK 4: Why does ice melt? through walls? Connection to the Big Idea: Students learn Connection to the Big Idea: Students that ice is the solid form Of water. They learn that everything on Earth is some describe its physical properties and then form Of matter. They begin by defining learn that when it gets warm, it changes what makes something such as a wall a from solid to liquid. They alSO consider other solid, and then learn the basic properties things that heat melts. Then they lea口1 that of a solid. heat can aISO change some liquids to gases, Content VocabuIa『y: mass, matter, mixture, and that water in its gas form is steam. shape, solid Content VocabuIa『y: heat, ice, liquid, melts, WEEK 2: Why does water splash? solid, steam Connection to the Big /dea: Students identify and define what liquid is. They WEEK 5: Unit Review learn that liquids are matter, but, unlike You may choose to do these activities to solids, have no shape and will flow if review concepts about solids, liquids, and uncontained. Students compare a liquid to gases. a solid and understand why having no shape makes a liquid splash, drip, or spray. 152: Comprehension Students answer Content Vocabulary: flows, liquid, mass, multiple-choice questions about key splash concepts in the unit. p. 153: VocabuIa『y Students match words WEEK 3: Why d0 balloons float to their definitions. in the air? Connection to the Big Idea: Students p. 154: Visual Literacy Students compare continue their thinking about matter and pictures to categorize states Of matter. are introduced to gas as form Of matter. p. 155: Hands-on Activity Students They learn that gas has mass, but it is hard experiment with water by freeing a marble to see and does not keep its shape. They from an ice cube. You will need to make ice Q唇0 learn that gases have less mass than cubes with marbles inside of them prior to liquids or solids, and that some gases are the activity. See the student page for lighter than other gases, which is why materials and instructions. If students have helium balloons float. trouble figuring out how to melt the ice Content Vocabulary: gas, mass without touching it, you might suggest ways they can try, such as swirling the cup or holding their hands around the cup. ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 5 • Week 1 127"
+    },
+    {
+      "page_id": "PAGE_130",
+      "page_number": 130,
+      "printed_page": "128",
+      "week_number": 1,
+      "day_number": null,
+      "page_type": "weekly_teacher_plan",
+      "layout_id": "TPL_WEEKLY_TEACHER_PLAN",
+      "text_block_count": 60,
+      "full_text": "9쬬`Y Science Week 1 Big Why can't we walk Idea 5 through walls? Students whO have watched a science fiction or fantasy shOW may have seen a character walk through walls. But most young students know that this is just pretend. ln reality, it's impossible for one solid to pass Objects can be through another. After learning the definition Of solid—matter that solid, liquid, or gas• keeps its own shape—students learn that solids can be combined in mixture, but they keep their shape and can be separated. Day One Distribute page 129 and read the introduction aloud. Show students Vocabulary: matter, examples of solids and demonstrate how they keep their shape, even when solid touched or moved. Have students complete the first activity. Then read Materials: examples aloud the words in the word box for the second activity, and model filling of solids (crayons, books, in the first sentence. Have students complete the remaining sentences blocks, etc.) independently. Distribute page 130 and read the introduction aloud. Say: We describe a Day TWO solid by talking about its mass and what it looks like. Pick an object in Vocabulary: mass, shape the room and describe its color and shape. If you have a scale, use it to show students how to measure mass. For the first activity, discuss why (optional) Materials: scale a bOOk has more mass than a pencil and a cat has more mass than a mouse. (the bOOk and cat are bigger, have more matter) Have students complete activities 2 and 3 independently. Day Three Distribute page 131 and read the introduction aloud. Show students your mixture Of objects and demonstrate separating and recombining them. Vocabulary: mixture Then guide students through the first activity. For the second activity, Materials: a mixture Of point to a toy on the left and model finding the same picture on the right. objects (blocks, pens, pencils, crayons) Then have students complete the activity. Day FO테『 Distribute page 132 and read the introduction aloud. For activity 1, read the instructions and the words in the bOX aloud. Then read each sentence, having students call out the rhyming word. After students have written the words, read the completed rhyme as a group. For activity 2, read each aloud circle their answers. Day Five Tell students they are going to review what they've learned about solids. Distribute page 133 and have students complete the activities. GO over the answers together. 128 Big Idea 5 • Week 1 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_131",
+      "page_number": 131,
+      "printed_page": "129",
+      "week_number": 1,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 31,
+      "full_text": "Name Weekly Question Why can't we walk through walls? Everything in the world is made of matter. WEEK 1 A solid is a kind of matter that keeps its shape. Awall is a solid. SO iS a person. Vocabulary matter everything that takes up space solid matter that keeps its shape 1. Complete the sentences. Write the words. and Size Everything is made of One kind of matter is a 2. Complete the sentences. Use the words in the box. iS a SOlid. iS SOlid. block pen iS SOlid. ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 5 • Week 7 129"
+    },
+    {
+      "page_id": "PAGE_132",
+      "page_number": 132,
+      "printed_page": "130",
+      "week_number": 1,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 33,
+      "full_text": "Name Weekly Question Big Day Why can't we walk Idea 5 th『에ㆍgh walls? Mass is how much matter something is made Of. WEEK 1 You can measure the mass Of a SOlid. You can also describe the shape of a solid. Vocabulary 1. Complete each sentence. Write the word. mass the amount A book has more of matter something has a pencil. shape the form or A cat has more outline Of an Object a mouse. 2. Trace each shape. Draw a line to the solid it matches. 口口 0 3. Complete the sentence. Write the word. Every solid has a 130 Big Idea 5 • Week 1 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_133",
+      "page_number": 133,
+      "printed_page": "131",
+      "week_number": 1,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 29,
+      "full_text": "9쬬`Y Name Weekly Question BiS Day Why can't we walk through walls? Idea 5 You can mix solids together. This makes a mixture. W國&蟹 1 The solids in a mixture do not change shape. They just get mixed up. They can still be sorted out Of the mixture. VocabuIa『y mi)(ture 1. Complete the sentence. Write the word. solids mixed together is made of solids that are mixed together. 2. Look at the mixture of toys on the left. Circle the things on the right that are part of the mixture. 4口 0 0 0 0 0 ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 5 • Week 7 131"
+    },
+    {
+      "page_id": "PAGE_134",
+      "page_number": 134,
+      "printed_page": "132",
+      "week_number": 1,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 25,
+      "full_text": "Science BiS Weekly Question Day Why can't we walk Idea 5 through walls? A person and a wall are both solid. A solid can't WEEK 1 change its shape. If you tried to wall< through a wall, you would hurt yourself! 1. Complete the rhyme. Write the words from the box. wall nose You can walk through a hall, but not through a You would stub your toes and bump your 추-•三 2. Read each sentence. Circle yes or no. You can walk through an open do한. yes You can walk through a closed do酊. yes 132 Big Idea 5 • Week 1 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_135",
+      "page_number": 135,
+      "printed_page": "133",
+      "week_number": 1,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 33,
+      "full_text": "Science Name Weekly Question BiS ! Day) Why can't we walk through walls? Idea 5 1. Complete each sentence. Fill in the bubble W쪟&粼 1 next to the correct word. A brick is a ㉦ wall ㉭ solid ㉢ matter Everything made of ㉦ solids ㉭ mi)(tures ㉢ matter An elephant has more than a puppy• ㉦ mass ㉭ shape ㉢ solid Because a solid keeps its a person cannot walk through a wall. ㉦ mi)(ture ㉭ shape ㉢ mass 2. Draw a SOlid in your classroom. Write itS name. (name of solid) ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science 8i9 Idea 5 • Week 7 133"
+    },
+    {
+      "page_id": "PAGE_136",
+      "page_number": 136,
+      "printed_page": "134",
+      "week_number": 2,
+      "day_number": null,
+      "page_type": "weekly_teacher_plan",
+      "layout_id": "TPL_WEEKLY_TEACHER_PLAN",
+      "text_block_count": 56,
+      "full_text": "Science Week 2 BiS Why does water splash? Idea 5 Liquids are a form of matter. One of the main differences between liquids and solids is that liquids flow, SO they don't hOId their shape. lnstead, liquids will take the shape Of their container. AISO, most liquids cannot be made into mixtures that can be sorted out like solids can. Objects can be When liquids are mixed with solids, the solids often dissolve, such QS solid, liquid, or gas. when salt dissolves into water to form a solution. Liquids can alSO dissolve into one another, or form suspension, such Oil vinegar. A suspension can be sorted if it is allowed to settle. Day One Distribute page 135 and read the introduction aloud. Have students name some examples of a liquid. (water, juice, milk, and so on) Ask: What does Vocabulary: flows, liquid flow mean? (run, move, spill) What flows? (rivers, water from a faucet, and SO on) Have students complete the activities, and assist as needed. Day TWO Distribute page 136 and read the introduction aloud. lfyou choose, Vocabulary: mass demonstrate how liquids take the shape Of a container by pouring the Materials: colored colored water or juice into the different clear containers and having water or juice, clear first activity independently. For the discussion activity, review the students describe the shape of the liquids. Have students complete the cup, bottle, or bowl (optional) properties Of solids and liquids. Then have students discuss the answers to the questions in pairs or as a group. Day Three If you d10쑈e, demonstrate how a liquid flows by spilling a cup of water Materials: cup of onto a table. Ask: What happens to water when you spill it out Of a water (optional) cup? (it makes a puddle; runs onto the table/floor) Does the spill always look the same? (,10) Distribute page 137 and read the introduction. Have students complete the first activity. For the second activity, read each sentence aloud and have StudentS circle their answers. Day Four Distribute page 138 and read the introduction aloud. Ask: How is Vocabulary: splash splashing water like spilling it? How is it different? (both flow, both change shape; splashing breaks liquids apart, spilled liquids stay together) Have students complete the activities, and assist as needed. Tell students they will review everything they've learned about liquids. Day Five Distribute page 139 and have students complete the activities. Review the answers together. 134 Big Idea 5 • Week 2 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_137",
+      "page_number": 137,
+      "printed_page": "135",
+      "week_number": 2,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 23,
+      "full_text": "Science Day weekly Question 1 Why does water splash? Idea 5 Water is a liquid. A liquid is a kind of matter. WEEK 2 When you pour a liquid, it flows. 1. Complete each sentence. Write the word. Vocabulary flows Matter that flows is called a moves or spreads liquid matter that flows and takes the shape of its container Water is a kind of You can pour a 2. L00k at the pictures. Circle the things that show liquids. ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 5 • Week 2 135"
+    },
+    {
+      "page_id": "PAGE_138",
+      "page_number": 138,
+      "printed_page": "136",
+      "week_number": 2,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 23,
+      "full_text": "Science Name BiS Day weekly Question 2 Why does water splash? Idea 5 A liquid has mass, but it does not have a shape. WEEK 2 It forms the shape Of the container it is in. If you pour water into a cup, the water becomes the shape ofthe cup. Vocabula『y mass LOOk at each container. Draw a line to the the amount of matter something shape of the liquid that is inside it. has ØTaIk! HOW are a solid and a liquid the same? How are they different? Tell your partner. 136 Big Idea 5 • Week 2 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_139",
+      "page_number": 139,
+      "printed_page": "137",
+      "week_number": 2,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 21,
+      "full_text": "9쬬LY Science Name Big Day weekly Question 3 ! Why does water splash? Idea 5 When a liquid spills, it spreads out. It flows W國&蟹 2 in different directions. It does not stop until it hits something. 1. MOP up as much water as you can! Draw a line from the mop to the pail. 2. Read each sentence. Circle yes or no. A liquid spreads out when it spills. yes A liquid flows in 0시y one direction. yes A liquid stops moving when it hits something. yes ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 5 • Week 2 137"
+    },
+    {
+      "page_id": "PAGE_140",
+      "page_number": 140,
+      "printed_page": "138",
+      "week_number": 2,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 28,
+      "full_text": "鬱•i`월 Science BiS Day Weekly Question 4 Why does water splash? Idea 5 When you drop a ball, it bounces. When you WEEK drop a book, it lands with a thud. That's because solids keep their shape. But when you drop a liquid, it splashes, or spreads apart. Vocabula『y splash 1. Look at the objects. lmagine that they all hit to spread apart the ground. Cross out the ones that keep suddenly their shape. Circle the ones that splash. 66 0660 6 2. Tell about each picture. Write a word from the box. splash drip 6 6 spray 138 Big Idea 5 • Week 2 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_141",
+      "page_number": 141,
+      "printed_page": "139",
+      "week_number": 2,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 27,
+      "full_text": "Day weekly Question 5 ; Why does water splash? 1. Complete each sentence. Circle the correct word. WEEK 2 You can pour a solid mass liquid Liquids do not have their own COlor shape solid Liquids and solids are both matter water shapes Liquid in a cup will be shaped like a bowl cup 2. Complete each sentence. Use the words in the box. flow liquid shape Water iS a It does not keep its It likes to This is why water splashes! ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science 8i9 Idea 5 • Week 2 139"
+    },
+    {
+      "page_id": "PAGE_142",
+      "page_number": 142,
+      "printed_page": "140",
+      "week_number": 3,
+      "day_number": null,
+      "page_type": "weekly_teacher_plan",
+      "layout_id": "TPL_WEEKLY_TEACHER_PLAN",
+      "text_block_count": 57,
+      "full_text": "9 Science Week 3 BiS Why do balloons Idea 5 float in the air? Balloons contain air, which is gas. Gas is another form Of matter. Gases are typically the hardest form Of matter for young students to Objects can be understand because gases have few observable properties. But gases, solid, liquid, or 905• like solids and liquids, have mass and take up space. And like liquids, a gas takes the shape Of its container. Water vapor is the most familiar and easily understandable fO爾1 Of gas for most students to comprehend. Day One Distribute page 141 and read the introduction aloud. Say: You cannot see Vocabulary: 9” it, but a gas is a kind of matter just like a liquid and a solid. Gas is all around us. Guide students through the activities. Day TWO Distribute page 142 and read the introduction aloud. Say: A gas is hard Materials: balloon for us to study because we can't see it by itself. But we know it is (optional) there because we can see it when it takes the shape Of its container. If you have a balloon, blOW it up for students; otherwise point out the picture on the page and say: We know the gas is inside the balloon because Of its shape. Guide students through the first activity, explaining that each picture on the right shows a gas filling up a space. Then have students complete the second activity. Day Three Distribute page 143 and read the introduction aloud. Review the concept Vocabulary: mass Of mass. If you have balloons and a scale, use them to demonstrate how Materials: an inflated an air balloon has less mass than a water balloon. Otherwise, point out the ba||00바 a water balloon, picture of the scale on the page and say: A balloon filled with air has and a scale (optional) less mass than a balloon filled with water. Have students complete the first activity. For the second activity, read the labels under each pair Of pictures aloud. Then have students circle the objects with less mass. Day Four Distribute page 144 and read the introduction aloud. Show students the Materials: helium helium balloon and explain that the gas inside the balloon has mass, but balloon the mass is less than the air around the balloon. This is what causes it to float. Distribute crayons and have students complete the first activity. For activity 2, read each sentence aloud and have students write the words. Day Five Tell students they will review everything they've learned about gases. Distribute page 145 and have students complete the activities. 60 over the answers together. 140 Big Idea 5 • Week 3 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_143",
+      "page_number": 143,
+      "printed_page": "141",
+      "week_number": 3,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 34,
+      "full_text": "Weekly Question (Day Why do balloons Idea 5 float in the air? Balloons have air in them. Air is a gas. A gas is WEEK 3 a kind Of matter. It has mass and takes up space. You can't see air. But you can feel it when it moves. Vocabulary 1. LOOk at the picture. Trace the words. gas matter that has liCIUid little mass and takes the shape 0 Of itS container solid gas 2. Complete each sentence. Circle the word. Air iS a solid liquid gas You can't see alr liquid matter A gas has liquid mass balloons ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science 8i9 Idea 5 • Week 3 141"
+    },
+    {
+      "page_id": "PAGE_144",
+      "page_number": 144,
+      "printed_page": "142",
+      "week_number": 3,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 22,
+      "full_text": "1 Weekly Question Day Why do balloons float in the air? A gas has no shape. It takes the shape WEEK 3 of the container it is in. When you blow up a balloon, you are filling it with ain The air forms the shape of the balloon. 1. Match each object on the left to the picture that shows it filled with air. 2. Complete the sentences. Write the words from the box. fills alr Andi's bike has a flat tire. It needs Andi the tire with air. 142 Big Idea 5 • Week 3 Daily Science • EMC 5011 • @ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_145",
+      "page_number": 145,
+      "printed_page": "143",
+      "week_number": 3,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 34,
+      "full_text": "Science Name Weekly Question Day Why do balloons Idea 5 float in the air? A gas has less mass than a liquid or solid. WEEK 3 So, things full of gas have less mass than things full of liquids solids. less mass Vocabulary mass the amount of more matter something has mass 1. Complete each sentence. Write the word. A gas has less A balloon full of air has less than a balloon full of water. 2. LOOk at each pair. Circle the object with less mass. 7 7 7 water alr alr sand alr penmes @ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 5 • Week 3 143"
+    },
+    {
+      "page_id": "PAGE_146",
+      "page_number": 146,
+      "printed_page": "144",
+      "week_number": 3,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 23,
+      "full_text": "Name Weekly Question 4 Day Why do balloons float in the air? Not all gases have the same mass. One kind of (파르D gas is called helium. It has less mass than air. Some balloons have helium in them. They are lighter than air. These balloons will float away if you don't hold 예 to theml. 1. Circle the balloons that have helium in them. Color the picture. 2. Complete each sentence. gas mass Use the words in the box. Helium iS a Air iS a t00. Helium and air both have But helium has less than air does. 144 Big Idea 5 • Week 3 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_147",
+      "page_number": 147,
+      "printed_page": "145",
+      "week_number": 3,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 29,
+      "full_text": "$Ci하 Name BiS Weekly Question ( Why do balloons Idea 5 float in the air? 1. Read each sentence. Circle yes or no. WEEK 3 Air is a kind Of matter. yes no A gas has its own shape. yes no A gas has more mass than a liquid. yes 2. Complete each sentence. Use the words in the box. float gas mass The air we breathe is a Some gases have less than air does. A balloon filled with these gases will 3. Draw a picture. Put balloons in it. ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 5 • Week 3 145"
+    },
+    {
+      "page_id": "PAGE_148",
+      "page_number": 148,
+      "printed_page": "146",
+      "week_number": 4,
+      "day_number": null,
+      "page_type": "weekly_teacher_plan",
+      "layout_id": "TPL_WEEKLY_TEACHER_PLAN",
+      "text_block_count": 49,
+      "full_text": "Week 4 BiS Why does ice melt? Idea 5 AS students begin to learn how to describe different kinds Of matter, they will a150 learn how energy changes matter. The most basic and common change is through heat. Most solids, when given enough heat, will turn into liquids. Many liquids will turn into gas. Water is the Objects can be easiest compound to use to demonstrate these changes. When ice is solid, liquid, or gas• heated above 32 degrees Fahrenheit, it turns into water. When water is heated above 212 degrees Fahrenheit, it becomes steam. Day One Distribute page 147 and read the introduction aloud. Ask students to Vocabulary: ice, solid describe ice, eliciting that it is clear, cold, slippery, and hard. Point out these words in the first activity. Then have students complete the first and second activities. For the third activity, remind students that snow is a form Of ice before they complete the activity. Day TWO Ask students if they have ever left a drink out 이가 a warm day. Ask: What happened? (The drink 90t warm, the ice melted, etc.) Distribute page 148 Vocabulary: liquid, and read the introduction aloud. Then have students complete the first activity. For the second activity, read the instructions aloud. Model matching the first picture before having students complete the activity. Day Three Distribute page 149 and read the introduction. Have students |001( at the Vocabulary: heat pictures in activity 1. Then brainstorm additional examples Of heat turning dripping in the sun, butter melting on toast, etc. Have students complete a solid into a liquid, such as a chocolate bar melting in your pocket, icicles the first activity. Then read the riddle in activity 2 aloud. After students have written their answer, have everyone reread the riddle together. Day Four Ask students if they have seen someone in their family heat water on the Vocabulary: steam stove. Ask: What happens? (It bubbles, it gets really hOt, steam comes off the top, etc.) Distribute page 150 and read the introduction aloud. Say: Heat turns a solid into a liquid, and heat can also turn a liquid into a gas. Have students complete the activities, and assist them as needed. Day Five Tell students they are 90i119 to review everything they've learned about heat and different kinds of matter. Distribute page 151 and have students complete the activities. 60 over the answers together. 146 Big Idea 5 • Week 4 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_149",
+      "page_number": 149,
+      "printed_page": "147",
+      "week_number": 4,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 27,
+      "full_text": "Science BiS Day Week1y Question 1 Why does ice melt? Idea 5 When water freezes, it turns into ice. It becomes (파력二D a solid. It keeps its shape. lce can be thick, like an iceberg. It can be tiny, like a snowflake. Vocabulary 1. What does ice look like? How does it feel? ICe Trace the words that tell about ice. frozen water solid 00년 hard matter that keeps its shape and size clear slippery 2. Complete the sentence. Write the word. lce is the form of water. 3. Circle the things made of ice. ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 5 • Week 4 147"
+    },
+    {
+      "page_id": "PAGE_150",
+      "page_number": 150,
+      "printed_page": "148",
+      "week_number": 4,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 26,
+      "full_text": "Science Name Day , weekly Question Idea 5 2 Why does ice melt? When ice warms up, something happens. WEEK 4 It melts. It turns into a liquid, and it loses its shape. Vocabulary 1. LOOk at the picture. Then write the words. liquid matter that flows and takes the shape Of itS container melts changes from a solid t0 a liquid by heating When ice it becomes a 2. LOOk at the pictures. Match each picture to what happens after the ice melts. 148 Big Idea 5 • Week 4 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_151",
+      "page_number": 151,
+      "printed_page": "149",
+      "week_number": 4,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 21,
+      "full_text": "$Ci하 Name Day Weekly Question Idea 5 3 ' Why does ice melt? Heat makes ice melt. Heat makes some WEEK 4 Other solids turn into liquids, tOO. 1. L00k at each object on the left. What would Vocabula『y it look like if it melted? Match the pictures. heat a form of energy we can feel 2. Answer the riddle. Write the word. I can turn ice cream into SOCIP. I can make a tall candle short. I can turn butter into a puddle. What am l? ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 5 • Week 4 149"
+    },
+    {
+      "page_id": "PAGE_152",
+      "page_number": 152,
+      "printed_page": "150",
+      "week_number": 4,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 31,
+      "full_text": "Science BiS Day } Weekly Question Idea 5 4 Why does ice melt? lce is the solid form of waten The gas form of WEEK 4 water is steam. When water gets very hOt, it boils. The heat turns the water into steam. You can see the steam rising from a pot Of boiling water. Vocabulary steam 1. Color the fire red. Draw the steam coming the gas form out Of the kettle. Then write its name. of water ㉧ ㉧ ㉧ ㉧ ㉧ 2. Read each sentence. Circle yes or no. The solid form of water is steam. yes no Heat turns water into steam. yes You can see steam. yes 150 Big Idea 5 • Week 4 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_153",
+      "page_number": 153,
+      "printed_page": "151",
+      "week_number": 4,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 21,
+      "full_text": "Science BiS Day Weekly Question Idea 5 5 Why does ice melt? 1. Draw a line to match each form Of water WEEK 4 to the type Of matter it is. water • • solid • liquid steam lCe 2. Answer the questions. Write the words. What makes ice melt? What turns water into steam? What form of matter is steam? 3. Look at the pictures below. Draw what happens to them when they 9아 hot. @ Evan-Moor Corp. • EMC 5011 • Daily Science 8i9 Idea 5 • Week 4 151"
+    },
+    {
+      "page_id": "PAGE_154",
+      "page_number": 154,
+      "printed_page": "152",
+      "week_number": 5,
+      "day_number": 1,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 28,
+      "full_text": "Unit (0 mprehension Review SoIids, Liquids, and Gases Idea 5 Read each sentence. Fill in the bubble next to WEEK 5 the correct answer. 1. What does a solid do? ㉦ It keeps its shape. ㉭ It flows. ㉢ It fills a container. 2. Heat turns liquid water into a ㉦ solid ㉭ liquid ㉢ 9쑈 3. Which of these have mass? ㉦ liquid ㉢ gas ㉭ solid ㉧ ofthese 4. What d0 you get when you mi>( solids? ㉦ a liquid ㉢ gas ㉭ a mi>(ture ㉧ steam 1 52 Big Idea 5 • Week 5 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_155",
+      "page_number": 155,
+      "printed_page": "153",
+      "week_number": 5,
+      "day_number": 2,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 36,
+      "full_text": "Science Name BiS Unit Vocabulary Idea 5 Review Match the Words Draw lines to match the words to their meanings. WEEK 5 mi>(ture frozen water liquid • energy we can feel • everything that takes up space matter lCe • the gas form of water matter that flows steam heat a mi>( Of solids gas matter that keeps its shape and size mass • the amount Of matter something has solid • to change a solid to a liquid by heating shape • to spread apart suddenly melt • the form or outline Of an Object splash matter that has little mass and takes the shape Of its container ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 5 • Week 5 153"
+    },
+    {
+      "page_id": "PAGE_156",
+      "page_number": 156,
+      "printed_page": "154",
+      "week_number": 5,
+      "day_number": 3,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 32,
+      "full_text": "4 Unit Visual Literacy Idea 5 Review What Do You See? L00k at each picture. ls it a solid, liquid, or gas? WEEK 5 Circle the correct word. 0 0 solid liquid gas solid liquid gas solid liquid gas ?0 三 solid liquid gas solid liquid gas solid liquid gas solid liquid gas solid liquid gas solid liquid gas 154 Big Idea 5 • Week 5 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_157",
+      "page_number": 157,
+      "printed_page": "155",
+      "week_number": 5,
+      "day_number": 4,
+      "page_type": "unit_review_hands_on",
+      "layout_id": "TPL_HANDS_ON_ACTIVITY",
+      "text_block_count": 28,
+      "full_text": "9쬬LY Science Big Unit Hands-on Activity Review lce Cube Race Idea 5 What You Need 1. Have your teacher freeze W矍矍` 5 ice cube trays a marble in each square Of • plastic cups water in an ice cube tray. 2. Take an ice cube out of the tray. Put it in a cup. 3. NOW try to melt the ice cube and free the marble. But you can't touch the marble or the ice cube! 4. Watch the clock to see how long it takes to free the marble. Race with a partner! What Did You Discover? How long did it take you to free the marble? WhO won the race? What did you do to make the ice cube melt? @ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 5 • WeekS 155"
+    }
+  ]
+}

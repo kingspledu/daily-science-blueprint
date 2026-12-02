@@ -1,0 +1,822 @@
+{
+  "book_id": "BOOK_002",
+  "unit_id": "UNIT_004",
+  "title": "Big Idea 4: The sun, moon, and stars all have predictable patterns of movement.",
+  "start_page": 75,
+  "end_page": 98,
+  "page_count": 24,
+  "vocabulary_blocks": [
+    {
+      "page_id": "PAGE_075",
+      "week": 1,
+      "day": 1,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_075",
+      "week": 1,
+      "day": 1,
+      "text": "daytime"
+    },
+    {
+      "page_id": "PAGE_075",
+      "week": 1,
+      "day": 1,
+      "text": "the time of day"
+    },
+    {
+      "page_id": "PAGE_075",
+      "week": 1,
+      "day": 1,
+      "text": "When the sun iS"
+    },
+    {
+      "page_id": "PAGE_075",
+      "week": 1,
+      "day": 1,
+      "text": "in the sky"
+    },
+    {
+      "page_id": "PAGE_075",
+      "week": 1,
+      "day": 1,
+      "text": "nighttime"
+    },
+    {
+      "page_id": "PAGE_075",
+      "week": 1,
+      "day": 1,
+      "text": "the time of day"
+    },
+    {
+      "page_id": "PAGE_075",
+      "week": 1,
+      "day": 1,
+      "text": "When sun iS"
+    },
+    {
+      "page_id": "PAGE_075",
+      "week": 1,
+      "day": 1,
+      "text": "not in the sky"
+    },
+    {
+      "page_id": "PAGE_075",
+      "week": 1,
+      "day": 1,
+      "text": "rotate"
+    },
+    {
+      "page_id": "PAGE_075",
+      "week": 1,
+      "day": 1,
+      "text": "to spin in a circle"
+    },
+    {
+      "page_id": "PAGE_076",
+      "week": 1,
+      "day": 2,
+      "text": "east"
+    },
+    {
+      "page_id": "PAGE_078",
+      "week": 1,
+      "day": 4,
+      "text": "sometimes"
+    },
+    {
+      "page_id": "PAGE_078",
+      "week": 1,
+      "day": 4,
+      "text": "strange"
+    },
+    {
+      "page_id": "PAGE_078",
+      "week": 1,
+      "day": 4,
+      "text": "cold"
+    },
+    {
+      "page_id": "PAGE_078",
+      "week": 1,
+      "day": 4,
+      "text": "away from"
+    },
+    {
+      "page_id": "PAGE_079",
+      "week": 1,
+      "day": 5,
+      "text": "daytime"
+    },
+    {
+      "page_id": "PAGE_079",
+      "week": 1,
+      "day": 5,
+      "text": "stars"
+    },
+    {
+      "page_id": "PAGE_079",
+      "week": 1,
+      "day": 5,
+      "text": "rotates"
+    },
+    {
+      "page_id": "PAGE_079",
+      "week": 1,
+      "day": 5,
+      "text": "sun"
+    },
+    {
+      "page_id": "PAGE_079",
+      "week": 1,
+      "day": 5,
+      "text": "nighttime"
+    },
+    {
+      "page_id": "PAGE_080",
+      "week": 2,
+      "day": 1,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_080",
+      "week": 2,
+      "day": 1,
+      "text": "stars"
+    },
+    {
+      "page_id": "PAGE_080",
+      "week": 2,
+      "day": 1,
+      "text": "big balls of very"
+    },
+    {
+      "page_id": "PAGE_080",
+      "week": 2,
+      "day": 1,
+      "text": "h0t gas that give"
+    },
+    {
+      "page_id": "PAGE_080",
+      "week": 2,
+      "day": 1,
+      "text": "off light and heat"
+    },
+    {
+      "page_id": "PAGE_081",
+      "week": 2,
+      "day": 2,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_081",
+      "week": 2,
+      "day": 2,
+      "text": "constellation"
+    },
+    {
+      "page_id": "PAGE_081",
+      "week": 2,
+      "day": 2,
+      "text": "a group of"
+    },
+    {
+      "page_id": "PAGE_081",
+      "week": 2,
+      "day": 2,
+      "text": "stars that form"
+    },
+    {
+      "page_id": "PAGE_081",
+      "week": 2,
+      "day": 2,
+      "text": "a picture and"
+    },
+    {
+      "page_id": "PAGE_081",
+      "week": 2,
+      "day": 2,
+      "text": "have a name"
+    },
+    {
+      "page_id": "PAGE_081",
+      "week": 2,
+      "day": 2,
+      "text": "50"
+    },
+    {
+      "page_id": "PAGE_081",
+      "week": 2,
+      "day": 2,
+      "text": "06"
+    },
+    {
+      "page_id": "PAGE_082",
+      "week": 2,
+      "day": 3,
+      "text": "9"
+    },
+    {
+      "page_id": "PAGE_082",
+      "week": 2,
+      "day": 3,
+      "text": "8"
+    },
+    {
+      "page_id": "PAGE_082",
+      "week": 2,
+      "day": 3,
+      "text": "010"
+    },
+    {
+      "page_id": "PAGE_082",
+      "week": 2,
+      "day": 3,
+      "text": "012"
+    },
+    {
+      "page_id": "PAGE_082",
+      "week": 2,
+      "day": 3,
+      "text": "011"
+    },
+    {
+      "page_id": "PAGE_082",
+      "week": 2,
+      "day": 3,
+      "text": "7"
+    },
+    {
+      "page_id": "PAGE_082",
+      "week": 2,
+      "day": 3,
+      "text": "50"
+    },
+    {
+      "page_id": "PAGE_082",
+      "week": 2,
+      "day": 3,
+      "text": "06"
+    },
+    {
+      "page_id": "PAGE_085",
+      "week": 3,
+      "day": 1,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_085",
+      "week": 3,
+      "day": 1,
+      "text": "moon"
+    },
+    {
+      "page_id": "PAGE_085",
+      "week": 3,
+      "day": 1,
+      "text": "a large object"
+    },
+    {
+      "page_id": "PAGE_085",
+      "week": 3,
+      "day": 1,
+      "text": "made of rock"
+    },
+    {
+      "page_id": "PAGE_085",
+      "week": 3,
+      "day": 1,
+      "text": "that moves"
+    },
+    {
+      "page_id": "PAGE_085",
+      "week": 3,
+      "day": 1,
+      "text": "around Earth"
+    },
+    {
+      "page_id": "PAGE_085",
+      "week": 3,
+      "day": 1,
+      "text": "planet"
+    },
+    {
+      "page_id": "PAGE_085",
+      "week": 3,
+      "day": 1,
+      "text": "a large object"
+    },
+    {
+      "page_id": "PAGE_085",
+      "week": 3,
+      "day": 1,
+      "text": "made Of rock or"
+    },
+    {
+      "page_id": "PAGE_085",
+      "week": 3,
+      "day": 1,
+      "text": "gas that moves"
+    },
+    {
+      "page_id": "PAGE_085",
+      "week": 3,
+      "day": 1,
+      "text": "around the Sun"
+    },
+    {
+      "page_id": "PAGE_086",
+      "week": 3,
+      "day": 2,
+      "text": "orbit"
+    },
+    {
+      "page_id": "PAGE_086",
+      "week": 3,
+      "day": 2,
+      "text": "to move around"
+    },
+    {
+      "page_id": "PAGE_086",
+      "week": 3,
+      "day": 2,
+      "text": "something in a"
+    },
+    {
+      "page_id": "PAGE_086",
+      "week": 3,
+      "day": 2,
+      "text": "circular path"
+    },
+    {
+      "page_id": "PAGE_088",
+      "week": 3,
+      "day": 4,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_088",
+      "week": 3,
+      "day": 4,
+      "text": "SOlar system"
+    },
+    {
+      "page_id": "PAGE_088",
+      "week": 3,
+      "day": 4,
+      "text": "the sun and the"
+    },
+    {
+      "page_id": "PAGE_088",
+      "week": 3,
+      "day": 4,
+      "text": "eight planets that"
+    },
+    {
+      "page_id": "PAGE_088",
+      "week": 3,
+      "day": 4,
+      "text": "orbit it"
+    },
+    {
+      "page_id": "PAGE_089",
+      "week": 3,
+      "day": 5,
+      "text": "planet"
+    },
+    {
+      "page_id": "PAGE_089",
+      "week": 3,
+      "day": 5,
+      "text": "a planet"
+    },
+    {
+      "page_id": "PAGE_089",
+      "week": 3,
+      "day": 5,
+      "text": "bigger"
+    },
+    {
+      "page_id": "PAGE_090",
+      "week": 4,
+      "day": 1,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_090",
+      "week": 4,
+      "day": 1,
+      "text": "reflect"
+    },
+    {
+      "page_id": "PAGE_090",
+      "week": 4,
+      "day": 1,
+      "text": "to bounce off"
+    },
+    {
+      "page_id": "PAGE_092",
+      "week": 4,
+      "day": 3,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_092",
+      "week": 4,
+      "day": 3,
+      "text": "phase"
+    },
+    {
+      "page_id": "PAGE_092",
+      "week": 4,
+      "day": 3,
+      "text": "a different shape"
+    },
+    {
+      "page_id": "PAGE_092",
+      "week": 4,
+      "day": 3,
+      "text": "Of the moon as it"
+    },
+    {
+      "page_id": "PAGE_092",
+      "week": 4,
+      "day": 3,
+      "text": "orbits Earth"
+    },
+    {
+      "page_id": "PAGE_093",
+      "week": 4,
+      "day": 4,
+      "text": "eclipse"
+    },
+    {
+      "page_id": "PAGE_093",
+      "week": 4,
+      "day": 4,
+      "text": "when the moon"
+    },
+    {
+      "page_id": "PAGE_093",
+      "week": 4,
+      "day": 4,
+      "text": "moves between"
+    },
+    {
+      "page_id": "PAGE_093",
+      "week": 4,
+      "day": 4,
+      "text": "Earth and the sun"
+    },
+    {
+      "page_id": "PAGE_093",
+      "week": 4,
+      "day": 4,
+      "text": "and blocks our"
+    },
+    {
+      "page_id": "PAGE_093",
+      "week": 4,
+      "day": 4,
+      "text": "View Of the sun"
+    },
+    {
+      "page_id": "PAGE_095",
+      "week": 5,
+      "day": 1,
+      "text": "true"
+    },
+    {
+      "page_id": "PAGE_095",
+      "week": 5,
+      "day": 1,
+      "text": "false"
+    },
+    {
+      "page_id": "PAGE_095",
+      "week": 5,
+      "day": 1,
+      "text": "true"
+    },
+    {
+      "page_id": "PAGE_095",
+      "week": 5,
+      "day": 1,
+      "text": "false"
+    },
+    {
+      "page_id": "PAGE_096",
+      "week": 5,
+      "day": 2,
+      "text": "reflects"
+    },
+    {
+      "page_id": "PAGE_096",
+      "week": 5,
+      "day": 2,
+      "text": "eclipse"
+    },
+    {
+      "page_id": "PAGE_096",
+      "week": 5,
+      "day": 2,
+      "text": "star"
+    },
+    {
+      "page_id": "PAGE_096",
+      "week": 5,
+      "day": 2,
+      "text": "rotate"
+    },
+    {
+      "page_id": "PAGE_096",
+      "week": 5,
+      "day": 2,
+      "text": "phase"
+    },
+    {
+      "page_id": "PAGE_096",
+      "week": 5,
+      "day": 2,
+      "text": "planet"
+    },
+    {
+      "page_id": "PAGE_096",
+      "week": 5,
+      "day": 2,
+      "text": "constellation"
+    },
+    {
+      "page_id": "PAGE_096",
+      "week": 5,
+      "day": 2,
+      "text": "moon"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE_075",
+      "page_number": 75,
+      "printed_page": "73",
+      "week_number": 1,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 35,
+      "full_text": "Science Weekly Question BiS Day What happens to the sun at night? Idea 4 Earth is always rotating, 야 spinning around. It takes WEEK 1 24 hours for Earth to complete one turn. That's why a day is 24 hours long. The part of the day when we see the sun is called daytime. The part of the day when we don't see the sun is nighttime. VocabuIa『y daytime the time of day When the sun iS in the sky nighttime daytime nighttime the time of day A. Name two things you see in the sky during daytime When sun iS and tWO things you see during nighttime. not in the sky rotate Daytime: to spin in a circle Nighttime: 8. Answer the questions. 1. HOW long does it take Earth to rotate once? 2. What is something you d0 0시y during the daytime? 3. What is something you do 0시y during the nighttime? ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 73"
+    },
+    {
+      "page_id": "PAGE_076",
+      "page_number": 76,
+      "printed_page": "74",
+      "week_number": 1,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 18,
+      "full_text": "Science Weekly Question Day What happens to Idea 4 the sun at night? During the day, Earth turns toward the sun. WEEK 1 The sun lOOks like it is moving from east to west across the sky. But the sun is not moving. Earth is! A. Trace the path of the sun across the sky. west east 8. Read each question. Write a complete sentence to answer it. 1. Where does the sun rise, in the east or the west? 2. What object does our part of Earth face during the day? 3. Why does the sun |00k like it is moving? 74 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_077",
+      "page_number": 77,
+      "printed_page": "75",
+      "week_number": 1,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 20,
+      "full_text": "sciee, Weekly Question Day What happens t0 the 5殳n at night? Idea 4 At night, our part of Earth faces away from the sun. W爨&蠶 1 PeopIe on the other side of Earth see the sun. It is daytime for them. But for us, the sky is dark. We see the stars. The stars are there in the daytime, tOO, but the sun is t00 bright for us to see them. A. L00k at the picture. Write day where it is day on Earth. Write night where it is night. Circle the stars. B. Read each sentence. Write yes or no. 1. The sun stops shining on Earth at night. 2. There are stars on 0시y one side Of Earth. 3. There is always someplace on Earth where it is nighttime. ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 75"
+    },
+    {
+      "page_id": "PAGE_078",
+      "page_number": 78,
+      "printed_page": "76",
+      "week_number": 1,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 38,
+      "full_text": "9구iY $Ci하 Weekly Question Day What happens t0 the sun at night? Idea 4 Earth never stops rotating. If Earth did stop, one WEEK 1 side would stay in the sunlight the time, and the other side would stay in the dark. The weather would be very weird! It would be t00 hot on the sunny side and t00 cold 예 the dark side. So, having day and night is a very 900d thing. A. Circle the word or phrase that completes each sentence. 1. Earth stops rotating. never sometimes 2. lfwe didn't have night and day, the weather would be normal strange 3. If it were always daytime where you lived, the weather would be t00 warm cold 4. It is cold at night because we are facing the sun . toward away from B. Answer the riddle. I spin around all the time. I should be dizzy, but l'm okay. Part of me has the night. The other part of me has day. Who am l? 76 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_079",
+      "page_number": 79,
+      "printed_page": "77",
+      "week_number": 1,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 26,
+      "full_text": "Science Weekly Question BiS Day What happens to the sun at night? Idea 4 A. L00k at the picture Of Earth. Draw the sun to show WEEK 1 where it is day. Draw stars to show where it is night. 0 8. Complete the paragraph. Use the words in the box. Earth once every 24 hours. daytime When the sun shines on our half of Earth, it is stars When the sun shines on the rotates other side of Earth, it is on our sun side. During the day, we see the nighttime At night, we see the ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 77"
+    },
+    {
+      "page_id": "PAGE_080",
+      "page_number": 80,
+      "printed_page": "78",
+      "week_number": 2,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 38,
+      "full_text": "9쬬`Y SCiet, Weekly Question Day Why aren't stars always in the Idea 4 same part of the sky at night? We see stars at night. They look like tiny dots in the WEEK 2 sky, but they are actually very big. They just look small because they are far away. Stars can be different sizes and different colors. They can be red, blue, or yellow. VocabuIa『y A. LOOk at the stars below. C010r the biggest stars stars blue. CoIor the smallest stars red. Color the other big balls of very stars yellow. h0t gas that give off light and heat 0 0 0 8. Read each sentence. Circle true or false. 1. Stars are all the same size. true false 2. Stars can be pink, purple, or green. true false 3. Stars 100k small because they are very far away. true false 4. We see many stars during the day. true false 78 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_081",
+      "page_number": 81,
+      "printed_page": "79",
+      "week_number": 2,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 47,
+      "full_text": "9구`Y SGieo Weekly Question BiS Day Why aren't stars always in the Idea 4 same part of the sky at night? A long time ago, people noticed certain groups WEEK of stars. They thought these different groups made pictures. We call these pictures constellations. Some constellations are easy to recognize. VocabuIa『y A. Connect the dots to form tWO constellations. They are constellation called the \"Big Dipper\" and \"Orion.\" Can you tell which a group of one is which? Write their names below the pictures. stars that form a picture and 01 have a name 2 3 9 8 010 011 012 1 7 2 30 06 50 06 50 B. Circle the word that completes each sentence. 1. A constellation is a group Of suns stars planets 2. We can see the Big Dipper when it is night day cloudy ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 79"
+    },
+    {
+      "page_id": "PAGE_082",
+      "page_number": 82,
+      "printed_page": "80",
+      "week_number": 2,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 42,
+      "full_text": "oai1Y Science Weekly Question Day Why aren't stars always in the Idea 4 same part of the sky at night? Earth travels through space as it moves around the WEEK 2 sun. As Earth moves, we see different stars in the sky in different months. It is like looking out the window when you take a trip. Your view changes as you move. A. Connect each set Of dots to see four constellations. Cassiopeia 1 0 06 20 3 0 01 Orion 5 Hercules 1 2 3 9 3 8 010 2 012 011 7 6 50 50 06 99 8. Write a word to complete each sentence. 1. A is a group Of stars that form a picture. 2. Earth moves around the 3. We see different constellations at different times because moves. 80 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_083",
+      "page_number": 83,
+      "printed_page": "81",
+      "week_number": 2,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 27,
+      "full_text": "9쬬LY Weekly Question BiS Day Why aren't stars always in the Idea 4 same part of the sky at night? Because Earth is always ℃tating, the stars change WEEK position in the night sky like the sun changes position during the day. Some constellations rise in the east and set in the west, but others stay in the sky all night. A. Draw things that look like they move through the sky during the day and at night. Day Night 8. Read each sentence. Circle true or false. 1. The stars seem to move in the sky. true false 2. Only the sun looks like it moves. true false 3. Some stars rise in the west and set in the east. true false ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science"
+    },
+    {
+      "page_id": "PAGE_084",
+      "page_number": 84,
+      "printed_page": "82",
+      "week_number": 2,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 25,
+      "full_text": "$Ci하 Weekly Question BiS ( Day , Why aren't stars always in the Idea 4 same part of the sky at night? A. Complete the paragraph. Use the words in the box. WEEK constellation Earth star is a big ball of gas that gives off light and heat. A group of stars that form a picture is called . We see different constellations during the year because moves around the sun. B. Read each question. Check the box next to the correct answer. 1. Why do stars look like they move across the sky? 口 Earth rotates. 口 Stars rotate. 2. Which of these is closer to Earth? 口 the stars 口 the sun 3. Which ofthese is harder to tell if it has changed position in the sky? 口 a star 口 the sun 82 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_085",
+      "page_number": 85,
+      "printed_page": "83",
+      "week_number": 3,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 34,
+      "full_text": "Science BiS Day Weekly Question 1 ls the moon a planet? Idea 4 Earth is a planet. It is not like the sun or stars. WEEK 3 It does not give off its own light. It is made of rock. The moon also made of rock and does not give off its own light. But the moon is much smaller than Earth. VocabuIa『y moon a large object made of rock that moves around Earth planet a large object made Of rock or gas that moves around the Sun A. Put a check next to the sentences that tell how Earth and the moon are the same. Earth and the moon d0 not give off their own light. Earth and the moon are the same size. Earth and the moon are both made of rock. B. Write a word to complete each sentence. 1. Earth is much than the moon. 2. Stars give off their own ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 83"
+    },
+    {
+      "page_id": "PAGE_086",
+      "page_number": 86,
+      "printed_page": "84",
+      "week_number": 3,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 26,
+      "full_text": "Science BiS Day • Weekly Question 2 the moon a planet? Idea 4 It takes 365 days for Earth to orbit the sun. Other WEEK 3 planets orbit the sun, t00. But the moon does not orbit the sun. It orbits Earth. It takes the moon 28 days to orbit Earth. Because the moon orbits Earth, it is not a planet. Vocabulary orbit A. Look at the diagram. Trace the path of Earth's orbit to move around something in a around the sun. Trace the path Of the moon's orbit circular path around Earth. Label the sun, moon, and Earth. B. Complete each sentence. Write the correct number. 1. Earth orbits the sun every days. 2. The moon orbits Earth every days. 84 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_087",
+      "page_number": 87,
+      "printed_page": "85",
+      "week_number": 3,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 22,
+      "full_text": "94`LY Science BiS Day Weekly Question 3 ls the moon a planet? Idea 4 PIanets are big. Earth is big. But the moon is much WEEK 3 smaller than Earth. You could fit about 50 moons inside Earth! 새 the other planets are bigger than the moon is. A. Compare the size Of Earth to the moon. Trace the circles around each plus sign. LabeI them Earth and moon. 8. Write the words to complete the sentences. 1. Planets are than moons. 2. You could fit 50 inside ØTaIk Mars is another planet that orbits our sun. DO you think Mars is bigger or smaller than our moon? Why do you think that? TeII your partner. ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 85"
+    },
+    {
+      "page_id": "PAGE_088",
+      "page_number": 88,
+      "printed_page": "86",
+      "week_number": 3,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 29,
+      "full_text": "9구`9 Science Day Weekly Question 4 ls the moon a planet? Idea 4 Earth is not the 0시y planet that has a moon. Many (트二) planets in our SOlar system have moons. Mars has 2 moons. Jupiter has 63 moons! Moons can be very different f℃m each other, but they do have one thing in common. They aren't planets! VocabuIa『y SOlar system A. Read each sentence. Write yes or no. the sun and the eight planets that 1. Mars is a planet in our SOlar system. orbit it 2. Planets can have 0시y one moon. B. The picture below shows one of Jupiter's moons, called 10, next to our moon. IO iS yellOW and has volcanoes on it! Follow the directions to compare 10 and our moon. 4 our moon 1. Color 10 yellow and our moon gray. 2. Which one iS bigger, 10 or our moon? 3. Compare our moon's surface to 10'S surface. HOW are the surfaces alike or different? 86 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_089",
+      "page_number": 89,
+      "printed_page": "87",
+      "week_number": 3,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 22,
+      "full_text": "$Ci하. Day weekly Question 5 ls the moon a planet? Idea 4 A. Draw a green line to show the m00구s orbit. Draw a red line to show Earth's orbit. WEEK 3 8. Circle the word that completes each sentence. 1. Earth isa that orbits the sun. moon planet 2. The moon is not rocky a planet 3. The moon is much than Earth. smaller bigger C. Why isn't the moon a planet? @ Evan-Moor Corp. • EMC 6872 • Daily Science 87"
+    },
+    {
+      "page_id": "PAGE_090",
+      "page_number": 90,
+      "printed_page": "88",
+      "week_number": 4,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 21,
+      "full_text": "Science Weekly Question BiS Day Why does the moon Idea 4 change shape? When we see the moon at night, it lOOks like it is WEEK 4 shining. But it isn't. The moon is not a star. It does not make its own light. The moon reflects light from the sun. A. Look at the diagram. Label the sun, the moon, VocabuIa『y and Earth. reflect to bounce off 8. Answer each question. 1. How do we know that the moon is not a star? 2. What else can you think of that reflects light? Write two things. 88 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_091",
+      "page_number": 91,
+      "printed_page": "89",
+      "week_number": 4,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 22,
+      "full_text": "9구`Y Science Weekly Question Day Why does the moon change shape? Idea 4 The sun is always shining on the moon. But we WEEK 4 can't always see the whole area Of the moon that is lit up. That's because the moon is orbiting Earth. As the moon moves, we see its lit-up side from different angles, so its shape seems t0 change. The shape we see depends on where the moon iS in itS orbit. A. Use yellow to color the parts of the moon that are lit up by the sun. Use black to color the parts that are NOT lit by the sun. 8. Read each sentence. Write true or false. 1. The sun is always shining on the moon. 2. We always see the moon from the same angle. 3. The shape of the moon changes because Earth orbits the sun. ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 89"
+    },
+    {
+      "page_id": "PAGE_092",
+      "page_number": 92,
+      "printed_page": "90",
+      "week_number": 4,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 38,
+      "full_text": "Science Weekly Question Day Why does the moon change shape? Idea 4 It takes 28 days for the moon to orbit Earth. During WEEK 4 that time, the moon will change its shape from a new moon to a full moon and back again. Each time the moon changes shape, we say it is in a different phase. VocabuIa『y phase a different shape Of the moon as it orbits Earth new crescent quarter gibbous moon moon moon moon gibbous quarter crescent moon moon moon moon LOOk at each picture below. Write the name of the moon phase. Use the pictures above t0 help you. ØTaIk What might we see if the moon stayed in one place and did not orbit Earth? Would the moon have phases? TaIk about it with a partner. 90 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_093",
+      "page_number": 93,
+      "printed_page": "91",
+      "week_number": 4,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 38,
+      "full_text": "SCiee, Weekly Question Day Why does the moon change shape? Idea 4 Sometimes the moon moves between Earth and WEEK 4 the sun. Then we can't see the sun for a short time. This is called an eclipse. A |009 time ago, people thought an eclipse meant something was eating the sun! But today we know it's just the moon blocking Vocabulary the sun and making a shadow on Earth. eclipse when the moon moves between Earth and the sun and blocks our View Of the sun Read the chart. Write the date Of the eclipse t0 answer each question. Date of eclipse Where it was seen How long it lasted Central and South December 24, 1973 America, Africa 12 minutes JuIy 22, 1990 Europe and Asia 2.5 minutes June 21, 2001 South America, Africa 5 minutes 1. When was the longest eclipse? 2. When was the shortest eclipse? 3. Which eclipse was NOT seen in Africa? ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science"
+    },
+    {
+      "page_id": "PAGE_094",
+      "page_number": 94,
+      "printed_page": "92",
+      "week_number": 4,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 21,
+      "full_text": "$Ci하. Weekly Question BiS Day Why does the moon change shape? Idea 4 A. Draw these phases Of the moon. WEEK 4 gibbous moon quarter moon crescent moon B. Complete the paragraph. Use the words in the box. angles phase orbits reflecting As the moon Earth, it seems to change shape. Each shape is called a of the moon. But the moon is not really changing shape. light from the sun. We see the light from different 92 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_095",
+      "page_number": 95,
+      "printed_page": "93",
+      "week_number": 5,
+      "day_number": 1,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 33,
+      "full_text": "후•i`乶 Science Unit • Comprehension Review Looking at the Sky Idea 4 A. Read each question. Fill in the bubble next to the correct answer. WEEK 5 1. Why don't we see the sun at night? ㉦ The sun has moved to the other side of Earth. ㉭ Our part of Earth has turned away from the sun. ㉢ Earth stops rotating at night and takes a rest. 2. Why do some constellations change position in the night sky during the year? ㉦ The sun outshines the stars. ㉭ The moon has phases. ㉢ Earth moves through space. 3. The moon is not a planet because it ㉦ orbits Earth instead of the sun ㉭ makes its own light ㉧ is t00 large t0 be a planet 4. As the moon changes phases, it ㉦ makes its 0₩n light ㉭ moves faster ㉢ seems to change shape 8. Read each sentence. Circle true or false. 1. During an eclipse, we can't see the sun. true false 2. A constellation is a group Of stars and moons. true false ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 93"
+    },
+    {
+      "page_id": "PAGE_096",
+      "page_number": 96,
+      "printed_page": "94",
+      "week_number": 5,
+      "day_number": 2,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 43,
+      "full_text": "9鬱i`월 Science BiS Unit Vocabulary eview Crossword PuzzIe Idea 4 Use the words in the box and the clues below to solve WEEK 5 the puzzle. 2 reflects eclipse 3 4 5 star rotate phase 6 planet 7 8 constellation moon DOWN ACROSS 1. The Big Dipper is one. 2. the object made of rock that 3. It takes Earth 24 hours to do this. moves around Earth 5. The moon light. 4. a ball of hot gases 6. a large Object that orbits the sun 7. An happens when the moon blocks the sun. 8. When the moon looks like it changes shape, it is in a new 94 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_097",
+      "page_number": 97,
+      "printed_page": "95",
+      "week_number": 5,
+      "day_number": 3,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 23,
+      "full_text": "Science ! Unit Visual Literacy Revie Matching Moons Idea 4 Draw a line to match each moon phase with the sentence WEEK 5 that tells about it. 1. FuIl Moon • We don't see any of the lit-up side of the moon. 2. New Moon • We see the whole side of the moon that is lit by the sun. 3. Crescent Moon • • We see half of the side of the moon that is lit by the sun. 4. Quarter Moon • The lit-up part of the moon looks like the letter C. ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 95"
+    },
+    {
+      "page_id": "PAGE_098",
+      "page_number": 98,
+      "printed_page": "96",
+      "week_number": 5,
+      "day_number": 4,
+      "page_type": "unit_review_hands_on",
+      "layout_id": "TPL_HANDS_ON_ACTIVITY",
+      "text_block_count": 32,
+      "full_text": "SCiet, BiS Unit Hands-on Activity Review Observing Shadows Idea 4 Try this simple activity to see how the sun changes positions in the sky as Earth rotates. WEEK 5 What You Need 1. ln the morning, stand on the playground with the sun behind you. L00k for your shadow. • chalk • a place on the 2. Use chalk to mark the place where you are standing. playground or Have your partner mark the place where your blacktop that is shadow ends. sunny all day 3. Then draw a line to connect the two marks. a partner 4. ln the afternoon, 90 back t0 the same place. Stand on your first mark. Have your partner mark where your shadow endS now. What Did YO殳 Discover? 1. Did both shadows point in the same direction? 2. Were your shadows the same length? 3. Was the sun in the same place in the sky? 96 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    }
+  ]
+}

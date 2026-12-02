@@ -1,0 +1,356 @@
+{
+  "page_id": "PAGE_126",
+  "page_number": 126,
+  "printed_page": "124",
+  "unit_id": "UNIT_004",
+  "big_idea_number": 4,
+  "week_number": 5,
+  "day_number": 3,
+  "section_id": "SEC_BI4_W5_VISUAL_LITERACY",
+  "page_type": "unit_review_assessment",
+  "pedagogical_purpose": "Big Idea 4 Week 5 Unit Review — Visual Literacy",
+  "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+  "source_image": "assets/original_pages/page_126.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.102
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Unit",
+      "normalized_text": "Unit",
+      "position": {
+        "x": 19.81,
+        "y": 29.63,
+        "width": 11.35,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "VisuaI Literacy",
+      "normalized_text": "Visual Literacy",
+      "position": {
+        "x": 40.13,
+        "y": 28.11,
+        "width": 33.87,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Review",
+      "normalized_text": "Review",
+      "position": {
+        "x": 16.09,
+        "y": 35.56,
+        "width": 18.96,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "The Changing Seasons",
+      "normalized_text": "The Changing Seasons",
+      "position": {
+        "x": 39.62,
+        "y": 35.73,
+        "width": 87.88,
+        "height": 7.79,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "LOOk at the chart. Write the name Of each season",
+      "normalized_text": "LOOk at the chart. Write the name Of each season",
+      "position": {
+        "x": 15.07,
+        "y": 57.4,
+        "width": 125.3,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 5",
+      "normalized_text": "WEEK 5",
+      "position": {
+        "x": 171.53,
+        "y": 60.11,
+        "width": 19.98,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "in the correct order. Then draw hOW a tree looks",
+      "normalized_text": "in the correct order. Then draw how a tree looks",
+      "position": {
+        "x": 14.9,
+        "y": 63.5,
+        "width": 122.93,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "during that season.",
+      "normalized_text": "during that season.",
+      "position": {
+        "x": 14.9,
+        "y": 70.61,
+        "width": 48.77,
+        "height": 5.76,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "winter",
+      "normalized_text": "winter",
+      "position": {
+        "x": 58.08,
+        "y": 82.29,
+        "width": 18.96,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "spring summer",
+      "normalized_text": "spring summer",
+      "position": {
+        "x": 86.53,
+        "y": 82.12,
+        "width": 51.82,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "fall",
+      "normalized_text": "fall",
+      "position": {
+        "x": 147.83,
+        "y": 81.45,
+        "width": 8.64,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "winter",
+      "normalized_text": "winter",
+      "position": {
+        "x": 47.07,
+        "y": 96.85,
+        "width": 32.85,
+        "height": 8.97,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "124 8i9 ldea 4 • Week 5",
+      "normalized_text": "124 8i9 Idea 4 • Week 5",
+      "position": {
+        "x": 16.26,
+        "y": 263.3,
+        "width": 41.15,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•",
+      "normalized_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•",
+      "position": {
+        "x": 130.05,
+        "y": 262.45,
+        "width": 66.55,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_126_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 130.05,
+      "y_mm": 1.86,
+      "width_mm": 77.38,
+      "height_mm": 271.93,
+      "coverage_ratio": 0.364
+    },
+    {
+      "region_id": "IMG_126_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 14.39,
+      "y_mm": 20.15,
+      "width_mm": 119.55,
+      "height_mm": 28.45,
+      "coverage_ratio": 0.059
+    },
+    {
+      "region_id": "IMG_126_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 14.9,
+      "y_mm": 57.4,
+      "width_mm": 125.47,
+      "height_mm": 18.96,
+      "coverage_ratio": 0.041
+    },
+    {
+      "region_id": "IMG_126_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 25.57,
+      "y_mm": 111.08,
+      "width_mm": 165.27,
+      "height_mm": 74.33,
+      "coverage_ratio": 0.212
+    },
+    {
+      "region_id": "IMG_126_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 26.25,
+      "y_mm": 182.53,
+      "width_mm": 165.1,
+      "height_mm": 74.5,
+      "coverage_ratio": 0.213
+    }
+  ]
+}

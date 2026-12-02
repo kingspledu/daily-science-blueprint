@@ -1,0 +1,625 @@
+{
+  "page_id": "PAGE_122",
+  "page_number": 122,
+  "printed_page": "120",
+  "unit_id": "UNIT_004",
+  "big_idea_number": 4,
+  "week_number": 4,
+  "day_number": 4,
+  "section_id": "SEC_BI4_W4_D4",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 4 Week 4 Day 4 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_122.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.125
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "WeekIy Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 41.32,
+        "y": 24.04,
+        "width": 38.1,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day Why d0 some trees lose",
+      "normalized_text": "Day Why d0 some trees lose",
+      "position": {
+        "x": 20.15,
+        "y": 28.79,
+        "width": 114.13,
+        "height": 9.99,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "their leaves in the fall?",
+      "normalized_text": "their leaves in the fall?",
+      "position": {
+        "x": 40.81,
+        "y": 39.11,
+        "width": 90.76,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Trees use their leaves tO get energy from the sun.",
+      "normalized_text": "Trees use their leaves to get energy from the sun.",
+      "position": {
+        "x": 15.58,
+        "y": 57.4,
+        "width": 137.67,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 4",
+      "normalized_text": "WEEK 4",
+      "position": {
+        "x": 172.55,
+        "y": 60.11,
+        "width": 19.98,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "But in the fall, there is less sunlight because the",
+      "normalized_text": "But in the fall, there is less sunlight because the",
+      "position": {
+        "x": 16.09,
+        "y": 65.02,
+        "width": 132.08,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "days are shorter. The cold, dry air makes leaves",
+      "normalized_text": "days are shorter. The cold, dry air makes leaves",
+      "position": {
+        "x": 15.92,
+        "y": 72.81,
+        "width": 131.23,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "dry up and fall off.",
+      "normalized_text": "dry up and fall off.",
+      "position": {
+        "x": 15.92,
+        "y": 80.6,
+        "width": 50.63,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "0",
+      "normalized_text": "0",
+      "position": {
+        "x": 164.93,
+        "y": 85.34,
+        "width": 2.71,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Complete the sentences. Circle the",
+      "normalized_text": "1. Complete the sentences. Circle the",
+      "position": {
+        "x": 24.89,
+        "y": 97.87,
+        "width": 95.5,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "correct words.",
+      "normalized_text": "correct words.",
+      "position": {
+        "x": 30.65,
+        "y": 104.98,
+        "width": 36.58,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "There is",
+      "normalized_text": "There is",
+      "position": {
+        "x": 34.71,
+        "y": 118.19,
+        "width": 22.35,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "sunlight in the fall.",
+      "normalized_text": "sunlight in the fall.",
+      "position": {
+        "x": 80.6,
+        "y": 118.02,
+        "width": 51.14,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "O",
+      "normalized_text": "O",
+      "position": {
+        "x": 192.19,
+        "y": 122.08,
+        "width": 4.06,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "O",
+      "normalized_text": "O",
+      "position": {
+        "x": 176.1,
+        "y": 123.1,
+        "width": 4.57,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "more",
+      "normalized_text": "more",
+      "position": {
+        "x": 41.66,
+        "y": 131.23,
+        "width": 14.56,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "less",
+      "normalized_text": "less",
+      "position": {
+        "x": 75.86,
+        "y": 129.53,
+        "width": 9.99,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Air that is",
+      "normalized_text": "Air that is",
+      "position": {
+        "x": 34.71,
+        "y": 146.47,
+        "width": 26.92,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "makes leaves fall off trees.",
+      "normalized_text": "makes leaves fall off trees.",
+      "position": {
+        "x": 85.34,
+        "y": 146.3,
+        "width": 73.32,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "cold and dry",
+      "normalized_text": "cold and dry",
+      "position": {
+        "x": 41.49,
+        "y": 157.81,
+        "width": 35.9,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "warm and wet",
+      "normalized_text": "warm and wet",
+      "position": {
+        "x": 96.35,
+        "y": 157.81,
+        "width": 40.81,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Draw a tree in the fall.",
+      "normalized_text": "2. Draw a tree in the fall.",
+      "position": {
+        "x": 24.89,
+        "y": 177.96,
+        "width": 62.14,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Show the wind blowing",
+      "normalized_text": "Show the wind blowing",
+      "position": {
+        "x": 30.82,
+        "y": 185.24,
+        "width": 59.27,
+        "height": 5.76,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "the leaves. Color the",
+      "normalized_text": "the leaves. Color the",
+      "position": {
+        "x": 30.65,
+        "y": 192.35,
+        "width": 53.0,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "leaves different colors.",
+      "normalized_text": "leaves different colors.",
+      "position": {
+        "x": 31.16,
+        "y": 199.29,
+        "width": 57.23,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "120 Big ldea 4 • Week 4",
+      "normalized_text": "120 Big Idea 4 • Week 4",
+      "position": {
+        "x": 15.92,
+        "y": 262.45,
+        "width": 42.33,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•",
+      "normalized_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•",
+      "position": {
+        "x": 129.71,
+        "y": 262.45,
+        "width": 66.55,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_122_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 129.71,
+      "y_mm": 1.86,
+      "width_mm": 77.72,
+      "height_mm": 271.93,
+      "coverage_ratio": 0.365
+    },
+    {
+      "region_id": "IMG_122_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 15.41,
+      "y_mm": 23.37,
+      "width_mm": 127.51,
+      "height_mm": 24.72,
+      "coverage_ratio": 0.055
+    },
+    {
+      "region_id": "IMG_122_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 15.58,
+      "y_mm": 57.4,
+      "width_mm": 137.67,
+      "height_mm": 29.97,
+      "coverage_ratio": 0.071
+    },
+    {
+      "region_id": "IMG_122_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 157.82,
+      "y_mm": 84.15,
+      "width_mm": 36.58,
+      "height_mm": 34.54,
+      "coverage_ratio": 0.022
+    },
+    {
+      "region_id": "IMG_122_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 96.35,
+      "y_mm": 177.62,
+      "width_mm": 83.31,
+      "height_mm": 79.24,
+      "coverage_ratio": 0.114
+    },
+    {
+      "region_id": "IMG_122_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 24.89,
+      "y_mm": 177.96,
+      "width_mm": 65.19,
+      "height_mm": 26.08,
+      "coverage_ratio": 0.029
+    }
+  ]
+}

@@ -1,0 +1,750 @@
+{
+  "book_id": "BOOK_001",
+  "unit_id": "UNIT_002",
+  "title": "Big Idea 2: Plants and animals live in many different places.",
+  "start_page": 38,
+  "end_page": 67,
+  "page_count": 30,
+  "vocabulary_blocks": [
+    {
+      "page_id": "PAGE_041",
+      "week": 1,
+      "day": 1,
+      "text": "habitat"
+    },
+    {
+      "page_id": "PAGE_041",
+      "week": 1,
+      "day": 1,
+      "text": "a place where"
+    },
+    {
+      "page_id": "PAGE_041",
+      "week": 1,
+      "day": 1,
+      "text": "plants and"
+    },
+    {
+      "page_id": "PAGE_041",
+      "week": 1,
+      "day": 1,
+      "text": "animals live"
+    },
+    {
+      "page_id": "PAGE_042",
+      "week": 1,
+      "day": 2,
+      "text": "Vocabula『y"
+    },
+    {
+      "page_id": "PAGE_042",
+      "week": 1,
+      "day": 2,
+      "text": "den"
+    },
+    {
+      "page_id": "PAGE_042",
+      "week": 1,
+      "day": 2,
+      "text": "a home for wild"
+    },
+    {
+      "page_id": "PAGE_042",
+      "week": 1,
+      "day": 2,
+      "text": "animals"
+    },
+    {
+      "page_id": "PAGE_042",
+      "week": 1,
+      "day": 2,
+      "text": "forest"
+    },
+    {
+      "page_id": "PAGE_042",
+      "week": 1,
+      "day": 2,
+      "text": "a land full of many"
+    },
+    {
+      "page_id": "PAGE_042",
+      "week": 1,
+      "day": 2,
+      "text": "trees, plants, and"
+    },
+    {
+      "page_id": "PAGE_042",
+      "week": 1,
+      "day": 2,
+      "text": "animals"
+    },
+    {
+      "page_id": "PAGE_042",
+      "week": 1,
+      "day": 2,
+      "text": "nest"
+    },
+    {
+      "page_id": "PAGE_042",
+      "week": 1,
+      "day": 2,
+      "text": "a home for birds"
+    },
+    {
+      "page_id": "PAGE_042",
+      "week": 1,
+      "day": 2,
+      "text": "that is usually in"
+    },
+    {
+      "page_id": "PAGE_042",
+      "week": 1,
+      "day": 2,
+      "text": "a tree"
+    },
+    {
+      "page_id": "PAGE_043",
+      "week": 1,
+      "day": 3,
+      "text": "Vocabula『y"
+    },
+    {
+      "page_id": "PAGE_043",
+      "week": 1,
+      "day": 3,
+      "text": "desert"
+    },
+    {
+      "page_id": "PAGE_043",
+      "week": 1,
+      "day": 3,
+      "text": "a dry place with"
+    },
+    {
+      "page_id": "PAGE_043",
+      "week": 1,
+      "day": 3,
+      "text": "few plants and"
+    },
+    {
+      "page_id": "PAGE_043",
+      "week": 1,
+      "day": 3,
+      "text": "animals"
+    },
+    {
+      "page_id": "PAGE_044",
+      "week": 1,
+      "day": 4,
+      "text": "ocean"
+    },
+    {
+      "page_id": "PAGE_044",
+      "week": 1,
+      "day": 4,
+      "text": "a large body of"
+    },
+    {
+      "page_id": "PAGE_044",
+      "week": 1,
+      "day": 4,
+      "text": "salt water that"
+    },
+    {
+      "page_id": "PAGE_044",
+      "week": 1,
+      "day": 4,
+      "text": "COVers most Of"
+    },
+    {
+      "page_id": "PAGE_044",
+      "week": 1,
+      "day": 4,
+      "text": "Earth"
+    },
+    {
+      "page_id": "PAGE_047",
+      "week": 2,
+      "day": 1,
+      "text": "camel"
+    },
+    {
+      "page_id": "PAGE_048",
+      "week": 2,
+      "day": 2,
+      "text": "63"
+    },
+    {
+      "page_id": "PAGE_049",
+      "week": 2,
+      "day": 3,
+      "text": "stores"
+    },
+    {
+      "page_id": "PAGE_049",
+      "week": 2,
+      "day": 3,
+      "text": "keeps or saves"
+    },
+    {
+      "page_id": "PAGE_049",
+      "week": 2,
+      "day": 3,
+      "text": "for later"
+    },
+    {
+      "page_id": "PAGE_050",
+      "week": 2,
+      "day": 4,
+      "text": "yes"
+    },
+    {
+      "page_id": "PAGE_050",
+      "week": 2,
+      "day": 4,
+      "text": "yes"
+    },
+    {
+      "page_id": "PAGE_050",
+      "week": 2,
+      "day": 4,
+      "text": "no"
+    },
+    {
+      "page_id": "PAGE_050",
+      "week": 2,
+      "day": 4,
+      "text": "yes"
+    },
+    {
+      "page_id": "PAGE_053",
+      "week": 3,
+      "day": 1,
+      "text": "whale"
+    },
+    {
+      "page_id": "PAGE_053",
+      "week": 3,
+      "day": 1,
+      "text": "a large animal that"
+    },
+    {
+      "page_id": "PAGE_053",
+      "week": 3,
+      "day": 1,
+      "text": "lives in the ocean"
+    },
+    {
+      "page_id": "PAGE_053",
+      "week": 3,
+      "day": 1,
+      "text": "and breathes air"
+    },
+    {
+      "page_id": "PAGE_054",
+      "week": 3,
+      "day": 2,
+      "text": "Vocabula『y"
+    },
+    {
+      "page_id": "PAGE_054",
+      "week": 3,
+      "day": 2,
+      "text": "krill"
+    },
+    {
+      "page_id": "PAGE_054",
+      "week": 3,
+      "day": 2,
+      "text": "a very small"
+    },
+    {
+      "page_id": "PAGE_054",
+      "week": 3,
+      "day": 2,
+      "text": "animal that looks"
+    },
+    {
+      "page_id": "PAGE_054",
+      "week": 3,
+      "day": 2,
+      "text": "like a shrimp"
+    },
+    {
+      "page_id": "PAGE_054",
+      "week": 3,
+      "day": 2,
+      "text": "no"
+    },
+    {
+      "page_id": "PAGE_055",
+      "week": 3,
+      "day": 3,
+      "text": "Vocabula『y"
+    },
+    {
+      "page_id": "PAGE_055",
+      "week": 3,
+      "day": 3,
+      "text": "lake"
+    },
+    {
+      "page_id": "PAGE_055",
+      "week": 3,
+      "day": 3,
+      "text": "a body of fresh"
+    },
+    {
+      "page_id": "PAGE_055",
+      "week": 3,
+      "day": 3,
+      "text": "water that is"
+    },
+    {
+      "page_id": "PAGE_055",
+      "week": 3,
+      "day": 3,
+      "text": "smaller than"
+    },
+    {
+      "page_id": "PAGE_055",
+      "week": 3,
+      "day": 3,
+      "text": "an ocean"
+    },
+    {
+      "page_id": "PAGE_059",
+      "week": 4,
+      "day": 1,
+      "text": "leaves"
+    },
+    {
+      "page_id": "PAGE_059",
+      "week": 4,
+      "day": 1,
+      "text": "the parts of a"
+    },
+    {
+      "page_id": "PAGE_059",
+      "week": 4,
+      "day": 1,
+      "text": "plant or tree that"
+    },
+    {
+      "page_id": "PAGE_059",
+      "week": 4,
+      "day": 1,
+      "text": "take in light and air"
+    },
+    {
+      "page_id": "PAGE_059",
+      "week": 4,
+      "day": 1,
+      "text": "to make food"
+    },
+    {
+      "page_id": "PAGE_061",
+      "week": 4,
+      "day": 3,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_061",
+      "week": 4,
+      "day": 3,
+      "text": "evergreen"
+    },
+    {
+      "page_id": "PAGE_061",
+      "week": 4,
+      "day": 3,
+      "text": "a tree with short or"
+    },
+    {
+      "page_id": "PAGE_061",
+      "week": 4,
+      "day": 3,
+      "text": "long, thin leaves that"
+    },
+    {
+      "page_id": "PAGE_061",
+      "week": 4,
+      "day": 3,
+      "text": "stay green year"
+    },
+    {
+      "page_id": "PAGE_062",
+      "week": 4,
+      "day": 4,
+      "text": "no"
+    },
+    {
+      "page_id": "PAGE_063",
+      "week": 4,
+      "day": 5,
+      "text": "oak"
+    },
+    {
+      "page_id": "PAGE_063",
+      "week": 4,
+      "day": 5,
+      "text": "yes"
+    },
+    {
+      "page_id": "PAGE_063",
+      "week": 4,
+      "day": 5,
+      "text": "no"
+    },
+    {
+      "page_id": "PAGE_065",
+      "week": 5,
+      "day": 2,
+      "text": "in the winter."
+    },
+    {
+      "page_id": "PAGE_066",
+      "week": 5,
+      "day": 3,
+      "text": "1"
+    },
+    {
+      "page_id": "PAGE_066",
+      "week": 5,
+      "day": 3,
+      "text": ".맇71`"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE_038",
+      "page_number": 38,
+      "printed_page": "36",
+      "week_number": 1,
+      "day_number": null,
+      "page_type": "big_idea_opener",
+      "layout_id": "TPL_BIG_IDEA_OPENER",
+      "text_block_count": 45,
+      "full_text": "Plants and animals live in many different places. Key Concepts Habitat and Survival NationaI Standard The world has many different environments, and distinct environments support the life Of different organisms. Teacher Background S students learn more about what living things need to survive, they begin An ecosystem is a community of living things that to explore how living things survive best in specific regions. Ecosystems are classified survive together. Students in the first grade use their senses and by climate, geography, average temperature, and 1 observations about the world average amount Of water present. Common ecosystems around them to understand the include rainforests, deserts, tundras, coral reefs, forests, basic properties Of different savannas, marshes, and human ecosystems. environments. This Big Idea The word habitat is often used interchangeably with introduces students to: the word ecosystem. However, a habitat refers to the environment Of particular species. For example, 수 habitats as a home for plants and animals,• rainforest is an ecosystem, but it is the habitat of the 수 different types Of habitats, such poison arrow frog. as deserts, bodies 하 water, and For specific background information on each week's forests; concepts, refer to the notes on pp• 38, 44, 50, and 56. 수 the things animals and plants do to survive in their habitats; and 수 why certain plants and animals must live in a specific habitat. 36 Big Idea 2 • Week 1 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_039",
+      "page_number": 39,
+      "printed_page": "37",
+      "week_number": 1,
+      "day_number": null,
+      "page_type": "unit_overview",
+      "layout_id": "TPL_UNIT_OVERVIEW",
+      "text_block_count": 64,
+      "full_text": "Unit Ove『view WEEK 1: Where do animals sleep? WEEK 4: Why do trees have Connection to the Big Idea: Students different kinds of leaves? learn that animals live in different places Connection to the Big Idea: Students on Earth, and that these habitats are learn that climate influences how plants \"homes\" where animals eat and sleep. grow in different habitats, and that different Students are introduced to different land leaves have different properties. They learn and water environments and learn which that some trees keep their leaves all year, animals live in each. while other trees have leaves that turn Content Vocabulary: den, desert, forest, colors in the fall and drop Off in the winter. habitat, nest, ocean Content VocabuIa『y: evergreen, leaves WEEK 2: Why do camels WEEK 5: Unit Review have humps? You may choose to do these activities to Connection to the Big Idea: Students review concepts Of habitat and survival Of learn that some living things survive in plants and animals. places with little rainfall. They discuss characteristics Of a desert environment and p. 62: Comprehension Students answer learn about one animal—the camel—that multiple-choice questions about key lives in the desert. They learn that camels have bOdy features to help them survive in concepts in the unit. their habitat. p. 63: Vocabula『y Students sort content vocabulary words into different lists. Content VocabuIa『y: camel, stores WEEK 3: Can a whale live in a lake? p. 64: Visual Literacy Students search for different plants and animals living in a Connection to the Big Idea: Students learn how freshwater habitats (lakes) are habitat. different from saltwater habitats (oceans). p. 65: Hands-on Activity Students closely By studying the specific example Of a examine leaf and answer questions about whale, students learn that animals living its physical properties. The instructions and in salt water would not survive in fresh materials are listed on the student page. water because Of the differences in the Review these and gather the materials ahead habitat and the lack of food that of time. whales eat. Content VocabuIa『y: krill, lake, whale ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 2 • Week 1 37"
+    },
+    {
+      "page_id": "PAGE_040",
+      "page_number": 40,
+      "printed_page": "38",
+      "week_number": 1,
+      "day_number": null,
+      "page_type": "weekly_teacher_plan",
+      "layout_id": "TPL_WEEKLY_TEACHER_PLAN",
+      "text_block_count": 53,
+      "full_text": "Week 1 Where do animals sleep? Idea 2 This week, students discover that there are many different places that animals and plants live, both on land and in water. These homes are called habitats. Habitats are distinguished by the plant and animal life they contain. Scientists alSO use other characteristics—such QS average Plants and animals temperature, average rain or snowfall, and elevation—to define a live in many habitat. Students will learn about three of the most common habitats: different places. forests, deserts, and oceans. Day One Tell students that they will learn about different animal homes. Distribute Vocabulary: habitat page 39. Point out the pictures Of habitats on the page and read the introduction aloud. Briefly talk about the features of the habitats, such as deserts being hOt and dry, forests having lOts Of plants and animals, and SO on. Then help students complete the activities on the page. Day TWO Distribute page 40 and read the introduction aloud. Have students name some plants and animals that live in a forest. (trees, birds, foxes, deer, and Vocabulary: den, forest, 50 0하 After students complete the first activity, have volunteers name the circled animals and their homes. Then read aloud the sentences in activity 2 and have students write the words, referring back to the picture as needed. Day Three Distribute page 41 and read the introduction aloud. Say: Only a few animals and plants can live in the desert because there is very little Vocabulary: desert f00d and water. Have students complete activity 1. Then help students identify the animals they circled (owl, snake, coyote) and where each animal lives (nest, hOle, den). Then guide students through activity 2. For the discussion activity, pair students or talk as a class. If students have difficulty recalling features Of a forest, brainstorm a forest's features and help students compare it to a desert. Day FO테『 Distribute page 42 and read the introduction aloud. Then say: Ocean Vocabulary: ocean animals can even sleep underwater! Some sleep with their eyes open. Brainstorm with students different animals that live in the ocean. (fish, crab, octopus, whale, coral, and so 0하 ExpIain that coral looks like a plant, but iS actually an animal since it does not make itS own fOOd. Have students complete the first activity, looking for some Of the animals they named. Read aloud each sentence in the second activity and have students circle their answers. Day Five Briefly review the habitats you've discussed. Talk about how each habitat is important and has a variety Of plants and animals. Then have students complete page 43.60 over the answers togethen 38 8i9 Idea 2 • Week Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_041",
+      "page_number": 41,
+      "printed_page": "39",
+      "week_number": 1,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 26,
+      "full_text": "Science Name Day Weekly Question 1 Where d0 animals sleep? Idea 2 A habitat is the place where animals live, eat, and WEEK 1 sleep. There are many kinds of habitats on Earth. 1. Match each animal to its habitat. Vocabulary habitat a place where 0 plants and animals live owl ocean fish desert camel forest 2. Complete the sentence. Write the word. animals live in a ㉧ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 2 • Week 39"
+    },
+    {
+      "page_id": "PAGE_042",
+      "page_number": 42,
+      "printed_page": "40",
+      "week_number": 1,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 34,
+      "full_text": "Science Name BiS Day Weekly Question 2 Where d0 animals sleep? Idea 2 A forest is a habitat. A forest has many trees and WEEK 1 plants. Many animals live in a forest. Some live in nests. Some live in dens. Some live in holes. Vocabula『y 1. Find the forest animals. Circle them. den a home for wild 0 animals forest a land full of many trees, plants, and animals nest a home for birds 0 0 that is usually in a tree 2. Use the picture to complete each sentence. is a kind of habitat. fO>( lives in a A rabbit lives in a A bird lives in a 40 Big Idea 2 • Week 1 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_043",
+      "page_number": 43,
+      "printed_page": "41",
+      "week_number": 1,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 31,
+      "full_text": "Science Name Big Day weekly Question 3 Where d0 animals sleep? Idea A desert is a habitat. Deserts are very dry. They WEEK 1 are hot in the day and cold at night. Many animals live inside rocks or under the ground. It keeps them warm at night and co이 during the day. Vocabula『y desert 1. Find the desert animals. Circle them. a dry place with few plants and 0 animals 0 0 0 0 2. Complete the sentences. Write the words. is a kind of habitat. A snake lives in a A coyote lives in a ØTaIk Name one way a forest is different from a desert. Tell your partner. ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science 8i9 Idea 2 • Week 7 41"
+    },
+    {
+      "page_id": "PAGE_044",
+      "page_number": 44,
+      "printed_page": "42",
+      "week_number": 1,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 24,
+      "full_text": "Day weekly Q“”t嵂0\" 딘4 Where do animals sleep? An ocean is a big body of salty water. Many WEEK 1 ocean animals live near plants or rocks under the water. Some animals live near the top Of the water. Vocabulary ocean a large body of 1. Find the ocean animals. Circle them. salt water that COVers most Of Earth 2. Read each sentence. Circle yes or no. A whale lives in the ocean. yes A camel lives in the ocean. yes An OCtOPUS lives in the ocean. yes 42 Big Idea 2 • Week 1 Daily Science • EMC 5011 • @ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_045",
+      "page_number": 45,
+      "printed_page": "43",
+      "week_number": 1,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 24,
+      "full_text": "9쬬LY Name BiS Day ! weekly Question 5 “1 Where d0 animals sleep? Idea 2 1. Complete each sentence. Fill in the bubble WEEK 1 next to the correct word. A fox sleeps in a den in the ㉦ forest ㉭ bedroom ㉢ ocean Only a few animals and plants live in the ㉦ ocean ㉭ desert ㉢ forest 2. Write the name Of each habitat. Use the words in the box. desert forest ocean ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 2 • Week 7 43"
+    },
+    {
+      "page_id": "PAGE_046",
+      "page_number": 46,
+      "printed_page": "44",
+      "week_number": 2,
+      "day_number": null,
+      "page_type": "weekly_teacher_plan",
+      "layout_id": "TPL_WEEKLY_TEACHER_PLAN",
+      "text_block_count": 49,
+      "full_text": "SCiea Week 2 Why d0 camels Idea 2 have humps? This week, students learn more about the desert habitat and the adaptations Of some desert animals, such as camels. Deserts have little Plants and animals rainfall and extreme temperatures. Desert animals adapt to these live in many conditions. CameIs' humps are made from fatty tissue that helps them different places. survive for 1이lg periods Of time without fOOd or water. Dromedary camels have one hump are found in Africa and the Middle East. Bactrian camels have tWO humps, and they are found in Asia. Day One Say: Deserts are very dry. Without water, animals have a hard time Vocabulary: camel living there. But some special animals can live in a desert. Distribute page 45 and read aloud the introduction. Have students find the camel on the page and ask students what they know about camels. (They have humps, they are used to carry things, and SO on.) Then help students complete the activities. Distribute page 46 and read the introduction to students. Ask: If food Day TWO and water are hard to find, how do you think camels find it? (They wander around looking for it.) Say: Sometimes camels have to 90 a long way to find fOOd and water. They must survive a 1009 time without eating or drinking. Have students complete the first tWO activities. Then discuss some things you would need for a trip to the desert. Pair students and have them complete the discussion activity. Day Three Remind students that a habitat is a place where animals live. Then distribute page 47 and read the introduction to students. Say: A camel has a hump Vocabulary: stores because it lives in the desert. The desert is a hard habitat to live in because there is little food and water. The camel's hump stores f00d and water as fat. Distribute crayons and have students complete the activities. Then have the group read the completed sentences aloud. Day FO圈『 Distribute page 48 and read the introduction to students. Guide students through the first activity. For activity 2, read each sentence aloud and have students circle their answers. Day Five Tell students they are going to review everything they've learned abOl」t camels and the desert. Have students complete page 49. Then 90 over the answers together. 44 Big Idea 2 • Week 2 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_047",
+      "page_number": 47,
+      "printed_page": "45",
+      "week_number": 2,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 21,
+      "full_text": "Science Name Weekly Question Day Why do camels 12 have humps? Idea 2 A camel lives in the desert. The desert is hot WEEK 2 and dry. There is not much food or water. 1. Which animal lives in the desert? Vocabulary Circle the animal. camel 2. Complete each sentence. Write the word. Some have one hump. Some have tWO humps. 3. Write how many humps each camel has. ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 2 • Week 2 45"
+    },
+    {
+      "page_id": "PAGE_048",
+      "page_number": 48,
+      "printed_page": "46",
+      "week_number": 2,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 23,
+      "full_text": "Science Weekly Question BiS Day Why do camels 2 , have humps? Idea 2 It does not rain much in the desert. Few plants WEEK 9℃\\N. Animals must look hard for food and water. Sometimes it iS far away. 1. Help the camel find food and water. Draw a line. 9 0 0 147 63 2. Complete the sentence. Write the words. A camel must look for and ØTaIk What would you take t0 the desert? Tell your partner. 46 Big Idea 2 • Week 2 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_049",
+      "page_number": 49,
+      "printed_page": "47",
+      "week_number": 2,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 27,
+      "full_text": "seieoe Name Weekly Question Day Why do camels Idea 2 have humps? A camel stores fat in its hump. The fat helps WEEK 2 the camel 90 without food for a long time. 1. Write the word. Then color the camel. Vocabulary stores keeps or saves The hump fat. for later 2. Complete the sentences. Use the words in the box. desert hump stores A camel has a made of fat. Humps help camels live in the The hump fat. ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 2 • Week 2 47"
+    },
+    {
+      "page_id": "PAGE_050",
+      "page_number": 50,
+      "printed_page": "48",
+      "week_number": 2,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 25,
+      "full_text": "Science Weekly Question BiS Day \\ Why do camels Idea 2 have humps? A camel has other body parts that help it live WEEK 2 in the desert. A camel has big feet to help it walk in sand. A camel has long eyelashes to keep sand out Of its eyes. 1. Name the body parts. Trace the words. long eyelashes hump big feet 2. Read about camels. Circle yes or no. A camel's big feet help it swim. yes Long eyelashes keep sand out of its eyes. yes no A camel's big feet help it walk in the sand. yes 48 Big Idea 2 • Week 2 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_051",
+      "page_number": 51,
+      "printed_page": "49",
+      "week_number": 2,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 30,
+      "full_text": "Science Name Weekly Question BiS Day) Why do camels 5 , have humps? Idea 1. Read the sentences. Circle yes or no. W爨矍蟹 2 It rains a lOt in the desert. yes Food is hard to find in the desert. yes no A camel's hump helps it live in the desert. yes no 2. Complete the sentences. Use the words in the box. feet camel water fat It is hard to find in the desert. has long eyelashes. A camel's hump is made of A camel's big help it walk in sand. ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 2 • Week 2 49"
+    },
+    {
+      "page_id": "PAGE_052",
+      "page_number": 52,
+      "printed_page": "50",
+      "week_number": 3,
+      "day_number": null,
+      "page_type": "weekly_teacher_plan",
+      "layout_id": "TPL_WEEKLY_TEACHER_PLAN",
+      "text_block_count": 54,
+      "full_text": "1 aOY Science 9 Week 3 Can a whale live in a lake? Idea 2 This week, students learn about the tWO types Of water habitats: salt water and fresh water. The major saltwater habitat is the ocean, while freshwater habitats include rivers, lakes, ponds, and marshes. While some species Of whales have been known to visit lakes and rivers, Plants and animals all whales prefer to live in the ocean because of their size and because live in many the fOOd they eat is found there. Most whales eat krill and plankton, different places. although some also eat fish and squid. Day One Show students the map or glObe, and point out the oceans. Say: Water Vocabulary: whale covers most Of the Earth. Most Of the water is in the oceans. Distribute Materials: world map page 51 and read the introduction aloud. Point out the whale on the page and tell students some facts about whales. (biggest animal or globe Earth, breathes air, lives in every ocean) Then distribute crayons and guide students through the activities. Day TWO Distribute page 52 and read the introduction aloud. Say: One reason a Vocabulary: krill whale lives in the ocean is because the fOOd it eats is in the ocean. Animals live in the habitat where they can find the right food. After students complete the first activity, read the sentences ⅱ1 activity 2 aloud have students circle answers. Day Three Distribute page 53 and read the introduction aloud. Ask students if they Vocabulary: lake can describe any nearby lakes, and use the picture on the page to tell students more about a lake. (what lives in a lake, what you can do at a lake, and SO on) Distribute crayons and have students complete the first activity independently. Then read aloud the sentences in the second activity and have students circle their answers. Day F이ㆍ『 Remind students that whales need a lot of space and a lot of food to survive. Ask: DO you think a lake has enough space and f00d for a whale? (no) Distribute page 54 and read the introduction. Then have students complete the first activity and share their drawings. For the discussion activity, you may want to draw a Venn diagram on the board and fill it in as a group before students talk in pairs. Day Five Tell students they are going to review everything they've learned about whales, oceans, and lakes. Have students complete page 55. Then 90 over the answers together. 50 Big Idea 2 • Week 3 Daily Science • EMC 5011 • @ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_053",
+      "page_number": 53,
+      "printed_page": "51",
+      "week_number": 3,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 25,
+      "full_text": "Science Name Day Weekly Question 1 Can a whale live in a lake? Idea The ocean is very big. It is full of salty water. WEEK 3 LOts Of plants live in the ocean. LOts Of animals live there, tOO. A whale lives in the ocean. A whale is very big. Vocabulary whale 1. Trace the words. Then color the picture. a large animal that lives in the ocean and breathes air ocean 0 whale 2. Complete the sentences. Use the words from the picture. Many things live in the is very big. ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 2 • Week 3 51"
+    },
+    {
+      "page_id": "PAGE_054",
+      "page_number": 54,
+      "printed_page": "52",
+      "week_number": 3,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 28,
+      "full_text": "94`LY Science BiS Day weekly Question 2 Can a whale live in a lake? Idea A whale is the biggest animal in the ocean. WEEK 3 Many whales eat krill. Krill are very small animals. They look like shrimp. Krill live in the ocean. Vocabula『y 1. What is the whale eating? Write the word. krill a very small animal that looks like a shrimp Whales eat 2. Read each sentence. Circle yes or no. Krill are bigger than whales. yes Whales eat krill. yes Whales and krill both live in water. yes no Krill are a kind of plant. yes 52 Big Idea 2 • Week 3 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_055",
+      "page_number": 55,
+      "printed_page": "53",
+      "week_number": 3,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 32,
+      "full_text": "Science BiS Day Weekly Question 3 夕 Can a whale live in a lake? Idea 2 A lake is not like an ocean. A lake is much smaller WEEK 3 than an ocean. The water in a lake is not salty. Plants and animals live in a lake. But they are different from the animals that live in an ocean. Vocabula『y lake 1. Circle the animals in the lake. Complete the a body of fresh sentence. Then color the picture. water that is smaller than an ocean 0 Many animals live in a 2. Read each sentence. Circle yes or no. Water in a lake is salty. yes A lake is smaller than an ocean. yes Only plants live in a lake. yes no ㉧ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 2 • Week 3 53"
+    },
+    {
+      "page_id": "PAGE_056",
+      "page_number": 56,
+      "printed_page": "54",
+      "week_number": 3,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 15,
+      "full_text": "Science Day Week1y Question 4 7 Can a whale live in a lake? Idea A whale cannot live in a lake. A lake is too small. 전화二D A lake does not have the right food for a whale. A whale lives in the ocean. Tell what each picture shows. Write lake or ocean. Then draw a whale in the place where it lives. ØTaIk HOW is a lake different from an ocean? HOW are they the same? Talk about it with a partner. 54 Big Idea 2 • Week 3 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_057",
+      "page_number": 57,
+      "printed_page": "55",
+      "week_number": 3,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 28,
+      "full_text": "Science Name Day Weekly Question 5 Can a whale live in a lake? Idea 2 1. Complete the sentences. Circle the WEEK 3 correct words. Whales live in the lake ocean rlver The ocean has salt water fresh water A lake is t00 small for a fish whale 2. Complete the sentences. Use the words in the box. krill lake whale is the biggest animal in the ocean. Many whales eat A whale cannot live in a ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 2 • Week 3 55"
+    },
+    {
+      "page_id": "PAGE_058",
+      "page_number": 58,
+      "printed_page": "56",
+      "week_number": 4,
+      "day_number": null,
+      "page_type": "weekly_teacher_plan",
+      "layout_id": "TPL_WEEKLY_TEACHER_PLAN",
+      "text_block_count": 57,
+      "full_text": "Science Week 4 BiS Why do trees have Idea different kinds of leaves? Students will learn that trees, like animals, adapt to their environment. The leaves on a tree match the climate where the tree is found. Temperate and tropical climates feature trees with broad leaves, Plants and animals such as poplar or maple. COld climates Often feature trees with thin, live in many round needles, such QS pine. Leaves help trees gather sunlight for different places. photosynthesis, catch and direct rain to the roots, and store food and water. Broad leaves are best for capturing light, while thin, round leaves are best for storing fOOd and water. Day One Distribute page 57 and read the introduction. lfyou brought leaves, pass Vocabulary: leaves them around or show them to students. Point to the leaf pictures on the Materials: sample page and read each name aloud. Have students complete the first activity. For the second activity, read the sentence aloud and have students write trees (optional) leaves from local the word. For the discussion activity, pair students or discuss the question a group. Day TWO Distribute page 58 and read the introduction aloud. If necessary, review the definitions Of summer and winter. Then ask volunteers to describe what happens after leaves change color. (They fall off the tree, they become brittle, people make piles of leaves, and so on.) Distribute crayons and have students complete the first activity. Assist students with the second activity as needed. Day Three Distribute page 59 and read the introduction aloud. ShOW students the pictures Of evergreen trees. Then distribute crayons and have students Vocabulary: evergreen complete the activities. When students have finished, say: The leaves Materials: pictures Of on an evergreen tree lOOk different from the leaves we studied evergreen trees yesterday. HOW are they different? Help students describe the differences between the types of leaves. (pointy, sharp, like needles) Day FO테『 and have students complete the activities. When students have finished, Distribute page 60 and read the introduction aloud. Distribute crayons draw a Venn diagram on the board. LabeI the left circle \"Trees with flat leaves,\" the right circle \"Trees with evergreen leaves \" and the middle circle \"Both.\" Help students compare and contrast the tWO types Of trees. Day Five Tell students they will review everything they've learned about different kinds of leaves. Distribute page 61 and help students complete the activities as needed. 60 over the answers together. 56 Big Idea 2 • Week 4 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_059",
+      "page_number": 59,
+      "printed_page": "57",
+      "week_number": 4,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 27,
+      "full_text": "Weekly Question BiS Day Why do trees have Idea different kinds of leaves? All trees have leaves. The leaves have many WEEK 4 different shapes. 1. Trace the leaves. 4 Vocabulary leaves the parts of a plant or tree that take in light and air to make food maple Plne willow oak 2. Complete the sentence. Write the word. There are many kinds of ØTaIk What kinds of leaves d0 you see where you live? @ Evan-Moor Corp. • EMC 5011 • Daily Science 8i9 Idea 2 • Week 4 57 4"
+    },
+    {
+      "page_id": "PAGE_060",
+      "page_number": 60,
+      "printed_page": "58",
+      "week_number": 4,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 26,
+      "full_text": "94`LY Weekly Question BiS Day Why do trees have Idea 2 different kinds of leaves? Some trees have flat leaves. They live in places WEEK 4 that are warm in the summer and cold in the winter. The flat leaves soak up the sun. ln the spring and summer, the leaves are green. ln the fall, the leaves turn red, yellow, and orange. 1. Color the leaves in the summer. Color the leaves in the fall. Summer 2. Complete the sentences. Write the words. green red Leaves are in the summer. Some leaves turn in the fall. 58 Big Idea 2 • Week 4 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_061",
+      "page_number": 61,
+      "printed_page": "59",
+      "week_number": 4,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 25,
+      "full_text": "Science Name 芹젤-••흐`` Weekly Question Day ) Why do trees have Idea 2 different kinds of leaves? ,An evergreen tree grows in COld places. WEEK 4 It has thin, pointy leaves that look like needles. The leaves stay green all year. They store food and water. VocabuIa『y evergreen 1. Color the picture. a tree with short or long, thin leaves that stay green year 2. Complete each sentence. Use the words in the box. cold leaves trees There are many tall evergreen The trees have pointy in the forest. ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 2 • Week 4 59"
+    },
+    {
+      "page_id": "PAGE_062",
+      "page_number": 62,
+      "printed_page": "60",
+      "week_number": 4,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 28,
+      "full_text": "1 Science Name Weekly Question BiS Day Why d0 trees have Idea 2 different kinds of leaves? Evergreen trees keep their leaves all year long. WEEK 4 The leaves are strong. They do not blow off. Trees with flat leaves lose their leaves in the winter. The leaves dry up and fall off. 1. Match the tree in the summer to the same tree in the winter. Color the trees. Summer Winter 2. Read each sentence. Circle yes or no. Evergreen trees keep their leaves year long. yes no Trees with flat leaves lose their leaves in the summer. yes 60 Big Idea 2 • Week 4 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_063",
+      "page_number": 63,
+      "printed_page": "61",
+      "week_number": 4,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 30,
+      "full_text": "Science Name Weekly Question Day Why do trees have different kinds of leaves? Idea 2 1. Circle the leaves that turn colors in the fall. WEEK 4 Draw a box around the leaves that stay green all year. maple PIne willow oak 2. Complete each sentence. Use the words in the box. evergreen leaves winter The on trees have many different shapes. Trees with flat leaves lose their leaves in An tree has pointy leaves. 3. Circle the correct answer. Trees have different kinds of leaves because Of where the trees live. yes no ㉧ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 2 • Week 4 61"
+    },
+    {
+      "page_id": "PAGE_064",
+      "page_number": 64,
+      "printed_page": "62",
+      "week_number": 5,
+      "day_number": 1,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 25,
+      "full_text": "Science Unit Comprehension Review Habitats Idea 2 Read each question. Fill in the bubble next t0 WEEK 5 the correct answer. 1. Which one lives in the desert? ㉦ whale ㉭ evergreen ㉢ camel 2. Which one is a habitat? ㉦ ocean ㉭ fox ㉢ nest 3. Where can a whale ㉦ lake ㉭ ocean ㉧ forest 4. Which trees stay green through the cold winter? ㉦ trees with flat leaves ㉭ trees with no leaves ㉢ trees with leaves like needles 62 Big Idea 2 • Week 5 Daily Science • EMC 5011 • @ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_065",
+      "page_number": 65,
+      "printed_page": "63",
+      "week_number": 5,
+      "day_number": 2,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 33,
+      "full_text": "Science BiS Unit . Vocabulary Review Word Sort Idea 2 1. Write each word in the correct list. WEEK 5 forest camel ocean den lake whale desert krill nest Habitats Animals Animal homes 2. Complete the sentences. Use the words in the box. habitat leaves evergreen stores iS where an animal lives. A camel fat in its hump. An tree stays green during winter. Some trees lose their in the winter. ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 2 • Week 5 63"
+    },
+    {
+      "page_id": "PAGE_066",
+      "page_number": 66,
+      "printed_page": "64",
+      "week_number": 5,
+      "day_number": 3,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 20,
+      "full_text": "9鬱`LY Science BiS Unit Visual Literacy Review Picture the Habitat Idea 2 1. Look at the habitat below. What is it called? W矍&蠶 5 Circle your answer. desert forest ocean 2. HOW many animals can you find? Circle and color them. 1 .맇71` 수`들주42:j결(수,豪로; 64 Big Idea 2 • Week 5 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_067",
+      "page_number": 67,
+      "printed_page": "65",
+      "week_number": 5,
+      "day_number": 4,
+      "page_type": "unit_review_hands_on",
+      "layout_id": "TPL_HANDS_ON_ACTIVITY",
+      "text_block_count": 23,
+      "full_text": "9구LY Science Name BiS Unit Hands-on Activity Review [00k at a Leaf Idea 2 A scientist looks closely at things. L00k closely at WEEK 5 a leaf. Use the questions t0 help you. Then draw and label what you learn. What You Need 1. Touch the leaf. ls it rough or smooth? •aleaf • a hand lens 2. Listen. What sounds can you make ㆍ crayons with your leaf? 3. SmeII. What does your leaf smell like? 4. Can you find lines, bumps, or holes? Use crayons to make a rubbing of your leaf. ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 2 • Week 5 65"
+    }
+  ]
+}

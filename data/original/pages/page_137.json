@@ -1,0 +1,554 @@
+{
+  "page_id": "PAGE_137",
+  "page_number": 137,
+  "printed_page": "135",
+  "unit_id": "UNIT_005",
+  "big_idea_number": 5,
+  "week_number": 2,
+  "day_number": 1,
+  "section_id": "SEC_BI5_W2_D1",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 5 Week 2 Day 1 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_137.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.079
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCieo",
+      "normalized_text": "Science",
+      "position": {
+        "x": 185.42,
+        "y": 11.01,
+        "width": 10.67,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Day weekly Question",
+      "normalized_text": "Day weekly Question",
+      "position": {
+        "x": 21.0,
+        "y": 27.77,
+        "width": 59.1,
+        "height": 7.79,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "1 Why does water splash?",
+      "normalized_text": "1 Why does water splash?",
+      "position": {
+        "x": 25.57,
+        "y": 35.73,
+        "width": 111.25,
+        "height": 8.13,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 5",
+      "normalized_text": "Idea 5",
+      "position": {
+        "x": 175.76,
+        "y": 33.7,
+        "width": 19.3,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Water is a liquid. A liquid is a kind of matter.",
+      "normalized_text": "Water is a liquid. A liquid is a kind of matter.",
+      "position": {
+        "x": 16.26,
+        "y": 57.74,
+        "width": 123.27,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 2",
+      "normalized_text": "WEEK 2",
+      "position": {
+        "x": 176.1,
+        "y": 61.3,
+        "width": 19.98,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "When you pour a liquid, it flows.",
+      "normalized_text": "When you pour a liquid, it flows.",
+      "position": {
+        "x": 16.09,
+        "y": 65.53,
+        "width": 90.93,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Complete each sentence. Write the word.",
+      "normalized_text": "1. Complete each sentence. Write the word.",
+      "position": {
+        "x": 25.4,
+        "y": 82.63,
+        "width": 112.1,
+        "height": 5.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "vocabulary_header",
+      "content_type": "heading",
+      "original_text": "Vocabulary",
+      "normalized_text": "Vocabulary",
+      "position": {
+        "x": 168.31,
+        "y": 81.95,
+        "width": 25.91,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_HEAD",
+      "slot_id": "slot_vocab_header",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "flows",
+      "normalized_text": "flows",
+      "position": {
+        "x": 168.31,
+        "y": 90.08,
+        "width": 10.67,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Matter that flows is called a",
+      "normalized_text": "Matter that flows is called a",
+      "position": {
+        "x": 35.73,
+        "y": 97.87,
+        "width": 76.54,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "moves or spreads",
+      "normalized_text": "moves or spreads",
+      "position": {
+        "x": 168.48,
+        "y": 95.84,
+        "width": 30.14,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "liquid",
+      "normalized_text": "liquid",
+      "position": {
+        "x": 168.48,
+        "y": 106.67,
+        "width": 10.5,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "matter that",
+      "normalized_text": "matter that",
+      "position": {
+        "x": 168.48,
+        "y": 112.26,
+        "width": 19.3,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "flows and takes",
+      "normalized_text": "flows and takes",
+      "position": {
+        "x": 168.31,
+        "y": 117.85,
+        "width": 26.58,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "the shape of its",
+      "normalized_text": "the shape of its",
+      "position": {
+        "x": 168.31,
+        "y": 123.61,
+        "width": 26.42,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "container",
+      "normalized_text": "container",
+      "position": {
+        "x": 168.48,
+        "y": 129.53,
+        "width": 15.92,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Water is a kind of",
+      "normalized_text": "Water is a kind of",
+      "position": {
+        "x": 35.05,
+        "y": 143.93,
+        "width": 49.44,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "You can pour a",
+      "normalized_text": "You can pour a",
+      "position": {
+        "x": 34.88,
+        "y": 170.0,
+        "width": 41.99,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. L00k at the pictures. Circle the things",
+      "normalized_text": "2. L00k at the pictures. Circle the things",
+      "position": {
+        "x": 25.06,
+        "y": 192.18,
+        "width": 101.43,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "that show liquids.",
+      "normalized_text": "that show liquids.",
+      "position": {
+        "x": 30.65,
+        "y": 199.29,
+        "width": 44.7,
+        "height": 5.76,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 5011 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 5011 • Daily Science",
+      "position": {
+        "x": 15.92,
+        "y": 263.47,
+        "width": 67.05,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Big ldea 5 • Week 2 135",
+      "normalized_text": "Big Idea 5 • Week 2 135",
+      "position": {
+        "x": 155.28,
+        "y": 263.3,
+        "width": 41.66,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_137_07",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 165.94,
+      "y_mm": 10.84,
+      "width_mm": 37.25,
+      "height_mm": 56.55,
+      "coverage_ratio": 0.036
+    },
+    {
+      "region_id": "IMG_137_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 16.26,
+      "y_mm": 20.49,
+      "width_mm": 134.28,
+      "height_mm": 27.94,
+      "coverage_ratio": 0.065
+    },
+    {
+      "region_id": "IMG_137_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 16.09,
+      "y_mm": 57.74,
+      "width_mm": 123.44,
+      "height_mm": 14.22,
+      "coverage_ratio": 0.03
+    },
+    {
+      "region_id": "IMG_137_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 35.05,
+      "y_mm": 108.03,
+      "width_mm": 52.49,
+      "height_mm": 21.5,
+      "coverage_ratio": 0.02
+    },
+    {
+      "region_id": "IMG_137_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 35.05,
+      "y_mm": 133.94,
+      "width_mm": 104.65,
+      "height_mm": 21.5,
+      "coverage_ratio": 0.039
+    },
+    {
+      "region_id": "IMG_137_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 80.43,
+      "y_mm": 159.67,
+      "width_mm": 52.32,
+      "height_mm": 21.5,
+      "coverage_ratio": 0.019
+    },
+    {
+      "region_id": "IMG_137_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 128.01,
+      "y_mm": 217.41,
+      "width_mm": 22.01,
+      "height_mm": 33.19,
+      "coverage_ratio": 0.013
+    }
+  ]
+}

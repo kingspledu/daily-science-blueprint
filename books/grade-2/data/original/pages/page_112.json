@@ -1,0 +1,536 @@
+{
+  "page_id": "PAGE_112",
+  "page_number": 112,
+  "printed_page": "110",
+  "unit_id": "UNIT_005",
+  "big_idea_number": 5,
+  "week_number": 3,
+  "day_number": 4,
+  "section_id": "SEC_BI5_W3_D4",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 5 Week 3 Day 4 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_112.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.125
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCiet,",
+      "normalized_text": "SCiet,",
+      "position": {
+        "x": 176.72,
+        "y": 22.34,
+        "width": 10.83,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Weekly Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 37.41,
+        "y": 35.04,
+        "width": 37.75,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day Does 50테nd travel",
+      "normalized_text": "Day Does 50테nd travel",
+      "position": {
+        "x": 15.74,
+        "y": 40.96,
+        "width": 90.9,
+        "height": 7.28,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "underwater?",
+      "normalized_text": "underwater?",
+      "position": {
+        "x": 37.07,
+        "y": 50.27,
+        "width": 50.27,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 5",
+      "normalized_text": "Idea 5",
+      "position": {
+        "x": 166.9,
+        "y": 45.02,
+        "width": 19.47,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "If sound can move through air and liquids, can it",
+      "normalized_text": "If sound can move through air and liquids, can it",
+      "position": {
+        "x": 19.81,
+        "y": 68.55,
+        "width": 119.17,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 3",
+      "normalized_text": "WEEK 3",
+      "position": {
+        "x": 167.41,
+        "y": 72.61,
+        "width": 20.14,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "move through solids, t00? Yes! SoIids, like liquids and",
+      "normalized_text": "move through solids, t00? Yes! SoIids, like liquids and",
+      "position": {
+        "x": 11.17,
+        "y": 75.49,
+        "width": 131.86,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "gases, have molecules. That's why you can sometimes",
+      "normalized_text": "gases, have molecules. That's why you can sometimes",
+      "position": {
+        "x": 11.0,
+        "y": 82.6,
+        "width": 133.56,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "hear sound through walls.",
+      "normalized_text": "hear sound through walls.",
+      "position": {
+        "x": 11.0,
+        "y": 89.7,
+        "width": 63.65,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "ln fact, the 0시y place where you couldn't hear",
+      "normalized_text": "ln fact, the 0시y place where you couldn't hear",
+      "position": {
+        "x": 19.81,
+        "y": 96.81,
+        "width": 114.09,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "sound iS in space. are no molecules in space,",
+      "normalized_text": "sound iS in space. are no molecules in space,",
+      "position": {
+        "x": 10.83,
+        "y": 103.92,
+        "width": 126.96,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "SO sound waves travel anywhere.",
+      "normalized_text": "SO sound waves travel anywhere.",
+      "position": {
+        "x": 10.83,
+        "y": 110.86,
+        "width": 94.12,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. Follow the directions tO test hOW sound travels through solids.",
+      "normalized_text": "A. Follow the directions to test how sound travels through solids.",
+      "position": {
+        "x": 16.93,
+        "y": 124.23,
+        "width": 145.75,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Tap on your desk with your fingers. ls it loud or",
+      "normalized_text": "1. Tap on your desk with your fingers. ls it loud or",
+      "position": {
+        "x": 23.7,
+        "y": 137.26,
+        "width": 123.74,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "soft? Write a sentence tO describe the sound.",
+      "normalized_text": "soft? Write a sentence to describe the sound.",
+      "position": {
+        "x": 29.96,
+        "y": 144.2,
+        "width": 113.24,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Put your ear against the desk and tap again. What",
+      "normalized_text": "2. Put your ear against the desk and tap again. What",
+      "position": {
+        "x": 23.36,
+        "y": 172.3,
+        "width": 126.11,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "did you notice? Write a sentence tO describe it.",
+      "normalized_text": "did you notice? Write a sentence to describe it.",
+      "position": {
+        "x": 29.79,
+        "y": 179.24,
+        "width": 117.48,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "8. Doctors use a tO이 called a stethoscope tO listen",
+      "normalized_text": "8. Doctors use a tO이 called a stethoscope to listen",
+      "position": {
+        "x": 17.44,
+        "y": 210.38,
+        "width": 113.58,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "tO your heartbeat. LOOk at the picture. Describe",
+      "normalized_text": "to your heartbeat. LOOk at the picture. Describe",
+      "position": {
+        "x": 23.02,
+        "y": 216.64,
+        "width": 107.66,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "hOW you think a stethoscope works.",
+      "normalized_text": "how you think a stethoscope works.",
+      "position": {
+        "x": 23.36,
+        "y": 223.08,
+        "width": 79.9,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "110",
+      "normalized_text": "110",
+      "position": {
+        "x": 9.99,
+        "y": 274.19,
+        "width": 6.6,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 6872 • ㉢ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 6872 • ㉢ Evan-Moor Corp.",
+      "position": {
+        "x": 124.25,
+        "y": 274.87,
+        "width": 67.03,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_112_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 152.18,
+      "y_mm": 10.16,
+      "width_mm": 54.34,
+      "height_mm": 71.93,
+      "coverage_ratio": 0.063
+    },
+    {
+      "region_id": "IMG_112_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 10.83,
+      "y_mm": 34.87,
+      "width_mm": 106.64,
+      "height_mm": 24.71,
+      "coverage_ratio": 0.042
+    },
+    {
+      "region_id": "IMG_112_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 10.83,
+      "y_mm": 68.38,
+      "width_mm": 133.9,
+      "height_mm": 48.58,
+      "coverage_ratio": 0.104
+    },
+    {
+      "region_id": "IMG_112_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 148.11,
+      "y_mm": 207.17,
+      "width_mm": 41.98,
+      "height_mm": 60.42,
+      "coverage_ratio": 0.041
+    },
+    {
+      "region_id": "IMG_112_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 17.44,
+      "y_mm": 210.38,
+      "width_mm": 113.58,
+      "height_mm": 18.11,
+      "coverage_ratio": 0.033
+    }
+  ]
+}

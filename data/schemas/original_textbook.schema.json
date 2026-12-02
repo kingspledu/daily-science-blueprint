@@ -1,0 +1,40 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://daily-science-blueprint.local/schemas/original_textbook.schema.json",
+  "title": "Original Textbook Master JSON Schema (Daily Science Series)",
+  "type": "object",
+  "required": ["book_id", "book_title", "schema_version", "source", "units_summary", "pages"],
+  "properties": {
+    "book_id": { "type": "string", "pattern": "^BOOK_[0-9]{3}$" },
+    "book_title": { "type": "string" },
+    "series": { "type": "string" },
+    "publisher": { "type": "string" },
+    "grade_level": { "type": "integer", "minimum": 1, "maximum": 6 },
+    "schema_version": { "type": "string" },
+    "extracted_at": { "type": "string" },
+    "source": {
+      "type": "object",
+      "required": ["file_name", "total_pages", "page_width", "page_height", "unit"],
+      "properties": {
+        "file_name": { "type": "string" },
+        "total_pages": { "type": "integer", "minimum": 1 },
+        "page_width": { "type": "number" },
+        "page_height": { "type": "number" },
+        "unit": { "type": "string", "const": "mm" },
+        "is_scanned_pdf": { "type": "boolean" },
+        "ocr_engine": { "type": "string" }
+      }
+    },
+    "units_summary": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["unit_id", "title", "start_page", "end_page", "page_count"]
+      }
+    },
+    "pages": {
+      "type": "array",
+      "items": { "$ref": "page.schema.json" }
+    }
+  }
+}

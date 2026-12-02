@@ -1,0 +1,96 @@
+{
+  "scale_unit": "pt",
+  "grade_level": 1,
+  "styles": [
+    {
+      "style_id": "STYLE_QUESTION_TITLE",
+      "family": "Rounded Geometric Sans",
+      "size_pt": 18.5,
+      "weight": 800,
+      "line_height": 1.15,
+      "color": "#1A1A1A",
+      "usage": "Weekly Question & Unit Review title"
+    },
+    {
+      "style_id": "STYLE_EYEBROW",
+      "family": "Bold Italic Serif",
+      "size_pt": 10.5,
+      "weight": 700,
+      "line_height": 1.2,
+      "color": "#4A4A4A",
+      "usage": "Weekly Question / Comprehension / Hands-on Activity"
+    },
+    {
+      "style_id": "STYLE_DAY_BADGE",
+      "family": "Display Sans",
+      "size_pt": 13.0,
+      "weight": 800,
+      "line_height": 1.05,
+      "color": "#1A1A1A",
+      "usage": "Circular Day 1-5 & Big Idea badge"
+    },
+    {
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "family": "Primary Elementary Sans",
+      "size_pt": 13.5,
+      "weight": 400,
+      "line_height": 1.45,
+      "color": "#1A1A1A",
+      "usage": "Daily science reading introduction"
+    },
+    {
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "family": "Primary Elementary Sans",
+      "size_pt": 11.5,
+      "weight": 700,
+      "line_height": 1.35,
+      "color": "#1A1A1A",
+      "usage": "Numbered / lettered activity directions"
+    },
+    {
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "family": "Primary Elementary Sans",
+      "size_pt": 11.5,
+      "weight": 400,
+      "line_height": 1.45,
+      "color": "#1A1A1A",
+      "usage": "Questions, choices, cloze lines"
+    },
+    {
+      "style_id": "STYLE_VOCAB_HEAD",
+      "family": "Geometric Sans",
+      "size_pt": 11.0,
+      "weight": 800,
+      "line_height": 1.2,
+      "color": "#1A1A1A",
+      "usage": "Vocabulary sidebar header"
+    },
+    {
+      "style_id": "STYLE_VOCAB_TERM",
+      "family": "Geometric Sans",
+      "size_pt": 9.8,
+      "weight": 700,
+      "line_height": 1.3,
+      "color": "#1A1A1A",
+      "usage": "Vocabulary term + italic child-friendly definition"
+    },
+    {
+      "style_id": "STYLE_TEACHER_BODY",
+      "family": "Humanist Serif / Sans",
+      "size_pt": 9.5,
+      "weight": 400,
+      "line_height": 1.38,
+      "color": "#1A1A1A",
+      "usage": "Teacher Background & Day 1-5 lesson scripts"
+    },
+    {
+      "style_id": "STYLE_FOOTER",
+      "family": "Compact Sans",
+      "size_pt": 8.5,
+      "weight": 400,
+      "line_height": 1.0,
+      "color": "#4A4A4A",
+      "usage": "Page number, Big Idea marker, copyright"
+    }
+  ]
+}

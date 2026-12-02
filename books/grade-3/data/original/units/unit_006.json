@@ -1,0 +1,858 @@
+{
+  "book_id": "BOOK_003",
+  "unit_id": "UNIT_006",
+  "title": "Big Idea 6: Electricity can exist as static electricity or travel as a current through a conductor.",
+  "start_page": 123,
+  "end_page": 146,
+  "page_count": 24,
+  "vocabulary_blocks": [
+    {
+      "page_id": "PAGE_123",
+      "week": 1,
+      "day": 1,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_123",
+      "week": 1,
+      "day": 1,
+      "text": "electricity"
+    },
+    {
+      "page_id": "PAGE_123",
+      "week": 1,
+      "day": 1,
+      "text": "a type of energy"
+    },
+    {
+      "page_id": "PAGE_124",
+      "week": 1,
+      "day": 2,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_124",
+      "week": 1,
+      "day": 2,
+      "text": "atom"
+    },
+    {
+      "page_id": "PAGE_124",
+      "week": 1,
+      "day": 2,
+      "text": "the smallest whole"
+    },
+    {
+      "page_id": "PAGE_124",
+      "week": 1,
+      "day": 2,
+      "text": "piece Of matter"
+    },
+    {
+      "page_id": "PAGE_124",
+      "week": 1,
+      "day": 2,
+      "text": "electron"
+    },
+    {
+      "page_id": "PAGE_124",
+      "week": 1,
+      "day": 2,
+      "text": "a part Of an atom"
+    },
+    {
+      "page_id": "PAGE_124",
+      "week": 1,
+      "day": 2,
+      "text": "that is the opposite"
+    },
+    {
+      "page_id": "PAGE_124",
+      "week": 1,
+      "day": 2,
+      "text": "Of a 飇Oton"
+    },
+    {
+      "page_id": "PAGE_124",
+      "week": 1,
+      "day": 2,
+      "text": "proton"
+    },
+    {
+      "page_id": "PAGE_124",
+      "week": 1,
+      "day": 2,
+      "text": "a part Of an atom"
+    },
+    {
+      "page_id": "PAGE_124",
+      "week": 1,
+      "day": 2,
+      "text": "that is the opposite"
+    },
+    {
+      "page_id": "PAGE_124",
+      "week": 1,
+      "day": 2,
+      "text": "Of an electron"
+    },
+    {
+      "page_id": "PAGE_125",
+      "week": 1,
+      "day": 3,
+      "text": "charge"
+    },
+    {
+      "page_id": "PAGE_125",
+      "week": 1,
+      "day": 3,
+      "text": "the state Of having"
+    },
+    {
+      "page_id": "PAGE_125",
+      "week": 1,
+      "day": 3,
+      "text": "more or fewer"
+    },
+    {
+      "page_id": "PAGE_125",
+      "week": 1,
+      "day": 3,
+      "text": "electrons"
+    },
+    {
+      "page_id": "PAGE_125",
+      "week": 1,
+      "day": 3,
+      "text": "static electricity"
+    },
+    {
+      "page_id": "PAGE_125",
+      "week": 1,
+      "day": 3,
+      "text": "a form of energy"
+    },
+    {
+      "page_id": "PAGE_125",
+      "week": 1,
+      "day": 3,
+      "text": "that comes from"
+    },
+    {
+      "page_id": "PAGE_125",
+      "week": 1,
+      "day": 3,
+      "text": "the p니〃 between"
+    },
+    {
+      "page_id": "PAGE_125",
+      "week": 1,
+      "day": 3,
+      "text": "protons and"
+    },
+    {
+      "page_id": "PAGE_125",
+      "week": 1,
+      "day": 3,
+      "text": "electrons"
+    },
+    {
+      "page_id": "PAGE_126",
+      "week": 1,
+      "day": 4,
+      "text": "9"
+    },
+    {
+      "page_id": "PAGE_128",
+      "week": 2,
+      "day": 1,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_128",
+      "week": 2,
+      "day": 1,
+      "text": "appliance"
+    },
+    {
+      "page_id": "PAGE_128",
+      "week": 2,
+      "day": 1,
+      "text": "a machine that"
+    },
+    {
+      "page_id": "PAGE_128",
+      "week": 2,
+      "day": 1,
+      "text": "uses electricity"
+    },
+    {
+      "page_id": "PAGE_128",
+      "week": 2,
+      "day": 1,
+      "text": "current"
+    },
+    {
+      "page_id": "PAGE_128",
+      "week": 2,
+      "day": 1,
+      "text": "the flow of"
+    },
+    {
+      "page_id": "PAGE_128",
+      "week": 2,
+      "day": 1,
+      "text": "something"
+    },
+    {
+      "page_id": "PAGE_128",
+      "week": 2,
+      "day": 1,
+      "text": "to work."
+    },
+    {
+      "page_id": "PAGE_129",
+      "week": 2,
+      "day": 2,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_129",
+      "week": 2,
+      "day": 2,
+      "text": "conductor"
+    },
+    {
+      "page_id": "PAGE_129",
+      "week": 2,
+      "day": 2,
+      "text": "a material that"
+    },
+    {
+      "page_id": "PAGE_129",
+      "week": 2,
+      "day": 2,
+      "text": "allows electricity"
+    },
+    {
+      "page_id": "PAGE_129",
+      "week": 2,
+      "day": 2,
+      "text": "to flow through it"
+    },
+    {
+      "page_id": "PAGE_130",
+      "week": 2,
+      "day": 3,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_130",
+      "week": 2,
+      "day": 3,
+      "text": "insulator"
+    },
+    {
+      "page_id": "PAGE_130",
+      "week": 2,
+      "day": 3,
+      "text": "a material that"
+    },
+    {
+      "page_id": "PAGE_130",
+      "week": 2,
+      "day": 3,
+      "text": "does not allow"
+    },
+    {
+      "page_id": "PAGE_130",
+      "week": 2,
+      "day": 3,
+      "text": "electricity to flow"
+    },
+    {
+      "page_id": "PAGE_130",
+      "week": 2,
+      "day": 3,
+      "text": "through it"
+    },
+    {
+      "page_id": "PAGE_131",
+      "week": 2,
+      "day": 4,
+      "text": "people's homes"
+    },
+    {
+      "page_id": "PAGE_132",
+      "week": 2,
+      "day": 5,
+      "text": "that gets"
+    },
+    {
+      "page_id": "PAGE_133",
+      "week": 3,
+      "day": 1,
+      "text": "Vocabula『y"
+    },
+    {
+      "page_id": "PAGE_133",
+      "week": 3,
+      "day": 1,
+      "text": "circuit"
+    },
+    {
+      "page_id": "PAGE_133",
+      "week": 3,
+      "day": 1,
+      "text": "a loop or path"
+    },
+    {
+      "page_id": "PAGE_133",
+      "week": 3,
+      "day": 1,
+      "text": "along which an"
+    },
+    {
+      "page_id": "PAGE_133",
+      "week": 3,
+      "day": 1,
+      "text": "electrical current"
+    },
+    {
+      "page_id": "PAGE_133",
+      "week": 3,
+      "day": 1,
+      "text": "flows"
+    },
+    {
+      "page_id": "PAGE_133",
+      "week": 3,
+      "day": 1,
+      "text": "outlet"
+    },
+    {
+      "page_id": "PAGE_133",
+      "week": 3,
+      "day": 1,
+      "text": "a place in the"
+    },
+    {
+      "page_id": "PAGE_133",
+      "week": 3,
+      "day": 1,
+      "text": "wall where you"
+    },
+    {
+      "page_id": "PAGE_133",
+      "week": 3,
+      "day": 1,
+      "text": "can plug in"
+    },
+    {
+      "page_id": "PAGE_133",
+      "week": 3,
+      "day": 1,
+      "text": "devices that"
+    },
+    {
+      "page_id": "PAGE_133",
+      "week": 3,
+      "day": 1,
+      "text": "use electricity"
+    },
+    {
+      "page_id": "PAGE_133",
+      "week": 3,
+      "day": 1,
+      "text": "131"
+    },
+    {
+      "page_id": "PAGE_134",
+      "week": 3,
+      "day": 2,
+      "text": "source"
+    },
+    {
+      "page_id": "PAGE_134",
+      "week": 3,
+      "day": 2,
+      "text": "a thing that"
+    },
+    {
+      "page_id": "PAGE_134",
+      "week": 3,
+      "day": 2,
+      "text": "produces"
+    },
+    {
+      "page_id": "PAGE_134",
+      "week": 3,
+      "day": 2,
+      "text": "electricity"
+    },
+    {
+      "page_id": "PAGE_135",
+      "week": 3,
+      "day": 3,
+      "text": "Vocabula『y"
+    },
+    {
+      "page_id": "PAGE_135",
+      "week": 3,
+      "day": 3,
+      "text": "switch"
+    },
+    {
+      "page_id": "PAGE_135",
+      "week": 3,
+      "day": 3,
+      "text": "a part Of an"
+    },
+    {
+      "page_id": "PAGE_135",
+      "week": 3,
+      "day": 3,
+      "text": "electrical circuit"
+    },
+    {
+      "page_id": "PAGE_135",
+      "week": 3,
+      "day": 3,
+      "text": "that stops"
+    },
+    {
+      "page_id": "PAGE_135",
+      "week": 3,
+      "day": 3,
+      "text": "electricity or"
+    },
+    {
+      "page_id": "PAGE_135",
+      "week": 3,
+      "day": 3,
+      "text": "allows it to flow"
+    },
+    {
+      "page_id": "PAGE_136",
+      "week": 3,
+      "day": 4,
+      "text": "gas"
+    },
+    {
+      "page_id": "PAGE_136",
+      "week": 3,
+      "day": 4,
+      "text": "light bulb"
+    },
+    {
+      "page_id": "PAGE_136",
+      "week": 3,
+      "day": 4,
+      "text": "heat"
+    },
+    {
+      "page_id": "PAGE_136",
+      "week": 3,
+      "day": 4,
+      "text": "electricity"
+    },
+    {
+      "page_id": "PAGE_138",
+      "week": 4,
+      "day": 1,
+      "text": "Vocabula『y"
+    },
+    {
+      "page_id": "PAGE_138",
+      "week": 4,
+      "day": 1,
+      "text": "battery"
+    },
+    {
+      "page_id": "PAGE_138",
+      "week": 4,
+      "day": 1,
+      "text": "a device that uses"
+    },
+    {
+      "page_id": "PAGE_138",
+      "week": 4,
+      "day": 1,
+      "text": "chemicals to make"
+    },
+    {
+      "page_id": "PAGE_138",
+      "week": 4,
+      "day": 1,
+      "text": "an electric current"
+    },
+    {
+      "page_id": "PAGE_139",
+      "week": 4,
+      "day": 2,
+      "text": "rod"
+    },
+    {
+      "page_id": "PAGE_139",
+      "week": 4,
+      "day": 2,
+      "text": "electrons"
+    },
+    {
+      "page_id": "PAGE_141",
+      "week": 4,
+      "day": 4,
+      "text": "recharge"
+    },
+    {
+      "page_id": "PAGE_141",
+      "week": 4,
+      "day": 4,
+      "text": "to charge again"
+    },
+    {
+      "page_id": "PAGE_142",
+      "week": 4,
+      "day": 5,
+      "text": "end."
+    },
+    {
+      "page_id": "PAGE_144",
+      "week": 5,
+      "day": 2,
+      "text": "current"
+    },
+    {
+      "page_id": "PAGE_144",
+      "week": 5,
+      "day": 2,
+      "text": "static"
+    },
+    {
+      "page_id": "PAGE_144",
+      "week": 5,
+      "day": 2,
+      "text": "charges"
+    },
+    {
+      "page_id": "PAGE_144",
+      "week": 5,
+      "day": 2,
+      "text": "conductors"
+    },
+    {
+      "page_id": "PAGE_144",
+      "week": 5,
+      "day": 2,
+      "text": "atoms"
+    },
+    {
+      "page_id": "PAGE_144",
+      "week": 5,
+      "day": 2,
+      "text": "insulator"
+    },
+    {
+      "page_id": "PAGE_144",
+      "week": 5,
+      "day": 2,
+      "text": "batteries"
+    },
+    {
+      "page_id": "PAGE_144",
+      "week": 5,
+      "day": 2,
+      "text": "switch"
+    },
+    {
+      "page_id": "PAGE_144",
+      "week": 5,
+      "day": 2,
+      "text": "outlets"
+    },
+    {
+      "page_id": "PAGE_144",
+      "week": 5,
+      "day": 2,
+      "text": "sources"
+    },
+    {
+      "page_id": "PAGE_144",
+      "week": 5,
+      "day": 2,
+      "text": "electrons"
+    },
+    {
+      "page_id": "PAGE_144",
+      "week": 5,
+      "day": 2,
+      "text": "Clrcuit"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE_123",
+      "page_number": 123,
+      "printed_page": "121",
+      "week_number": 1,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 35,
+      "full_text": "Science weekly Question BiS Day Where does lightning come from? Idea 6 When you think of electricity, you might picture a lamp lighting up or a television turning on. But electricity isn't WEEK 1 Just in your home. If you have ever seen lightning flash across the sky, you have seen electricity in nature. Lightning is a giant spark of energy. It can happen inside clouds or between clouds. It can VocabuIa『y also happen between a cloud and the ground. electricity Lightning is a very powerful form of energy. a type of energy A. Name three things that use electricity in your home. 1. 2. 3. 8. Write true or false. 1. Lightning can happen 0시y between a cloud and the ground. 2. Electricity is a form of energy. 3. Lightning is not as powerful as light from a lamp. C. Every second, there are about 100 lightning flashes on Earth! Eighty of these occur between clouds. Twenty occur between clouds and the ground. Use this information to answer the questions. 1. HOW many flashes OCCUr in three seconds? 2. Every second, how many more flashes OCCur between clouds than between clouds and the ground? ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science"
+    },
+    {
+      "page_id": "PAGE_124",
+      "page_number": 124,
+      "printed_page": "122",
+      "week_number": 1,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 47,
+      "full_text": "9쬬`Y Science Weekly Question BiS Day Where does lightning come from? Idea 6 Electricity comes from atoms. Atoms are SO small that you can't see them. And they are made up Of even tinier W國&蟹 1 parts called protons and electrons. Protons and electrons pull on each other. Sometimes the electrons will move from one atom to another. VocabuIa『y atom the smallest whole atom 한Oton piece Of matter electron electron a part Of an atom that is the opposite Of a 飇Oton A. Use vocabulary words to complete the sentences. proton 1. have protons and electrons. a part Of an atom that is the opposite 2. EIectrons pull on Of an electron 3. Sometimes from one atom will jump to another atom. B. Check the box next to the words that complete each sentence. 1. Protons are found atoms. in the middle of 口 spinning around 口 next to 2. Electrons are atoms. 口 bigger than 口 smaller than 口 the same Size as 122 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_125",
+      "page_number": 125,
+      "printed_page": "123",
+      "week_number": 1,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 47,
+      "full_text": "Science Weekly Question Day Where does lightning come from? Idea 6 Lightning occurs when the atoms in water droplets, dust, and bits Of ice inside storm clouds pass electrons WEEK 1 between each other. Atoms that pick up extra electrons gain a negative charge. Atoms that lose elect℃ns gain a positive charge. The atoms pull on one another. When the pull grows strong enough, many electrons jump between Vocabulary the atoms all at once. This causes a giant spark Of static charge the state Of having electricity. We see lightning! more or fewer electrons A. LOOk at each water droplet. Count the number Of protons and electrons in it. Then check the box next to positive static electricity or negative to tell what kind of charge the droplet has. a form of energy that comes from the p니〃 between 0 0 0 protons and electrons 0 口 positive 口 positive 口 positive 口 positive 口 negative negative negative 口 negative B. Write true or false. 1. Atoms trade protons when they are close together. 2. An atom with a negative charge has more protons than electrons. 3. Static electricity forms when many electrons jump between atoms all at once. 4. Water, dust, and ice are made up Of atoms. @ Evan-Moor Corp. • EMC 6873 • Daily Science 123"
+    },
+    {
+      "page_id": "PAGE_126",
+      "page_number": 126,
+      "printed_page": "124",
+      "week_number": 1,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 26,
+      "full_text": "Science Weekly Question BiS Day Where does lightning Idea 6 All static electricity comes from the buildup of electrons in one place. But it doesn't always produce WEEK 1 giant bolts of lightning. Have you ever touched a doorknob and received a shock? When you walk across carpet or sit on a couch or chair, you pick up electrons. You build up a negative charge! Then when you touch a doorknob, the electrons jump from your hand to the knob. This creates a shock and a spark, just like a tiny 9 lightning bolt. A. Answer each question. 1. What kind of electricity gives you a shock when you touch a metal doorknob? 2. What part of an atom d0 you pick up from walking across carpet? 8. Draw a picture that shows how electrons travel from the carpet, through your body, and to a doorknob, producing a spark. Then write a caption below the picture to explain it. 124 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_127",
+      "page_number": 127,
+      "printed_page": "125",
+      "week_number": 1,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 22,
+      "full_text": "Science Weekly Question Day • Where does lightning Idea 6 come from 7 A. Use the words in the box to complete the paragraph• WEEK 1 charge protons electrons static Sari's class is studying electricity. T0day she learned that lightning is an example Of electricity, which occurs when partS Of an atom called and pull on each other. These parts have an opposite B. Write true or false. 1. Thunder and lightning make atoms. 2. Atoms have protons and electrons. 3. Lightning is a giant spark Of static electricity. C. Label the diagram below. Write atom, electron, and 한0ton. ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 125"
+    },
+    {
+      "page_id": "PAGE_128",
+      "page_number": 128,
+      "printed_page": "126",
+      "week_number": 2,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 37,
+      "full_text": "Science Weekly Question Day Why do electrical cords Idea 6 1 have metal pⅳ95? Remember that a lightning b01t is a giant spark in the sky. It is an example of static electricity. Another kind of WEEK 2 electricity makes things such as lamps, televisions, and other appliances work. This kind of electricity flows in a current, similar to how the water in a river flows. The VocabuIa『y electric current in your home is always flowing. It doesn't JLISt end with a spark, the way static electricity does. appliance a machine that uses electricity current the flow of something 0 electricity A. List four appliances in your house that use current electricity. 1. 3. 2. 4. B. Complete each sentence. Write electric current or static electricity. 1. is the continuing flow Of electricity. 2. A lightning bolt is an example of 3. Appliances need an to work. 4. ends in a spark of energy. 126 Daily Science • EMC 6873 • @ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_129",
+      "page_number": 129,
+      "printed_page": "127",
+      "week_number": 2,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 35,
+      "full_text": "$Ci하. Weekly Question Day Why do electrical cords 2 have metal pⅳ95? Idea 6 Remember that electricity is the flow Of electrons. Some materials allow electrons to flow through them WEEK 2 easily. These materials are known as conductors. Metals such as copper, 90년, and silver are 900d conductors. They allow electrons to flow through them easily. That's why electrical wires and plugs are made f℃m metal. VocabuIa『y conductor A. Write true or false. a material that allows electricity 1. EIectricity flows easily through to flow through it everything. 2. Metals are 900d conductors. 3. Electrical wires are made from electrons. 4. Electrons pass easily through copper. 8. Use the words in the box to complete the sentences. copper plug conducts 1. The lamp had a cord with a metal at the end. 2. James used Wire to make a conductor. 3. A metal pole electricity better than a wooden one. ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 127"
+    },
+    {
+      "page_id": "PAGE_130",
+      "page_number": 130,
+      "printed_page": "128",
+      "week_number": 2,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 33,
+      "full_text": "Science Weekly Question 4 Day Why do electrical cords Idea 6 32 have metal pⅳ95? When an electrical appliance is switched on, electricity flows int0 the plug of the appliance's cord. Then it flows WEEK through the cord's wires t0 make the appliance work. SO why don't we get a shock from touching the cord? The electrical wires are wrapped in rubber, which is an VocabuIa『y insulator. lnsulators are materials that do not let electrons flow through them easily. Rubber, plastic, wood, and glass insulator are 900d insulators. a material that does not allow A. LOOk at the items below. Write whether each one electricity to flow through it iS a conductor or an insulator. copper Wlre rubber ball plastic straw glass bowl steel spring B. PeopIe who work on power lines always wear thick gloves and boots with thick soles. Why do you think that is? Explain how the gloves and boots protect the workers. 128 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_131",
+      "page_number": 131,
+      "printed_page": "129",
+      "week_number": 2,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 25,
+      "full_text": "Weekly Question Day Why do electrical cords have metal pl“957 The electricity in your home comes from power stations in the city or town where you live. It travels through 별E&蠶 giant wires that are buried underground or attached to poles high above the ground. The wires are made of metal. Sometimes, during storms or accidents, these Wires WiII fall to the ground. lfyou ever see a fallen power line, stay far away from it! Your bOdy is a 900d conductor, SO electricity from the wires could flow through you and injure you. power plant electrical wires people's homes A. Write true or false. 1. Electrical wires that are not covered can be dangerous. 2. Power stations use giant wires to conduct electricity. 3. Your house makes its own electricity. B. Ocean water is a better conductor than fresh water is. Your skin isn't the best conductor, but your blood, which contains water and salt, is better. What do you think the \"secret ingredient\" is that makes ocean water and blood 900d conductors? @ Evan-Moor Corp. • EMC 6873 • Daily Science 129"
+    },
+    {
+      "page_id": "PAGE_132",
+      "page_number": 132,
+      "printed_page": "130",
+      "week_number": 2,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 24,
+      "full_text": "Weekly Question Day Why do electrical cords 5 have metal plugs? A. Use the words in the box to complete the paragraph. WEEK 2 appliance insulator current conductor Every day, you probably use an that gets electricity from a plug in the wall. The plug is attached to a wire which has an electric flowing through it. The wire is coated with an that keeps you from getting a shock. 8. Write true or false. 1. A conductor allows an electric current to flow. 2. Rubber is a better conductor than copper is. 3. A cord that is missing some rubber is dangerous. C. Describe each item below. Write conductor or insulator. 1. copper Wlre 2. plastic sheet 3. rubber cord 4. metal tO이 130 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_133",
+      "page_number": 133,
+      "printed_page": "131",
+      "week_number": 3,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 45,
+      "full_text": "Science BiS Weekly Question Day How does flipping a switch Idea 6 light ,꾸 a light bulb? You know that electricity needs a conductor to flow. It must also have a path. This path is called a circuit. WEEK 3 A circuit is a IOOP. Electricity won't flow unless the IOOP is complete. This means that when you plug a lamp int0 an outlet in the wall, you complete the circuit. Electricity flows Vocabula『y to the lamp and then back to the outlet. circuit 0 0 a loop or path along which an electrical current flows /0 0 outlet 0 a place in the wall where you A. Circle the word or words that complete each sentence. can plug in devices that 1. The path that electricity flows in is a use electricity cord circuit conductor 2. For electricity to flow, a circuit must be complete in the wall near a lamp 3. When electricity flows in a circuit, it flows in one direction tWO directions 8. Which one IS more like a circuit, a race track or a maze? Explain your answer. ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 131"
+    },
+    {
+      "page_id": "PAGE_134",
+      "page_number": 134,
+      "printed_page": "132",
+      "week_number": 3,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 26,
+      "full_text": "9鬱`LY Science Weekly Question Day How does flipping a switch Idea 6 light a light bulb? circuits have a source, a conductor, and a device that uses the electricity. LOOk at the circuit below. The WEEK wires are conductors that allow the electric current to flow from the battery, which is the source, to the bulb. When the circuit is complete, the bulb lights up. Vocabulary source a thing that produces electricity A. Write true or false. 1. If Lisa removes one ofthe wires, the bulb will still shine. 2. If Gary replaces the battery, the bulb will still shine. 3. If Sarah replaces the bulb with an electric clock, the circuit will still be complete. B. If power stations send electric current to your house, are they using circuits? ExpIain your answer. 132 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_135",
+      "page_number": 135,
+      "printed_page": "133",
+      "week_number": 3,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 31,
+      "full_text": "Science Weekly Question Day How does flipping a switch Idea 6 3 light up a light bulb? Many circuits don't need an electric current flowing through them the time. TO save electricity, they have a WEEK 3 switch. The switch turns the supply of electricity on and off. When you flip a switch 0마 you complete the circuit that allows electric current to flow. When you flip the switch off, Vocabula『y you break the circuit. The electric current stops flowing. Switches come in many different forms. The on/off switch button on a computer and the knob on an electric stove a part Of an are switches, Just like the light switch on a wall. electrical circuit that stops electricity or A. Check the box next to the circuit that is turned on. allows it to flow Circle the switch. B. Answer the questions. 1. Some electrical devices, such as smoke detectors and refrigerators, don't have a switch. Why might that be? 2. When you pause a video game instead Of turning it Off, are you breaking a circuit? Explain your answer. ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 133"
+    },
+    {
+      "page_id": "PAGE_136",
+      "page_number": 136,
+      "printed_page": "134",
+      "week_number": 3,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 33,
+      "full_text": "$Ci하 Day) How does flipping a switch Weekly Question BiS 22 light a light bulb? Idea 6 You know that when an electrical current flows into a light bulb, it lights up. But where does the light come WEEK 3 from? Electrical energy can be turned into Other types Of energy, including light and heat. When electric current reaches a tiny piece of metal inside some light bulbs, the metal gets very hot. It starts t0 glow and produce light. Other bulbs have a special gas inside of them. When electricity reaches the gas, the gas changes the electrical energy int0 light. metal piece gas incandescent bulb fluorescent bulbs A. Use the words in the box to complete the paragraph. light bulb ln 1800, Humphry Davy discovered how to use heat t0 create light. Then, in 1879, electricity Thomas Edison invented the first It had a tiny piece Of metal that turned electricity into and 8. Compare and contrast an incandescent bulb with a fluorescent bulb. Name one way they are alike and one way they are different. 134 Daily Science • EMC 6873 • ㉢ Evan-Moor CO꾸."
+    },
+    {
+      "page_id": "PAGE_137",
+      "page_number": 137,
+      "printed_page": "135",
+      "week_number": 3,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 24,
+      "full_text": "Science BiS Weekly Question Day How does flipping a switch Idea 6 5 light up a light bulb? A. L00k at the diagram. Label the source, conductor, switch, and bulb. Then write a caption t0 explain WEEK 3 what the diagram shows. Use the word circuit in your caption. 十 十 B. Number the Steps below in the correct order to show how a lamp in your home lights up. The light bulb lights up. Gas or a tiny strip of metal inside the bulb changes electrical energy int0 light. The power station creates the electricity. Flipping a switch in your home completes the circuit to send electricity from the wires t0 the light bulb. Wires carry electricity from the power station to your home. ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 135"
+    },
+    {
+      "page_id": "PAGE_138",
+      "page_number": 138,
+      "printed_page": "136",
+      "week_number": 4,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 29,
+      "full_text": "鬱•i`월 s하하 Weekly Question Day How does a battery Idea 6 make electricity? A battery makes an electric current, just as a power station does. Batteries come in many shapes and sizes. WEEK 4 Some batteries, such as those found in watches or hearing aids, are very small. Other batteries are very large. The world's largest battery is in Fairbanks, Alaska. It is the size Vocabula『y of a football field! battery A. Write true or false. a device that uses chemicals to make 1. A battery makes an electric current. an electric current 2. Batteries come in only one size. 3. Large batteries make static electricity. 8. Look at the different batteries. Think about their sizes and shapes to help you match the batteries with the things they 90 in. 0 ØTaIk A smoke detector gets electricity from the wires in your home, but it alSO has a battery. Why is that? Discuss it with a partner. 136 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_139",
+      "page_number": 139,
+      "printed_page": "137",
+      "week_number": 4,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 34,
+      "full_text": "$Gi하. Weekly Question BiS Day How does a battery Idea 6 `` make electricity? A battery has two ends, usually called \"positive\" and negative.\" lnside the battery there is a liquid or a paste. WEEK 4 The chemicals in the paste create electricity. The rod in the battery conducts elect℃ns f℃m the negative end to the positive end. But the electrons won't flow through the rod unless the positive and negative ends ofthe battery are connected to a circuit. positive end 0 0 rod 9+6 9.6. electrons negative end A. Write the word that completes each sentence. 1. On a battery, the end is opposite the negative end. 2. The paste inside a battery creates 3. The electricity inside a battery can flow 0시y if both ends are connected to a 8. Write three things you've used recently that have batteries. 2. 3. ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 137"
+    },
+    {
+      "page_id": "PAGE_140",
+      "page_number": 140,
+      "printed_page": "138",
+      "week_number": 4,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 26,
+      "full_text": "Science Weekly Question Day How does a battery Idea 6 make electricity? Remember that a circuit needs bOth a source and a conductor in order for electricity t0 flow. lnside a flashlight WEEK 4 there are wires, or conductors, that carry electricity to the light bulb. The battery is the electrical source. When the positive and negative ends Of the battery are connected to the wires, they complete the circuit. The battery creates an electric current that flows to the bulb, and the flashlight shines! A. Look at the diagram below. LabeI the source, the conductor, and the bulb. Then read each question and checl< the box next to the correct answer. 十 十 1. Which way does electricity flow through the battery to the bulb? 口 from negative to positive from positive to negative 2. Which Of these creates electricity? 口 the switch 口 the light bulb 口 the battery B. Why does it make more sense for a flashlight to have a battery than a cord that plugs int0 a wall? Explain your answer. 138 Daily Science • EMC 6873 • @ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_141",
+      "page_number": 141,
+      "printed_page": "139",
+      "week_number": 4,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 33,
+      "full_text": "SCiee, Weekly Question BiS Day How does a battery 까넓` , make electricity? Idea 6 The chemical paste in many batteries stops making electricity after a while. But some batteries can be WEEK 4 recharged. When electricity moves back into the battery, it changes the battery's chemicals SO that they can make their own electricity again. One kind of battery that can be recharged is a car Vocabulary battery. A part in the car recharges the battery while the recharge car runs. Other batteries can be recharged by using a tO이 to charge again called a charger. The charger plugs int0 an electrical outlet in your home. Electricity flows th℃ugh the charger and into the battery. car battery battery charger A. Write true or false. 1. All batteries can be recharged. 2. Some batteries use the electricity in your home to recharge. 3. Rechargeable batteries have chemicals in them. B. Telephones, music players, laptop computers, and many cameras use rechargeable batteries. Explain why using them in these devices might be better than using regular batteries. @ Evan-Moor Corp. • EMC 6873 • Daily Science 139"
+    },
+    {
+      "page_id": "PAGE_142",
+      "page_number": 142,
+      "printed_page": "140",
+      "week_number": 4,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 21,
+      "full_text": "Weekly Question Day How does a battery make electricity? A. Use words from the box to complete the sentences. WEEK 4 battery negative positive recharged has chemicals that create electricity. 2. Car batteries can be 3. Batteries have a and a end. B. Circle the electrical source for this circuit. Then draw arrows to show which way the electricity is flowing. C. Write true or false. 1. A battery makes static electricity. 2. All batteries can be recharged. 3. ln circuits, batteries are the electrical source. 4. ln batteries, electricity flows from the negative end to the positive end. 140 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_143",
+      "page_number": 143,
+      "printed_page": "141",
+      "week_number": 5,
+      "day_number": 1,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 45,
+      "full_text": "9쬬`Y Science U nit Comprehension Idea 6 Revie_yy All About EIectricity Fill in the bubble next to the correct answer. WEEK 5 1. Electricity moves through a path called ㉦ a source ㉢ a circuit ㉭ static electricity ㉧ an electron 2. A circuit needs to be complete. ㉦ a source ㉢ a closed path ㉭ a conductor ㉧ ofthese 3. The inside a flashlight makes electricity. ㉦ battery ㉢ lightbulb ㉭ conductor ㉧ insulator 4. Rubber is an example of ㉦ a conductor ㉢ a circuit ㉭ an insulator ㉧ a switch 5. Lightning is an example of ㉦ an electric current ㉢ static electricity ㉭ protons ㉧ a conductor 6. The parts Of an atom with a negative charge are ㉦ electrons ㉢ protons ㉭ switches ㉧ lightning ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 141"
+    },
+    {
+      "page_id": "PAGE_144",
+      "page_number": 144,
+      "printed_page": "142",
+      "week_number": 5,
+      "day_number": 2,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 37,
+      "full_text": "Science Unit Vocabulary Idea 6 Review Electric Words Recharge your vocabulary! Use words from the boxes WEEK 5 to complete the paragraphs. Lightning is a giant spark of current electricity. It is made when 9해n static or lose electrons and build up positive and negative charges Static electricity is different from conductors electricity that flows in a . This kind atoms of electricity flows through metal wires and other insulator Do you know how a flashlight works? Flashlights use batteries batteries, which are Of electricity switch that are easy to carry. Electricity from the outlets flows through wires to the light bulb in a path called a sources . The button on a flashlight is a electrons . It completes or breaks the circuit, Clrcuit turning the flashlight on and off. 142 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_145",
+      "page_number": 145,
+      "printed_page": "143",
+      "week_number": 5,
+      "day_number": 3,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 23,
+      "full_text": "$Ci하 Unit Visual Literacy Idea 6 Review The Path of EIectricity LOOk at the pictures. Complete a caption for each one, using a phrase from the box. Then number the pictures WEEK 5 in the correct order to show how electricity travels. • huge amounts Of electrical energy • insulated cord to the computer • carry electricity to the outlets • from the power plant to a house HOW Electricity TraveIs 뇩口 Wires in the walls dlllI[IIILlttlI 口 A power plant uses machines to make 口 Electricity flows through the 口 Power lines carry electrical energy ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 143"
+    },
+    {
+      "page_id": "PAGE_146",
+      "page_number": 146,
+      "printed_page": "144",
+      "week_number": 5,
+      "day_number": 4,
+      "page_type": "unit_review_hands_on",
+      "layout_id": "TPL_HANDS_ON_ACTIVITY",
+      "text_block_count": 42,
+      "full_text": "9.119 Science BiS Hands-on Activity Unit Idea 6 Review Charged-up ReIay You know that static electricity is a pull between atoms. Now use that pull to win a race! The object of the race is to roll WEEK 5 an empty SOda can across the finish line without touching the balloon to the can! What You Need 1. Set up a starting line and a finish line. PIace the • large, open space empty can on its side at the starting line. Have the with a flat surface first person on each team \"charge up\" the balloon by rubbing it on his or her clothes. • at least 2 teams Of 5 players 2. At the signal, the first person on each team uses the balloon to pull the can across the finish line. • inflated balloons for However, if the balloon touches the can, the player each team must return to the starting line and start over. If • one empty metal SOda the balloon loses its charge at any time, the player or for each should rub it to charge it again. team 3. When the player reaches the finish line, he or she picks up the can and runs back to the start. The next team member repeats the process. The first team to have the last player cross the finish line wins! What Did You Discover? 1. What did you do to make the balloon gain electrons? 2. What made the soda can roll? 3. WhO won the race? 144 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    }
+  ]
+}

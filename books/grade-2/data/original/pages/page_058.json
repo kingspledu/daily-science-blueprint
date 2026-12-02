@@ -1,0 +1,527 @@
+{
+  "page_id": "PAGE_058",
+  "page_number": 58,
+  "printed_page": "56",
+  "unit_id": "UNIT_003",
+  "big_idea_number": 3,
+  "week_number": 2,
+  "day_number": 3,
+  "section_id": "SEC_BI3_W2_D3",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 3 Week 2 Day 3 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_058.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.115
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "鬱.i`월 scjeo",
+      "normalized_text": "鬱.i`월 scjeo",
+      "position": {
+        "x": 167.75,
+        "y": 23.86,
+        "width": 23.02,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "WeekIy Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 38.09,
+        "y": 37.24,
+        "width": 37.58,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "BiS",
+      "normalized_text": "BiS",
+      "position": {
+        "x": 169.27,
+        "y": 35.04,
+        "width": 21.16,
+        "height": 11.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day How much water is",
+      "normalized_text": "Day How much water is",
+      "position": {
+        "x": 16.25,
+        "y": 43.5,
+        "width": 96.66,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "3",
+      "normalized_text": "3",
+      "position": {
+        "x": 20.99,
+        "y": 50.44,
+        "width": 3.72,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 3",
+      "normalized_text": "Idea 3",
+      "position": {
+        "x": 170.12,
+        "y": 46.54,
+        "width": 19.64,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "there on Earth?",
+      "normalized_text": "there on Earth?",
+      "position": {
+        "x": 37.58,
+        "y": 52.47,
+        "width": 61.11,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Many things can happen to water as it falls from the",
+      "normalized_text": "Many things can happen to water as it falls from the",
+      "position": {
+        "x": 20.31,
+        "y": 70.92,
+        "width": 124.92,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK",
+      "normalized_text": "WEEK",
+      "position": {
+        "x": 170.8,
+        "y": 74.3,
+        "width": 15.57,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "clouds t0 Earth. ln cold places, the water freezes. lt makes",
+      "normalized_text": "clouds t0 Earth. ln cold places, the water freezes. It makes",
+      "position": {
+        "x": 11.68,
+        "y": 78.03,
+        "width": 138.3,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "snow or ice. lt can become part Of a glacier or an ice cap.",
+      "normalized_text": "snow or ice. It can become part Of a glacier or an ice cap.",
+      "position": {
+        "x": 11.51,
+        "y": 85.13,
+        "width": 138.3,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "ln warmer places, water falls as rain. Some Of the rain",
+      "normalized_text": "ln warmer places, water falls as rain. Some Of the rain",
+      "position": {
+        "x": 20.48,
+        "y": 92.07,
+        "width": 127.29,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "fIOWS intO oceans, rlvers, and lakes. Some Of it soaks intO",
+      "normalized_text": "fIOWS into oceans, rlvers, and lakes. Some Of it soaks into",
+      "position": {
+        "x": 11.51,
+        "y": 99.18,
+        "width": 136.44,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "the ground.",
+      "normalized_text": "the ground.",
+      "position": {
+        "x": 11.51,
+        "y": 106.46,
+        "width": 28.61,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. Read each question. Put a check next tO the correct answer.",
+      "normalized_text": "A. Read each question. Put a check next to the correct answer.",
+      "position": {
+        "x": 17.77,
+        "y": 119.66,
+        "width": 140.67,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. HOW dO plants, animals, and people use water?",
+      "normalized_text": "1. HOW do plants, animals, and people use water?",
+      "position": {
+        "x": 24.54,
+        "y": 132.53,
+        "width": 124.42,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "口 They freeze it. 口 They drink it.",
+      "normalized_text": "口 They freeze it. 口 They drink it.",
+      "position": {
+        "x": 35.55,
+        "y": 143.19,
+        "width": 95.81,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. What happens to water that falls as rain?",
+      "normalized_text": "2. What happens to water that falls as rain?",
+      "position": {
+        "x": 24.38,
+        "y": 159.44,
+        "width": 107.15,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "口 lt goes intO rivers. 口 lt goes intO glaciers.",
+      "normalized_text": "口 It goes into rivers. 口 It goes into glaciers.",
+      "position": {
+        "x": 35.55,
+        "y": 169.93,
+        "width": 121.88,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "B. Use blue tO color the arrows that show where snow goes.",
+      "normalized_text": "B. Use blue to color the arrows that show where snow goes.",
+      "position": {
+        "x": 18.62,
+        "y": 189.39,
+        "width": 134.07,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Use red tO color the arrows that show where rain goes.",
+      "normalized_text": "Use red to color the arrows that show where rain goes.",
+      "position": {
+        "x": 24.54,
+        "y": 195.83,
+        "width": 122.72,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "56",
+      "normalized_text": "56",
+      "position": {
+        "x": 11.68,
+        "y": 276.56,
+        "width": 4.23,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 6872 • ㉢ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 6872 • ㉢ Evan-Moor Corp.",
+      "position": {
+        "x": 125.94,
+        "y": 276.73,
+        "width": 66.86,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_058_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 156.07,
+      "y_mm": 10.49,
+      "width_mm": 51.12,
+      "height_mm": 72.95,
+      "coverage_ratio": 0.06
+    },
+    {
+      "region_id": "IMG_058_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 11.34,
+      "y_mm": 37.41,
+      "width_mm": 113.41,
+      "height_mm": 24.2,
+      "coverage_ratio": 0.044
+    },
+    {
+      "region_id": "IMG_058_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 11.51,
+      "y_mm": 70.92,
+      "width_mm": 138.47,
+      "height_mm": 41.47,
+      "coverage_ratio": 0.092
+    },
+    {
+      "region_id": "IMG_058_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 24.38,
+      "y_mm": 209.71,
+      "width_mm": 143.54,
+      "height_mm": 56.36,
+      "coverage_ratio": 0.13
+    }
+  ]
+}

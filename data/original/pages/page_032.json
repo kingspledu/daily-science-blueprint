@@ -1,0 +1,474 @@
+{
+  "page_id": "PAGE_032",
+  "page_number": 32,
+  "printed_page": "30",
+  "unit_id": "UNIT_001",
+  "big_idea_number": 1,
+  "week_number": 4,
+  "day_number": 4,
+  "section_id": "SEC_BI1_W4_D4",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 1 Week 4 Day 4 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_032.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.101
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "9쬬LY",
+      "normalized_text": "9쬬LY",
+      "position": {
+        "x": 169.5,
+        "y": 12.36,
+        "width": 10.5,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Day Weekly Question",
+      "normalized_text": "Day Weekly Question",
+      "position": {
+        "x": 20.15,
+        "y": 29.63,
+        "width": 59.27,
+        "height": 7.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "4 Do fish drink water?",
+      "normalized_text": "4 Do fish drink water?",
+      "position": {
+        "x": 24.04,
+        "y": 37.08,
+        "width": 97.87,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 1",
+      "normalized_text": "Idea 1",
+      "position": {
+        "x": 171.87,
+        "y": 34.37,
+        "width": 18.63,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Fish that live in salt water drink with their mouths.",
+      "normalized_text": "Fish that live in salt water drink with their mouths.",
+      "position": {
+        "x": 15.92,
+        "y": 57.91,
+        "width": 134.45,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 4",
+      "normalized_text": "WEEK 4",
+      "position": {
+        "x": 172.38,
+        "y": 62.14,
+        "width": 20.15,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "The water has lots of salt. The salt 900S out the",
+      "normalized_text": "The water has lots of salt. The salt 900S out the",
+      "position": {
+        "x": 15.41,
+        "y": 65.7,
+        "width": 131.74,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "fish's gills.",
+      "normalized_text": "fish's gills.",
+      "position": {
+        "x": 15.41,
+        "y": 73.66,
+        "width": 27.43,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "VocabuIa『y",
+      "normalized_text": "VocabuIa『y",
+      "position": {
+        "x": 163.4,
+        "y": 82.97,
+        "width": 25.91,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Write the parts of the fish.",
+      "normalized_text": "1. Write the parts of the fish.",
+      "position": {
+        "x": 24.55,
+        "y": 90.59,
+        "width": 72.81,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "mouth",
+      "normalized_text": "mouth",
+      "position": {
+        "x": 163.57,
+        "y": 91.27,
+        "width": 11.18,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "the part ofa",
+      "normalized_text": "the part ofa",
+      "position": {
+        "x": 163.57,
+        "y": 96.85,
+        "width": 21.17,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "saltwater fish that",
+      "normalized_text": "saltwater fish that",
+      "position": {
+        "x": 163.57,
+        "y": 102.61,
+        "width": 30.65,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "gets water",
+      "normalized_text": "gets water",
+      "position": {
+        "x": 163.4,
+        "y": 108.88,
+        "width": 18.46,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Complete the sentences. Write the words.",
+      "normalized_text": "2. Complete the sentences. Write the words.",
+      "position": {
+        "x": 24.89,
+        "y": 205.05,
+        "width": 113.45,
+        "height": 6.27,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Water goes intO the fish's",
+      "normalized_text": "Water goes into the fish's",
+      "position": {
+        "x": 34.88,
+        "y": 222.49,
+        "width": 70.95,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "The salt comes out Of the",
+      "normalized_text": "The salt comes out Of the",
+      "position": {
+        "x": 34.88,
+        "y": 241.63,
+        "width": 71.63,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "30 8i9 ldea 1 • Week 4",
+      "normalized_text": "30 8i9 Idea 1 • Week 4",
+      "position": {
+        "x": 15.75,
+        "y": 264.32,
+        "width": 39.62,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor CO꾸.",
+      "normalized_text": "Daily Science • EMC 5011 • ㉢ Evan-Moor CO꾸.",
+      "position": {
+        "x": 129.71,
+        "y": 264.65,
+        "width": 66.55,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_032_07",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 158.49,
+      "y_mm": 1.86,
+      "width_mm": 48.94,
+      "height_mm": 271.93,
+      "coverage_ratio": 0.23
+    },
+    {
+      "region_id": "IMG_032_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 15.24,
+      "y_mm": 25.4,
+      "width_mm": 125.64,
+      "height_mm": 24.04,
+      "coverage_ratio": 0.052
+    },
+    {
+      "region_id": "IMG_032_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 15.41,
+      "y_mm": 57.91,
+      "width_mm": 134.96,
+      "height_mm": 22.18,
+      "coverage_ratio": 0.052
+    },
+    {
+      "region_id": "IMG_032_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 17.95,
+      "y_mm": 108.37,
+      "width_mm": 178.81,
+      "height_mm": 70.78,
+      "coverage_ratio": 0.219
+    },
+    {
+      "region_id": "IMG_032_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 18.63,
+      "y_mm": 150.87,
+      "width_mm": 69.76,
+      "height_mm": 30.82,
+      "coverage_ratio": 0.037
+    },
+    {
+      "region_id": "IMG_032_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 24.72,
+      "y_mm": 205.05,
+      "width_mm": 126.49,
+      "height_mm": 24.21,
+      "coverage_ratio": 0.053
+    },
+    {
+      "region_id": "IMG_032_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 34.88,
+      "y_mm": 231.64,
+      "width_mm": 117.85,
+      "height_mm": 21.5,
+      "coverage_ratio": 0.044
+    }
+  ]
+}

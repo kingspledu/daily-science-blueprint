@@ -1,0 +1,816 @@
+{
+  "book_id": "BOOK_001",
+  "unit_id": "UNIT_006",
+  "title": "Big Idea 6: An object's motion can be changed by using force.",
+  "start_page": 158,
+  "end_page": 187,
+  "page_count": 30,
+  "vocabulary_blocks": [
+    {
+      "page_id": "PAGE_161",
+      "week": 1,
+      "day": 1,
+      "text": "Vocabula『y"
+    },
+    {
+      "page_id": "PAGE_161",
+      "week": 1,
+      "day": 1,
+      "text": "motion"
+    },
+    {
+      "page_id": "PAGE_161",
+      "week": 1,
+      "day": 1,
+      "text": "moving from one"
+    },
+    {
+      "page_id": "PAGE_161",
+      "week": 1,
+      "day": 1,
+      "text": "place to another"
+    },
+    {
+      "page_id": "PAGE_162",
+      "week": 1,
+      "day": 2,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_162",
+      "week": 1,
+      "day": 2,
+      "text": "force"
+    },
+    {
+      "page_id": "PAGE_162",
+      "week": 1,
+      "day": 2,
+      "text": "something that"
+    },
+    {
+      "page_id": "PAGE_162",
+      "week": 1,
+      "day": 2,
+      "text": "makes an Object"
+    },
+    {
+      "page_id": "PAGE_162",
+      "week": 1,
+      "day": 2,
+      "text": "move"
+    },
+    {
+      "page_id": "PAGE_162",
+      "week": 1,
+      "day": 2,
+      "text": "pull"
+    },
+    {
+      "page_id": "PAGE_162",
+      "week": 1,
+      "day": 2,
+      "text": "to bring an Object"
+    },
+    {
+      "page_id": "PAGE_162",
+      "week": 1,
+      "day": 2,
+      "text": "push"
+    },
+    {
+      "page_id": "PAGE_162",
+      "week": 1,
+      "day": 2,
+      "text": "to move an Object"
+    },
+    {
+      "page_id": "PAGE_162",
+      "week": 1,
+      "day": 2,
+      "text": "farther away"
+    },
+    {
+      "page_id": "PAGE_163",
+      "week": 1,
+      "day": 3,
+      "text": "wheel"
+    },
+    {
+      "page_id": "PAGE_163",
+      "week": 1,
+      "day": 3,
+      "text": "a round Object"
+    },
+    {
+      "page_id": "PAGE_163",
+      "week": 1,
+      "day": 3,
+      "text": "that rolls or turns"
+    },
+    {
+      "page_id": "PAGE_164",
+      "week": 1,
+      "day": 4,
+      "text": "VIIIIIIIIIIM"
+    },
+    {
+      "page_id": "PAGE_164",
+      "week": 1,
+      "day": 4,
+      "text": "yes"
+    },
+    {
+      "page_id": "PAGE_164",
+      "week": 1,
+      "day": 4,
+      "text": "no"
+    },
+    {
+      "page_id": "PAGE_164",
+      "week": 1,
+      "day": 4,
+      "text": "yes"
+    },
+    {
+      "page_id": "PAGE_164",
+      "week": 1,
+      "day": 4,
+      "text": "yes"
+    },
+    {
+      "page_id": "PAGE_164",
+      "week": 1,
+      "day": 4,
+      "text": "yes"
+    },
+    {
+      "page_id": "PAGE_167",
+      "week": 2,
+      "day": 1,
+      "text": "distance"
+    },
+    {
+      "page_id": "PAGE_167",
+      "week": 2,
+      "day": 1,
+      "text": "how far an"
+    },
+    {
+      "page_id": "PAGE_167",
+      "week": 2,
+      "day": 1,
+      "text": "Object moves"
+    },
+    {
+      "page_id": "PAGE_168",
+      "week": 2,
+      "day": 2,
+      "text": "no"
+    },
+    {
+      "page_id": "PAGE_169",
+      "week": 2,
+      "day": 3,
+      "text": "Vocabula『y"
+    },
+    {
+      "page_id": "PAGE_169",
+      "week": 2,
+      "day": 3,
+      "text": "speed"
+    },
+    {
+      "page_id": "PAGE_169",
+      "week": 2,
+      "day": 3,
+      "text": "howfast"
+    },
+    {
+      "page_id": "PAGE_169",
+      "week": 2,
+      "day": 3,
+      "text": "something"
+    },
+    {
+      "page_id": "PAGE_169",
+      "week": 2,
+      "day": 3,
+      "text": "moves"
+    },
+    {
+      "page_id": "PAGE_169",
+      "week": 2,
+      "day": 3,
+      "text": "fast"
+    },
+    {
+      "page_id": "PAGE_171",
+      "week": 2,
+      "day": 5,
+      "text": "fast"
+    },
+    {
+      "page_id": "PAGE_173",
+      "week": 3,
+      "day": 1,
+      "text": "forward"
+    },
+    {
+      "page_id": "PAGE_173",
+      "week": 3,
+      "day": 1,
+      "text": "toward the front"
+    },
+    {
+      "page_id": "PAGE_173",
+      "week": 3,
+      "day": 1,
+      "text": "backward"
+    },
+    {
+      "page_id": "PAGE_173",
+      "week": 3,
+      "day": 1,
+      "text": "toward the back"
+    },
+    {
+      "page_id": "PAGE_173",
+      "week": 3,
+      "day": 1,
+      "text": "forward"
+    },
+    {
+      "page_id": "PAGE_173",
+      "week": 3,
+      "day": 1,
+      "text": "yes"
+    },
+    {
+      "page_id": "PAGE_173",
+      "week": 3,
+      "day": 1,
+      "text": "yes"
+    },
+    {
+      "page_id": "PAGE_173",
+      "week": 3,
+      "day": 1,
+      "text": "no"
+    },
+    {
+      "page_id": "PAGE_173",
+      "week": 3,
+      "day": 1,
+      "text": "yes"
+    },
+    {
+      "page_id": "PAGE_174",
+      "week": 3,
+      "day": 2,
+      "text": "Vocabula『y"
+    },
+    {
+      "page_id": "PAGE_174",
+      "week": 3,
+      "day": 2,
+      "text": "path"
+    },
+    {
+      "page_id": "PAGE_174",
+      "week": 3,
+      "day": 2,
+      "text": "the distance"
+    },
+    {
+      "page_id": "PAGE_174",
+      "week": 3,
+      "day": 2,
+      "text": "and direction an"
+    },
+    {
+      "page_id": "PAGE_174",
+      "week": 3,
+      "day": 2,
+      "text": "Object travels"
+    },
+    {
+      "page_id": "PAGE_174",
+      "week": 3,
+      "day": 2,
+      "text": "curved"
+    },
+    {
+      "page_id": "PAGE_174",
+      "week": 3,
+      "day": 2,
+      "text": "• straight"
+    },
+    {
+      "page_id": "PAGE_174",
+      "week": 3,
+      "day": 2,
+      "text": "• curved"
+    },
+    {
+      "page_id": "PAGE_175",
+      "week": 3,
+      "day": 3,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_175",
+      "week": 3,
+      "day": 3,
+      "text": "force"
+    },
+    {
+      "page_id": "PAGE_175",
+      "week": 3,
+      "day": 3,
+      "text": "something that"
+    },
+    {
+      "page_id": "PAGE_175",
+      "week": 3,
+      "day": 3,
+      "text": "makes an Object"
+    },
+    {
+      "page_id": "PAGE_175",
+      "week": 3,
+      "day": 3,
+      "text": "move"
+    },
+    {
+      "page_id": "PAGE_175",
+      "week": 3,
+      "day": 3,
+      "text": "of the kick"
+    },
+    {
+      "page_id": "PAGE_176",
+      "week": 3,
+      "day": 4,
+      "text": "turn"
+    },
+    {
+      "page_id": "PAGE_176",
+      "week": 3,
+      "day": 4,
+      "text": "don't turn"
+    },
+    {
+      "page_id": "PAGE_176",
+      "week": 3,
+      "day": 4,
+      "text": "turn"
+    },
+    {
+      "page_id": "PAGE_176",
+      "week": 3,
+      "day": 4,
+      "text": "don't turn"
+    },
+    {
+      "page_id": "PAGE_176",
+      "week": 3,
+      "day": 4,
+      "text": "turn"
+    },
+    {
+      "page_id": "PAGE_176",
+      "week": 3,
+      "day": 4,
+      "text": "don't turn"
+    },
+    {
+      "page_id": "PAGE_177",
+      "week": 3,
+      "day": 5,
+      "text": "curved"
+    },
+    {
+      "page_id": "PAGE_179",
+      "week": 4,
+      "day": 1,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_179",
+      "week": 4,
+      "day": 1,
+      "text": "gravity"
+    },
+    {
+      "page_id": "PAGE_179",
+      "week": 4,
+      "day": 1,
+      "text": "a force that"
+    },
+    {
+      "page_id": "PAGE_179",
+      "week": 4,
+      "day": 1,
+      "text": "pulls things"
+    },
+    {
+      "page_id": "PAGE_179",
+      "week": 4,
+      "day": 1,
+      "text": "to the ground"
+    },
+    {
+      "page_id": "PAGE_180",
+      "week": 4,
+      "day": 2,
+      "text": "9"
+    },
+    {
+      "page_id": "PAGE_180",
+      "week": 4,
+      "day": 2,
+      "text": "yes"
+    },
+    {
+      "page_id": "PAGE_180",
+      "week": 4,
+      "day": 2,
+      "text": "no"
+    },
+    {
+      "page_id": "PAGE_180",
+      "week": 4,
+      "day": 2,
+      "text": "yes"
+    },
+    {
+      "page_id": "PAGE_180",
+      "week": 4,
+      "day": 2,
+      "text": "yes"
+    },
+    {
+      "page_id": "PAGE_180",
+      "week": 4,
+      "day": 2,
+      "text": "yes"
+    },
+    {
+      "page_id": "PAGE_180",
+      "week": 4,
+      "day": 2,
+      "text": "no"
+    },
+    {
+      "page_id": "PAGE_181",
+      "week": 4,
+      "day": 3,
+      "text": "이킭`4"
+    },
+    {
+      "page_id": "PAGE_186",
+      "week": 5,
+      "day": 3,
+      "text": "40"
+    },
+    {
+      "page_id": "PAGE_186",
+      "week": 5,
+      "day": 3,
+      "text": "0"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE_158",
+      "page_number": 158,
+      "printed_page": "156",
+      "week_number": 1,
+      "day_number": null,
+      "page_type": "big_idea_opener",
+      "layout_id": "TPL_BIG_IDEA_OPENER",
+      "text_block_count": 46,
+      "full_text": "An object's motion can be changed by using force. Pushing and pulling are types of forces. Key Concepts Force and Motion NationaI Standa『d The position and motion of an Object can be changed by pushing or pulling it. The extent the change is related to the strength of the push or pull. hile studying this Big Teacher Backg『ound Idea, students will be introduced to the Although motion is a constant fact Of life for children, beginning concepts behind force few think Of it in scientific terms. The way things move and motion. They will learn about may seem automatic or magical to them, but it can be and discuss key points and explained through basic concepts Of force, direction, definitions of: and speed. Force is a push or a pull on an object. A push or pull on 수 motion; an Object causes the Object to change its m0ti011. A force 수 force; can be strong or weak. Some forces can be seen, such kicking a ball or pulling a cart, while some forces, such 수 the difference between as gravity, are constant and are observed indirectly. push and pull; and 수 gravity. Motion is the movement of objects from one location to another. It can be big or small, fast SIOW. A big force will produce a big motion, while a small force will produce a small motion. Speed measures how quickly an Object moves from one place to another. While students will not calculate speed, they will understand that one thing can have a faster or slower speed than another thing. For specific background information on each week's concepts, refer to the notes on pp. 158, 164, 170, and 176. 156 8i9 Idea 6 • Week 1 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_159",
+      "page_number": 159,
+      "printed_page": "157",
+      "week_number": 1,
+      "day_number": null,
+      "page_type": "unit_overview",
+      "layout_id": "TPL_UNIT_OVERVIEW",
+      "text_block_count": 71,
+      "full_text": "Unit Ove『view WEEK 궊: Why d0 shopping WEEK 4: Why do things fall down carts have wheels? when you drop them? Connection to the Big Idea: Students Connection to the Big Idea: Students learn that force is a push or pull that can learn that gravity is a constant pull that cause movement. They investigate different affects everything on Earth. They learn that kinds Of pushes and pulls and the force gravity pulls on all things equally, and that required to move things, and learn that force, such as holding or lifting an object, wheels make it easier to push or pull will work against gravity to keep the Object something. from falling. Content VocabuIa『y: force, motion, pull, push, wheel Content Vocabula『y: gravity WEEK 5: Unit Review WEEK 2: Why does a ball 90 far when I kick it ha『d? You may choose to do these activities to Connection to the Big Idea: Students review concepts about force and motion. consider how different kinds of force make p. 182: Comp『ehension Students answer things move different distances. They learn multiple-choice questions about key that a bigger force, such as a kick, will concepts in the unit. move the same Object farther than a p. 183: VocabuIa『y Students match smaller force, such as a tap, will. They also vocabulary words to their definitions. learn that speed is how quickly one thing moves from one location to another. p. 184: Visual Lite『acy Students identify Content VocabuIa『y: distance, speed the best captions for a series Of pictures. 185: Hands-on Activity Students record WEEK 3: Why d0 (圈『s have their own actions during recess and make steering wheels? observations about using pushes and pulls Connection to the Big Idea: Students while playing. TO conduct the activity, take discover that moving objects travel along students outside and demonstrate different path. They learn that force can change the pushes and pulls (walking, swinging, 2 direction Of an Object or stop the Object kicking a ball, and so 이0. When students completely. They also learn that there are have finished playing outside, list some Of common paths (straight, curved, and the things they did on the board. Discuss circular), and that steering wheels help cars with students whether they used pushes or change their paths as they are moving. pulls, and help them fill in the chart on Content VocabuIa『y: backward, force, forward, path the student page. ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 6 • Week 7 157"
+    },
+    {
+      "page_id": "PAGE_160",
+      "page_number": 160,
+      "printed_page": "158",
+      "week_number": 1,
+      "day_number": null,
+      "page_type": "weekly_teacher_plan",
+      "layout_id": "TPL_WEEKLY_TEACHER_PLAN",
+      "text_block_count": 57,
+      "full_text": "Why do shopping carts have wheels? Students learn that pulling and pushing are forces. When a push or pull moves an object, it creates motion. Small, light things can be pushed or pulled with little force, while big, heavy things need more An object's motion can be changed by using force. Pushing force to move them. This is fairly intuitive concept for children, as is and pulling are the concept that wheels help push or pull an object, such as a shopping types of forces. cart, with less force. Day One Distribute page 159 and read the introduction aloud. Demonstrate using Vocabulary: motion motion, or help students find things in the classroom that are in motion. (hands on a clock, the class pet, and 50 on) Have students complete the first activity independently. For activity 2, read each sentence aloud and have students write the missing word. You may choose to pair students for discussion activity or brainstorm answers aS a group. Day TWO Distribute page 160 and read the introduction aloud. Demonstrate using Vocabulary: force, pull, force by pushing and pulling an object on a table or the floor. As you push push the object, say: I am using force t0 push this. As you pull the Materials: a block or Object, say: I am using force to pull this. lnvite volunteers to take turns other Object you can pushing and pulling the object. Then guide students through the push and pull easily activities. Distribute page 161 and read the introduction aloud. Show students the Day Three two objects and ask: Which of these do you think is easier to push and Vocabulary: wheel pull? (the car) Why? (It has wheels.) Read the riddle to students and have Materials: tWO objects, them write the word. (wheel) For activity 2, brainstorm with students some one with wheels and one without, suCh aS a things that have wheels. (bike, car, bus, skateboard, and so on) Write the tOY Car and an eraser words on the board for students to copy. Day FO테『 Distribute page 162 and read the introduction aloud. Guide students through the first activity by asking them if each object needs a lot of force or a little force to move. For the second activity, read each sentence aloud and have students circle their answers. Day Five Tell students they will review everything they've learned about motion. Distribute page 163 and have students complete the activities. Then 90 over the answers together. 158 Big Idea 6 • Week 7 Daily Science • EMC 5011 • ㉢ Evan-Moor CO꾸•"
+    },
+    {
+      "page_id": "PAGE_161",
+      "page_number": 161,
+      "printed_page": "159",
+      "week_number": 1,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 26,
+      "full_text": "Science Weekly Question Day Why d0 shopping carts have wheels? Idea 6 As soon as you 90t out of bed today, you used WEEK 1 motion. That means you moved. All kinds of things use motion. Vocabula『y 1. LOOk at the picture. Circle the things in motion. motion moving from one place to another 0 『㉤㉧D MAIRKET 2. Complete each sentence. Write the word. A car USeS to 90 down the road. A person uses to walk up stairs. ØTaIk Think of some things you did today that used motion. Tell your partner. @ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 6 • Week 159"
+    },
+    {
+      "page_id": "PAGE_162",
+      "page_number": 162,
+      "printed_page": "160",
+      "week_number": 1,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 34,
+      "full_text": "94`,Y Science Weekly Question Day Why do shopping Idea 6 1,- 『로 carts have wheels? It takes force to move something. A force WEEK 1 can be a push or a pull. You can push or pull a shopping cart. VocabuIa『y 1. Complete each sentence. force Use the words in the box. something that makes an Object move You something push pull to bring an Object to move it away from you. push to move an Object farther away You something to bring it closer to you. 2. LOOk at each picture. ls it a push or a pull? Write the word below the picture. 160 Big Idea 6 • Week Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_163",
+      "page_number": 163,
+      "printed_page": "161",
+      "week_number": 1,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 28,
+      "full_text": "$Ci하 Name 사죠 Weekly Question BiS Day Why do shopping carts have wheels? Idea 6 lmagine trying to move a shopping cart without WEEK 1 wheels! A wheel makes it easier to push or pull something. You use less force to move something that has wheels. Vocabulary wheel 1. Answer the riddle. Write the word. a round Object that rolls or turns I spin and spin. l'm round like a pie. Just try to stop me When I roll by. What am l? 2. What are some things that have wheels? Draw a picture of something that has wheels. write itS name. @ Evan-Moor Corp. • EMC 5011 • Daily Science 8i9 Idea 6 • Week 7 161"
+    },
+    {
+      "page_id": "PAGE_164",
+      "page_number": 164,
+      "printed_page": "162",
+      "week_number": 1,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 33,
+      "full_text": "9鬱`LY Science Name Weekly Question Day Why d0 shopping Idea 6 carts have wheels? Big, heavy things need a lot of force to move WEEK 1 them. Small, light things don't need as much force. A full shopping cart is harder to move than an empty shopping cart. 1. Look at each pair of pictures. Circle the object that needs more force to move. ` •|h싢影'彩%參'貂矛,/4 WI,艪|'4多%,/4影茗豸 VIIIIIIIIIIM 0 0 0 0 2. Read each sentence. Circle yes or no. A stick is easier to pull than a 109. yes no You need a lot of force t0 push a toy car. yes You need a little force to pull an emptY cart. yes A marble needs a bigger push than a bowling ball. yes 162 Big Idea 6 • Week 7 Daily Science • EMC 5011 • ㉢ Evan-Moor CO꾸•"
+    },
+    {
+      "page_id": "PAGE_165",
+      "page_number": 165,
+      "printed_page": "163",
+      "week_number": 1,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 28,
+      "full_text": "Science Weekly Question Big Day Why do shopping Idea 6 carts have wheels? 1. Complete each sentence. Circle the correct word. WEEK 1 A push and a pull are kinds of playing force wheels Aballin moves from one place to another. force motion push makes it easier to move heavy things. wheel rocl( stick 2. Write the name Of each picture. Use the words in the box. pull push wheel 0 ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 6 • Week 7 163"
+    },
+    {
+      "page_id": "PAGE_166",
+      "page_number": 166,
+      "printed_page": "164",
+      "week_number": 2,
+      "day_number": null,
+      "page_type": "weekly_teacher_plan",
+      "layout_id": "TPL_WEEKLY_TEACHER_PLAN",
+      "text_block_count": 48,
+      "full_text": "Week Why does a ball 90 far Idea 6 when I kick it hard? Students learn that a force can be strong or weak. One way to measure force is to measure how fast an Object moves and how far it travels. The distance something moves and the amount Of time it takes to move An object's motion can be changed by using force. Pushing that distance tells us the speed Of the traveling object. Students will not and pulling are learn how to calculate speed, but they will learn how to compare tWO types Of forces. traveling objects and determine which is 1飜0ⅵng at a faster speed. Day One Distribute page 165 and read the introduction aloud. Guide students Vocabulary: distance through the first activity. For the second activity, read the first question aloud. Then read the answer choices aloud and have students circle the correct answer. Repeat for the next tWO questions. Day TWO through the first two activities by helping them understand how to count Distribute page 166 and read the introduction aloud. Guide students the squares and where to draw the ball. Then help them see the relationship between a big force and a small force, and have them complete activity 3. Day Three Distribute page 167 and read the introduction aloud. Have students Vocabulary: speed complete the first activity independently and name the pictures they circled. For the second activity, help students read the graph and understand that more shaded bars means that the Object shown has more speed. Read each question aloud and have students write their answers. Day FO테『 Distribute page 168 and read the introduction aloud. lnvite students to mime different actions that demonstrate varying degrees Of force. (e.g., kick, tap, pound, pat) Then guide students through the first activity by discussing each picture and then having them choose the correct answer. For the second activity, read each sentence aloud and have students write the missing word. Day Five Tell students they will review everything they've learned about force and speed. Distribute page 169 and have students complete the activities. Then 90 over the answers together. 164 Big Idea 6 • Week 2 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_167",
+      "page_number": 167,
+      "printed_page": "165",
+      "week_number": 2,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 31,
+      "full_text": "Science Weekly Question BiS Day Why does a ball 90 far Idea 6 when I kick it hard? Force makes an Object move. When an Object WEEK 2 moves, it goes a certain distance. Distance iS how far an Object moves. Vocabulary 1. LOOk at the picture. Trace the words. distance how far an Object moves distance force 2. LOOk at the picture again. Read the questions. Circle the answers. What force moved the ball? the ground the kick What distance does the picture show? how far the ball went how far the boy ran What did not move? the ball the ground ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 6 • Week 2 165"
+    },
+    {
+      "page_id": "PAGE_168",
+      "page_number": 168,
+      "printed_page": "166",
+      "week_number": 2,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 21,
+      "full_text": "Weekly Question Day 1 Why does a ball 90 far 그• when I kick it hard? lfyou hit a ball with a lot offorce, it will 90 far. WEEK lfyou hit it with a little force, it will not 90 as far. 1. The player hits the ball with a little force. The ball goes 3 squares. Draw the ball where it lands. 2. The player hits the ball with a lot of force. The ball goes 6 squares. Draw the ball where it lands. 3. Read each sentence. Circle yes or no. A ball will move 0시y if you hit it with a big force. yes A small force will make a ball 90 farther than a big force. yes no 166 Big Idea 6 • Week 2 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_169",
+      "page_number": 169,
+      "printed_page": "167",
+      "week_number": 2,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 29,
+      "full_text": "Science Name Weekly Question Day Why does a ball 90 far Idea 6 when I kick it hard? HOW fast or SIOW something moves is its speed. WEEK An airplane has a lot of speed. It 900S fast. A snail doesn't have much speed. It goes slow. Vocabula『y 1. LOOk at the pictures. Circle the pictures Of speed things that have a lot of speed. howfast something moves 0 2. Look at the graph. Answer the questions. bike car 0 turtle SIOW fast Which one has the most speed? Which one is slower than the bike? ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science 8i9 Idea 6 • Week 2 167"
+    },
+    {
+      "page_id": "PAGE_170",
+      "page_number": 170,
+      "printed_page": "168",
+      "week_number": 2,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 21,
+      "full_text": "Science Weekly Question 4 Day Why does a ball 90 far Idea 6 when I kick it hard? A kick is a big force. It will make a ball 90 far. WEEK It will make a ball 90 fast. A tap is a little force. It will not make a ball 90 as far or as fast. 1. L00k at the pictures. Predict what will happen. Put an )( next to the correct answer. 0 口 the ball goes far 口 the ball goes a short distance 口 the ball goes far 口 the ball 90% a short distance 2. Complete the sentences. Write kick or tap. the ball hard to make it 90 far. the ball to move it a little bit. 168 Big Idea 6 • Week 2 Daily Science • EMC 5011 • @ Evan-Moor CO꾸•"
+    },
+    {
+      "page_id": "PAGE_171",
+      "page_number": 171,
+      "printed_page": "169",
+      "week_number": 2,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 30,
+      "full_text": "9傘`•W Science Weekly Question ' DaYJ) Why does a ball 90 far Idea 6 when I kick it hard? 1. Read each question. Circle the correct answer. WEEK 2 What tells you how fast or slow something is? speed force distance What tells you how far something 90%? speed force distance What do you use when you kick a ball? speed force distance 2. Look at the graph. Answer the questions. rocket boy 0 truck SIOW fast Which thing has the most speed? Which thing has the least speed? @ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 6 • Week 2 169"
+    },
+    {
+      "page_id": "PAGE_172",
+      "page_number": 172,
+      "printed_page": "170",
+      "week_number": 3,
+      "day_number": null,
+      "page_type": "weekly_teacher_plan",
+      "layout_id": "TPL_WEEKLY_TEACHER_PLAN",
+      "text_block_count": 53,
+      "full_text": "Science Week 3 Why do cars have Idea 6 steering wheels? When an Object such as a car moves, it is following path. Students will learn that without a steering wheel, there would be no way to change that path. A steering wheel applies force to turn the wheels, changing car's An object's motion can be changed by path. This is similar to using force to turn the handlebars on a bike, using force. Pushing which moves the front wheel and changes the bike's path. AS result, and pulling are types Of forces. cars and bikes can move straight, around curve, or even in circle. Day One Distribute page 171 and read the introduction aloud. Quickly review the Vocabulary: backward, concepts Of pushing and pulling, if necessary. Then say: When we push forward or pull a toy car, we change where the car is. We can use words to Materials: toy car describe that change. For example, we can push it forward and backward. Demonstrate with the car as you say each word. Then guide students through the activities. Distribute page 172 and read the introduction aloud. Brainstorm with Day TWO students examples Of paths. (roads, sidewalks, train tracks, and SO on) Direct Vocabulary: path students' attention to the paths in activity 1 and read their labels aloud. Then have students complete the activity. For the second activity, read the first sentence aloud and model drawing a line to the correct word. Then have students complete the activity. Day Th『ee Distribute page 173 and read the introduction aloud. You may want to roll Vocabulary: force or hit a ball to demonstrate the concept Of using force to change an object's path. Then have students complete the first activity independently. For the Materials: ball (optional) second activity, read the riddle aloud and have students write their answer. Day Fou『 Distribute page 174 and read the introduction aloud. Say: A steering wheel lets us use force to change a car's path. Without it, we couldn't turn the car. Then distribute crayons and guide students through the activity, providing assistance as needed. Tell students they will review everything they've learned about moving Day Five objects and their paths. Distribute page 175 and have students complete the activities. 60 over the answers together. 170 Big Idea 6 • Week 3 Daily Science • EMC 5011 • @ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_173",
+      "page_number": 173,
+      "printed_page": "171",
+      "week_number": 3,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 31,
+      "full_text": "Science Weekly Question 4 Day Why d0 cars have steering wheels? Idea 6 When you push or pull something, it moves. WEEK 3 That changes where the thing is. You can push or pull something forward. You can push or pull something backward. Vocabulary forward toward the front 1. LOOk at the picture of the car. Trace the words that tell how the car changes where it is. backward toward the back forward 0 backward 2. Read each sentence. Circle yes or no. When you pull something, it moves. yes Force always moves something forward. yes no You can push something backward. yes @ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 6 • Week 3 171"
+    },
+    {
+      "page_id": "PAGE_174",
+      "page_number": 174,
+      "printed_page": "172",
+      "week_number": 3,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 30,
+      "full_text": "9구w Science Weekly Question Day Why d0 cars have Idea 6 steering wheels? A path shows where something is going• WEEK 3 Some paths are straight. Some paths are curved. Some 90 in a circle. Vocabula『y 1. LOOk at the pictures. Draw a line to show path the distance the path of each object. and direction an Object travels ,曇\\0로6 straight circle curved 2. LOOk at the pictures again. Draw a line to the word that completes each sentence. The train tracks make a • straight The rocket's path is • curved The car is going 172 8i9 Idea 6 • Week 3 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_175",
+      "page_number": 175,
+      "printed_page": "173",
+      "week_number": 3,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 28,
+      "full_text": "9쬬LY SCiet, Weekly Question BiS Day Why do cars have Idea 6 steering wheels? You can change the path of an object with force. W矍&蟹 3 Hitting a ball with a bat changes the ball's path. The bat pushes the ball. The ball moves away from the bat. VocabuIa『y force something that 1. Look at the picture. Trace the path of the ball. makes an Object Complete the sentences. move The girl kicks the ball. The of the kick changes the of the ball. 2. Read the riddle. Write the answer. You use me to change an object's path. I am a kick, a throw, or a hit. What am l? ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science 8i9 Idea 6 • Week 3 173"
+    },
+    {
+      "page_id": "PAGE_176",
+      "page_number": 176,
+      "printed_page": "174",
+      "week_number": 3,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 28,
+      "full_text": "Science Weekly Question BiS Day Why do cars have Idea 6 steering wheels? A steering wheel changes the path of a car. WEEK 3 When you turn the steering wheel, you use force. The steering wheel sends that force to the car's wheels. The wheels move. The car's path changes! Look at the picture. Help the car get to the lake. Circle the words to complete the directions. Then color the picture. 1. To 90 into the tunnel, the wheel. turn don't turn turn 2. To get to the lake, the wheel. don't turn turn 3. TO 90 around the lake, the wheel. don't turn 174 Big Idea 6 • Week 3 Daily Science • EMC 5011 • @ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_177",
+      "page_number": 177,
+      "printed_page": "175",
+      "week_number": 3,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 27,
+      "full_text": "Science Weekly Question Big Day) Why do cars have Idea 6 steering wheels? 1. Complete each sentence. Circle the correct word. WEEK 3 새 things in a path. move stop circle A path can be changed by curve force talking Straight, curved, and in a circle are kinds of paths wheels forces 2. Draw each kind of path. straight circle curved ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 6 • Week 3 175"
+    },
+    {
+      "page_id": "PAGE_178",
+      "page_number": 178,
+      "printed_page": "176",
+      "week_number": 4,
+      "day_number": null,
+      "page_type": "weekly_teacher_plan",
+      "layout_id": "TPL_WEEKLY_TEACHER_PLAN",
+      "text_block_count": 53,
+      "full_text": "Week 4 BiS Why do things fall down Idea 6 when you drop them? Students learn that gravity is a force that pulls on everything. ln fact, gravity exerts the same force on every object equally and constantly, no matter its size or how much mass it has. Gravity aISO pulls in a straight An object's motion line to the ground. We C鰍1 use force to keep an Object from falling or to can be changed by using force. Pushing change the path of falling object, but without something to hOld it up, and pulling are every object on Earth will fall to the ground. types Of forces. Day One HoId up the ball and ask: What will happen if I let the ball 90? (It will Vocabulary: gravity fall.) Distribute page 177 and read the introduction aloud. Say: Gravity is everywhere, and it is always pulling on us. Have students complete the Materials: a ball first activity. For activity 2, read the words in the box aloud. Then read the beginning Of each line and have students say the missing word with you. Then have them write the word. Distribute page 178 and read the introduction aloud. Demonstrate gravity Day TWO by dropping the eraser and the book at the same time. Say: Gravity pulls and a small book Materials: an eraser on everything the same. Read the instructions for activity 1 and have students complete it independently. For the second activity, read each sentence aloud and have students circle their answers. Day Three Distribute page 179 and read the introduction aloud. Demonstrate by force to keep this from falling t0 the ground. Guide students through lifting an Object from your desk and saying: When I lift this, l'm using the first activity. For the first picture, ask: What is keeping the ball from falling? (the woman) Circle her. Then distribute crayons and have students complete the second activity. You may want to help students brainstorm objects the clown might be holding up, such as plates, blocks, and so on. Day FO殳『 Distribute page 180 and read the introduction aloud. Say: Gravity is always pulling on us, but some things can change our path SO we don't fall straight down. Ask a volunteer to describe what happens when he “ she slides down a slide. Say: The slide changes the direction you fall. You don't fall straight down. Distribute crayons and have students complete the activities independently. Then 90 over the answers together. Day Five Tell students they are going to review everything they've learned about gravity. Have them complete page 181. GO over the answers together. 176 Big Idea 6 • Week 4 Daily Science • EMC 5011 • @ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_179",
+      "page_number": 179,
+      "printed_page": "177",
+      "week_number": 4,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 24,
+      "full_text": "Science Weekly Question Day Why do things fall down when you drop them? Idea 6 When you throw a ball into the air, it will always WEEK 4 come down. This is because a force pulls the ball to the ground. That force is called gravity. VocabuIa『y 1. L00k at the picture. Write the word gravity. gravity a force that pulls things to the ground 2. Complete the poem. Use the words in the box. fall force down ball Gravity iS a So ifyou drop a Gravity pulls it Gravity makes it ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 6 • Week 4 177"
+    },
+    {
+      "page_id": "PAGE_180",
+      "page_number": 180,
+      "printed_page": "178",
+      "week_number": 4,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 24,
+      "full_text": "Weekly Question Day Why do things fall down Idea 6 when you drop them? Gravity pulls things down in a straight line. WEEK 4 It pulls 예 things the same way. They fall at the same speed. They land at the same time. 1. Draw an arrow t0 show which way each thing falls. 9 2. Read each sentence. Circle yes or no. Gravity pulls things yes no A book and a ball fall at the same speed. yes A book and a ball land at different times. yes You use gravity t0 throw a ball. yes no 178 8i9 Idea 6 • Week 4 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp•"
+    },
+    {
+      "page_id": "PAGE_181",
+      "page_number": 181,
+      "printed_page": "179",
+      "week_number": 4,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 20,
+      "full_text": "Science Weekly Question Day Why do things fall down when you drop them? Idea 6 You can use force to keep things from falling. WEEK 4 When you lift a cup to drink, you pull the cup t0 you. Your force keeps the cup up. 1. Look at the pictures. What is holding each thing or person up? Circle it. 0 0 0 이킭`4 2. LOOk at the picture. Draw some things for the clown to hold up. @ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 6 • Week 4 179"
+    },
+    {
+      "page_id": "PAGE_182",
+      "page_number": 182,
+      "printed_page": "180",
+      "week_number": 4,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 18,
+      "full_text": "Weekly Question BiS Day Why do things fall down Idea 6 when you drop them? When you get on a slide, you do not fall straight WEEK 4 down. You travel the path ofthe slide. When you push yourself on a swing, you do not fall down. You 90 back and forth. The slide and the swing change your path. But gravity is still pulling on 1. L00k at the pictures. Draw the path that each ball will follow as it falls. 2. Trace the arrows t0 show how gravity pulls on the swing. Then color the pictures. 180 Big Idea 6 • Week 4 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_183",
+      "page_number": 183,
+      "printed_page": "181",
+      "week_number": 4,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 28,
+      "full_text": "9쬬LY Science Name Weekly Question Day Why do things fall down when you drop them? Idea 6 1. Complete the sentences. Circle the correct words. WEEK 4 The force that pulls everything down is gravity a path the ground A slide will change the that you follow to the ground. force path gravity You can use to keep a ball from falling. gravity aslide force 2. L00k at the pictures. Draw the path that each ball will follow to the ground. 0 ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 6 • Week 4 1 81"
+    },
+    {
+      "page_id": "PAGE_184",
+      "page_number": 184,
+      "printed_page": "182",
+      "week_number": 5,
+      "day_number": 1,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 31,
+      "full_text": "BiS Unit Comprehension Idea 6 Review Force and Motion Read each question. Fill in the bubble next t0 WEEK 5 the correct answer. 1. What force makes things fall when you drop them? ㉦ air ㉭ gravity ㉢ speed ㉧ distance 2. What word describes how far something moves? ㉦ distance ㉭ speed ㉢ pull ㉧ push 3. What word describes how fast something moves? ㉦ force ㉭ distance ㉢ gravity ㉧ speed 4. What are pushes and pulls? ㉦ forces ㉭ balls ㉢ air ㉧ wagons 182 Big Idea 6 • Week 5 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_185",
+      "page_number": 185,
+      "printed_page": "183",
+      "week_number": 5,
+      "day_number": 2,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 31,
+      "full_text": "후.i`9 Science Unit Vocabulary Review Match the Words Idea 6 Draw lines to match the words to their meanings. WEEK 5 backward • • a round object that turns distance moving from one place to another force • toward the back forward • to bring an Object closer gravity • something that makes an Object move motion • to move an Object farther away path how far an Object moves wheel how fast something moves pull • the force that pulls everything down push • toward the front speed • the distance and direction that something travels ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 6 • Week 5 183"
+    },
+    {
+      "page_id": "PAGE_186",
+      "page_number": 186,
+      "printed_page": "184",
+      "week_number": 5,
+      "day_number": 3,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 29,
+      "full_text": "Science Name Unit Visual Literacy Idea 6 Review What ls Happening? LOOk at each picture. Read each sentence. WEEK 5 Circle the sentence that matches the picture. 2 40 2 1. Gravity makes the ball come down. 2. The car is pulling the boy. Gravity makes the ball 90 up• Gravity is pushing the car. Gravity makes the ball 90 fast. The boy is pushing the car. 0 0 3. The rocket will 90 slow. 4. The ball will 90 far. The rocket will 90 fast. The ball will 90 in a circle. The ball will not 90 anywhere• The rocket will not 90. 184 Big Idea 6 • Week 5 Daily Science • EMC 5011 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_187",
+      "page_number": 187,
+      "printed_page": "185",
+      "week_number": 5,
+      "day_number": 4,
+      "page_type": "unit_review_hands_on",
+      "layout_id": "TPL_HANDS_ON_ACTIVITY",
+      "text_block_count": 19,
+      "full_text": "Science BiS Unit Hands-on Activity Review Forces on the Playground Idea 6 Think about how you play on a playground. WEEK 5 How d0 you use pushes and pulls? What You Need 1. 60 outside and play on a playground. • a pencil or 2. Write or draw three things you did on crayons the playground. Then write whether each thing was a push or a pull. What I did Was it a push or a pull? ㉢ Evan-Moor Corp. • EMC 5011 • Daily Science Big Idea 6 • Week 5 185"
+    }
+  ]
+}

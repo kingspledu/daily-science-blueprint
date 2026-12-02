@@ -1,0 +1,684 @@
+{
+  "book_id": "BOOK_002",
+  "unit_id": "UNIT_005",
+  "title": "Big Idea 5: Sounds are made by vibrating objects. Sounds can travel through solids, liquids, and gases.",
+  "start_page": 99,
+  "end_page": 122,
+  "page_count": 24,
+  "vocabulary_blocks": [
+    {
+      "page_id": "PAGE_099",
+      "week": 1,
+      "day": 1,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_099",
+      "week": 1,
+      "day": 1,
+      "text": "sound"
+    },
+    {
+      "page_id": "PAGE_099",
+      "week": 1,
+      "day": 1,
+      "text": "energy that you"
+    },
+    {
+      "page_id": "PAGE_099",
+      "week": 1,
+      "day": 1,
+      "text": "vibrations"
+    },
+    {
+      "page_id": "PAGE_099",
+      "week": 1,
+      "day": 1,
+      "text": "fast back-and-"
+    },
+    {
+      "page_id": "PAGE_099",
+      "week": 1,
+      "day": 1,
+      "text": "forth movements"
+    },
+    {
+      "page_id": "PAGE_101",
+      "week": 1,
+      "day": 3,
+      "text": "the bumpy edge"
+    },
+    {
+      "page_id": "PAGE_101",
+      "week": 1,
+      "day": 3,
+      "text": "of a male cricket's"
+    },
+    {
+      "page_id": "PAGE_101",
+      "week": 1,
+      "day": 3,
+      "text": "Wlng"
+    },
+    {
+      "page_id": "PAGE_101",
+      "week": 1,
+      "day": 3,
+      "text": "scraper"
+    },
+    {
+      "page_id": "PAGE_101",
+      "week": 1,
+      "day": 3,
+      "text": "the smooth edge"
+    },
+    {
+      "page_id": "PAGE_101",
+      "week": 1,
+      "day": 3,
+      "text": "of a male cricket's"
+    },
+    {
+      "page_id": "PAGE_101",
+      "week": 1,
+      "day": 3,
+      "text": "W1ng"
+    },
+    {
+      "page_id": "PAGE_102",
+      "week": 1,
+      "day": 4,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_102",
+      "week": 1,
+      "day": 4,
+      "text": "pitch"
+    },
+    {
+      "page_id": "PAGE_102",
+      "week": 1,
+      "day": 4,
+      "text": "how high “ low"
+    },
+    {
+      "page_id": "PAGE_102",
+      "week": 1,
+      "day": 4,
+      "text": "a 50니nd iS"
+    },
+    {
+      "page_id": "PAGE_102",
+      "week": 1,
+      "day": 4,
+      "text": "volume"
+    },
+    {
+      "page_id": "PAGE_102",
+      "week": 1,
+      "day": 4,
+      "text": "how loud or 50k"
+    },
+    {
+      "page_id": "PAGE_102",
+      "week": 1,
+      "day": 4,
+      "text": "a sound iS"
+    },
+    {
+      "page_id": "PAGE_104",
+      "week": 2,
+      "day": 1,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_104",
+      "week": 2,
+      "day": 1,
+      "text": "waves"
+    },
+    {
+      "page_id": "PAGE_104",
+      "week": 2,
+      "day": 1,
+      "text": "ripples of energy"
+    },
+    {
+      "page_id": "PAGE_105",
+      "week": 2,
+      "day": 2,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_105",
+      "week": 2,
+      "day": 2,
+      "text": "reflect"
+    },
+    {
+      "page_id": "PAGE_105",
+      "week": 2,
+      "day": 2,
+      "text": "to bounce back"
+    },
+    {
+      "page_id": "PAGE_105",
+      "week": 2,
+      "day": 2,
+      "text": "from something"
+    },
+    {
+      "page_id": "PAGE_106",
+      "week": 2,
+      "day": 3,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_106",
+      "week": 2,
+      "day": 3,
+      "text": "echO"
+    },
+    {
+      "page_id": "PAGE_106",
+      "week": 2,
+      "day": 3,
+      "text": "sound waves that"
+    },
+    {
+      "page_id": "PAGE_106",
+      "week": 2,
+      "day": 3,
+      "text": "reflect back and"
+    },
+    {
+      "page_id": "PAGE_106",
+      "week": 2,
+      "day": 3,
+      "text": "are heard again"
+    },
+    {
+      "page_id": "PAGE_106",
+      "week": 2,
+      "day": 3,
+      "text": "false"
+    },
+    {
+      "page_id": "PAGE_106",
+      "week": 2,
+      "day": 3,
+      "text": "false"
+    },
+    {
+      "page_id": "PAGE_107",
+      "week": 2,
+      "day": 4,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_107",
+      "week": 2,
+      "day": 4,
+      "text": "echolocation"
+    },
+    {
+      "page_id": "PAGE_107",
+      "week": 2,
+      "day": 4,
+      "text": "a way that some"
+    },
+    {
+      "page_id": "PAGE_107",
+      "week": 2,
+      "day": 4,
+      "text": "animals use sound"
+    },
+    {
+      "page_id": "PAGE_107",
+      "week": 2,
+      "day": 4,
+      "text": "waves to find"
+    },
+    {
+      "page_id": "PAGE_107",
+      "week": 2,
+      "day": 4,
+      "text": "things"
+    },
+    {
+      "page_id": "PAGE_109",
+      "week": 3,
+      "day": 1,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_109",
+      "week": 3,
+      "day": 1,
+      "text": "surface"
+    },
+    {
+      "page_id": "PAGE_109",
+      "week": 3,
+      "day": 1,
+      "text": "the top or outside"
+    },
+    {
+      "page_id": "PAGE_109",
+      "week": 3,
+      "day": 1,
+      "text": "of something"
+    },
+    {
+      "page_id": "PAGE_110",
+      "week": 3,
+      "day": 2,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_110",
+      "week": 3,
+      "day": 2,
+      "text": "a tiny particle, or"
+    },
+    {
+      "page_id": "PAGE_110",
+      "week": 3,
+      "day": 2,
+      "text": "piece Of matter,"
+    },
+    {
+      "page_id": "PAGE_110",
+      "week": 3,
+      "day": 2,
+      "text": "that you can't see"
+    },
+    {
+      "page_id": "PAGE_114",
+      "week": 4,
+      "day": 1,
+      "text": "outer"
+    },
+    {
+      "page_id": "PAGE_114",
+      "week": 4,
+      "day": 1,
+      "text": "the skin around"
+    },
+    {
+      "page_id": "PAGE_114",
+      "week": 4,
+      "day": 1,
+      "text": "the outside of"
+    },
+    {
+      "page_id": "PAGE_114",
+      "week": 4,
+      "day": 1,
+      "text": "our ear"
+    },
+    {
+      "page_id": "PAGE_114",
+      "week": 4,
+      "day": 1,
+      "text": "middle ear"
+    },
+    {
+      "page_id": "PAGE_114",
+      "week": 4,
+      "day": 1,
+      "text": "the part of"
+    },
+    {
+      "page_id": "PAGE_114",
+      "week": 4,
+      "day": 1,
+      "text": "our ear that"
+    },
+    {
+      "page_id": "PAGE_114",
+      "week": 4,
+      "day": 1,
+      "text": "connects the"
+    },
+    {
+      "page_id": "PAGE_114",
+      "week": 4,
+      "day": 1,
+      "text": "outer ear and"
+    },
+    {
+      "page_id": "PAGE_114",
+      "week": 4,
+      "day": 1,
+      "text": "lnner"
+    },
+    {
+      "page_id": "PAGE_114",
+      "week": 4,
+      "day": 1,
+      "text": "ear"
+    },
+    {
+      "page_id": "PAGE_114",
+      "week": 4,
+      "day": 1,
+      "text": "bones inside our"
+    },
+    {
+      "page_id": "PAGE_114",
+      "week": 4,
+      "day": 1,
+      "text": "ear that vibrate"
+    },
+    {
+      "page_id": "PAGE_114",
+      "week": 4,
+      "day": 1,
+      "text": "and send signals"
+    },
+    {
+      "page_id": "PAGE_114",
+      "week": 4,
+      "day": 1,
+      "text": "to brain"
+    },
+    {
+      "page_id": "PAGE_115",
+      "week": 4,
+      "day": 2,
+      "text": "false"
+    },
+    {
+      "page_id": "PAGE_115",
+      "week": 4,
+      "day": 2,
+      "text": "false"
+    },
+    {
+      "page_id": "PAGE_116",
+      "week": 4,
+      "day": 3,
+      "text": "detect"
+    },
+    {
+      "page_id": "PAGE_116",
+      "week": 4,
+      "day": 3,
+      "text": "to find by using"
+    },
+    {
+      "page_id": "PAGE_116",
+      "week": 4,
+      "day": 3,
+      "text": "one Of senses"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE_099",
+      "page_number": 99,
+      "printed_page": "97",
+      "week_number": 1,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 32,
+      "full_text": "9구LY $Ci하. 1 Day , Week1y Question 1 How do crickets chirp? Idea 5 TO understand a cricket's chirp, first you have to WEEK 1 understand vibrations. Vibrations are caused when something moves back and forth very fast. />” When you shake a rattle or pluck a rubber band, you create vibrations. Vibrations VocabuIa『y travel through the air to your ears. sound energy that you That's when you hear sound. A. Circle the word that completes the sentence. vibrations fast back-and- Sounds are made by forth movements vibrations alr ears B. Draw a picture that shows something making a sound. Then write two words to describe that sound. Sound Words 1. 2. C. Touch your throat and hum. What d0 you feel? Write your answer. ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 97"
+    },
+    {
+      "page_id": "PAGE_100",
+      "page_number": 100,
+      "printed_page": "98",
+      "week_number": 1,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 24,
+      "full_text": "Science BiS Day Weekly Question 2 How do crickets chirp? Idea 5 Have you ever heard crickets chirping at night? WEEK 1 Like every other animal that makes a sound, crickets use a special part Of their bOdy to create vibrations. They don't use their mouths like we do. Crickets use their wings! A. L00k at the picture of the cricket. CoIor the body part it uses to chirp. 8. Complete the sentences. Use words from the paragraph above. A cricket's chirp is a that we can hear. It is caused by C. Read each sentence. Write true or false. 1. Only crickets use vibrations to make sound. 2. When a cricket chirps, it moves a special part of its body back and forth quickly. 98 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_101",
+      "page_number": 101,
+      "printed_page": "99",
+      "week_number": 1,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 32,
+      "full_text": "Science BiS Day weekly Question 3 How do crickets chirp? Idea 5 Male crickets have special wings that can make noise. WEEK 1 Their wings have a bumpy edge. This is called the file. Their wings also have a hard, smooth edge. This is called the scraper. The cricket rubs the scraper over the file. The wings vibrate and make a chirping sound. Vocabulary A. Which crickets chirp? Circle the answer. the bumpy edge of a male cricket's all crickets male crickets female crickets Wlng scraper the smooth edge B. Look at the picture. COIor the wings. of a male cricket's Circle the file and scraper. W1ng file scraper C. lJse a spiral notebook and a ruler to \"chirp\" like a cricket. Rub the ruler along the wire spirals. Then answer the questions. 1. Which one is like the file, the spirals or the ruler? 2. Which one is like the scraper? ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 99"
+    },
+    {
+      "page_id": "PAGE_102",
+      "page_number": 102,
+      "printed_page": "100",
+      "week_number": 1,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 38,
+      "full_text": "Science BiS Day weekly Question 4 How do crickets chirp? Idea 5 VoIume is how loud or soft a sound is. When you WEEK 1 whisper, your voice has a soft volume. When you yell, the volume your voice is loud. Crickets are tiny, but the volume oftheir chirp is loud. Pitch is how high or low the sound is. The pitch of VocabuIa『y a cricket's chirp is higher than a #09's croak. A dog's pitch how high “ low bark has a lower pitch than a bird's song. a 50니nd iS volume A. Circle the correct answer. how loud or 50k a sound iS 1. The volume Of a roar iS loud soft 2. The pitch of a bird's song is high low B. L00k at the pictures. How loud is each animal? Number the animals in order Of softest to loudest volume. 口 C. Think of something with a high pitch and something with a low pitch. Complete the sentences. 1. has a high pitch. 2. has a low pitch. 100 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_103",
+      "page_number": 103,
+      "printed_page": "101",
+      "week_number": 1,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 20,
+      "full_text": "Day weekly Q””tio” 5 How do crickets chirp? A. Circle the word that completes the sentence. WEEK 1 A cricket USeS its to chirp. legs mouth WIngs 8. LabeI the file and scraper on the picture below. C. Complete the paragraph. Use the words in the box. pitch sound vibrations volume Quick movements back and forth are called They make A cricket's chirp has a loud . A cricket's chirp has a higher than a #09's croak. ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 101"
+    },
+    {
+      "page_id": "PAGE_104",
+      "page_number": 104,
+      "printed_page": "102",
+      "week_number": 2,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 32,
+      "full_text": "Science Weekly Question Day Where do echoes 1 Idea 5 come from? Sound travels in waves, a lOt like the way water WEEK travels in waves across the ocean. Sound waves travel in all directions. Everything that makes a sound sends sound waves through the air. VocabuIa『y waves sound waves ripples of energy A. Complete the sentences. Use the words in the box. travel waves sound 1. When you hit a cymbal, it vibrates. This creates sound 2. The sound waves in all directions. 3. We hear the waves Of vibrations as B. Read each sentence. Circle true or false. 1. can sound waves in the air. true false 2. Sound waves travel in all directions. true false 102 Daily Science • EMC 6872 • @ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_105",
+      "page_number": 105,
+      "printed_page": "103",
+      "week_number": 2,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 28,
+      "full_text": "Science Weekly Question Day Where do echoes come from? Idea 5 AS sound waves move, they sometimes hit things. WEEK 2 When a sound wave hits something, such as a wall, it will reflect, bounce back. The sound wave keeps moving, but it changes direction. VocabuIa『y A. Look at the picture below. Put a check by the caption reflect that describes the picture. to bounce back from something 夐:驚•警豈후 , 口 Sound waves reflect off the radio. 口 Sound waves reflect off the wall. B. Complete the sentences. Use the words in the box. direction reflect 1. Sound waves when they hit something. 2. When a sound wave reflects, it changes ØTaIk What else can you use the word reflect to talk about, besides sound waves? Tell your partner. @ Evan-Moor Corp. • EMC 6872 • Daily Science 103"
+    },
+    {
+      "page_id": "PAGE_106",
+      "page_number": 106,
+      "printed_page": "104",
+      "week_number": 2,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 33,
+      "full_text": "9쬬LY Science Weekly Question Day Where do echoes 3 Idea 5 come from? When a sound wave reflects back to us, we hear WEEK 2 the sound again. It's called an echo. The clearest echoes are made When sound waves reflect Off something hard and flat, such as a wall or large rock. Sound waves d0 not make 900d echoes when they VocabuIa『y hit soft or bumpy objects. echO sound waves that reflect back and A. ln the first picture, draw sound waves leaving the man are heard again and hitting the wall. ln the second picture, draw sound waves returning to the man 50 that he hears an echo. 8. Read each sentence. Circle true or false. 1. A sound wave will make a better echO if it reflects off grass than if it reflects off rock. true false 2. A sound wave that does NOT reflect back to us iS an echo. true false 104 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_107",
+      "page_number": 107,
+      "printed_page": "105",
+      "week_number": 2,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 32,
+      "full_text": "Weekly Question BiS Day Where do echoes come from? Idea 5 Many animals echoes to survive. For example, WEEK bats use echoes to find food. They send out sound waves that bounce off insects. An echo tells a bat how far away and how big the insect is! This is called echolocation. VocabuIa『y Shrews are another example. They use echolocation echolocation a way that some to find out if dangerous animals are in their tunnels. animals use sound waves to find things 0. Fill in the bubble next to the correct answer. 1. Why do bats use echolocation? ㉦ to find food ㉭ to kill snakes ㉧ to stay warm 2. What can a shrew tell from an echo? ㉦ It is nighttime. ㉭ Asnake is near. ㉢ A storm is coming. ØTaIk Whales and dolphins both use echolocation. DO you think they use it like bats to find food, 야 like shrews to stay away from danger? Why do you think that? TeII your partner. ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 105"
+    },
+    {
+      "page_id": "PAGE_108",
+      "page_number": 108,
+      "printed_page": "106",
+      "week_number": 2,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 24,
+      "full_text": "oaOY Science Weekly Question BiS Day Where do echoes 卜 5 Idea 5 come from? A. Complete the paragraph. Use the words in the box. WEEK echO reflected sound waves When sound vibrations travel, they are called AS a sound wave moves, it can hit something and be This causes the to move in another direction. If sound wave returns to us, hear it as an B. Color the picture. Use blue to color the sound waves coming from the children. Use green to color the ones bouncing back. Use red to color the object that is causing an echo. C. Write a sentence about the picture above. Use the word echo. 106 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_109",
+      "page_number": 109,
+      "printed_page": "107",
+      "week_number": 3,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 25,
+      "full_text": "Weekly Question BiS Day Does 50殳nd travel Idea 5 underwater? For a long time, scientists thought that there was not WEEK much sound in the ocean. That's because people can't hear sound very well underwater. Our ears are made to hear sounds in the air. Also, sounds made above VocabuIa『y water don't travel through the water. They reflect off the water's surface. SO scientists didn't hear much surface when they were actually in the ocean! the top or outside of something Read each sentence. Write true or false. 1. You can hear a sound in a swimming POOI better than in a kitchen. 2. Sound waves from the water reflect off the air'S surface. 3. Our ears are made to hear sounds in the air. ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 107"
+    },
+    {
+      "page_id": "PAGE_110",
+      "page_number": 110,
+      "printed_page": "108",
+      "week_number": 3,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 31,
+      "full_text": "Science Weekly Question Day Does sound travel Idea 5 2 underwater? Remember that sound waves are ripples Of energy. WEEK 3 This energy makes molecules in the air move back and forth like a SIink)Ü. Molecules are tiny bits of matter that are t00 small to see, but they are everywhere! VocabuIa『y MoIecuIes help sound waves travel. If there were no molecules to move back and forth, there would be no sound. a tiny particle, or piece Of matter, that you can't see A. Answer each question. Write yes or no. 1. Can sound travel without molecules? 2. ls a molecule big enough t0 see? B. Number the sentences to show the correct order for how a bell's sound waves travel. Air molecules move back and forth as the sound wave travels. A bell is rung. The bell's ringer creates a sound wave. ØTaIk ln space, there are no air molecules. DO you think sound waves can still travel? Why or why not? TeII your partner. 108 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_111",
+      "page_number": 111,
+      "printed_page": "109",
+      "week_number": 3,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 29,
+      "full_text": "Science Weekly Question Day Does 50殳nd travel Idea 5 3 underwater? Because liquids are made Of molecules, sound waves WEEK 3 can travel through water. The sound waves move the molecules in liquids just as they d0 in the air. ln fact, sound waves move better through liquids! That's because liquids have more molecules closer together. A. Fill in the bubble next to the correct answer. 1. How are air and liquid alike? ㉦ Neither of them lets sound waves travel. ㉭ Both have molecules. ㉢ Our ears can hear sound well in both. 2. Why can sound travel underwater? ㉦ because it moves the water molecules ㉭ because it moves slowly ㉢ because it uses bubbles to travel 3. HOW are sound waves like ripples in a pond? ㉦ They are both made of water. ㉭ They are both caused by the wind. ㉢ They bOth move out in all directions. B. Which one would Win a race, a sound wave in the air or a sound wave in the water? Why? Write a sentence to answer the question. @ Evan-Moor Corp. • EMC 6872 • Daily Science 109"
+    },
+    {
+      "page_id": "PAGE_112",
+      "page_number": 112,
+      "printed_page": "110",
+      "week_number": 3,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 23,
+      "full_text": "SCiet, Weekly Question Day Does 50테nd travel underwater? Idea 5 If sound can move through air and liquids, can it WEEK 3 move through solids, t00? Yes! SoIids, like liquids and gases, have molecules. That's why you can sometimes hear sound through walls. ln fact, the 0시y place where you couldn't hear sound iS in space. are no molecules in space, SO sound waves travel anywhere. A. Follow the directions to test how sound travels through solids. 1. Tap on your desk with your fingers. ls it loud or soft? Write a sentence to describe the sound. 2. Put your ear against the desk and tap again. What did you notice? Write a sentence to describe it. 8. Doctors use a tO이 called a stethoscope to listen to your heartbeat. LOOk at the picture. Describe how you think a stethoscope works. 110 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_113",
+      "page_number": 113,
+      "printed_page": "111",
+      "week_number": 3,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 30,
+      "full_text": "Science Weekly Question Day Does 50테nd travel Idea 5 5 underwater? A. Circle the word that completes each sentence. WEEK 3 1. Sound waves in the air reflect Off water's bubbles surface 2. Air, water, and metal all have that help sound travel. speeds bubbles molecules 3. Our ears hear sound best when it travels through solids liquids alr B. Use words from the box to complete the paragraph. molecules sound waves liquids If you met an alien in space, could you say hello? Sound waves can travel through solids, and gases. These things all have But cannot travel through space because there are no molecules in space. SO you couldn't say hello, but you could still smile and wave! ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science"
+    },
+    {
+      "page_id": "PAGE_114",
+      "page_number": 114,
+      "printed_page": "112",
+      "week_number": 4,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 50,
+      "full_text": "Science Weekly Question BiS Day How do animals Idea 5 without ears hear? ears are amazing. sound vibrations reach our ears, special parts Of the ear turn those vibrations WEEK 4 into sounds understand. ears are made Of outer ear, middle ear, and inner ear. Each part Of our Vocabulary ear has a special J0b to help us hear sounds. outer middle ear the skin around turns sound waves the outside of into vibrations our ear middle ear outer ear lnner ear the part of catChes - vibrates bones our ear that sound waves that send signals connects the to the brain outer ear and lnner A. Write a word to complete each sentence. ear 1. Sound waves reach our bones inside our ear first. ear that vibrate and send signals 2. The ear connects the to brain Other parts Of our ear. 3. The ear has bones that vibrate. 8. Our outer ears focus sound. Circle the picture that shows something that works like our outer ear does. 112 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_115",
+      "page_number": 115,
+      "printed_page": "113",
+      "week_number": 4,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 26,
+      "full_text": "Science BiS Weekly Question Day How do animals Idea 5 2 without ears hear? Birds sing, chickens cluck, and parrots squawk. Animals make a lot of noise! Almost every animal has WEEK 4 a bOdy part that hears, t00. But not all animals' ears are like ours. For example, birds don't have outer ears. And their middle ears are covered by smooth feathers. middle ear A. Read each sentence. Circle true or false. 1. Birds make sounds, but they can't hear. true false 2. Animals don't need outer ears to hear. true false B. SpeciaI feathers on a bird's head protect its middle ear and block out the wind. Circle the picture that shows something that works like a bird's feathers. C. Dogs and cats can turn their outer ears left and right. How might this help them hear better? Write your guess• ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 113"
+    },
+    {
+      "page_id": "PAGE_116",
+      "page_number": 116,
+      "printed_page": "114",
+      "week_number": 4,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 31,
+      "full_text": "Science Weekly Question ( Day HOW do animals Idea 5 without ears hear? Snakes don't have outer ears. They don't have middle ears, either. But they have inner ears. And their inner ears WEEK 4 are connected to their jawbones! This allows snakes to detect sounds from the air and feel vibrations f℃m Vocabulary the ground. detect to find by using one Of senses 0• A. Look at the picture above. Why might a snake want to detect vibrations in the ground? Check the correct box. 口 A snake uses its ears to find a 900d place to rest. 口 A snake uses its ears to find its food. 8. Look at the picture again. Why do you think a snake's ears are connected to its jawbone and not to the top Of its head? Check the correct box. 口 A snake's jaw touches the ground, but the top of its head does not. 口 A snake's head is covered in scales that keep the snake from hearing. C. What is a sound you detect with your ears when you are at school? Write a sentence about it. 114 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_117",
+      "page_number": 117,
+      "printed_page": "115",
+      "week_number": 4,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 28,
+      "full_text": "9쬬W Science Weekly Question Day How do animals Idea 5 4 without ears hear? Like mammals, dolphins have middle and inner WEEK 4 ears. Dolphins have small outer ears, but they are not connected to the middle ear. Sound vibrations in the water reach a dolphin's inner ear through its jawbone, the same as a snake! Scientists know that dolphins can detect sound vibrations in the water. But they don't know if dolphins hear very well in the air. A. Look at the diagram of a dolphin. Draw an arrow to show how sound gets to the dolphin's inner ear. outer ear lnner ear lower FW middle ear B. Dolphins can hear sounds in water because they live mostly in water. What kind of matter d0 you think each animal below can hear sound through? Write air, water, or ground. fish cat worm ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 115"
+    },
+    {
+      "page_id": "PAGE_118",
+      "page_number": 118,
+      "printed_page": "116",
+      "week_number": 4,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 29,
+      "full_text": "Science Weekly Question BiS Day How do animals Idea 5 without ears hear? A. Circle the word that completes each sentence. WEEK 4 1. The ear catches sound. middle lnner outer 2. Birds, snakes, and humans all have ears. middle outer lnner 3. If an animal detects a sound, it that sound. makes hears mlsses 8. Look at the diagram below. Label the parts of the ear. 7 C. What part Of the ear must an animal have in order to hear sound? Write a complete sentence. 116 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_119",
+      "page_number": 119,
+      "printed_page": "117",
+      "week_number": 5,
+      "day_number": 1,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 33,
+      "full_text": "941`Y $Ci하 BiS Unit (0 mprehension Idea 5 Revie Sound and Vibrations Read each question. Fill in the bubble next to the WEEK 5 correct answer. 1. Which of these does NOT make a vibration? ㉦ a pencil lying on a desk ㉭ a drum being hit ㉢ a radio that is playing 2. To make an echo, a sound must bounce off a surface that is hard and ㉦ shiny ㉭ smooth ㉢ cold 3. The bones that vibrate in the ear are found in the ㉦ ear ㉭ OUter ear ㉢ middle ear 4. What does sound travel fastest through? ㉦ asolid @a liquid ㉢ a gas 5. Which of these sounds has the lowest pitch? ㉦ a mouse's squeak ㉭ a cricket's chirp ㉢ a dog's growl ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 117"
+    },
+    {
+      "page_id": "PAGE_120",
+      "page_number": 120,
+      "printed_page": "118",
+      "week_number": 5,
+      "day_number": 2,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 39,
+      "full_text": "Science BiS Unit Vocabulary Revie Match the Meanings Idea 5 Write the letter Of the correct definition next WEEK 5 to each word. 1. pitch a. energy we can hear 2. sound b. the top or outside of something 3. detect ,• ripples of energy that we hear 4. volume d. how high or low a sound is 5. surface e. how loud or SOft a sound is 6. echO f. a tiny piece Of matter that is tOO small to see 7. vibrations 9. to find by using one of the senses 8. molecule h. a set Of bones that vibrate SO we can hear 9. outer ear . to bounce off a surface 10. reflect j. the part of the ear that you can see 11. sound waves k. very fast movements back and forth 12. lnner ear . sound waves that we can hear when they bounce back to us 118 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_121",
+      "page_number": 121,
+      "printed_page": "119",
+      "week_number": 5,
+      "day_number": 3,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 17,
+      "full_text": "9쬬`Y Science BiS Unit Visual Literacy eview How Bats Use EchoIocation Idea 5 The pictures below show how a bat uses sound waves to catch an insect. LOOk at each picture. Then read the captions. WEEK 5 Write the letter of the caption underneath the picture it describes. How a Bat Finds Food a. The sound waves reflect off the bug. b. The bat chases the bug. c. The bat sends out sound waves. d. The bat eats the bug. ㉢ Evan-Moor Corp. • EMC 6872 • Daily Science 119"
+    },
+    {
+      "page_id": "PAGE_122",
+      "page_number": 122,
+      "printed_page": "120",
+      "week_number": 5,
+      "day_number": 4,
+      "page_type": "unit_review_hands_on",
+      "layout_id": "TPL_HANDS_ON_ACTIVITY",
+      "text_block_count": 33,
+      "full_text": "Hands-on Activity Unit .Revie Make Y04ㆍ『 Own Phone! All phones send and receive sound. MOSt phones use electricity and special parts to do this. But you can make a phone from WEEK 5 tWO cups and string. Just follow these steps! What You Need 1. Have yourteacher help you poke a small hole in the bottom Of each cup. ㆍ a partner • tWO plastic cups 2. Push one end ofthe string through one hole 10 to 12 feet from the bottom of the cup. Push the other end through the other cup. Of kite string or 3. Tie knots in the ends of the string inside the cups fishing line SO that the string doesn't slip through the holes when you pull it tight. 4. Give your partner one of the cups. Take the other cup and move away until the string is tight. 5. Take turns talking int0 one Of the cups while the other person holds the cup t0 his or her ear. What Did You Discover? 1. What happened when you put the cup to your ear and your partner talked? 2. Put your finger on the string. Now talk. What happens? 3. HOW do you think the sound travels between the cups? 120 Daily Science • EMC 6872 • ㉢ Evan-Moor Corp."
+    }
+  ]
+}

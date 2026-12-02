@@ -1,0 +1,32 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://daily-science-blueprint.local/schemas/content.schema.json",
+  "title": "New Edition Content Reproduction Payload Schema (Daily Science)",
+  "type": "object",
+  "required": ["project_id", "target_book_id", "new_theme", "grade_level", "units"],
+  "properties": {
+    "project_id": { "type": "string" },
+    "target_book_id": { "type": "string", "pattern": "^BOOK_[0-9]{3}$" },
+    "new_theme": { "type": "string" },
+    "grade_level": { "type": "integer", "minimum": 1, "maximum": 6 },
+    "units": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["unit_id", "big_idea_number", "big_idea_statement", "pages"],
+        "properties": {
+          "unit_id": { "type": "string" },
+          "big_idea_number": { "type": "integer" },
+          "big_idea_statement": { "type": "string" },
+          "pages": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["page_id", "layout_id", "slots"]
+            }
+          }
+        }
+      }
+    }
+  }
+}

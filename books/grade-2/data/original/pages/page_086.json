@@ -1,0 +1,605 @@
+{
+  "page_id": "PAGE_086",
+  "page_number": 86,
+  "printed_page": "84",
+  "unit_id": "UNIT_004",
+  "big_idea_number": 4,
+  "week_number": 3,
+  "day_number": 2,
+  "section_id": "SEC_BI4_W3_D2",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 4 Week 3 Day 2 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_086.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.104
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCieo",
+      "normalized_text": "Science",
+      "position": {
+        "x": 176.72,
+        "y": 23.02,
+        "width": 10.83,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "BiS",
+      "normalized_text": "BiS",
+      "position": {
+        "x": 166.06,
+        "y": 34.19,
+        "width": 20.99,
+        "height": 11.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Day • Weekly Question",
+      "normalized_text": "Day • Weekly Question",
+      "position": {
+        "x": 15.91,
+        "y": 40.62,
+        "width": 59.42,
+        "height": 7.95,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "2 the moon a planet?",
+      "normalized_text": "2 the moon a planet?",
+      "position": {
+        "x": 20.31,
+        "y": 48.75,
+        "width": 102.24,
+        "height": 7.95,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 4",
+      "normalized_text": "Idea 4",
+      "position": {
+        "x": 166.9,
+        "y": 45.7,
+        "width": 19.81,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "lt takes 365 days for Earth to orbit the sun. Other",
+      "normalized_text": "It takes 365 days for Earth to orbit the sun. Other",
+      "position": {
+        "x": 19.97,
+        "y": 69.22,
+        "width": 121.88,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 3",
+      "normalized_text": "WEEK 3",
+      "position": {
+        "x": 167.41,
+        "y": 73.29,
+        "width": 20.14,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "planets orbit the sun, t00. But the moon does not",
+      "normalized_text": "planets orbit the sun, t00. But the moon does not",
+      "position": {
+        "x": 11.17,
+        "y": 76.33,
+        "width": 123.06,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "orbit the sun. lt orbits Earth. lt takes the moon 28 days",
+      "normalized_text": "orbit the sun. It orbits Earth. It takes the moon 28 days",
+      "position": {
+        "x": 11.0,
+        "y": 83.44,
+        "width": 131.53,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "tO orbit Earth. Because the moon orbits Earth, it is",
+      "normalized_text": "to orbit Earth. Because the moon orbits Earth, it is",
+      "position": {
+        "x": 10.83,
+        "y": 90.38,
+        "width": 124.92,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "not a planet.",
+      "normalized_text": "not a planet.",
+      "position": {
+        "x": 11.17,
+        "y": 97.49,
+        "width": 30.81,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "vocabulary_header",
+      "content_type": "heading",
+      "original_text": "VocabuIary",
+      "normalized_text": "Vocabulary",
+      "position": {
+        "x": 158.44,
+        "y": 93.77,
+        "width": 26.24,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_HEAD",
+      "slot_id": "slot_vocab_header",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "orbit",
+      "normalized_text": "orbit",
+      "position": {
+        "x": 158.61,
+        "y": 102.06,
+        "width": 9.65,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. Look at the diagram. Trace the path of Earth's orbit",
+      "normalized_text": "A. Look at the diagram. Trace the path of Earth's orbit",
+      "position": {
+        "x": 17.1,
+        "y": 110.86,
+        "width": 121.54,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "tO move around",
+      "normalized_text": "to move around",
+      "position": {
+        "x": 158.61,
+        "y": 107.81,
+        "width": 27.59,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "something in a",
+      "normalized_text": "something in a",
+      "position": {
+        "x": 158.61,
+        "y": 113.4,
+        "width": 25.22,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "around the sun. Trace the path Of the moon's orbit",
+      "normalized_text": "around the sun. Trace the path Of the moon's orbit",
+      "position": {
+        "x": 23.87,
+        "y": 117.12,
+        "width": 112.4,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "circular path",
+      "normalized_text": "circular path",
+      "position": {
+        "x": 158.61,
+        "y": 119.15,
+        "width": 21.16,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "around Earth. Label the sun, moon, and Earth.",
+      "normalized_text": "around Earth. Label the sun, moon, and Earth.",
+      "position": {
+        "x": 23.87,
+        "y": 123.56,
+        "width": 103.93,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "B. Complete each sentence. Write the correct number.",
+      "normalized_text": "B. Complete each sentence. Write the correct number.",
+      "position": {
+        "x": 17.6,
+        "y": 223.08,
+        "width": 122.05,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Earth orbits the sun every",
+      "normalized_text": "1. Earth orbits the sun every",
+      "position": {
+        "x": 23.53,
+        "y": 235.94,
+        "width": 70.76,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "days.",
+      "normalized_text": "days.",
+      "position": {
+        "x": 125.77,
+        "y": 236.28,
+        "width": 12.36,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. The moon orbits Earth every",
+      "normalized_text": "2. The moon orbits Earth every",
+      "position": {
+        "x": 23.36,
+        "y": 249.48,
+        "width": 78.37,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "days.",
+      "normalized_text": "days.",
+      "position": {
+        "x": 133.05,
+        "y": 249.82,
+        "width": 12.36,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "84",
+      "normalized_text": "84",
+      "position": {
+        "x": 10.33,
+        "y": 275.04,
+        "width": 4.4,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 6872 • ㉢ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 6872 • ㉢ Evan-Moor Corp.",
+      "position": {
+        "x": 124.76,
+        "y": 275.54,
+        "width": 66.69,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_086_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 152.01,
+      "y_mm": 11.0,
+      "width_mm": 55.69,
+      "height_mm": 112.38,
+      "coverage_ratio": 0.1
+    },
+    {
+      "region_id": "IMG_086_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 10.83,
+      "y_mm": 35.88,
+      "width_mm": 116.46,
+      "height_mm": 24.54,
+      "coverage_ratio": 0.046
+    },
+    {
+      "region_id": "IMG_086_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 10.83,
+      "y_mm": 69.22,
+      "width_mm": 131.86,
+      "height_mm": 34.02,
+      "coverage_ratio": 0.072
+    },
+    {
+      "region_id": "IMG_086_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 17.1,
+      "y_mm": 110.69,
+      "width_mm": 121.54,
+      "height_mm": 17.6,
+      "coverage_ratio": 0.034
+    },
+    {
+      "region_id": "IMG_086_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 17.44,
+      "y_mm": 148.6,
+      "width_mm": 70.08,
+      "height_mm": 35.71,
+      "coverage_ratio": 0.04
+    },
+    {
+      "region_id": "IMG_086_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 86.84,
+      "y_mm": 149.11,
+      "width_mm": 86.5,
+      "height_mm": 42.82,
+      "coverage_ratio": 0.059
+    }
+  ]
+}

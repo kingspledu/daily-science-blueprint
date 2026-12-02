@@ -1,0 +1,447 @@
+{
+  "page_id": "PAGE_018",
+  "page_number": 18,
+  "printed_page": "16",
+  "unit_id": "UNIT_001",
+  "big_idea_number": 1,
+  "week_number": 4,
+  "day_number": 1,
+  "section_id": "SEC_BI1_W4_D1",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 1 Week 4 Day 1 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_018.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.106
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "WeekIy Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 37.07,
+        "y": 35.71,
+        "width": 38.09,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day Why do some plants",
+      "normalized_text": "Day Why do some plants",
+      "position": {
+        "x": 15.74,
+        "y": 41.47,
+        "width": 100.89,
+        "height": 9.31,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "have flowers?",
+      "normalized_text": "have flowers?",
+      "position": {
+        "x": 36.9,
+        "y": 50.78,
+        "width": 53.66,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Most plants come from seeds. A seed has a baby",
+      "normalized_text": "Most plants come from seeds. A seed has a baby",
+      "position": {
+        "x": 19.64,
+        "y": 69.06,
+        "width": 121.71,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 4",
+      "normalized_text": "WEEK 4",
+      "position": {
+        "x": 170.12,
+        "y": 73.63,
+        "width": 20.31,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "plant inside it. But where dO seeds come from? Most",
+      "normalized_text": "plant inside it. But where do seeds come from? Most",
+      "position": {
+        "x": 11.0,
+        "y": 76.16,
+        "width": 130.51,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "seeds come from flowers. FIowers have a special way",
+      "normalized_text": "seeds come from flowers. FIowers have a special way",
+      "position": {
+        "x": 10.83,
+        "y": 83.1,
+        "width": 132.71,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "of making seeds.",
+      "normalized_text": "of making seeds.",
+      "position": {
+        "x": 10.83,
+        "y": 90.21,
+        "width": 41.64,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "vocabulary_header",
+      "content_type": "heading",
+      "original_text": "VocabuIary",
+      "normalized_text": "Vocabulary",
+      "position": {
+        "x": 161.83,
+        "y": 94.27,
+        "width": 26.07,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_HEAD",
+      "slot_id": "slot_vocab_header",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. LabeI the parts of the plant. Use the words in",
+      "normalized_text": "A. LabeI the parts of the plant. Use the words in",
+      "position": {
+        "x": 16.93,
+        "y": 103.58,
+        "width": 107.49,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "flower",
+      "normalized_text": "flower",
+      "position": {
+        "x": 161.83,
+        "y": 102.4,
+        "width": 13.03,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "the box. Then color the picture.",
+      "normalized_text": "the box. Then color the picture.",
+      "position": {
+        "x": 23.36,
+        "y": 109.85,
+        "width": 70.42,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "the part of",
+      "normalized_text": "the part of",
+      "position": {
+        "x": 162.0,
+        "y": 108.15,
+        "width": 18.79,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "a plant that",
+      "normalized_text": "a plant that",
+      "position": {
+        "x": 162.0,
+        "y": 113.74,
+        "width": 19.64,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "vocabulary_item",
+      "content_type": "vocabulary",
+      "original_text": "makes seeds",
+      "normalized_text": "makes seeds",
+      "position": {
+        "x": 162.0,
+        "y": 119.49,
+        "width": 21.84,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_TERM",
+      "slot_id": "slot_vocab_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "leaf stem flower roots",
+      "normalized_text": "leaf stem flower roots",
+      "position": {
+        "x": 38.59,
+        "y": 124.4,
+        "width": 78.04,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "B. Where dO most seeds come from? Write a complete sentence",
+      "normalized_text": "B. Where do most seeds come from? Write a complete sentence",
+      "position": {
+        "x": 16.76,
+        "y": 244.23,
+        "width": 141.51,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "tO answer the question.",
+      "normalized_text": "to answer the question.",
+      "position": {
+        "x": 22.34,
+        "y": 250.66,
+        "width": 51.46,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 6872 • ㉢ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 6872 • ㉢ Evan-Moor Corp.",
+      "position": {
+        "x": 123.57,
+        "y": 275.71,
+        "width": 66.69,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_018_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 155.56,
+      "y_mm": 11.68,
+      "width_mm": 52.14,
+      "height_mm": 110.86,
+      "coverage_ratio": 0.093
+    },
+    {
+      "region_id": "IMG_018_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 10.83,
+      "y_mm": 35.54,
+      "width_mm": 110.37,
+      "height_mm": 24.88,
+      "coverage_ratio": 0.044
+    },
+    {
+      "region_id": "IMG_018_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 10.83,
+      "y_mm": 69.06,
+      "width_mm": 132.71,
+      "height_mm": 27.08,
+      "coverage_ratio": 0.058
+    },
+    {
+      "region_id": "IMG_018_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 32.33,
+      "y_mm": 120.51,
+      "width_mm": 139.48,
+      "height_mm": 118.48,
+      "coverage_ratio": 0.265
+    }
+  ]
+}

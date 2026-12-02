@@ -1,0 +1,836 @@
+{
+  "page_id": "PAGE_026",
+  "page_number": 26,
+  "printed_page": "24",
+  "unit_id": "UNIT_001",
+  "big_idea_number": 1,
+  "week_number": 5,
+  "day_number": 4,
+  "section_id": "SEC_BI1_W5_HANDS_ON_ACTIVITY",
+  "page_type": "unit_review_hands_on",
+  "pedagogical_purpose": "Big Idea 1 Week 5 Unit Review — Hands-on Activity",
+  "layout_id": "TPL_HANDS_ON_ACTIVITY",
+  "source_image": "assets/original_pages/page_026.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.116
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037",
+    "BLOCK_038"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCieo",
+      "normalized_text": "Science",
+      "position": {
+        "x": 181.63,
+        "y": 22.68,
+        "width": 10.66,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "BiS",
+      "normalized_text": "BiS",
+      "position": {
+        "x": 170.97,
+        "y": 33.85,
+        "width": 20.99,
+        "height": 11.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "1",
+      "normalized_text": "1",
+      "position": {
+        "x": 12.7,
+        "y": 44.51,
+        "width": 1.52,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "1",
+      "normalized_text": "1",
+      "position": {
+        "x": 13.03,
+        "y": 41.81,
+        "width": 1.18,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Unit",
+      "normalized_text": "Unit",
+      "position": {
+        "x": 18.28,
+        "y": 41.97,
+        "width": 11.85,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Hands-on Activity",
+      "normalized_text": "Hands-on Activity",
+      "position": {
+        "x": 38.93,
+        "y": 40.45,
+        "width": 40.96,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Review",
+      "normalized_text": "Review",
+      "position": {
+        "x": 14.56,
+        "y": 48.07,
+        "width": 19.47,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "How a Cactus Stores Water",
+      "normalized_text": "How a Cactus Stores Water",
+      "position": {
+        "x": 39.1,
+        "y": 48.75,
+        "width": 106.47,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 1",
+      "normalized_text": "Idea 1",
+      "position": {
+        "x": 171.81,
+        "y": 45.36,
+        "width": 18.96,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A cactus can survive for months without water. But not all",
+      "normalized_text": "A cactus can survive for months without water. But not all",
+      "position": {
+        "x": 13.03,
+        "y": 69.39,
+        "width": 128.48,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 5",
+      "normalized_text": "WEEK 5",
+      "position": {
+        "x": 172.49,
+        "y": 72.95,
+        "width": 20.14,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "plants are able to do this. See what happens t0 a celery",
+      "normalized_text": "plants are able to do this. See what happens t0 a celery",
+      "position": {
+        "x": 13.37,
+        "y": 75.83,
+        "width": 124.08,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "stalk with and without water.",
+      "normalized_text": "stalk with and without water.",
+      "position": {
+        "x": 13.2,
+        "y": 82.26,
+        "width": 64.32,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "section_heading",
+      "content_type": "heading",
+      "original_text": "What You Need",
+      "normalized_text": "What You Need",
+      "position": {
+        "x": 13.2,
+        "y": 92.75,
+        "width": 41.98,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_section_heading",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Have an adult cut off the bottom of the celery stalk.",
+      "normalized_text": "1. Have an adult cut off the bottom of the celery stalk.",
+      "position": {
+        "x": 66.52,
+        "y": 92.58,
+        "width": 125.77,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Notice the tiny hOles at the bottom.",
+      "normalized_text": "Notice the tiny hOles at the bottom.",
+      "position": {
+        "x": 73.13,
+        "y": 98.67,
+        "width": 82.78,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "• stalk",
+      "normalized_text": "• stalk",
+      "position": {
+        "x": 13.54,
+        "y": 100.71,
+        "width": 29.96,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "• paper towel",
+      "normalized_text": "• paper towel",
+      "position": {
+        "x": 13.54,
+        "y": 108.49,
+        "width": 31.82,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Set the stalk on a paper towel and leave it out",
+      "normalized_text": "2. Set the stalk on a paper towel and leave it out",
+      "position": {
+        "x": 66.52,
+        "y": 107.81,
+        "width": 113.41,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "• water in a glass",
+      "normalized_text": "• water in a glass",
+      "position": {
+        "x": 13.54,
+        "y": 116.28,
+        "width": 39.27,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "overnight.",
+      "normalized_text": "overnight.",
+      "position": {
+        "x": 72.96,
+        "y": 113.91,
+        "width": 23.19,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "• an adult's help",
+      "normalized_text": "• an adult's help",
+      "position": {
+        "x": 13.54,
+        "y": 124.06,
+        "width": 37.41,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. Look at the celery stalk. Notice how it looks and",
+      "normalized_text": "3. Look at the celery stalk. Notice how it looks and",
+      "position": {
+        "x": 66.36,
+        "y": 123.05,
+        "width": 117.81,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "tO cut the",
+      "normalized_text": "to cut the",
+      "position": {
+        "x": 18.62,
+        "y": 129.82,
+        "width": 21.5,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "feelS now.",
+      "normalized_text": "feelS now.",
+      "position": {
+        "x": 72.79,
+        "y": 129.14,
+        "width": 22.85,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "celery",
+      "normalized_text": "celery",
+      "position": {
+        "x": 18.79,
+        "y": 135.57,
+        "width": 13.2,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "4. Stand the celery in the glass ofwater, with the cut",
+      "normalized_text": "4. Stand the celery in the glass ofwater, with the cut",
+      "position": {
+        "x": 66.36,
+        "y": 138.28,
+        "width": 122.05,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "end at the bottom. Leave it like this overnight.",
+      "normalized_text": "end at the bottom. Leave it like this overnight.",
+      "position": {
+        "x": 72.96,
+        "y": 144.37,
+        "width": 107.49,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "5. Now look at the celery stalk. Notice how it looks",
+      "normalized_text": "5. Now look at the celery stalk. Notice how it looks",
+      "position": {
+        "x": 66.52,
+        "y": 153.51,
+        "width": 118.66,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "and feels.",
+      "normalized_text": "and feels.",
+      "position": {
+        "x": 72.96,
+        "y": 159.61,
+        "width": 22.17,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "section_heading",
+      "content_type": "heading",
+      "original_text": "What Did You Discover?",
+      "normalized_text": "What Did You Discover?",
+      "position": {
+        "x": 18.11,
+        "y": 176.7,
+        "width": 77.02,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_section_heading",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Describe how the celery looked and felt after being on the paper",
+      "normalized_text": "1. Describe how the celery looked and felt after being on the paper",
+      "position": {
+        "x": 17.44,
+        "y": 188.89,
+        "width": 158.78,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "towel overnight.",
+      "normalized_text": "towel overnight.",
+      "position": {
+        "x": 22.85,
+        "y": 196.16,
+        "width": 37.58,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Describe how the celery looked and felt after being in water overnight.",
+      "normalized_text": "2. Describe how the celery looked and felt after being in water overnight.",
+      "position": {
+        "x": 17.27,
+        "y": 217.15,
+        "width": 171.64,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. Compare the celery with a cactus. Write one way they are alike",
+      "normalized_text": "3. Compare the celery with a cactus. Write one way they are alike",
+      "position": {
+        "x": 17.44,
+        "y": 238.82,
+        "width": 153.19,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "and one way they are different.",
+      "normalized_text": "and one way they are different.",
+      "position": {
+        "x": 23.19,
+        "y": 246.09,
+        "width": 72.79,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "24",
+      "normalized_text": "24",
+      "position": {
+        "x": 13.54,
+        "y": 275.54,
+        "width": 4.23,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_038",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Daily Science • EMC 6873 • ㉢ Evan-Moor Corp.",
+      "normalized_text": "Daily Science • EMC 6873 • ㉢ Evan-Moor Corp.",
+      "position": {
+        "x": 127.46,
+        "y": 275.54,
+        "width": 66.86,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_026_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 157.93,
+      "y_mm": 11.51,
+      "width_mm": 49.26,
+      "height_mm": 70.75,
+      "coverage_ratio": 0.056
+    },
+    {
+      "region_id": "IMG_026_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 12.53,
+      "y_mm": 36.05,
+      "width_mm": 140.84,
+      "height_mm": 24.54,
+      "coverage_ratio": 0.055
+    },
+    {
+      "region_id": "IMG_026_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 13.03,
+      "y_mm": 69.39,
+      "width_mm": 128.48,
+      "height_mm": 17.26,
+      "coverage_ratio": 0.036
+    },
+    {
+      "region_id": "IMG_026_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 18.62,
+      "y_mm": 124.06,
+      "width_mm": 38.76,
+      "height_mm": 41.13,
+      "coverage_ratio": 0.026
+    },
+    {
+      "region_id": "IMG_026_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 13.03,
+      "y_mm": 173.82,
+      "width_mm": 182.14,
+      "height_mm": 96.81,
+      "coverage_ratio": 0.283
+    }
+  ]
+}

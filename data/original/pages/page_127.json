@@ -1,0 +1,714 @@
+{
+  "page_id": "PAGE_127",
+  "page_number": 127,
+  "printed_page": "125",
+  "unit_id": "UNIT_004",
+  "big_idea_number": 4,
+  "week_number": 5,
+  "day_number": 4,
+  "section_id": "SEC_BI4_W5_HANDS_ON_ACTIVITY",
+  "page_type": "unit_review_hands_on",
+  "pedagogical_purpose": "Big Idea 4 Week 5 Unit Review — Hands-on Activity",
+  "layout_id": "TPL_HANDS_ON_ACTIVITY",
+  "source_image": "assets/original_pages/page_127.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.109
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCieo",
+      "normalized_text": "Science",
+      "position": {
+        "x": 184.91,
+        "y": 11.01,
+        "width": 10.67,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "student_name_line",
+      "content_type": "form_label",
+      "original_text": "Name",
+      "normalized_text": "Name",
+      "position": {
+        "x": 15.92,
+        "y": 17.1,
+        "width": 9.31,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_name_line",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "BiS",
+      "normalized_text": "BiS",
+      "position": {
+        "x": 174.07,
+        "y": 22.01,
+        "width": 21.0,
+        "height": 11.18,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Unit Hands-on Activity",
+      "normalized_text": "Unit Hands-on Activity",
+      "position": {
+        "x": 20.66,
+        "y": 27.09,
+        "width": 61.47,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Review Measure the Wind!",
+      "normalized_text": "Review Measure the Wind!",
+      "position": {
+        "x": 16.59,
+        "y": 34.2,
+        "width": 98.55,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 4",
+      "normalized_text": "Idea 4",
+      "position": {
+        "x": 175.09,
+        "y": 33.53,
+        "width": 19.47,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "You cannot see the wind. But you can see it move",
+      "normalized_text": "You cannot see the wind. But you can see it move",
+      "position": {
+        "x": 15.07,
+        "y": 56.55,
+        "width": 126.66,
+        "height": 5.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "things. Make a wind gauge• See if the wind is moving",
+      "normalized_text": "things. Make a wind gauge• See if the wind is moving",
+      "position": {
+        "x": 15.07,
+        "y": 62.82,
+        "width": 135.8,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 5",
+      "normalized_text": "WEEK 5",
+      "position": {
+        "x": 175.26,
+        "y": 61.13,
+        "width": 19.98,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "fast, SIOW, or not at 궤.",
+      "normalized_text": "fast, SIOW, or not at 궤.",
+      "position": {
+        "x": 14.9,
+        "y": 69.08,
+        "width": 57.74,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "section_heading",
+      "content_type": "heading",
+      "original_text": "What You Need",
+      "normalized_text": "What You Need",
+      "position": {
+        "x": 14.9,
+        "y": 81.11,
+        "width": 44.53,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_section_heading",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Tape the bottom of each cup to the",
+      "normalized_text": "1. Tape the bottom of each cup to the",
+      "position": {
+        "x": 81.96,
+        "y": 81.61,
+        "width": 106.85,
+        "height": 7.11,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "• unsharpened pencil",
+      "normalized_text": "• unsharpened pencil",
+      "position": {
+        "x": 15.24,
+        "y": 89.23,
+        "width": 54.52,
+        "height": 5.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "ends of the straw. Make the cups face",
+      "normalized_text": "ends of the straw. Make the cups face",
+      "position": {
+        "x": 88.22,
+        "y": 90.08,
+        "width": 106.34,
+        "height": 7.11,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "• 2 small paper cups",
+      "normalized_text": "• 2 small paper cups",
+      "position": {
+        "x": 15.07,
+        "y": 98.21,
+        "width": 52.49,
+        "height": 5.76,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "in different directions.",
+      "normalized_text": "in different directions.",
+      "position": {
+        "x": 88.39,
+        "y": 98.55,
+        "width": 60.96,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "• drinking straw",
+      "normalized_text": "• drinking straw",
+      "position": {
+        "x": 15.07,
+        "y": 106.84,
+        "width": 40.81,
+        "height": 5.93,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "• pin and tape",
+      "normalized_text": "• pin and tape",
+      "position": {
+        "x": 15.07,
+        "y": 115.82,
+        "width": 36.91,
+        "height": 5.76,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Ask an adult to poke the pin through",
+      "normalized_text": "2. Ask an adult to poke the pin through",
+      "position": {
+        "x": 81.79,
+        "y": 111.25,
+        "width": 109.9,
+        "height": 7.11,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "the middle of the straw and into the",
+      "normalized_text": "the middle of the straw and into the",
+      "position": {
+        "x": 87.88,
+        "y": 119.71,
+        "width": 101.43,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "pencil eraser. Make sure the straw",
+      "normalized_text": "pencil eraser. Make sure the straw",
+      "position": {
+        "x": 88.05,
+        "y": 128.18,
+        "width": 95.33,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "will turn.",
+      "normalized_text": "will turn.",
+      "position": {
+        "x": 87.71,
+        "y": 136.64,
+        "width": 23.54,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. Hold your wind gauge outside. Check",
+      "normalized_text": "3. Hold your wind gauge outside. Check",
+      "position": {
+        "x": 81.45,
+        "y": 149.34,
+        "width": 113.45,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "at different times Of day. ls it spinning",
+      "normalized_text": "at different times Of day. ls it spinning",
+      "position": {
+        "x": 87.88,
+        "y": 157.81,
+        "width": 105.32,
+        "height": 7.28,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "fast, slow, or not at 궤?",
+      "normalized_text": "fast, slow, or not at 궤?",
+      "position": {
+        "x": 87.54,
+        "y": 166.28,
+        "width": 64.68,
+        "height": 6.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "section_heading",
+      "content_type": "heading",
+      "original_text": "What Did You Discover?",
+      "normalized_text": "What Did You Discover?",
+      "position": {
+        "x": 19.81,
+        "y": 180.5,
+        "width": 76.71,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_section_heading",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "What makes the wind gauge spin?",
+      "normalized_text": "What makes the wind gauge spin?",
+      "position": {
+        "x": 20.49,
+        "y": 193.54,
+        "width": 97.03,
+        "height": 7.28,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "What does it mean if the wind gauge is still?",
+      "normalized_text": "What does it mean if the wind gauge is still?",
+      "position": {
+        "x": 20.49,
+        "y": 208.44,
+        "width": 124.97,
+        "height": 7.11,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "What does it mean if the wind gauge spins fast?",
+      "normalized_text": "What does it mean if the wind gauge spins fast?",
+      "position": {
+        "x": 20.32,
+        "y": 235.02,
+        "width": 135.8,
+        "height": 7.45,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 5011 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 5011 • Daily Science",
+      "position": {
+        "x": 14.22,
+        "y": 262.62,
+        "width": 67.05,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Big ldea 4 • Week 5 125",
+      "normalized_text": "Big Idea 4 • Week 5 125",
+      "position": {
+        "x": 153.75,
+        "y": 263.13,
+        "width": 41.32,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_127_07",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 161.2,
+      "y_mm": 2.03,
+      "width_mm": 46.06,
+      "height_mm": 271.6,
+      "coverage_ratio": 0.216
+    },
+    {
+      "region_id": "IMG_127_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 15.58,
+      "y_mm": 19.64,
+      "width_mm": 113.11,
+      "height_mm": 28.28,
+      "coverage_ratio": 0.055
+    },
+    {
+      "region_id": "IMG_127_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 40.64,
+      "y_mm": 27.09,
+      "width_mm": 74.51,
+      "height_mm": 14.05,
+      "coverage_ratio": 0.018
+    },
+    {
+      "region_id": "IMG_127_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 14.9,
+      "y_mm": 56.39,
+      "width_mm": 136.14,
+      "height_mm": 17.95,
+      "coverage_ratio": 0.042
+    },
+    {
+      "region_id": "IMG_127_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 19.64,
+      "y_mm": 130.55,
+      "width_mm": 49.11,
+      "height_mm": 37.08,
+      "coverage_ratio": 0.031
+    },
+    {
+      "region_id": "IMG_127_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 81.45,
+      "y_mm": 149.34,
+      "width_mm": 113.45,
+      "height_mm": 15.92,
+      "coverage_ratio": 0.031
+    },
+    {
+      "region_id": "IMG_127_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 14.39,
+      "y_mm": 177.45,
+      "width_mm": 181.35,
+      "height_mm": 80.26,
+      "coverage_ratio": 0.252
+    }
+  ]
+}

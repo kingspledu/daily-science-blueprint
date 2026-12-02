@@ -1,0 +1,810 @@
+{
+  "book_id": "BOOK_003",
+  "unit_id": "UNIT_001",
+  "title": "Big Idea 1: Living things have adaptations that help them survive in their environment.",
+  "start_page": 3,
+  "end_page": 26,
+  "page_count": 24,
+  "vocabulary_blocks": [
+    {
+      "page_id": "PAGE_003",
+      "week": 1,
+      "day": 1,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_003",
+      "week": 1,
+      "day": 1,
+      "text": "adaptation"
+    },
+    {
+      "page_id": "PAGE_003",
+      "week": 1,
+      "day": 1,
+      "text": "a change in a"
+    },
+    {
+      "page_id": "PAGE_003",
+      "week": 1,
+      "day": 1,
+      "text": "living thing that"
+    },
+    {
+      "page_id": "PAGE_003",
+      "week": 1,
+      "day": 1,
+      "text": "helps it live in its"
+    },
+    {
+      "page_id": "PAGE_003",
+      "week": 1,
+      "day": 1,
+      "text": "environment"
+    },
+    {
+      "page_id": "PAGE_003",
+      "week": 1,
+      "day": 1,
+      "text": "reproduce"
+    },
+    {
+      "page_id": "PAGE_003",
+      "week": 1,
+      "day": 1,
+      "text": "to produce"
+    },
+    {
+      "page_id": "PAGE_003",
+      "week": 1,
+      "day": 1,
+      "text": "offspring,"
+    },
+    {
+      "page_id": "PAGE_003",
+      "week": 1,
+      "day": 1,
+      "text": "or babies"
+    },
+    {
+      "page_id": "PAGE_004",
+      "week": 1,
+      "day": 2,
+      "text": "pollen"
+    },
+    {
+      "page_id": "PAGE_004",
+      "week": 1,
+      "day": 2,
+      "text": "a grainy, yellow"
+    },
+    {
+      "page_id": "PAGE_004",
+      "week": 1,
+      "day": 2,
+      "text": "dust made by the"
+    },
+    {
+      "page_id": "PAGE_004",
+      "week": 1,
+      "day": 2,
+      "text": "male part of a"
+    },
+    {
+      "page_id": "PAGE_004",
+      "week": 1,
+      "day": 2,
+      "text": "flower"
+    },
+    {
+      "page_id": "PAGE_004",
+      "week": 1,
+      "day": 2,
+      "text": "pollinates"
+    },
+    {
+      "page_id": "PAGE_004",
+      "week": 1,
+      "day": 2,
+      "text": "brings pollen from"
+    },
+    {
+      "page_id": "PAGE_004",
+      "week": 1,
+      "day": 2,
+      "text": "flower to"
+    },
+    {
+      "page_id": "PAGE_004",
+      "week": 1,
+      "day": 2,
+      "text": "another flower"
+    },
+    {
+      "page_id": "PAGE_007",
+      "week": 1,
+      "day": 5,
+      "text": "口 plants"
+    },
+    {
+      "page_id": "PAGE_007",
+      "week": 1,
+      "day": 5,
+      "text": "that help"
+    },
+    {
+      "page_id": "PAGE_008",
+      "week": 2,
+      "day": 1,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_008",
+      "week": 2,
+      "day": 1,
+      "text": "mammal"
+    },
+    {
+      "page_id": "PAGE_008",
+      "week": 2,
+      "day": 1,
+      "text": "a kind of warm-"
+    },
+    {
+      "page_id": "PAGE_008",
+      "week": 2,
+      "day": 1,
+      "text": "blooded animal"
+    },
+    {
+      "page_id": "PAGE_008",
+      "week": 2,
+      "day": 1,
+      "text": "that has a"
+    },
+    {
+      "page_id": "PAGE_008",
+      "week": 2,
+      "day": 1,
+      "text": "backbone"
+    },
+    {
+      "page_id": "PAGE_009",
+      "week": 2,
+      "day": 2,
+      "text": "blowhole"
+    },
+    {
+      "page_id": "PAGE_009",
+      "week": 2,
+      "day": 2,
+      "text": "an opening on the"
+    },
+    {
+      "page_id": "PAGE_009",
+      "week": 2,
+      "day": 2,
+      "text": "top ofthe head"
+    },
+    {
+      "page_id": "PAGE_009",
+      "week": 2,
+      "day": 2,
+      "text": "through which a"
+    },
+    {
+      "page_id": "PAGE_009",
+      "week": 2,
+      "day": 2,
+      "text": "dolphin breathes"
+    },
+    {
+      "page_id": "PAGE_009",
+      "week": 2,
+      "day": 2,
+      "text": "blowhole"
+    },
+    {
+      "page_id": "PAGE_009",
+      "week": 2,
+      "day": 2,
+      "text": "tail"
+    },
+    {
+      "page_id": "PAGE_009",
+      "week": 2,
+      "day": 2,
+      "text": "flippers"
+    },
+    {
+      "page_id": "PAGE_010",
+      "week": 2,
+      "day": 3,
+      "text": "Vocabula『y"
+    },
+    {
+      "page_id": "PAGE_010",
+      "week": 2,
+      "day": 3,
+      "text": "automatically"
+    },
+    {
+      "page_id": "PAGE_010",
+      "week": 2,
+      "day": 3,
+      "text": "without thinking"
+    },
+    {
+      "page_id": "PAGE_010",
+      "week": 2,
+      "day": 3,
+      "text": "or being aware"
+    },
+    {
+      "page_id": "PAGE_013",
+      "week": 3,
+      "day": 1,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_013",
+      "week": 3,
+      "day": 1,
+      "text": "evaporate"
+    },
+    {
+      "page_id": "PAGE_013",
+      "week": 3,
+      "day": 1,
+      "text": "to change from"
+    },
+    {
+      "page_id": "PAGE_013",
+      "week": 3,
+      "day": 1,
+      "text": "a liquid t0 a gas"
+    },
+    {
+      "page_id": "PAGE_014",
+      "week": 3,
+      "day": 2,
+      "text": "spme"
+    },
+    {
+      "page_id": "PAGE_014",
+      "week": 3,
+      "day": 2,
+      "text": "a stiff, sharp"
+    },
+    {
+      "page_id": "PAGE_014",
+      "week": 3,
+      "day": 2,
+      "text": "needle Of a cactus"
+    },
+    {
+      "page_id": "PAGE_015",
+      "week": 3,
+      "day": 3,
+      "text": "``틶(.``1툱1774"
+    },
+    {
+      "page_id": "PAGE_015",
+      "week": 3,
+      "day": 3,
+      "text": "jumping cholla"
+    },
+    {
+      "page_id": "PAGE_016",
+      "week": 3,
+      "day": 4,
+      "text": "folds"
+    },
+    {
+      "page_id": "PAGE_016",
+      "week": 3,
+      "day": 4,
+      "text": "bends or ridges"
+    },
+    {
+      "page_id": "PAGE_016",
+      "week": 3,
+      "day": 4,
+      "text": "that allow"
+    },
+    {
+      "page_id": "PAGE_016",
+      "week": 3,
+      "day": 4,
+      "text": "something to get"
+    },
+    {
+      "page_id": "PAGE_016",
+      "week": 3,
+      "day": 4,
+      "text": "bigger"
+    },
+    {
+      "page_id": "PAGE_017",
+      "week": 3,
+      "day": 5,
+      "text": "protect the"
+    },
+    {
+      "page_id": "PAGE_018",
+      "week": 4,
+      "day": 1,
+      "text": "migrate"
+    },
+    {
+      "page_id": "PAGE_018",
+      "week": 4,
+      "day": 1,
+      "text": "to travel from"
+    },
+    {
+      "page_id": "PAGE_018",
+      "week": 4,
+      "day": 1,
+      "text": "one place to"
+    },
+    {
+      "page_id": "PAGE_018",
+      "week": 4,
+      "day": 1,
+      "text": "another when"
+    },
+    {
+      "page_id": "PAGE_018",
+      "week": 4,
+      "day": 1,
+      "text": "the seasons"
+    },
+    {
+      "page_id": "PAGE_018",
+      "week": 4,
+      "day": 1,
+      "text": "change"
+    },
+    {
+      "page_id": "PAGE_018",
+      "week": 4,
+      "day": 1,
+      "text": "route"
+    },
+    {
+      "page_id": "PAGE_018",
+      "week": 4,
+      "day": 1,
+      "text": "a path or course"
+    },
+    {
+      "page_id": "PAGE_019",
+      "week": 4,
+      "day": 2,
+      "text": "habitat"
+    },
+    {
+      "page_id": "PAGE_019",
+      "week": 4,
+      "day": 2,
+      "text": "the natural home"
+    },
+    {
+      "page_id": "PAGE_019",
+      "week": 4,
+      "day": 2,
+      "text": "Of an or"
+    },
+    {
+      "page_id": "PAGE_019",
+      "week": 4,
+      "day": 2,
+      "text": "plant"
+    },
+    {
+      "page_id": "PAGE_020",
+      "week": 4,
+      "day": 3,
+      "text": "VocabuIa『y"
+    },
+    {
+      "page_id": "PAGE_020",
+      "week": 4,
+      "day": 3,
+      "text": "predator"
+    },
+    {
+      "page_id": "PAGE_020",
+      "week": 4,
+      "day": 3,
+      "text": "an animal that"
+    },
+    {
+      "page_id": "PAGE_020",
+      "week": 4,
+      "day": 3,
+      "text": "hunts other"
+    },
+    {
+      "page_id": "PAGE_020",
+      "week": 4,
+      "day": 3,
+      "text": "animals for food"
+    },
+    {
+      "page_id": "PAGE_022",
+      "week": 4,
+      "day": 5,
+      "text": "with"
+    },
+    {
+      "page_id": "PAGE_024",
+      "week": 5,
+      "day": 2,
+      "text": "pollen"
+    },
+    {
+      "page_id": "PAGE_024",
+      "week": 5,
+      "day": 2,
+      "text": "adaptations"
+    },
+    {
+      "page_id": "PAGE_024",
+      "week": 5,
+      "day": 2,
+      "text": "reproduce"
+    },
+    {
+      "page_id": "PAGE_024",
+      "week": 5,
+      "day": 2,
+      "text": "blowhole"
+    },
+    {
+      "page_id": "PAGE_024",
+      "week": 5,
+      "day": 2,
+      "text": "automatically"
+    },
+    {
+      "page_id": "PAGE_024",
+      "week": 5,
+      "day": 2,
+      "text": "mammals"
+    },
+    {
+      "page_id": "PAGE_024",
+      "week": 5,
+      "day": 2,
+      "text": "folds"
+    },
+    {
+      "page_id": "PAGE_024",
+      "week": 5,
+      "day": 2,
+      "text": "spmes"
+    },
+    {
+      "page_id": "PAGE_024",
+      "week": 5,
+      "day": 2,
+      "text": "evaporate"
+    },
+    {
+      "page_id": "PAGE_024",
+      "week": 5,
+      "day": 2,
+      "text": "routes"
+    },
+    {
+      "page_id": "PAGE_024",
+      "week": 5,
+      "day": 2,
+      "text": "migrate"
+    },
+    {
+      "page_id": "PAGE_024",
+      "week": 5,
+      "day": 2,
+      "text": "habitats"
+    },
+    {
+      "page_id": "PAGE_025",
+      "week": 5,
+      "day": 3,
+      "text": "Monarch Migration"
+    },
+    {
+      "page_id": "PAGE_025",
+      "week": 5,
+      "day": 3,
+      "text": "Routes"
+    },
+    {
+      "page_id": "PAGE_025",
+      "week": 5,
+      "day": 3,
+      "text": "A Sept. 27 - Oct. 3"
+    },
+    {
+      "page_id": "PAGE_025",
+      "week": 5,
+      "day": 3,
+      "text": "0 Oct. 4—Oct. 10"
+    },
+    {
+      "page_id": "PAGE_025",
+      "week": 5,
+      "day": 3,
+      "text": "口 Oct. 11 —Oct. 17"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "PAGE_003",
+      "page_number": 3,
+      "printed_page": "1",
+      "week_number": 1,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 38,
+      "full_text": "Science Weekly Question Day Why do flowers have different (이0Y5 and scents? Idea 1 Nine out Of every ten plants on Earth have flowers. FIowers are beautiful t0 look at and t0 smell, but they WEEK 1 are alSO important to the plant because they make seeds. Plants need seeds to reproduce, or make new plants. The sizes, colors, and scents of flowers are all different. Scientists call these differences adaptations. Adaptations VocabuIa『y help plants grow and survive. adaptation a change in a living thing that helps it live in its environment reproduce to produce rose aster tulip daffodil offspring, or babies A. Name tWO adaptations that flowers have. 2. 8. Write a vocabulary word to complete each sentence. 1. Seeds help plants make new plants, or 2. A flower's color is one that helps the plant survive. C. Describe a flower that grows where you live. What color is it? What does it smell like? ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 1"
+    },
+    {
+      "page_id": "PAGE_004",
+      "page_number": 4,
+      "printed_page": "2",
+      "week_number": 1,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 38,
+      "full_text": "Science Weekly Question Day Why do flowers have Idea 1 different colors and scents? FIowers make seeds when pollen travels from the male part of a flower to the female part. lnsects help carry pollen WEEK 1 from one flower to another. When an insect lands on a flower, pollen sticks to the insect. When the insect visits another flower, some of the pollen falls off its body and Vocabulary pollinates that flower. pollen a grainy, yellow dust made by the male part of a flower A. Number the events below in the correct order. pollinates brings pollen from flower to The bee flies to another flower. another flower The bee lands 예 a flower to eat and drink. The flower makes seeds. Pollen falls off the bee. PolIen sticks to the bee. B. Write the vocabulary words to complete the sentence. When a bee carries from one flower to another, the bee the flower. ØTaIk How else might pollen get f℃m one flower t0 another? Discuss it with a partner. 2 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_005",
+      "page_number": 5,
+      "printed_page": "3",
+      "week_number": 1,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 31,
+      "full_text": "Science Weekly Question Day Why do flowers have 『2 different colors and scents? Idea 1 Because flowers need help getting pollen from one to another, they use color and scent to attract animals. lnsects WEEK 1 and birds eat pollen and drink nectar (NEK-tuhr), a sweet liquid that flowers make. A flower's color and scent tell these animals that food is available. Different colors and scents invite different animals. Use the clues to decide which flower invites which animal. Then draw a line to connect them. Violets are purple flowers Moths are active at night. with a sweet scent. They like flowers with strong scents. They have a very strong scent. Honeysuckles open at night. Bees like colors, but they sweet scents. can't see red. They also like The bright red hibiscus doesn't have much scent, Hummingbirds like red but it has lOts Of nectar. flowers with lOts Of nectar. ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 3"
+    },
+    {
+      "page_id": "PAGE_006",
+      "page_number": 6,
+      "printed_page": "4",
+      "week_number": 1,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 27,
+      "full_text": "Science 구즤~-i` Weekly Question BiS Day Why do flowers have 4 Idea 1 different colors and scents? RaffIesia (ruh-FLEE-zhuh) a kind of plant that lives in the rainforest. lts most unusual adaptation is its scent. WEEK 1 A rafflesia flower smells and looks like rotting meat. lts horrible smell invites flies. FIies help pollinate the rafflesia by carrying pollen from flower to flower. 47• 4 rafflesia A. Write true or false. 1. All flowers must smell 900d to attract animals. 2. The rafflesia smells and looks bad to keep other plants from growing near it. 3. Flies are attracted to rotting meat more than they are attracted to sweet-smelling flowers. B. DO you know of any other plants or animals that use bad smells to survive? Describe them below. 4 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_007",
+      "page_number": 7,
+      "printed_page": "5",
+      "week_number": 1,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 31,
+      "full_text": ",aOY Science Weekly Question Day Why do flowers have Idea 1 different colors and scents? A. Check the box next to the word that completes each sentence. WEEK 1 1. Colors and scents are examples Of 口 nectar pollen adaptations 口 plants 2. lnsects and birds carry to flowers. pollen 口 flies 口 scents 口 seeds 3. Without , a plant couldn't reproduce. 口 nectar pollen 口 flies 口 hummingbirds B. Use the words in the box to complete the paragraph. pollen adaptations survive Different colors and scents are that help plants attract animals. The animals carry from flower to flower, which helps the plants make seeds. Without seeds, the plants couldn't C. Why are flowers an important part of a plant? Explain what they do. @ Evan-Moor Corp. • EMC 6873 • Daily Science 5"
+    },
+    {
+      "page_id": "PAGE_008",
+      "page_number": 8,
+      "printed_page": "6",
+      "week_number": 2,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 35,
+      "full_text": "9鬱`LY $Ci하. Weekly Question BiS Day How do dolphins sleep Idea 1 without drowning? Dolphins are mammals, just like we are. Mammals are alike in certain ways. Both dolphins and humans breathe air WEEK 2 and need regular sleep. Their babies are born alive instead of hatching from eggs. Dolphins and humans both have a backbone. However, dolphins do not have a nose like we VocabuIa『y do. And, instead of four limbs, they have flippers and a tail. mammal a kind of warm- blooded animal that has a backbone A. Read each feature. Write yes or no to tell if dolphins or humans have or need that feature. D01phin Human Has arms and legs Breathes air Needs regular sleep Has a nose B. Check the box next to the b0dy part dolphins and humans both have. 口 arms 口 nose 口 backbone C. Write three things that YOU need in order to sleep well. 1. 2. 3. 6 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_009",
+      "page_number": 9,
+      "printed_page": "7",
+      "week_number": 2,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 32,
+      "full_text": "9鬱`IY SGieo Weekly Question Day How do dolphins sleep Idea 1 without drowning? MOSt animals that breathe air live on land. But because dolphins live in water, they have special adaptations that WEEK land mammals do not have. A dolphin breathes through a blowhole on top of its head. When a dolphin swims to the surface, it uses strong muscles to open its blowhole to breathe. As it dives underwater, the blowhole closes. Vocabulary D01phins also have a tail and two flippers. They swim blowhole an opening on the through the water by moving their tails and steering with top ofthe head their flippers. through which a dolphin breathes A. Explain how these adaptations help a dolphin live in water. 1. blowhole 2. tail 3. flippers B. Study the dolphin diagram below. Use the words in the box to label each part of the dolphin. blowhole tail flippers @ Evan-Moor Corp. • EMC 6873 • Daily Science 7"
+    },
+    {
+      "page_id": "PAGE_010",
+      "page_number": 10,
+      "printed_page": "8",
+      "week_number": 2,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 33,
+      "full_text": "SCiet, 9 Weekly Question BiS Day How do dolphins sleep Idea 1 without drowning? You breathe automatically when you sleep, but a dolphin does not. A dolphin must be awake t0 control its WEEK 2 blowhole. So how does a dolphin ever rest? When a dolphin sleeps, 0시y half of its brain rests. The other half stays awake. After a few hours, the halves the brain trade jobs. Vocabula『y D01phins also keep one eye open to 100k out for danger. automatically And they still have to swim so they can be near the surface without thinking of the water. But when they're resting, dolphins don't move or being aware very fast. A. Write two reasons why a dolphin must Stay half-awake when it rests. 1. 2. B. Write true or false. 1. D01phins breathe automatically. 2. If both halves of a dolphin's brain slept, the dolphin couldn't swim. 3. Dolphins keep one eye open when they sleep because they are afraid of the dark. C. Describe one thing a dolphin does while it is sleeping. 8 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_011",
+      "page_number": 11,
+      "printed_page": "9",
+      "week_number": 2,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 29,
+      "full_text": "Science Weekly Question BiS Day How do dolphins sleep without drowning? Idea 1 Dolphins are not the 0시y sea creatures with special adaptations to help them sleep. Sharks pump water WEEK 2 through their mouths and over their gills to breathe. However, the spiny dogfish shark doesn't pump waten lts gills work only while the shark swims. So, the spiny dogfish shark must swim all the time. How does it sleep? Scientists think the shark swims without using its brain. lts brain can shut down and sleep while the shark keeps on swimming. spiny dogfish shark A. Write the answer to each question. 1. Why do some sharks pump water over their gills? 2. Why does the spiny dogfish shark swim without stopping? B. Write two things that the spiny dogfish shark can do at the same time. 1. 2. C. Describe one way a spiny dogfish shark is similar to a dolphin. Then describe one way it is different. same: different: ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 9"
+    },
+    {
+      "page_id": "PAGE_012",
+      "page_number": 12,
+      "printed_page": "10",
+      "week_number": 2,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 25,
+      "full_text": "Science Weekly Question BiS Day ) How do dolphins sleep Idea 1 without drowning? A. Circle and label the body part that dolphins use to breathe. WEEK 8. Use the words in the box to complete the paragraph. blowhole adaptation automatically mammals Humans and dolphins are . This means that they both need to breathe air. A dolphin breathes by swimming above water and opening its . Since dolphins don't breathe they must be awake to control their breathing. SO a dolphin's brain has a special It allows the two halves of the brain t0 take turns going t0 sleep. 10 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_013",
+      "page_number": 13,
+      "printed_page": "11",
+      "week_number": 3,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 30,
+      "full_text": "Science Weekly Question Day Why does a cactus Idea 1 have needles? It is difficult for living things to survive in deserts because most deserts are dry and hOt. It may not rain for months. WEEK 3 When it does rain, the hOt, dry weather makes the water quickly evaporate. Without clouds, there is little shade f℃m the sun. A desert plant, such as a cactus, must adapt to the VocabuIa『y harsh desert conditions in order to stay alive and grow. evaporate to change from a liquid t0 a gas -고스\"노。 A. What are two things that make life in the desert difficult? 1. 2. B. Read each question. Check the box next to the correct answer. 1. Based on what you know about the desert, which Of these animals could survive in the desert? 口 a kangaroo rat that needs little water 口 a white-tailed deer that eats pine tree needles a polar bear with thick fur to protect it from the cold 2. Which one would cause water in a cup to evaporate faster? 口 leaving it by the window on a ㈜ol, cloudy day 口 leaving it by the window on a warm, sunny day ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science"
+    },
+    {
+      "page_id": "PAGE_014",
+      "page_number": 14,
+      "printed_page": "12",
+      "week_number": 3,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 37,
+      "full_text": "Science BiS Weekly Question Day | Why does a cactus Idea 1 have needles? The needles on a cactus, called spines, are actually a kind of leaf. The spine is an WEEK 3 adaptation of a regular leaf to help the cactus survive in the desert. Just as there are different kinds Of leaves, there are Vocabulary different kinds Of cactus spines. Some help the cactus collect rain. These long spme spines direct water to the cactus's roots. a stiff, sharp Other kinds of spines grow thickly needle Of a cactus over the cactus. They protect it from the sun and help keep the cactus from drying out. Water is less likely to evaporate if the sun is not shining saguaro cactus directly on the cactus's skin. A. Check the box next to the word that completes each sentence. 1. Spines are an adaptation Of leaves 口 roots 口 flowers 2. Some spines on a cactus help collect sunlight 口 water sand 3. Some kinds Of spines protect the cactus from rain cold 口 sunlight B. Predict what would probably happen t0 the leaves of a regular plant in the desert. 12 Daily Science • EMC 6873 • @ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_015",
+      "page_number": 15,
+      "printed_page": "13",
+      "week_number": 3,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 29,
+      "full_text": "SCiet, Weekly Question BiS (Day Why does a cactus Idea 1 have needles? Spines do more than help a cactus survive in desert conditions. They protect the cactus from animals looking WEEK 3 for a juicy meal. The spines break off easily and will stick in an animal's mouth if it tries to eat the cactus. Some spines also help the cactus reproduce. For example, the jumping cholla (CHOY-ah) breaks apart easily when an animal brushes against it. The spines make the broken-off 하••苳i/豺수;•를 ``뇣구Fr;\"4, piece stick to the passing animal. When the cactus piece finally drops off, it 9℃ws roots ``틶(.``1툱1774 and becomes a new plant! jumping cholla A. Explain how animals help the jumping cholla reproduce. B. A porcupine is an animal that has sharp needles, called quills, on its body. How d0 you think a porcupine S quills might be similar to a cactus's spines? C. Write true or false. 1. A cactus's spines are sharp like needles. 2. A cactus UES itS spines to attract animals. ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science"
+    },
+    {
+      "page_id": "PAGE_016",
+      "page_number": 16,
+      "printed_page": "14",
+      "week_number": 3,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 42,
+      "full_text": "9쬬IY Science 구•屯-뇨 Weekly Question Day Why does a cactus Idea 1 4 have needles? Spines aren't the 0시y adaptations a cactus has for surviving in the desert. Some cacti have folds that can WEEK 3 swell and store hundreds of gallons of water. Their ℃ots are shallow and spread far from the plant. The roots are ready to drink up even the smallest amount Of rain. The Vocabulary thick, waxy skin Of the cactus keeps the water inside f℃m evaporating. folds bends or ridges A. Draw a line t0 match how each adaptation helps that allow something to get bigger the cactus survive in the desert. Adaptation Desert Condition folds that swell heat that causes water to and store water quickly evaporate after it lands shallow roots that a lot of sunlight absorb rain quickly without shade thick skin that long periods of time protects the cactus without rain B. L00k at the diagram. Label the folds, roots, and flower. 14 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_017",
+      "page_number": 17,
+      "printed_page": "15",
+      "week_number": 3,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 25,
+      "full_text": "Science Weekly Question Day Why does a cactus Idea 1 have needles? A. Describe two jObs that a cactus's spines can do to help the cactus survive in the desert. WEEK 3 1. 2. B. Use the words in the box to complete the paragraph. evaporate survive fOIdS spines A cactus is adapted to in a h0t, dry desert. It stores up water and uses the water slowly. The thick, waxy skin Of the cactus helps make sure that the water doesn't . Sharp protect the plant. They also help it collect water. The Of the cactus allow it to store as much water as possible. C. Which analogy is correct? Check the box next t0 it. 口 Spines are to cactus as flowers are to plant. Spines are to cactus as 「oots are to plant. 口 Spines are to cactus as leaves are to plant. ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science"
+    },
+    {
+      "page_id": "PAGE_018",
+      "page_number": 18,
+      "printed_page": "16",
+      "week_number": 4,
+      "day_number": 1,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 35,
+      "full_text": "Science Weekly Question Day Idea 1 1 Why do birds migrate? AS the seasons change, some animals migrate, or move from one place to another. Birds are 900d at migrating. WEEK 4 They can fly anywhere! Some birds travel 0시y a few hundred miles, while others take routes that cover thousands Of miles. The Arctic tern is the long-distance champ. It leaves Vocabulary its nesting place in the Arctic and migrates to Antarctica. That's a trip of more than 10,000 miles! migrate to travel from A. Write true or false. one place to another when 1. Birds often migrate when the the seasons change seasons change. route 2. Migrating always means flying a path or course to Antarctica. 3. Birds follow routes, but people don't. B. LOOk at the map. Color the arrows that show the route of the Arctic tern. Then complete the caption below. 7 This is the of the Arctic tern when it 16 Daily Science • EMC 6873 • @ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_019",
+      "page_number": 19,
+      "printed_page": "17",
+      "week_number": 4,
+      "day_number": 2,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 33,
+      "full_text": "Science Weekly Question Day Idea 1 2 Why do birds migrate? The main reason birds leave their habitats and migrate is to 90 where the fOOd will be when the seasons W國&蟹 4 change. When fall comes in the north, the daytime gets shorter, and flowers and insects disappear. Birds that feed on nectar, berries, seeds, and insects need a new supply Vocabulary food. They head south, where it is often warmer and the days are longer. habitat Other kinds of birds live in wet habitats, such as the natural home marshes, rivers, or lakes, that dry up during certain times Of an or of the year. These birds will migrate when their habitat plant becomes dry. A. Answer the questions below. 1. DO you think most birds prefer longer, warmer days or longer, cooler nights? 2. What are two foods that birds eat? and 3. Why do most birds migrate? B. During the summer in Maryland, hummingbirds eat nectar while hawks eat small animals, such as mice and lizards. Which bird do you think will migrate in the winter? Which bird will stay? Explain your answer. ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science"
+    },
+    {
+      "page_id": "PAGE_020",
+      "page_number": 20,
+      "printed_page": "18",
+      "week_number": 4,
+      "day_number": 3,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 38,
+      "full_text": "Science Day Weekly Question Idea 1 3 Why do birds migrate? You might wonder why birds don't stay in the south the time. They have 900d reasons for migrating back to the WEEK 4 north. There are 900d places for them to reproduce and raise their young. There are often fewer predators in the north, t00. Birds return during the spring because plants VocabuIa『y start growing again. And there are also more hours Of daylight during summer months. This means there's more predator time to find food. an animal that hunts other A. List three reasons why birds return to the north in spring. animals for food 1. 2. 3. B. The chart below shows when some birds return to the north and where they 90. Use the chart to answer the questions. When It Returns Where It Returns To Marsh Wren May 10 New York Song Sparrow February 19 MaryIand Yellow Warbler ApriI 3 Louisiana 1. Which bird returns the earliest? 2. What state does a bird return to during April? 3. DO all birds migrate north at the same time? Daily Science • EMC 6873 • @ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_021",
+      "page_number": 21,
+      "printed_page": "19",
+      "week_number": 4,
+      "day_number": 4,
+      "page_type": "student_daily_lesson",
+      "layout_id": "TPL_STUDENT_DAY_1_4",
+      "text_block_count": 27,
+      "full_text": "Science Day Weekly Question Idea 1 4 Why do birds migrate? HOW birds migrate is still a mystery to scientists. One question is how the birds have enough energy t0 fly for so WEEK 4 long. Scientists think that as the days grow shorter, birds' bodies store up fat for the long trip. Another question is how birds find their way. Scientists believe that birds can find their routes because they have something in their bodies that acts like a compass. This adaptation help birds use the sun, the stars, and Earth's magnetic field to find their way. Read each question. Then write your answer. 1. DO you think birds that have t0 travel a long way store up a little fat or a lot of fat? Explain why you think so. 2. Some birds don't migrate. DO you think these birds have the same adaptations as migrating birds do to help them find routes? Why or why not? ØTaIk Which one would be more interesting to discover, knowing how birds decide when it is time to migrate or knowing how birds figure out their route? Why? Discuss it with a partner. ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 19"
+    },
+    {
+      "page_id": "PAGE_022",
+      "page_number": 22,
+      "printed_page": "20",
+      "week_number": 4,
+      "day_number": 5,
+      "page_type": "student_weekly_review",
+      "layout_id": "TPL_STUDENT_DAY_5",
+      "text_block_count": 26,
+      "full_text": "seieoe BiS 1 Day Weekly Question Idea 1 5 Why do birds migrate? A. What happens to birds when the days get shorter? Fill in the bubble next to the correct answer. WEEK 4 ㉦ They stop eating. ㉧ They lay eggs• ㉭ They store up fat. ㉧ They build nests. B. Name one reason why birds migrate. Write a complete sentence. C. Use the words in the box to complete the paragraph. predators reproduce migrate habitat When the seasons change, many birds to find a better supply of food. Some fly for thousands of miles. One reason birds return to their homes in the spring is to . They need a with plenty of food to feed their young. There may also be less danger from 20 Daily Science • EMC 6873 • @ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_023",
+      "page_number": 23,
+      "printed_page": "21",
+      "week_number": 5,
+      "day_number": 1,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 29,
+      "full_text": "Science (0 mprehension Unit Qeview Adaptations Idea 1 A. Read each item. Fill in the bubble next to the WEEK 5 ansvver. 1. What would happen if insects stopped gathering pollen? ㉦ Flowers might lose their colors. ㉭ Flowers might lose their scents. ㉢ FIowers might die out. ㉧ FIowers might grow in more places. 2. A dolphin can breathe while sleeping because ㉦ it breathes automatically ㉭ half of its brain stays awake ㉢ it closes its blowhole ㉧ it sleeps on land 3. HOW are cactus spines like leaves? ㉦ They help water evaporate. ㉭ They make shade and direct water. ㉢ Animals and insects will not eat them. ㉧ They turn colors in the fall. B. Write true or false. 1. Birds migrate when the food supply changes. 2. Birds leave the north when days get longer. 3. Birds help pollinate flowers. ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science"
+    },
+    {
+      "page_id": "PAGE_024",
+      "page_number": 24,
+      "printed_page": "22",
+      "week_number": 5,
+      "day_number": 2,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 43,
+      "full_text": "Science Unit Vocabulary Review Fill in the Blanks Idea 1 Use the words in each box to complete the paragraphs. WEEK 5 1. Flowers are able to with pollen the help Of insects. lnsects carry adaptations from one flower to another. A flower's color and scent reproduce are that invite the insects. 2. Dolphins and humans are both blowhole However, they breathe differently. Humans breathe automatically without thinking, while dolphins mammals must open and close their 3. A cactus has that allow it to folds store large amounts Of water. lts spmes keep away thirsty animals. It also has a thick, waxy skin evaporate SO the water doesn't 4• Many birds must tofind routes food. They fly the same every migrate year, moving between their summer and winter habitats 22 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    },
+    {
+      "page_id": "PAGE_025",
+      "page_number": 25,
+      "printed_page": "23",
+      "week_number": 5,
+      "day_number": 3,
+      "page_type": "unit_review_assessment",
+      "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+      "text_block_count": 41,
+      "full_text": "SCiee, Unit Visual Literacy Review Migrating Monarchs Idea 1 Monarch butterflies are the 0시y butterflies that migrate like birds do. ln the fall, some WEEK 5 monarchs migrate from different parts Of the 774\\` eastern U.S. They meet up in Texas and continue their journey to Mexico. This map shows where the butterflies are on different dates. LOOk at the map. Then answer the questions. OkIahoma A A A A Arkansas Mexico A A Monarch Migration A 0 口 Routes Texas 0 A Sept. 27 - Oct. 3 0 口 0 Louisiana 0 Oct. 4—Oct. 10 口 0 口 口 Oct. 11 —Oct. 17 Mexico 口 口 口 __„-«—nvGulf of 1. ln which direction are the monarchs traveling? HOW do you know? 2. What country are the butterflies likely to reach by October 31? 3. If the butterflies fly 100 miles a day and have to travel 3,000 miles, how long will the trip take them? ㉢ Evan-Moor Corp. • EMC 6873 • Daily Science 23"
+    },
+    {
+      "page_id": "PAGE_026",
+      "page_number": 26,
+      "printed_page": "24",
+      "week_number": 5,
+      "day_number": 4,
+      "page_type": "unit_review_hands_on",
+      "layout_id": "TPL_HANDS_ON_ACTIVITY",
+      "text_block_count": 38,
+      "full_text": "Science BiS 1 1 Unit Hands-on Activity Review How a Cactus Stores Water Idea 1 A cactus can survive for months without water. But not all WEEK 5 plants are able to do this. See what happens t0 a celery stalk with and without water. What You Need 1. Have an adult cut off the bottom of the celery stalk. Notice the tiny hOles at the bottom. • stalk • paper towel 2. Set the stalk on a paper towel and leave it out • water in a glass overnight. • an adult's help 3. Look at the celery stalk. Notice how it looks and to cut the feelS now. celery 4. Stand the celery in the glass ofwater, with the cut end at the bottom. Leave it like this overnight. 5. Now look at the celery stalk. Notice how it looks and feels. What Did You Discover? 1. Describe how the celery looked and felt after being on the paper towel overnight. 2. Describe how the celery looked and felt after being in water overnight. 3. Compare the celery with a cactus. Write one way they are alike and one way they are different. 24 Daily Science • EMC 6873 • ㉢ Evan-Moor Corp."
+    }
+  ]
+}

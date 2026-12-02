@@ -1,0 +1,485 @@
+{
+  "page_id": "PAGE_055",
+  "page_number": 55,
+  "printed_page": "53",
+  "unit_id": "UNIT_003",
+  "big_idea_number": 3,
+  "week_number": 1,
+  "day_number": 5,
+  "section_id": "SEC_BI3_W1_D5",
+  "page_type": "student_weekly_review",
+  "pedagogical_purpose": "Big Idea 3 Week 1 Day 5 cumulative weekly review and word-bank cloze",
+  "layout_id": "TPL_STUDENT_DAY_5",
+  "source_image": "assets/original_pages/page_055.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.087
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "WeekIy Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 39.78,
+        "y": 33.68,
+        "width": 37.75,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Day How does something",
+      "normalized_text": "Day How does something",
+      "position": {
+        "x": 18.11,
+        "y": 39.27,
+        "width": 103.09,
+        "height": 8.8,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 3",
+      "normalized_text": "Idea 3",
+      "position": {
+        "x": 172.32,
+        "y": 44.34,
+        "width": 19.64,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "5 become a fossil?",
+      "normalized_text": "5 become a fossil?",
+      "position": {
+        "x": 22.68,
+        "y": 46.21,
+        "width": 80.91,
+        "height": 8.12,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. Name each kind of fossil. Use the words in the box.",
+      "normalized_text": "A. Name each kind of fossil. Use the words in the box.",
+      "position": {
+        "x": 19.81,
+        "y": 64.49,
+        "width": 121.03,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 1",
+      "normalized_text": "WEEK 1",
+      "position": {
+        "x": 173.0,
+        "y": 71.93,
+        "width": 19.64,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "amber",
+      "normalized_text": "amber",
+      "position": {
+        "x": 35.72,
+        "y": 77.35,
+        "width": 16.93,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "cast",
+      "normalized_text": "cast",
+      "position": {
+        "x": 63.82,
+        "y": 78.2,
+        "width": 10.5,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "trace",
+      "normalized_text": "trace",
+      "position": {
+        "x": 85.65,
+        "y": 78.2,
+        "width": 13.37,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "mold",
+      "normalized_text": "mold",
+      "position": {
+        "x": 110.54,
+        "y": 77.35,
+        "width": 12.7,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "B. Write true or false.",
+      "normalized_text": "B. Write true or false.",
+      "position": {
+        "x": 20.65,
+        "y": 160.79,
+        "width": 48.24,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Fossils form quickly and are very common.",
+      "normalized_text": "1. Fossils form quickly and are very common.",
+      "position": {
+        "x": 26.75,
+        "y": 171.96,
+        "width": 105.8,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Minerals take the place Of bones in cast fossils.",
+      "normalized_text": "2. Minerals take the place Of bones in cast fossils.",
+      "position": {
+        "x": 26.58,
+        "y": 183.98,
+        "width": 116.29,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. A flower can leave a mold fossil.",
+      "normalized_text": "3. A flower can leave a mold fossil.",
+      "position": {
+        "x": 26.58,
+        "y": 196.0,
+        "width": 81.93,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "C. Order the steps below to show how mold fossils are made.",
+      "normalized_text": "C. Order the steps below to show how mold fossils are made.",
+      "position": {
+        "x": 20.48,
+        "y": 214.11,
+        "width": 137.62,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "The remains decay and leave their shape in the rock.",
+      "normalized_text": "The remains decay and leave their shape in the rock.",
+      "position": {
+        "x": 39.1,
+        "y": 224.77,
+        "width": 123.91,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "exercise_choice",
+      "content_type": "exercise",
+      "original_text": "A plant or an animal dies and is quickly covered by sediment.",
+      "normalized_text": "A plant or an animal dies and is quickly covered by sediment.",
+      "position": {
+        "x": 39.1,
+        "y": 236.45,
+        "width": 144.39,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_exercise_choice",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Layers of sediment build up and become hard.",
+      "normalized_text": "Layers of sediment build up and become hard.",
+      "position": {
+        "x": 39.61,
+        "y": 248.13,
+        "width": 109.86,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "position": {
+        "x": 13.71,
+        "y": 274.53,
+        "width": 67.37,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "53",
+      "normalized_text": "53",
+      "position": {
+        "x": 190.6,
+        "y": 274.02,
+        "width": 4.23,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_055_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 158.27,
+      "y_mm": 17.6,
+      "width_mm": 48.41,
+      "height_mm": 63.47,
+      "coverage_ratio": 0.049
+    },
+    {
+      "region_id": "IMG_055_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 13.37,
+      "y_mm": 33.51,
+      "width_mm": 113.75,
+      "height_mm": 25.73,
+      "coverage_ratio": 0.047
+    },
+    {
+      "region_id": "IMG_055_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 109.86,
+      "y_mm": 98.84,
+      "width_mm": 35.38,
+      "height_mm": 34.19,
+      "coverage_ratio": 0.019
+    },
+    {
+      "region_id": "IMG_055_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 63.82,
+      "y_mm": 101.38,
+      "width_mm": 37.07,
+      "height_mm": 31.48,
+      "coverage_ratio": 0.019
+    },
+    {
+      "region_id": "IMG_055_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 17.94,
+      "y_mm": 102.06,
+      "width_mm": 38.26,
+      "height_mm": 28.27,
+      "coverage_ratio": 0.017
+    },
+    {
+      "region_id": "IMG_055_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 151.84,
+      "y_mm": 104.43,
+      "width_mm": 41.64,
+      "height_mm": 27.42,
+      "coverage_ratio": 0.018
+    }
+  ]
+}

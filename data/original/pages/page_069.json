@@ -1,0 +1,1490 @@
+{
+  "page_id": "PAGE_069",
+  "page_number": 69,
+  "printed_page": "67",
+  "unit_id": "UNIT_003",
+  "big_idea_number": 3,
+  "week_number": 1,
+  "day_number": null,
+  "section_id": "SEC_BI3_OVERVIEW",
+  "page_type": "unit_overview",
+  "pedagogical_purpose": "Big Idea 3 5-week pacing overview and weekly question connections",
+  "layout_id": "TPL_UNIT_OVERVIEW",
+  "source_image": "assets/original_pages/page_069.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 275.66,
+    "width_pt": 594.7,
+    "height_pt": 781.4
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.261
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037",
+    "BLOCK_038",
+    "BLOCK_039",
+    "BLOCK_040",
+    "BLOCK_041",
+    "BLOCK_042",
+    "BLOCK_043",
+    "BLOCK_044",
+    "BLOCK_045",
+    "BLOCK_046",
+    "BLOCK_047",
+    "BLOCK_048",
+    "BLOCK_049",
+    "BLOCK_050",
+    "BLOCK_051",
+    "BLOCK_052",
+    "BLOCK_053",
+    "BLOCK_054",
+    "BLOCK_055",
+    "BLOCK_056",
+    "BLOCK_057",
+    "BLOCK_058",
+    "BLOCK_059",
+    "BLOCK_060",
+    "BLOCK_061",
+    "BLOCK_062",
+    "BLOCK_063",
+    "BLOCK_064",
+    "BLOCK_065",
+    "BLOCK_066",
+    "BLOCK_067",
+    "BLOCK_068",
+    "BLOCK_069",
+    "BLOCK_070",
+    "BLOCK_071",
+    "BLOCK_072",
+    "BLOCK_073"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "Unit Overview",
+      "normalized_text": "Unit Overview",
+      "position": {
+        "x": 16.76,
+        "y": 21.0,
+        "width": 38.1,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "WEEK 1: What causes day",
+      "normalized_text": "WEEK 1: What causes day",
+      "position": {
+        "x": 15.24,
+        "y": 34.54,
+        "width": 59.94,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "WEEK 4: Can anything live",
+      "normalized_text": "WEEK 4: Can anything live",
+      "position": {
+        "x": 107.19,
+        "y": 34.54,
+        "width": 62.14,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "and night?",
+      "normalized_text": "and night?",
+      "position": {
+        "x": 36.41,
+        "y": 40.13,
+        "width": 25.23,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "on the moon?",
+      "normalized_text": "on the moon?",
+      "position": {
+        "x": 128.52,
+        "y": 40.13,
+        "width": 32.34,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "Connection tO the Big ldea: Students",
+      "normalized_text": "Connection to the Big Idea: Students",
+      "position": {
+        "x": 15.24,
+        "y": 47.24,
+        "width": 70.78,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "Connection tO the Big ldea: Students",
+      "normalized_text": "Connection to the Big Idea: Students",
+      "position": {
+        "x": 107.36,
+        "y": 47.07,
+        "width": 69.76,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "begin by discussing Earth as a planet in",
+      "normalized_text": "begin by discussing Earth as a planet in",
+      "position": {
+        "x": 15.24,
+        "y": 52.83,
+        "width": 72.64,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "begin by comparing the sun tO the moon.",
+      "normalized_text": "begin by comparing the sun to the moon.",
+      "position": {
+        "x": 107.19,
+        "y": 52.83,
+        "width": 74.34,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "space. They discover that Earth rotates.",
+      "normalized_text": "space. They discover that Earth rotates.",
+      "position": {
+        "x": 15.24,
+        "y": 58.42,
+        "width": 70.61,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "They discover that the moon is made Of rock,",
+      "normalized_text": "They discover that the moon is made Of rock,",
+      "position": {
+        "x": 107.19,
+        "y": 58.42,
+        "width": 80.09,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "As Earth rotates, different sides of it are",
+      "normalized_text": "As Earth rotates, different sides of it are",
+      "position": {
+        "x": 15.24,
+        "y": 64.0,
+        "width": 71.12,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "like a planet. They discuss the fact that the",
+      "normalized_text": "like a planet. They discuss the fact that the",
+      "position": {
+        "x": 107.36,
+        "y": 64.0,
+        "width": 76.37,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "exposed tO the sun's light, which produces",
+      "normalized_text": "exposed to the sun's light, which produces",
+      "position": {
+        "x": 15.24,
+        "y": 69.76,
+        "width": 76.03,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "sun produces heat and light, whereas the",
+      "normalized_text": "sun produces heat and light, whereas the",
+      "position": {
+        "x": 107.19,
+        "y": 69.76,
+        "width": 73.32,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "day. The shaded side is night. The 24 hours",
+      "normalized_text": "day. The shaded side is night. The 24 hours",
+      "position": {
+        "x": 15.24,
+        "y": 75.35,
+        "width": 77.89,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "moon reflects light. Because the moon is",
+      "normalized_text": "moon reflects light. Because the moon is",
+      "position": {
+        "x": 107.36,
+        "y": 75.35,
+        "width": 72.13,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "more like a planet in terms of `ⅵ10t it's made",
+      "normalized_text": "more like a planet in terms of `ⅵ10t it's made",
+      "position": {
+        "x": 107.36,
+        "y": 80.94,
+        "width": 79.75,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "it takes for Earth tO rotate all the way",
+      "normalized_text": "it takes for Earth to rotate all the way",
+      "position": {
+        "x": 15.24,
+        "y": 81.11,
+        "width": 67.56,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "around creates day and night.",
+      "normalized_text": "around creates day and night.",
+      "position": {
+        "x": 15.24,
+        "y": 86.69,
+        "width": 54.52,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "of, students think about what the moon",
+      "normalized_text": "of, students think about what the moon",
+      "position": {
+        "x": 107.36,
+        "y": 86.69,
+        "width": 70.78,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "would need tO support life.",
+      "normalized_text": "would need to support life.",
+      "position": {
+        "x": 107.19,
+        "y": 92.28,
+        "width": 47.41,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "Content VocabuIary: day, Earth, night,",
+      "normalized_text": "Content Vocabulary: day, Earth, night,",
+      "position": {
+        "x": 15.24,
+        "y": 94.48,
+        "width": 71.12,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "rotates",
+      "normalized_text": "rotates",
+      "position": {
+        "x": 57.74,
+        "y": 99.39,
+        "width": 11.51,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "Content Vocabula『y: crater, moon,",
+      "normalized_text": "Content Vocabula『y: crater, moon,",
+      "position": {
+        "x": 107.36,
+        "y": 100.24,
+        "width": 64.35,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "mountain",
+      "normalized_text": "mountain",
+      "position": {
+        "x": 149.86,
+        "y": 104.81,
+        "width": 16.26,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "WEEK 2: What do we see in",
+      "normalized_text": "WEEK 2: What do we see in",
+      "position": {
+        "x": 15.24,
+        "y": 109.04,
+        "width": 64.01,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "the sky at night?",
+      "normalized_text": "the sky at night?",
+      "position": {
+        "x": 36.24,
+        "y": 114.8,
+        "width": 39.45,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "WEEK 5: Unit Review",
+      "normalized_text": "WEEK 5: Unit Review",
+      "position": {
+        "x": 107.19,
+        "y": 114.8,
+        "width": 48.77,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "Connection tO the Big ldea: Students",
+      "normalized_text": "Connection to the Big Idea: Students",
+      "position": {
+        "x": 15.24,
+        "y": 121.91,
+        "width": 70.61,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "You may choose tO dO these activities",
+      "normalized_text": "You may choose to do these activities",
+      "position": {
+        "x": 107.19,
+        "y": 121.91,
+        "width": 67.39,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "begin by thinking Of what might be in the",
+      "normalized_text": "begin by thinking Of what might be in the",
+      "position": {
+        "x": 15.24,
+        "y": 127.5,
+        "width": 76.37,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "tO review concepts about the sun, moon,",
+      "normalized_text": "to review concepts about the sun, moon,",
+      "position": {
+        "x": 107.19,
+        "y": 127.5,
+        "width": 72.81,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "sky that they can see at night. They talk",
+      "normalized_text": "sky that they can see at night. They talk",
+      "position": {
+        "x": 15.24,
+        "y": 133.09,
+        "width": 72.64,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "and stars.",
+      "normalized_text": "and stars.",
+      "position": {
+        "x": 107.36,
+        "y": 133.26,
+        "width": 17.44,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "about things in the sky, such QS stars, the",
+      "normalized_text": "about things in the sky, such QS stars, the",
+      "position": {
+        "x": 15.24,
+        "y": 138.85,
+        "width": 74.51,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "moon, and planets. They learn that the sun",
+      "normalized_text": "moon, and planets. They learn that the sun",
+      "position": {
+        "x": 15.24,
+        "y": 144.43,
+        "width": 79.08,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_038",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "p. 92: Comprehension Students answer",
+      "normalized_text": "p. 92: Comprehension Students answer",
+      "position": {
+        "x": 107.36,
+        "y": 141.05,
+        "width": 70.1,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_039",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "questions about key concepts in the unit.",
+      "normalized_text": "questions about key concepts in the unit.",
+      "position": {
+        "x": 107.36,
+        "y": 146.8,
+        "width": 73.66,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_040",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "is a star and that stars produce their own",
+      "normalized_text": "is a star and that stars produce their own",
+      "position": {
+        "x": 15.24,
+        "y": 150.02,
+        "width": 74.51,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_041",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "light. They alSO learn that the moon and",
+      "normalized_text": "light. They alSO learn that the moon and",
+      "position": {
+        "x": 15.24,
+        "y": 155.78,
+        "width": 74.0,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_042",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "93: Vocabula『y Students use content",
+      "normalized_text": "93: Vocabula『y Students use content",
+      "position": {
+        "x": 111.76,
+        "y": 154.76,
+        "width": 65.02,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_043",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "planets reflect light from stars.",
+      "normalized_text": "planets reflect light from stars.",
+      "position": {
+        "x": 15.24,
+        "y": 161.54,
+        "width": 55.37,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_044",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "vocabulary tO complete sentences and",
+      "normalized_text": "vocabulary to complete sentences and",
+      "position": {
+        "x": 107.19,
+        "y": 160.52,
+        "width": 68.75,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_045",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "Content VocabuIa『y: mo이1, planet, stars,",
+      "normalized_text": "Content VocabuIa『y: mo이1, planet, stars,",
+      "position": {
+        "x": 15.41,
+        "y": 169.16,
+        "width": 75.35,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_046",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "match words to their definitions.",
+      "normalized_text": "match words to their definitions.",
+      "position": {
+        "x": 107.36,
+        "y": 166.28,
+        "width": 58.76,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_047",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "sun",
+      "normalized_text": "sun",
+      "position": {
+        "x": 57.74,
+        "y": 174.74,
+        "width": 5.76,
+        "height": 2.2,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_048",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "94: VisuaI Lite『acy Students match",
+      "normalized_text": "94: Visual Lite『acy Students match",
+      "position": {
+        "x": 111.76,
+        "y": 174.07,
+        "width": 62.31,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_049",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "captions tO pictures about the sun, moon,",
+      "normalized_text": "captions to pictures about the sun, moon,",
+      "position": {
+        "x": 107.36,
+        "y": 179.99,
+        "width": 75.01,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_050",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "WEEK 3: Why d0 we need",
+      "normalized_text": "WEEK 3: Why d0 we need",
+      "position": {
+        "x": 15.24,
+        "y": 183.89,
+        "width": 59.77,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_051",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "and sky.",
+      "normalized_text": "and sky.",
+      "position": {
+        "x": 107.36,
+        "y": 185.75,
+        "width": 14.39,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_052",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "the sun?",
+      "normalized_text": "the sun?",
+      "position": {
+        "x": 36.41,
+        "y": 189.64,
+        "width": 19.64,
+        "height": 3.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_053",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "p. 95: Hands-on Activity Students C010r",
+      "normalized_text": "p. 95: Hands-on Activity Students C010r",
+      "position": {
+        "x": 107.36,
+        "y": 193.54,
+        "width": 69.09,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_054",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "Connection tO the Big ldea: Students",
+      "normalized_text": "Connection to the Big Idea: Students",
+      "position": {
+        "x": 15.41,
+        "y": 196.75,
+        "width": 70.61,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_055",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "different phases Of the moon 이1 paper plates",
+      "normalized_text": "different phases Of the moon 이1 paper plates",
+      "position": {
+        "x": 107.36,
+        "y": 199.29,
+        "width": 79.92,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_056",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "learn that the sun is necessary tO sustain",
+      "normalized_text": "learn that the sun is necessary to sustain",
+      "position": {
+        "x": 15.41,
+        "y": 202.34,
+        "width": 74.0,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_057",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "and move around the classroom. Number",
+      "normalized_text": "and move around the classroom. Number",
+      "position": {
+        "x": 107.36,
+        "y": 205.22,
+        "width": 75.18,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_058",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "life on Earth. They discuss plant's need",
+      "normalized_text": "life on Earth. They discuss plant's need",
+      "position": {
+        "x": 15.41,
+        "y": 207.93,
+        "width": 74.0,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_059",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "students in 8 groups, one for each phase Of",
+      "normalized_text": "students in 8 groups, one for each phase Of",
+      "position": {
+        "x": 107.19,
+        "y": 210.98,
+        "width": 77.05,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_060",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "for sun t0 produce its fOOd and how the",
+      "normalized_text": "for sun t0 produce its fOOd and how the",
+      "position": {
+        "x": 15.41,
+        "y": 213.52,
+        "width": 70.61,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_061",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "the moon. Show each group the moon phase",
+      "normalized_text": "the moon. Show each group the moon phase",
+      "position": {
+        "x": 107.19,
+        "y": 216.74,
+        "width": 80.26,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_062",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "sun's energy provides us with heat, light,",
+      "normalized_text": "sun's energy provides us with heat, light,",
+      "position": {
+        "x": 15.41,
+        "y": 219.28,
+        "width": 73.15,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_063",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "that matches their number. Distribute the",
+      "normalized_text": "that matches their number. Distribute the",
+      "position": {
+        "x": 107.19,
+        "y": 222.49,
+        "width": 74.67,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_064",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "and ultimately our fOOd.",
+      "normalized_text": "and ultimately our fOOd.",
+      "position": {
+        "x": 15.41,
+        "y": 225.03,
+        "width": 44.03,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_065",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "plates and markers tO each group. Use the",
+      "normalized_text": "plates and markers to each group. Use the",
+      "position": {
+        "x": 107.19,
+        "y": 228.25,
+        "width": 75.18,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_066",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "Content Vocabula『y: energy, heat,",
+      "normalized_text": "Content Vocabula『y: energy, heat,",
+      "position": {
+        "x": 15.41,
+        "y": 232.82,
+        "width": 63.33,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_067",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "instructions and the pictures Of the moon",
+      "normalized_text": "instructions and the pictures Of the moon",
+      "position": {
+        "x": 107.36,
+        "y": 234.01,
+        "width": 74.51,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_068",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "light",
+      "normalized_text": "light",
+      "position": {
+        "x": 57.91,
+        "y": 237.39,
+        "width": 7.62,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_069",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "phases on the student page t0 conduct the",
+      "normalized_text": "phases on the student page t0 conduct the",
+      "position": {
+        "x": 107.36,
+        "y": 239.76,
+        "width": 75.35,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_070",
+      "component_type": "teacher_body",
+      "content_type": "instruction",
+      "original_text": "activity.",
+      "normalized_text": "activity.",
+      "position": {
+        "x": 107.36,
+        "y": 245.69,
+        "width": 13.89,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TEACHER_BODY",
+      "slot_id": "slot_teacher_body",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_071",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 5011 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 5011 • Daily Science",
+      "position": {
+        "x": 15.41,
+        "y": 263.47,
+        "width": 66.89,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_072",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "Big ldea 3 • Week",
+      "normalized_text": "Big Idea 3 • Week",
+      "position": {
+        "x": 156.46,
+        "y": 263.3,
+        "width": 27.26,
+        "height": 3.73,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_073",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "67",
+      "normalized_text": "67",
+      "position": {
+        "x": 191.68,
+        "y": 263.3,
+        "width": 4.4,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": []
+}

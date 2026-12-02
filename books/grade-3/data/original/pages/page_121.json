@@ -1,0 +1,427 @@
+{
+  "page_id": "PAGE_121",
+  "page_number": 121,
+  "printed_page": "119",
+  "unit_id": "UNIT_005",
+  "big_idea_number": 5,
+  "week_number": 5,
+  "day_number": 3,
+  "section_id": "SEC_BI5_W5_VISUAL_LITERACY",
+  "page_type": "unit_review_assessment",
+  "pedagogical_purpose": "Big Idea 5 Week 5 Unit Review — Visual Literacy",
+  "layout_id": "TPL_UNIT_REVIEW_ASSESSMENT",
+  "source_image": "assets/original_pages/page_121.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.113
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "9•119 SCieo",
+      "normalized_text": "9•119 Science",
+      "position": {
+        "x": 166.57,
+        "y": 22.68,
+        "width": 23.02,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "흐",
+      "normalized_text": "흐",
+      "position": {
+        "x": 13.37,
+        "y": 37.24,
+        "width": 4.91,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Unit",
+      "normalized_text": "Unit",
+      "position": {
+        "x": 18.45,
+        "y": 40.45,
+        "width": 11.85,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Visual Literacy",
+      "normalized_text": "Visual Literacy",
+      "position": {
+        "x": 39.61,
+        "y": 39.27,
+        "width": 33.35,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Review",
+      "normalized_text": "Review",
+      "position": {
+        "x": 14.73,
+        "y": 46.38,
+        "width": 19.64,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "Sunny Scene",
+      "normalized_text": "Sunny Scene",
+      "position": {
+        "x": 39.27,
+        "y": 47.22,
+        "width": 47.9,
+        "height": 7.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 5",
+      "normalized_text": "Idea 5",
+      "position": {
+        "x": 168.77,
+        "y": 45.19,
+        "width": 19.64,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Study the picture below. How many different ways is light",
+      "normalized_text": "Study the picture below. How many different ways is light",
+      "position": {
+        "x": 19.47,
+        "y": 68.21,
+        "width": 128.99,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "affecting or being affected by objects in the picture?",
+      "normalized_text": "affecting or being affected by objects in the picture?",
+      "position": {
+        "x": 19.47,
+        "y": 74.64,
+        "width": 118.66,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 5",
+      "normalized_text": "WEEK 5",
+      "position": {
+        "x": 169.27,
+        "y": 72.95,
+        "width": 20.31,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Answer the questions below tO describe what you see.",
+      "normalized_text": "Answer the questions below to describe what you see.",
+      "position": {
+        "x": 19.3,
+        "y": 81.07,
+        "width": 122.22,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "1. Which objects are reflecting light? Name at least two.",
+      "normalized_text": "1. Which objects are reflecting light? Name at least two.",
+      "position": {
+        "x": 25.56,
+        "y": 173.82,
+        "width": 133.9,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "2. Which objects are absorbing light? Name at least two.",
+      "normalized_text": "2. Which objects are absorbing light? Name at least two.",
+      "position": {
+        "x": 25.39,
+        "y": 197.35,
+        "width": 135.25,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "3. Which objects show light being refracted? Name two.",
+      "normalized_text": "3. Which objects show light being refracted? Name two.",
+      "position": {
+        "x": 25.22,
+        "y": 220.71,
+        "width": 134.74,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "4. What is the woman dOing t0 protect herself from the sun's rays?",
+      "normalized_text": "4. What is the woman dOing t0 protect herself from the sun's rays?",
+      "position": {
+        "x": 24.88,
+        "y": 244.06,
+        "width": 156.92,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "Name at least tWO things.",
+      "normalized_text": "Name at least tWO things.",
+      "position": {
+        "x": 31.65,
+        "y": 251.34,
+        "width": 60.26,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "normalized_text": "㉢ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "position": {
+        "x": 12.19,
+        "y": 274.87,
+        "width": 67.2,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "119",
+      "normalized_text": "119",
+      "position": {
+        "x": 186.71,
+        "y": 275.21,
+        "width": 6.6,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_121_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 154.04,
+      "y_mm": 11.85,
+      "width_mm": 52.64,
+      "height_mm": 70.41,
+      "coverage_ratio": 0.059
+    },
+    {
+      "region_id": "IMG_121_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 12.7,
+      "y_mm": 35.04,
+      "width_mm": 113.58,
+      "height_mm": 24.88,
+      "coverage_ratio": 0.045
+    },
+    {
+      "region_id": "IMG_121_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 19.3,
+      "y_mm": 68.21,
+      "width_mm": 129.16,
+      "height_mm": 18.45,
+      "coverage_ratio": 0.038
+    },
+    {
+      "region_id": "IMG_121_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 24.21,
+      "y_mm": 90.21,
+      "width_mm": 146.93,
+      "height_mm": 76.16,
+      "coverage_ratio": 0.179
+    }
+  ]
+}

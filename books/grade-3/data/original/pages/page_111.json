@@ -1,0 +1,485 @@
+{
+  "page_id": "PAGE_111",
+  "page_number": 111,
+  "printed_page": "109",
+  "unit_id": "UNIT_005",
+  "big_idea_number": 5,
+  "week_number": 3,
+  "day_number": 3,
+  "section_id": "SEC_BI5_W3_D3",
+  "page_type": "student_daily_lesson",
+  "pedagogical_purpose": "Big Idea 5 Week 3 Day 3 daily science concept reading, vocabulary, and practice",
+  "layout_id": "TPL_STUDENT_DAY_1_4",
+  "source_image": "assets/original_pages/page_111.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_profile": {
+    "is_color_page": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.096
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "SCieo",
+      "normalized_text": "Science",
+      "position": {
+        "x": 181.8,
+        "y": 21.83,
+        "width": 10.66,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "banner_eyebrow",
+      "content_type": "eyebrow",
+      "original_text": "Weekly Question",
+      "normalized_text": "Weekly Question",
+      "position": {
+        "x": 39.44,
+        "y": 34.53,
+        "width": 37.75,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EYEBROW",
+      "slot_id": "slot_eyebrow",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "Day How does a movie",
+      "normalized_text": "Day How does a movie",
+      "position": {
+        "x": 17.94,
+        "y": 40.28,
+        "width": 91.92,
+        "height": 7.11,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "ldea 5",
+      "normalized_text": "Idea 5",
+      "position": {
+        "x": 171.98,
+        "y": 44.51,
+        "width": 19.47,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "weekly_question_banner",
+      "content_type": "heading",
+      "original_text": "projector work?",
+      "normalized_text": "projector work?",
+      "position": {
+        "x": 39.27,
+        "y": 49.42,
+        "width": 62.8,
+        "height": 7.79,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_QUESTION_TITLE",
+      "slot_id": "slot_weekly_question",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "As film moves th℃ugh a projector, light passes from",
+      "normalized_text": "As film moves th℃ugh a projector, light passes from",
+      "position": {
+        "x": 21.84,
+        "y": 65.16,
+        "width": 120.69,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "the bulb through the film and then th℃ugh a lens. The lens",
+      "normalized_text": "the bulb through the film and then th℃ugh a lens. The lens",
+      "position": {
+        "x": 13.2,
+        "y": 71.59,
+        "width": 137.62,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "big_idea_badge",
+      "content_type": "badge",
+      "original_text": "WEEK 3",
+      "normalized_text": "WEEK 3",
+      "position": {
+        "x": 172.66,
+        "y": 72.1,
+        "width": 20.14,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "slot_id": "slot_big_idea_badge",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "refracts the light, making the image 예 the film much, much",
+      "normalized_text": "refracts the light, making the image 예 the film much, much",
+      "position": {
+        "x": 13.54,
+        "y": 77.86,
+        "width": 138.47,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "biggen The lens can also be adjusted, or moved. This",
+      "normalized_text": "biggen The lens can also be adjusted, or moved. This",
+      "position": {
+        "x": 13.54,
+        "y": 84.29,
+        "width": 123.91,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "changes how the light is refracted and focuses the image",
+      "normalized_text": "changes how the light is refracted and focuses the image",
+      "position": {
+        "x": 13.37,
+        "y": 90.72,
+        "width": 132.71,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "SO that it lOOks clearer tO us on the screen.",
+      "normalized_text": "SO that it lOOks clearer to us on the screen.",
+      "position": {
+        "x": 13.37,
+        "y": 96.98,
+        "width": 98.01,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "A. CircIe the diagram that correctly shows how a projector",
+      "normalized_text": "A. Circle the diagram that correctly shows how a projector",
+      "position": {
+        "x": 19.64,
+        "y": 110.01,
+        "width": 130.51,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "science_intro",
+      "content_type": "reading_passage",
+      "original_text": "lens refracts light.",
+      "normalized_text": "lens refracts light.",
+      "position": {
+        "x": 26.41,
+        "y": 116.28,
+        "width": 39.27,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SCIENCE_INTRO",
+      "slot_id": "slot_science_intro",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "8. Name something with a lens that you have tO focus in order tO use.",
+      "normalized_text": "8. Name something with a lens that you have to focus in order to use.",
+      "position": {
+        "x": 20.31,
+        "y": 192.1,
+        "width": 155.73,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_prompt",
+      "content_type": "exercise",
+      "original_text": "C. Many classrooms have an overhead projector, which passes light",
+      "normalized_text": "C. Many classrooms have an overhead projector, which passes light",
+      "position": {
+        "x": 19.97,
+        "y": 220.54,
+        "width": 149.98,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_PROMPT",
+      "slot_id": "slot_activity_prompt",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "through a transparency and shows it on a screen or wall. Explain",
+      "normalized_text": "through a transparency and shows it on a screen or wall. Explain",
+      "position": {
+        "x": 25.73,
+        "y": 226.8,
+        "width": 143.71,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_item",
+      "content_type": "exercise",
+      "original_text": "hOW you think an overhead projector is like a movie projector.",
+      "normalized_text": "how you think an overhead projector is like a movie projector.",
+      "position": {
+        "x": 26.07,
+        "y": 233.23,
+        "width": 137.96,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_ITEM",
+      "slot_id": "slot_activity_item",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.89
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "@ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "normalized_text": "@ Evan-Moor Corp. • EMC 6873 • Daily Science",
+      "position": {
+        "x": 13.37,
+        "y": 274.53,
+        "width": 67.2,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "page_footer",
+      "content_type": "footer",
+      "original_text": "109",
+      "normalized_text": "109",
+      "position": {
+        "x": 187.89,
+        "y": 274.36,
+        "width": 6.43,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "slot_footer",
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.94
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_111_06",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 157.76,
+      "y_mm": 14.89,
+      "width_mm": 48.75,
+      "height_mm": 66.35,
+      "coverage_ratio": 0.052
+    },
+    {
+      "region_id": "IMG_111_05",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 13.2,
+      "y_mm": 34.53,
+      "width_mm": 113.41,
+      "height_mm": 24.88,
+      "coverage_ratio": 0.045
+    },
+    {
+      "region_id": "IMG_111_04",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 13.2,
+      "y_mm": 65.16,
+      "width_mm": 138.8,
+      "height_mm": 36.22,
+      "coverage_ratio": 0.081
+    },
+    {
+      "region_id": "IMG_111_03",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 122.55,
+      "y_mm": 127.62,
+      "width_mm": 56.71,
+      "height_mm": 52.64,
+      "coverage_ratio": 0.048
+    },
+    {
+      "region_id": "IMG_111_02",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 31.32,
+      "y_mm": 137.77,
+      "width_mm": 31.15,
+      "height_mm": 41.64,
+      "coverage_ratio": 0.021
+    },
+    {
+      "region_id": "IMG_111_01",
+      "type": "illustration_or_shaded_box",
+      "x_mm": 19.97,
+      "y_mm": 220.37,
+      "width_mm": 149.98,
+      "height_mm": 18.28,
+      "coverage_ratio": 0.044
+    }
+  ]
+}
